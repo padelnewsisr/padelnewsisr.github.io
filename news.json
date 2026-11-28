@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:33:37Z",
+  "updatedAt": "2026-11-28T16:33:18Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – חצי הגמר (הלילה)",
     "date": "2026-11-29",
@@ -62,6 +62,18 @@
         "name": "Padel Magazine (Benjamin Dupouy)",
         "url": "https://padelmagazine.fr/mexico-major-jofre-esbri-et-bautista-bergamini-peuvent-encore-rever-des-finals-de-barcelone/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-elneverazo-finals-race-women-full-2026-11-28",
+      "publishedAt": "2026-11-28T12:28:54Z",
+      "category": "world",
+      "title": "🏁 הנשים סגורות: 16 השחקניות לגמר העונה ידועות",
+      "summary": "לפי El Neverazo, הרשימה של הנשים לגמר העונה בברצלונה מלאה. בפנים: טריאי, ברעה, סאנצ'ס, אוסטרו, באה גונסלס, חוסמריה, קלאודיה פרננדס, קלבו, אראוז'ו, ינסן, אורטגה, איקרדו, גינארט, אלונסו, סלאסר ווירסדה. אצל הגברים נשארו 3 מקומות: ליבאק כמעט בפנים, ג'ופרה/אסברי חייבים לנצח בחצי הגמר, ובאוטיסטה/ברגמיני חייבים לנצח את טאפיה/קואייו. מה הלאה: חצאי הגמר באקפולקו הלילה מ-00:00 שעון ישראל.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/premier-padel-finals-2026-tres-plazas-en-juego/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -234,18 +246,6 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/le-padel-francais-est-a-la-moitie-du-chemin-4padel-parie-sur-les-clubs-premium/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-analistas-race-bergamini-bautista-need-final-2026-11-27",
-      "publishedAt": "2026-11-27T15:14:00Z",
-      "category": "world",
-      "title": "🧮 גם מומו וקמפניולו בחוץ: מי עוד יכול להגיע לברצלונה?",
-      "summary": "לפי Analistas Pádel, שלושה שחקנים נוספים איבדו את גמר העונה: מומו גונסלס (מקום 18), קמפניולו (מקום 20) ואדו אלונסו. קוקי נייטו במקום 19 עם 3,442 נקודות. אלפונסו (מקום 14, 3,640 נקודות) קרוב מאוד לכרטיס, אבל עוד לא בטוח. באוטיסטה/ברגמיני (מקומות 22 ו-23) צריכים להגיע לפחות לגמר באקפולקו כדי לעלות. אז הם יכולים להוציא את טייו, ארסה או אלפונסו. מה הלאה: הלילה באוטיסטה/ברגמיני נגד די נינו/נבארו, בערך ב-05:00 שעון ישראל.",
-      "source": {
-        "name": "Analistas Pádel – ג'ורדי מרטינס",
-        "url": "https://www.analistaspadel.com/coki-nieto-sin-finals-race-mexico-major/",
-        "lang": "ספרדית"
       }
     },
     {
