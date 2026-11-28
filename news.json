@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:33:16Z",
+  "updatedAt": "2026-11-28T14:32:51Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – חצי הגמר (הלילה)",
     "date": "2026-11-29",
@@ -28,6 +28,30 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelmagazine-cupra-fip-finals-tarragona-2026-11-28",
+      "publishedAt": "2026-11-28T13:16:41Z",
+      "category": "world",
+      "title": "🏆 גמר סבב CUPRA FIP בטרגונה: גם כוכבי Premier Padel",
+      "summary": "גמר העונה של סבב CUPRA FIP ייערך ב-3–6.12 בטרגונה שבספרד. ישחקו בו 16 זוגות גברים ו-16 זוגות נשים. השנה יש הרבה שחקני Premier Padel. אצל הגברים: קוקי נייטו/ג'ון סאנס (המועמדים לזכייה), מומו גונסלס/אדו אלונסו ואסברי/ברגמיני. אצל הנשים: ארי סאנצ'ס/אנדראה אוסטרו (המועמדות לזכייה), וגם גואנגה/קלדרה. מה הלאה: שבוע אחרי, ב-10–13.12, גמר העונה של Premier Padel בברצלונה.",
+      "source": {
+        "name": "Padel Magazine (Benjamin Dupouy)",
+        "url": "https://padelmagazine.fr/cupra-fip-finals-2026-un-plateau-exceptionnel-a-tarragone-avec-sanchez-ustero-nieto-sanz-et-collombon-godallier-reunies-pour-ce-dernier-tournoi/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-jofre-esbri-bautista-bergamini-finals-math-2026-11-28",
+      "publishedAt": "2026-11-28T12:56:01Z",
+      "category": "world",
+      "title": "🧮 שני זוגות, חלום אחד: הכרטיס האחרון לברצלונה",
+      "summary": "הלילה בחצי הגמר באקפולקו שני זוגות עוד יכולים להגיע לגמר העונה בברצלונה. באוטיסטה/ברגמיני צריכים רק להגיע לגמר – ואז שניהם בטופ 16 של ה-Race. ג'ופרה/אסברי חייבים לזכות בטורניר עצמו. הפסד בגמר לא מספיק להם. גונסה אלפונסו כבר בפנים, אבל ליבאק עוד לא בטוח: אם ליבאק/אלפונסו ינצחו את ג'ופרה/אסברי בחצי הגמר – גם ליבאק בפנים. מה הלאה: הלילה באוטיסטה/ברגמיני נגד קואייו/טאפיה, וג'ופרה/אסברי נגד ליבאק/אלפונסו.",
+      "source": {
+        "name": "Padel Magazine (Benjamin Dupouy)",
+        "url": "https://padelmagazine.fr/mexico-major-jofre-esbri-et-bautista-bergamini-peuvent-encore-rever-des-finals-de-barcelone/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelspain-soto-borja-acapulco-economy-2026-11-28",
       "publishedAt": "2026-11-28T10:20:00Z",
@@ -137,6 +161,18 @@
       }
     },
     {
+      "id": "opinion-padelspain-women-quarters-triay-brea-doubts-2026-11-28",
+      "publishedAt": "2026-11-28T07:24:00Z",
+      "category": "opinion",
+      "title": "🤔 ב-PadelSpain: רק טריאי/ברעה הראו ספקות ברבע הגמר",
+      "summary": "לפי מערכת PadelSpain, ברבע הגמר של הנשים באקפולקו רק טריאי/ברעה נראו לא בטוחות. הן ניצחו את קלדרה/גואנגה 6-2, 4-6, 7-5. לדעת הכותבים, בסוף המערכה השלישית הן איבדו קצת עוצמה, והיריבות כמעט ניצלו את זה. שאר רבעי הגמר היו חד-צדדיים: ג'וסמריה/גונסלס ניצחו 6-1, 6-0, קלבו/פרננדס 6-2, 6-1 וסאנצ'ס/אוסטרו 6-3, 6-2.",
+      "source": {
+        "name": "PadelSpain (מערכת)",
+        "url": "https://www.padelspain.net/padel-profesional/836298/gemma-y-delfi-son-las-unicas-que-muestran-algo-de-dudas-en-cuartos/",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "results-mexico-major-2026-qf-women-early",
       "publishedAt": "2026-11-28T07:24:00Z",
       "category": "results",
@@ -197,18 +233,6 @@
       "source": {
         "name": "Analistas Pádel – ג'ורדי מרטינס",
         "url": "https://www.analistaspadel.com/coki-nieto-sin-finals-race-mexico-major/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-analistas-acapulco-quarters-preview-2026-11-27",
-      "publishedAt": "2026-11-27T12:43:00Z",
-      "category": "world",
-      "title": "👀 הלילה ברבע הגמר: ברעה/טריאי צריכות גמר כדי לסיים ראשונות",
-      "summary": "הלילה רבע הגמר במייג'ור מקסיקו באקפולקו, מ-00:00 בשעון ישראל. לפי Analistas Pádel, ברעה/טריאי חייבות להגיע לגמר כדי להבטיח מתמטית את המקום הראשון של העונה. גיל/ולנסואלה הם הזוג היחיד בגברים שלא היה מדורג וכבר ברבע הגמר. זה רבע הגמר הראשון שלהם במייג'ור. ליאל וליבאק משחקים זה נגד זה. יש ביניהם רק 2 נקודות ב-Race, והמשחק יקבע מי מהם יסע לגמר העונה בברצלונה. מה הלאה: קואייו/טאפיה נגד גיל/ולנסואלה, בערך ב-05:00.",
-      "source": {
-        "name": "Analistas Pádel (מרתה פסקואל)",
-        "url": "https://www.analistaspadel.com/cuartos-de-final-mexico-major-2026/",
         "lang": "ספרדית"
       }
     },
@@ -282,18 +306,6 @@
         "name": "Analistas Pádel (Jordi Martínez)",
         "url": "https://www.analistaspadel.com/race-premier-padel-finals-2026-opciones/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-galan-future-number-one-2026-11-26",
-      "publishedAt": "2026-11-26T12:38:00Z",
-      "category": "opinion",
-      "title": "🔮 ב-Padel Magazine: איך יודעים שילד יהיה מספר 1? המקרה של גלאן",
-      "summary": "גם גלאן לא נראה תמיד כמו כוכב עתידי. אנטואן טריקולה ב-Padel Magazine מזכיר: אנדרס בריטוס סירב לשחק איתו ב-2015, ולדבריו בגלל וולה חלשה. המאמן חורחה מרטינס אמר שהיו לו כדור מהיר ו\"קסם\", אבל הוא הפסיד הרבה כי לקח סיכונים. כבר ב-2017 איש של StarVie צפה שגלאן יהיה מספר 1. המסקנה של הכותב: קשה לנחש פוטנציאל. צריך לראות מה השחקן כבר יודע, מה הוא לומד לתקן ואיזו תמיכה יש לו.",
-      "source": {
-        "name": "Padel Magazine · אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/comment-reconnait-on-le-potentiel-dun-futur-numero-1-le-cas-galan/",
-        "lang": "צרפתית"
       }
     },
     {
