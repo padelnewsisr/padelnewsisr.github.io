@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:32:12Z",
+  "updatedAt": "2026-11-29T09:32:38Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – חצי הגמר (נדחה בגלל גשם)",
     "date": "2026-11-30",
@@ -32,6 +32,18 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-rain-outdoor-limits-acapulco-2026-11-29",
+      "publishedAt": "2026-11-29T08:23:42Z",
+      "category": "opinion",
+      "title": "🌧️ ב-Padel Magazine: הגשם מראה את הבעיה של טורניר בחוץ",
+      "summary": "לדעת Padel Magazine (בנז'מן דופואי), הגשם באקפולקו מראה כמה טורניר במגרש פתוח תלוי במזג האוויר. יום אחד של גשם הזיז את כל הלו\"ז של טורניר מייג'ור. לפי הכתבה, למגרש בחוץ יש אווירה טובה, אבל יש בו סיכון שקשה לשלוט בו. הכתבה מציינת שאין טורניר Premier Padel בשבוע הבא, ולכן הדחייה לא אמורה לפגוע בהכנות לגמר העונה בברצלונה (10–13.12).",
+      "source": {
+        "name": "Padel Magazine (Benjamin Dupouy)",
+        "url": "https://padelmagazine.fr/mexico-major-les-demi-finales-reportees-a-cause-de-la-pluie-les-limites-des-tournois-en-exterieur/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelreview-chingotto-interview-father-galan-2026-11-29",
       "publishedAt": "2026-11-29T00:04:05Z",
@@ -141,102 +153,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-salazar-farewell-barcelona-2026-11-28",
-      "publishedAt": "2026-11-28T08:57:30Z",
-      "category": "world",
-      "title": "👋 אלה סלאסר בגמר העונה – הטורניר האחרון בקריירה",
-      "summary": "אלה סלאסר (40) תשחק בגמר העונה בברצלונה, 10–13.12. זה יהיה הטורניר האחרון שלה – היא פורשת. היא סיימה במקום ה-15 ב-Race עם 3,110 נקודות. ורוניקה וירסדה נכנסה במקום ה-16, האחרון, עם 2,990 נקודות. ארנצה אוסורו, השותפה הרגילה של סלאסר, נשארה בחוץ – חסרו לה רק 35 נקודות. לכן בברצלונה סלאסר תשחק עם וירסדה. למה זה חשוב: לפי Padel Magazine, לסלאסר יש 58 תארים ב-WPT וב-Premier Padel.",
-      "profile": {
-        "icon": "👋",
-        "flag": "🇪🇸",
-        "name": "אלה סלאסר",
-        "line": "הטורניר האחרון בקריירה – בברצלונה",
-        "stat": "58 תארים"
-      },
-      "source": {
-        "name": "Padel Magazine (Benjamin Dupouy)",
-        "url": "https://padelmagazine.fr/sauvee-par-triay-brea-salazar-disputera-bien-les-finals-de-barcelone-virseda-laccompagnera-pour-ses-adieux/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padeladdict-finals-ticket-alfonso-2026-11-28",
-      "publishedAt": "2026-11-28T08:49:54Z",
-      "category": "world",
-      "gender": "both",
-      "title": "🎟️ גונסה אלפונסו בפנים: יש לו כרטיס לברצלונה",
-      "summary": "גונסה אלפונסו הבטיח מקום בגמר העונה בברצלונה. זה קרה אחרי שהוא וטינו ליבאק ניצחו ברבע הגמר את ליאל/גררו 7-6, 7-5. לפי Padel Addict, ליבאק במרחק צעד אחד מלהצטרף אליו – הכול תלוי בחצי הגמר הלילה נגד ג'ופרה/אסברי. אצל הנשים: סלאסר ווירסדה הבטיחו מקום, אחרי שברעה/טריאי ניצחו את קלדרה/גואנגה. מה הלאה: חצי הגמר מתחיל הלילה ב-00:00 שעון ישראל.",
-      "matches": [
-        {
-          "winner": "אלפונסו/ליבאק",
-          "loser": "ליאל/גררו",
-          "score": "7-6, 7-5"
-        },
-        {
-          "winner": "ברעה/טריאי",
-          "loser": "קלדרה/גואנגה",
-          "score": "6-2, 4-6, 7-5"
-        }
-      ],
-      "source": {
-        "name": "Padel Addict (Ángel González)",
-        "url": "https://padeladdict.com/resultados-de-los-cuartos-del-mexico-major-2026-gonza-se-clasifica-para-barcelona-y-libaak-a-medio-paso",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "calendar-where-to-watch-mexico-major-2026-semis",
-      "publishedAt": "2026-11-28T08:45:20Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את חצי הגמר באקפולקו (נדחה לראשון)",
-      "summary": "בגלל גשם, חצי הגמר של מייג'ור מקסיקו נדחה ביום: הוא יתחיל ב-00:00 בלילה שבין ראשון 29.11 לשני 30.11 שעון ישראל, באותו סדר: סאנצ'ס/אוסטרו נגד חוסמריה/באה גונסלס, ואחריהן אלפונסו/ליבאק נגד ג'ופרה/אסברי. לא לפני 03:00: ברעה/טריאי נגד קלבו/קלאודיה פרננדס, ואחריהן קואייו/טאפיה נגד באוטיסטה/ברגמיני. כל המשחקים במגרש המרכזי. בצרפת, לפי Padel Magazine: שידור חי בחינם ביוטיוב של Premier Padel. בעולם ובישראל: Red Bull TV (לפי Padel Addict, ישראל לא ברשימת המדינות החסומות).",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/mexico-major-ou-voir-les-demi-finales-programme-horaires-et-diffusion-en-direct/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-mexico-major-2026-qf-men",
-      "publishedAt": "2026-11-28T07:33:00Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 😱 ג'ופרה/אסברי הדיחו את לברון/אוגסבורגר!",
-      "summary": "הפתעה גדולה באקפולקו: ג'ופרה/אסברי ניצחו את לברון/אוגסבורגר 6-2, 6-7(5), 7-6. לברון/אוגסבורגר לקחו את המערכה השנייה בטייברייק, אבל הפסידו טייברייק במערכה השלישית. לברון מחה על נקודה אחת בסוף, אבל אחרי בדיקה הנקודה נשארה. גם באוטיסטה/ברגמיני הפתיעו: הם ניצחו את די נינו/נבארו 5-7, 6-4, 6-3 ועלו לחצי גמר ראשון שלהם העונה. אלפונסו/ליבאק ניצחו את ליאל/גררו 7-6, 7-5, וקואייו/טאפיה ניצחו את ולנסואלה/חיל בשתי מערכות. למה זה חשוב: ליבאק עדיין 25 נקודות אחרי ליאל במירוץ לברצלונה, ועוד יכול לעקוף אותו. מה הלאה: חצי הגמר הלילה – אלפונסו/ליבאק נגד ג'ופרה/אסברי, וקואייו/טאפיה נגד באוטיסטה/ברגמיני.",
-      "matches": [
-        {
-          "winner": "ג'ופרה/אסברי",
-          "loser": "לברון/אוגסבורגר",
-          "score": "6-2, 6-7, 7-6"
-        },
-        {
-          "winner": "באוטיסטה/ברגמיני",
-          "loser": "די נינו/נבארו",
-          "score": "5-7, 6-4, 6-3"
-        },
-        {
-          "winner": "אלפונסו/ליבאק",
-          "loser": "ליאל/גררו",
-          "score": "7-6, 7-5"
-        },
-        {
-          "winner": "קואייו/טאפיה",
-          "loser": "ולנסואלה/חיל",
-          "score": "2-0 במערכות"
-        }
-      ],
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/836296/jofre-y-esbri-de-nuevo-matagigantes-en-mexico-eliminan-a-lebron-y-augsburger/",
-        "lang": "ספרדית"
-      },
-      "video": {
-        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:8c9aa54c-14f2-47be-bfb3-b7da09b09a24/premier-padel-2026-mexico-major-quarter-finals-centre-court",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
-      }
-    },
-    {
       "id": "opinion-padelspain-women-quarters-triay-brea-doubts-2026-11-28",
       "publishedAt": "2026-11-28T07:24:00Z",
       "category": "opinion",
@@ -261,63 +177,15 @@
       }
     },
     {
-      "id": "opinion-padelspain-acapulco-last-goodbye-season-2026-11-27",
-      "publishedAt": "2026-11-27T09:30:15Z",
+      "id": "opinion-padelreview-gonza-alfonso-tears-father-2026-11-28",
+      "publishedAt": "2026-11-28T05:57:15Z",
       "category": "opinion",
-      "title": "🍂 ב-PadelSpain: אקפולקו היא הפרידה מהעונה",
-      "summary": "מערכת PadelSpain כותבת שמייג'ור מקסיקו באקפולקו מרגיש כמו פרידה מהעונה. זה המייג'ור האחרון של השנה, ויש בו 2,000 נקודות. לפי הכותבים, חלק מהשחקנים מרוצים וחלק מתוסכלים. לדעתם, גם מי שלא זכה בתואר השנה אבל נתן את הכול – מגיע לו כבוד.",
+      "title": "😭 גונסה אלפונסו בכה: \"הכול בזכות אבא שלי\"",
+      "summary": "גונסה אלפונסו פרץ בבכי אחרי הניצחון ברבע הגמר באקפולקו. הוא הקדיש את הרגע לאבא שלו ואמר שבזכותו הוא נמצא היום במקום הזה. הוא גם אמר שקשה לו להאמין לאן הגיע. אלפונסו וליבאק ניצחו את גררו/ליאל 7-6, 7-5, ואלפונסו כבר בטוח בגמר העונה בברצלונה. מה הלאה: חצי הגמר נגד ג'ופרה/אסברי בלילה שבין ראשון לשני (שעון ישראל).",
       "source": {
-        "name": "PadelSpain (המערכת)",
-        "url": "https://www.padelspain.net/padel-profesional/836261/acapulco-el-ultimo-adios-a-una-temporada-que-ya-se-acaba/",
+        "name": "PadelReview (Imanol Cano)",
+        "url": "https://padelreview.es/premier-padel/lagrimas-emocion-gonza-alfonso-semis-mexico-major/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-right-side-player-finish-point-2026-11-27",
-      "publishedAt": "2026-11-27T09:20:00Z",
-      "category": "opinion",
-      "title": "🎯 ב-Padel Magazine: שחקן ימין צריך גם לסגור נקודות",
-      "summary": "אנטואן טריקולה כותב ב-Padel Magazine: שחקן בצד ימין לא רק בונה את הנקודה – הוא צריך גם לדעת לגמור אותה. לדבריו, הגנה טובה יוצרת הזדמנות, וההתקפה הופכת אותה לנקודה. הכתבה מזכירה שדי נינו אמר שהוא רוצה להיות יותר אגרסיבי, וצ'ינגוטו אמר ששחקן ימין מקבל את רוב הכדורים ומחליט הרבה בשביל הזוג.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/joueur-de-droite-construire-le-point-mais-savoir-aussi-le-finir/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-lebron-tribute-lamperti-2026-11-27",
-      "publishedAt": "2026-11-27T08:42:00Z",
-      "category": "opinion",
-      "title": "💛 לברון באינסטגרם ללמפרטי: \"בשבילי אתה מספר 1\"",
-      "summary": "חואן לברון כתב פוסט באינסטגרם אחרי המשחק האחרון של מיגל למפרטי ב-Premier Padel באקפולקו. לדעתו, למפרטי שינה את הפאדל – בעיקר הסמאש שמוציא את הכדור החוצה והסמאש עם הסיבוב שמחזיר את הכדור. לברון אומר שהמכות האלה הן היום רגילות בסבב המקצועני. הוא הודה לו על העצות והאימונים יחד, ושיבח אותו כאדם צנוע ושמח. לפי Padel Magazine, למפרטי ממשיך בסבב FIP, במשחקי ראווה ובאימון.",
-      "source": {
-        "name": "Padel Magazine (על פוסט של לברון באינסטגרם)",
-        "url": "https://padelmagazine.fr/que-se-serait-il-passe-sans-miguel-lamperti-le-bel-hommage-de-juan-lebron/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-ovide-coello-third-match-2026-11-27",
-      "publishedAt": "2026-11-27T08:01:00Z",
-      "category": "opinion",
-      "title": "🫏 מאמן ארגנטינה: \"חואנחו גיבור, ואנחנו חמורים\"",
-      "summary": "רודרי אובידה, מאמן ארגנטינה יחד עם גבי רקה, דיבר על גמר מונדיאל הפאדל בקטאר. לדבריו, ארגנטינה לא ציפתה שספרד תשאיר את קואייו, מספר 1 בעולם, למשחק השלישי. אובידה אמר שזו הייתה החלטה מסוכנת מאוד של מאמן ספרד חואנחו גוטיירס. אבל ההימור הצליח: קואייו וקוקי נייטו ניצחו את אלפונסו/ליבאק 6-2, 6-2, וספרד זכתה בתואר.",
-      "source": {
-        "name": "Padel Magazine (מאסאו זרהט)",
-        "url": "https://padelmagazine.fr/rodri-ovide-revient-sur-le-choix-de-laisser-coello-en-troisieme-match-juanjo-est-un-heros-et-nous-des-anes/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-guerrero-leal-ustero-2026-11-27",
-      "publishedAt": "2026-11-27T07:48:00Z",
-      "category": "opinion",
-      "title": "😄 פראן גררו צוחק על הוויבורה של ליאל",
-      "summary": "פראן גררו ענה על שאלות של Padel Magazine באירוע של HEAD באוסטריה. הוא אמר שהוא מעדיף בן זוג שמדבר הרבה, ולא שחקן ביישן. כשנשאל איזו מכה של שחקן אחר הוא לא רוצה – ענה בצחוק: הוויבורה של בן הזוג שלו, ליאל. על אנדראה אוסטרו סיפר שהיא מציירת יפה מאוד. הלילה גררו וליאל משחקים ברבע הגמר במקסיקו.",
-      "source": {
-        "name": "Padel Magazine (Franck Binisti)",
-        "url": "https://padelmagazine.fr/fran-guerrero-chambre-javi-leal-et-devoile-un-talent-cache-dandrea-ustero/",
-        "lang": "צרפתית"
       }
     },
     {
