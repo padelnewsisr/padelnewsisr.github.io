@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:33:34Z",
+  "updatedAt": "2026-11-29T18:34:00Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – חצי הגמר (נדחה בגלל גשם)",
     "date": "2026-11-30",
@@ -32,6 +32,18 @@
     ]
   },
   "items": [
+    {
+      "id": "feature-padelreview-brea-triay-one-win-from-no1-2026-11-29",
+      "publishedAt": "2026-11-29T13:47:53Z",
+      "category": "world",
+      "title": "👑 ברעה/טריאי: ניצחון אחד ממקום 1 של העונה",
+      "summary": "אם ברעה וטריאי ינצחו הלילה בחצי הגמר במקסיקו, המקום הראשון במרוץ העונה (Race) יהיה שלהן בוודאות. לפי Padel Review, הן מובילות עם 14,740 נקודות. במקום השני סאנצ'ס/אוסטרו עם 12,320. ניצחון בחצי הגמר נותן להן לפחות 15,220 נקודות, וסאנצ'ס/אוסטרו לא יכולות לעבור את זה גם אם יזכו במקסיקו ובגמר העונה בברצלונה. מה הלאה: ברעה/טריאי נגד קלבו/קלאודיה פרננדס, המשחק השלישי של הלילה, לא לפני 03:00 שעון ישראל · 📺 Red Bull TV.",
+      "source": {
+        "name": "Padel Review (Imanol Cano)",
+        "url": "https://padelreview.es/premier-padel/brea-triay-numero-1-race-2026-semis-mexico-major/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "feature-must-watch-coello-tapia-bautista-bergamini-2026-11-29",
       "publishedAt": "2026-11-29T10:26:00Z",
@@ -161,6 +173,18 @@
       "source": {
         "name": "PadelReview (Imanol Cano)",
         "url": "https://padelreview.es/premier-padel/lagrimas-emocion-gonza-alfonso-semis-mexico-major/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelreview-lebron-sanyo-hug-respect-2026-11-27",
+      "publishedAt": "2026-11-27T23:05:01Z",
+      "category": "opinion",
+      "title": "🤝 לברון על סאניו: \"כבוד והערצה\"",
+      "summary": "לברון ואוגסבורגר ניצחו את מקסי סאנצ'ס/סאניו גוטיירס 7-6, 6-4 בשלב 32 האחרונים במקסיקו. אחרי המשחק לברון וסאניו התחבקו ליד הרשת והחליפו חולצות. לפי Padel Review, לברון אמר שהוא מרגיש \"כבוד והערצה\" לסאניו, וקרא לו אחד הגדולים. לדבריו, הם תמיד מנסים ללמוד מסאניו, גם כשהם מנצחים אותו.",
+      "source": {
+        "name": "Padel Review",
+        "url": "https://padelreview.es/premier-padel/abrazo-lebron-sanyo-gutierrez-mexico-major/",
         "lang": "ספרדית"
       }
     },
