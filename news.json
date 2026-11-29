@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:35:05Z",
+  "updatedAt": "2026-11-29T14:33:33Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – חצי הגמר (נדחה בגלל גשם)",
     "date": "2026-11-30",
@@ -105,18 +105,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-cupra-fip-finals-tarragona-2026-11-28",
-      "publishedAt": "2026-11-28T13:16:41Z",
-      "category": "world",
-      "title": "🏆 גמר סבב CUPRA FIP בטרגונה: גם כוכבי Premier Padel",
-      "summary": "גמר העונה של סבב CUPRA FIP ייערך ב-3–6.12 בטרגונה שבספרד. ישחקו בו 16 זוגות גברים ו-16 זוגות נשים. השנה יש הרבה שחקני Premier Padel. אצל הגברים: קוקי נייטו/ג'ון סאנס (המועמדים לזכייה), מומו גונסלס/אדו אלונסו ואסברי/ברגמיני. אצל הנשים: ארי סאנצ'ס/אנדראה אוסטרו (המועמדות לזכייה), וגם גואנגה/קלדרה. מה הלאה: שבוע אחרי, ב-10–13.12, גמר העונה של Premier Padel בברצלונה.",
-      "source": {
-        "name": "Padel Magazine (Benjamin Dupouy)",
-        "url": "https://padelmagazine.fr/cupra-fip-finals-2026-un-plateau-exceptionnel-a-tarragone-avec-sanchez-ustero-nieto-sanz-et-collombon-godallier-reunies-pour-ce-dernier-tournoi/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-analistas-miracle-alfonso-libaak-2026-11-28",
       "publishedAt": "2026-11-28T13:04:00Z",
       "category": "opinion",
@@ -126,18 +114,6 @@
         "name": "Analistas Pádel – ג'ורדי מרטינס",
         "url": "https://www.analistaspadel.com/milagro-alfonso-libaak-finals-barcelona/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-jofre-esbri-bautista-bergamini-finals-math-2026-11-28",
-      "publishedAt": "2026-11-28T12:56:01Z",
-      "category": "world",
-      "title": "🧮 שני זוגות, חלום אחד: הכרטיס האחרון לברצלונה",
-      "summary": "הלילה בחצי הגמר באקפולקו שני זוגות עוד יכולים להגיע לגמר העונה בברצלונה. באוטיסטה/ברגמיני צריכים רק להגיע לגמר – ואז שניהם בטופ 16 של ה-Race. ג'ופרה/אסברי חייבים לזכות בטורניר עצמו. הפסד בגמר לא מספיק להם. גונסה אלפונסו כבר בפנים, אבל ליבאק עוד לא בטוח: אם ליבאק/אלפונסו ינצחו את ג'ופרה/אסברי בחצי הגמר – גם ליבאק בפנים. מה הלאה: הלילה באוטיסטה/ברגמיני נגד קואייו/טאפיה, וג'ופרה/אסברי נגד ליבאק/אלפונסו.",
-      "source": {
-        "name": "Padel Magazine (Benjamin Dupouy)",
-        "url": "https://padelmagazine.fr/mexico-major-jofre-esbri-et-bautista-bergamini-peuvent-encore-rever-des-finals-de-barcelone/",
-        "lang": "צרפתית"
       }
     },
     {
@@ -287,7 +263,7 @@
   ],
   "rankings": {
     "date": "23.11.2026",
-    "checkedAt": "2026-11-27T22:32:47Z",
+    "checkedAt": "2026-11-29T14:33:33Z",
     "men": [
       {
         "rank": 1,
