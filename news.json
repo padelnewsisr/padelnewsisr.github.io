@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:32:38Z",
+  "updatedAt": "2026-11-29T12:35:05Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – חצי הגמר (נדחה בגלל גשם)",
     "date": "2026-11-30",
@@ -32,6 +32,18 @@
     ]
   },
   "items": [
+    {
+      "id": "calendar-analistas-where-watch-mexico-semis-2026-11-29",
+      "publishedAt": "2026-11-29T10:26:00Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות את חצי הגמר במקסיקו הלילה",
+      "summary": "חצי הגמר של מייג'ור מקסיקו משוחק הלילה, אחרי הדחייה בגלל הגשם. המשחק הראשון ב-00:00 שעון ישראל: סאנצ'ס/אוסטרו נגד חוסמריה/באה גונסלס, ואחריו אלפונסו/ליבאק נגד ז'ופרה/אסברי. ברעה/טריאי נגד קלבו/קלאודיה פרננדס לא לפני 03:00, ואחריהם קואייו/טאפיה נגד באוטיסטה/ברגמיני. איפה לראות: בספרד ב-Red Bull TV (חינם) וגם ב-Movistar Plus+; באמריקה הלטינית ב-ESPN וב-Disney+. מה הלאה: הגמרים ביום שני ב-18:00 שעון מקסיקו (02:00 בלילה שבין שני לשלישי שעון ישראל).",
+      "source": {
+        "name": "Analistas Pádel",
+        "url": "https://www.analistaspadel.com/horario-donde-ver-semifinales-mexico-major/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-rain-outdoor-limits-acapulco-2026-11-29",
       "publishedAt": "2026-11-29T08:23:42Z",
@@ -126,18 +138,6 @@
         "name": "Padel Magazine (Benjamin Dupouy)",
         "url": "https://padelmagazine.fr/mexico-major-jofre-esbri-et-bautista-bergamini-peuvent-encore-rever-des-finals-de-barcelone/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-elneverazo-finals-race-women-full-2026-11-28",
-      "publishedAt": "2026-11-28T12:28:54Z",
-      "category": "world",
-      "title": "🏁 הנשים סגורות: 16 השחקניות לגמר העונה ידועות",
-      "summary": "לפי El Neverazo, הרשימה של הנשים לגמר העונה בברצלונה מלאה. בפנים: טריאי, ברעה, סאנצ'ס, אוסטרו, באה גונסלס, חוסמריה, קלאודיה פרננדס, קלבו, אראוז'ו, ינסן, אורטגה, איקרדו, גינארט, אלונסו, סלאסר ווירסדה. אצל הגברים נשארו 3 מקומות: ליבאק כמעט בפנים, ג'ופרה/אסברי חייבים לנצח בחצי הגמר, ובאוטיסטה/ברגמיני חייבים לנצח את טאפיה/קואייו. מה הלאה: חצאי הגמר באקפולקו הלילה מ-00:00 שעון ישראל.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/premier-padel-finals-2026-tres-plazas-en-juego/",
-        "lang": "ספרדית"
       }
     },
     {
