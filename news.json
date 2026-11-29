@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:33:36Z",
+  "updatedAt": "2026-11-29T07:32:12Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – חצי הגמר (נדחה בגלל גשם)",
     "date": "2026-11-30",
@@ -32,6 +32,18 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelreview-chingotto-interview-father-galan-2026-11-29",
+      "publishedAt": "2026-11-29T00:04:05Z",
+      "category": "opinion",
+      "title": "👶 צ'ינגוטו ב-PadelReview: אני עומד להיות אבא",
+      "summary": "פדה צ'ינגוטו נתן ראיון ארוך ל-PadelReview (אימנול קאנו) בשבוע של מייג'ור מקסיקו. הוא מספר שהוא ואשתו מחכים לילד, ושהוא רוצה ללמד אותו התמדה, אהבה וכבוד. על הפציעה של גלאן הוא אומר שהכי קשה זה לא לדעת מתי יחזור. הוא מודה שטעה: הוא לא ידע מתי נגמר הזמן לרשום בן זוג חדש לטורניר. לדבריו, אם גלאן לא יוכל לשחק בגמר העונה בברצלונה, הוא ישחק עם מי שיהיה פנוי ובכל צד שצריך.",
+      "source": {
+        "name": "PadelReview – אימנול קאנו",
+        "url": "https://padelreview.es/actualidad/fede-chingotto-entrevista-valores-hijo-lesion-galan/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelreview-caldera-goenaga-tears-finals-2026-11-28",
       "publishedAt": "2026-11-28T19:48:02Z",
@@ -234,46 +246,6 @@
         "name": "PadelSpain (מערכת)",
         "url": "https://www.padelspain.net/padel-profesional/836298/gemma-y-delfi-son-las-unicas-que-muestran-algo-de-dudas-en-cuartos/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-mexico-major-2026-qf-women-early",
-      "publishedAt": "2026-11-28T07:24:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 😅 ברעה/טריאי נלחצו – אבל עלו לחצי הגמר",
-      "summary": "המדורגות ראשונות כמעט נפלו ברבע הגמר באקפולקו. ברעה/טריאי ניצחו את קלדרה/גואנגה 6-2, 4-6, 7-5. הן לקחו את המערכה הראשונה בקלות, הפסידו את השנייה, ובמערכה השלישית הספיקה להן שבירה אחת. זה המשחק השני ברציפות שבו הן צריכות לחזור. בשאר רבע הגמר: קלבו/קלאודיה פרננדס ניצחו את אורטגה/אראוז'ו 6-2, 6-1, סאנצ'ס/אוסטרו ניצחו את גינארט/אלונסו 6-3, 6-2, וחוסמריה/באה גונסלס ניצחו את איקרדו/ינסן 6-1, 6-0. מה הלאה: חצי הגמר הלילה (בערך מ-00:00 שעון ישראל) – סאנצ'ס/אוסטרו נגד חוסמריה/גונסלס, וברעה/טריאי נגד קלבו/פרננדס.",
-      "matches": [
-        {
-          "winner": "ברעה/טריאי",
-          "loser": "קלדרה/גואנגה",
-          "score": "6-2, 4-6, 7-5"
-        },
-        {
-          "winner": "קלבו/קלאודיה פרננדס",
-          "loser": "אורטגה/אראוז'ו",
-          "score": "6-2, 6-1"
-        },
-        {
-          "winner": "סאנצ'ס/אוסטרו",
-          "loser": "גינארט/אלונסו",
-          "score": "6-3, 6-2"
-        },
-        {
-          "winner": "חוסמריה/באה גונסלס",
-          "loser": "איקרדו/ינסן",
-          "score": "6-1, 6-0"
-        }
-      ],
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/836298/gemma-y-delfi-son-las-unicas-que-muestran-algo-de-dudas-en-cuartos/",
-        "lang": "ספרדית"
-      },
-      "video": {
-        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:8c9aa54c-14f2-47be-bfb3-b7da09b09a24/premier-padel-2026-mexico-major-quarter-finals-centre-court",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
       }
     },
     {
