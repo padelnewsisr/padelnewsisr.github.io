@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:34:00Z",
+  "updatedAt": "2026-11-29T20:45:00Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – חצי הגמר (נדחה בגלל גשם)",
     "date": "2026-11-30",
@@ -32,6 +32,30 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelreview-galan-leaves-jorge-martinez-m3-2026-11-29",
+      "publishedAt": "2026-11-29T20:02:03Z",
+      "category": "world",
+      "title": "💥 גלאן נפרד מהמאמן שלו אחרי 15 שנה",
+      "summary": "אלה גלאן הודיע ברשתות החברתיות שהוא עוזב את האקדמיה M3 Padel אחרי 12 שנה. הוא גם מסיים 15 שנים של עבודה עם המאמן חורחה מרטינס. גלאן כתב שזה הקשר המקצועי הארוך ביותר בחייו. הוא פצוע ביד ימין ולא שיחק במקסיקו, אבל רוצה לשחק בגמר העונה בברצלונה (10–13.12). מה הלאה: ב-2027 הוא ממשיך עם צ'ינגוטו, עם צוות עבודה חדש, וב-2.12 יציג אקדמיה משלו.",
+      "source": {
+        "name": "PadelReview (על פוסט של גלאן ברשתות)",
+        "url": "https://padelreview.es/actualidad/ale-galan-se-despide-jorge-martinez-m3-padel-academy/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelreview-preview-sanchez-ustero-josemaria-gonzalez-2026-11-29",
+      "publishedAt": "2026-11-29T19:21:12Z",
+      "category": "opinion",
+      "title": "📊 ב-PadelReview: 5-5 השנה, וכל הטייברייקים לסאנצ'ס/אוסטרו",
+      "summary": "אימנול קאנו, מייסד PadelReview, ניתח את חצי הגמר של הנשים הלילה: סאנצ'ס/אוסטרו נגד חוסמריה/באה גונסלס. לפי הנתונים שלו, הזוגות נפגשו 10 פעמים ב-2026, והמאזן 5-5. סאנצ'ס/אוסטרו ניצחו בכל 5 הטייברייקים ביניהן. לדבריו, אם חוסמריה/גונסלס ינצחו – ברעה/טריאי יהיו מקום 1 של העונה. הוא לא בחר מנצחת. מה הלאה: המשחק ב-00:00 שעון ישראל.",
+      "source": {
+        "name": "PadelReview – אימנול קאנו",
+        "url": "https://padelreview.es/premier-padel/previa-sanchez-ustero-josemaria-bea-gonzalez-semis-mexico-major/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "feature-padelreview-brea-triay-one-win-from-no1-2026-11-29",
       "publishedAt": "2026-11-29T13:47:53Z",
@@ -89,30 +113,6 @@
       "source": {
         "name": "PadelReview – אימנול קאנו",
         "url": "https://padelreview.es/actualidad/fede-chingotto-entrevista-valores-hijo-lesion-galan/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelreview-caldera-goenaga-tears-finals-2026-11-28",
-      "publishedAt": "2026-11-28T19:48:02Z",
-      "category": "world",
-      "title": "😢 קלדרה וגואנגה בכו: שוב נשארו מחוץ לגמר העונה",
-      "summary": "בֵּאה קלדרה וכרמן גואנגה הפסידו ברבע הגמר באקפולקו לברעה/טריאי 6-2, 4-6, 7-5, אחרי 2 שעות ו-37 דקות. אחרי המשחק הן ישבו על הספסל ובכו, עם מגבות על הפנים. בגלל ההפסד הן לא יגיעו לגמר העונה בברצלונה – כבר שנה שנייה ברצף שהן מפספסות בקצת. בדירוג ה-Race קלדרה סיימה במקום 20 (2,905 נקודות) וגואנגה במקום 22 (2,755). ניצחון היה מכניס אותן. למה זה חשוב: ההפסד שלהן הבטיח לאלה סלאסר מקום בגמר העונה האחרון בקריירה שלה.",
-      "source": {
-        "name": "Padel Review",
-        "url": "https://padelreview.es/premier-padel/lagrimas-caldera-goenaga-rozan-finals-mexico-major/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-eluniversal-acapulco-semis-postponed-rain-2026-11-28",
-      "publishedAt": "2026-11-28T19:42:00Z",
-      "category": "world",
-      "title": "🌧️ גשם באקפולקו: חצי הגמר נדחה ביום",
-      "summary": "Premier Padel דחו את חצי הגמר של מייג'ור מקסיקו בגלל תחזית לגשם כבד ביום שבת. הלילה לא משחקים. חצי הגמר יהיה ביום ראשון 29.11, ב-16:00 שעון מקסיקו – 00:00 בלילה שבין ראשון לשני שעון ישראל. אותו סדר משחקים: סאנצ'ס/אוסטרו נגד חוסמריה/באה גונסלס, אחר כך ג'ופרה/אסברי נגד אלפונסו/ליבאק, לא לפני 03:00 ברעה/טריאי נגד קלבו/קלאודיה פרננדס, ובסוף קואייו/טאפיה נגד באוטיסטה/ברגמיני. מה הלאה: הגמרים ביום שני 30.11 ב-18:00 שעון מקסיקו – 02:00 בלילה שבין שני לשלישי שעון ישראל (לפי El Neverazo).",
-      "source": {
-        "name": "El Universal (מקסיקו)",
-        "url": "https://www.eluniversal.com.mx/deportes/posponen-las-semifinales-del-mexico-major-premier-padel-pronostico-de-lluvia-obliga-a-reprogramarlas/",
         "lang": "ספרדית"
       }
     },
