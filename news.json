@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:40:00Z",
+  "updatedAt": "2026-11-30T20:33:11Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
@@ -18,6 +18,31 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-eluniversal-mane-padel-growth-mexico-2026-11-30",
+      "publishedAt": "2026-11-30T19:15:22Z",
+      "category": "opinion",
+      "title": "💬 נשיא פדרציית מקסיקו: \"אנחנו בדרך הנכונה\", אבל צריך לגדול",
+      "summary": "חורחה מנייה, נשיא פדרציית הפאדל של מקסיקו, דיבר עם El Universal לפני הגמרים באקפולקו. לדבריו, מה שמייחד את המייג'ור במקסיקו הוא הקהל החם והאווירה. לפי הכתבה, ההכנסות לאזור מהטורניר הן יותר מ-250 מיליון פסו, ובמקסיקו יש 720 מועדונים ו-2,560 מגרשים (לפי דו\"ח FIP של 2025). לדעתו המדינה עדיין צריכה לגדול, והדבר החשוב הוא לקדם את הפאדל מלמטה ולהפוך אותו לנגיש לכולם.",
+      "source": {
+        "name": "El Universal (מריה דאבלוס סוריאנו)",
+        "url": "https://www.eluniversal.com.mx/deportes/definidas-las-finales-del-mexico-major-premier-padel-jorge-mane-destaca-crecimiento-del-padel-en-el-pais/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-analistas-must-watch-women-final-mexico-2026-11-30",
+      "publishedAt": "2026-11-30T18:50:30Z",
+      "category": "world",
+      "gender": "women",
+      "title": "👀 👩 המשחק שאסור לפספס הלילה: גמר הנשים במקסיקו",
+      "summary": "הלילה ב-02:00 (שעון ישראל) מתחיל גמר הנשים במייג'ור מקסיקו: קלבו/קלאודיה פרננדס נגד חוסמריה/בה גונסלס. קלבו ופרננדס (זוג מספר 4) הדיחו בחצי הגמר את הזוג מספר 1 בעולם. חוסמריה וגונסלס (מדורגות 2) לא זכו בתואר מאז ואיידוליד P2 ב-28 ביוני. לשני הזוגות זה הגמר הראשון במייג'ור יחד. מה הלאה: גמר הגברים, קואייו/טאפיה נגד ג'ופרה/אסברי, לא לפני 04:00. 📺 Red Bull TV.",
+      "source": {
+        "name": "Analistas Pádel",
+        "url": "https://www.analistaspadel.com/finales-mexico-major-horario-donde-ver/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-analistas-triay-brea-queens-2026-2026-11-30",
       "publishedAt": "2026-11-30T17:23:00Z",
@@ -243,18 +268,6 @@
       }
     },
     {
-      "id": "world-padelreview-galan-leaves-jorge-martinez-m3-2026-11-29",
-      "publishedAt": "2026-11-29T20:02:03Z",
-      "category": "world",
-      "title": "💥 גלאן נפרד מהמאמן שלו אחרי 15 שנה",
-      "summary": "אלה גלאן הודיע ברשתות החברתיות שהוא עוזב את האקדמיה M3 Padel אחרי 12 שנה. הוא גם מסיים 15 שנים של עבודה עם המאמן חורחה מרטינס. גלאן כתב שזה הקשר המקצועי הארוך ביותר בחייו. הוא פצוע ביד ימין ולא שיחק במקסיקו, אבל רוצה לשחק בגמר העונה בברצלונה (10–13.12). מה הלאה: ב-2027 הוא ממשיך עם צ'ינגוטו, עם צוות עבודה חדש, וב-2.12 יציג אקדמיה משלו.",
-      "source": {
-        "name": "PadelReview (על פוסט של גלאן ברשתות)",
-        "url": "https://padelreview.es/actualidad/ale-galan-se-despide-jorge-martinez-m3-padel-academy/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelreview-preview-sanchez-ustero-josemaria-gonzalez-2026-11-29",
       "publishedAt": "2026-11-29T19:21:12Z",
       "category": "opinion",
@@ -328,7 +341,14 @@
       "what": "Red Bull Padel Cross במדריד – לברון, גלאן, נבארו, סטופאצ'וק, ינגואס ואוגסבורגר, אחד על אחד · 📺 Red Bull TV"
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "label": "גמרי מקסיקו – נשים וגברים",
+      "url": "https://www.redbull.com/int-en/events/premier-padel-mexico-major",
+      "live": false,
+      "note": "Red Bull TV · 02:00 נשים · 04:00 גברים"
+    }
+  ],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
