@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:32:53Z",
+  "updatedAt": "2026-11-30T16:32:11Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
@@ -19,6 +19,18 @@
   },
   "items": [
     {
+      "id": "opinion-padelmagazine-josemaria-gonzalez-final-2026-11-30",
+      "publishedAt": "2026-11-30T15:04:52Z",
+      "category": "opinion",
+      "title": "💬 בה גונסלס ב-Padel Magazine: \"פאולה אחת השותפות הכי טובות שהיו לי\"",
+      "summary": "חוסמריה וגונסלס דיברו ב-Padel Magazine אחרי הניצחון בחצי הגמר על סאנצ'ס/אוסטרו (6-2, 6-7, 6-3). לדברי חוסמריה, הן תמכו זו בזו במערכה השלישית, והגמר באקפולקו מיוחד בשבילה כי הטורניר הזה חמק ממנה בשנים קודמות. גונסלס אמרה שזוג צריך שנה שלמה ביחד כדי לצבור ניסיון, ושיבחה את חוסמריה. מה הלאה: הלילה בגמר הן פוגשות את קלבו/פרננדס, שניצחו אותן בגמר דובאי.",
+      "source": {
+        "name": "Padel Magazine (בנז'מן דופוי)",
+        "url": "https://www.padel-magazine.co.uk/Mexico-Major-Josemaria-and-Gonzalez-are-savoring-their-qualification-for-the-final.-Paula-is-one-of-the-best-partners-I%27ve-ever-had./",
+        "lang": "אנגלית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-jofre-esbri-first-major-final-2026-11-30",
       "publishedAt": "2026-11-30T13:52:46Z",
       "category": "opinion",
@@ -28,6 +40,18 @@
         "name": "Padel Magazine – בנז'מן דופוי",
         "url": "https://padelmagazine.fr/mexico-major-nous-narrivons-pas-encore-a-realiser-jofre-et-esbri-savourent-leur-premiere-finale-en-major/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-galan-own-academy-2026-11-30",
+      "publishedAt": "2026-11-30T12:10:00Z",
+      "category": "world",
+      "title": "🏫 גלאן עוזב את M3 ופותח אקדמיה משלו במדריד",
+      "summary": "אלה גלאן עוזב את האקדמיה M3 אחרי 12 שנה, ומקים את \"Ale Galan Academy\". הוא יציג אותה ביום רביעי, 2.12, במדריד. מ-2027 הוא יתאמן במבנה החדש, עם צוות חדש. מה הלאה: גלאן מקווה לשחק בגמר העונה בברצלונה (10–13.12), אבל זה תלוי במצב הגוף שלו.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://www.padel-magazine.co.uk/Ale-Galan-leaves-M3-Padel-Academy-after-12-years-and-launches-his-own-project/",
+        "lang": "אנגלית"
       }
     },
     {
