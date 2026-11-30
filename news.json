@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:32:11Z",
+  "updatedAt": "2026-11-30T18:40:00Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
@@ -18,6 +18,18 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-analistas-triay-brea-queens-2026-2026-11-30",
+      "publishedAt": "2026-11-30T17:23:00Z",
+      "category": "opinion",
+      "title": "💬 ב-Analistas Pádel: ברעה וטריאי – המלכות של 2026",
+      "summary": "הכתב איוון לופס מ-Analistas Pádel מסכם את העונה של טריאי וברעה. לפי הכתבה הן זכו ב-7 תארים השנה, בהם שני מייג'ורים (איטליה וכווית), והגיעו ל-15 גמרים – יותר מכל זוג אחר. לדעתו היציבות שלהן ״ללא ויכוח״, אבל הפער מהיריבות קטן ממה שהדירוג מראה. הוא רואה בסאנצ'ס/אוסטרו איום אמיתי לעונה הבאה. לטריאי זו שנה חמישית במקום הראשון בעולם.",
+      "source": {
+        "name": "Analistas Pádel (איוון לופס)",
+        "url": "https://www.analistaspadel.com/gemma-triay-y-delfi-brea-reinas-de-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-josemaria-gonzalez-final-2026-11-30",
       "publishedAt": "2026-11-30T15:04:52Z",
