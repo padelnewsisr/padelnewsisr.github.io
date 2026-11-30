@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:40:00Z",
+  "updatedAt": "2026-11-30T12:45:00Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
@@ -18,6 +18,30 @@
     ]
   },
   "items": [
+    {
+      "id": "world-sitioandino-tapia-coello-four-majors-2026-11-30",
+      "publishedAt": "2026-11-30T11:22:00Z",
+      "category": "world",
+      "title": "🔥 טאפיה וקואייו: ניצחון אחד מכל 4 המייג'ורים",
+      "summary": "טאפיה/קואייו צריכים עוד ניצחון אחד כדי לזכות בכל ארבעת טורניריי המייג'ור של 2026. הם כבר זכו ברומא, בפריז ובכווית. בגמר מקסיקו הם פוגשים את ג'ופרה/אסברי, באקפולקו. הגשם דחה את חצי הגמר ביום, ולכן הגמרים עברו ליום שני. מה הלאה: הגמר לא לפני 04:00 בלילה (שעון ישראל), ב-Red Bull TV.",
+      "source": {
+        "name": "Sitio Andino",
+        "url": "https://www.sitioandino.com.ar/andino-sports/padel-agustin-tapia-va-los-cuatro-majors-y-juega-este-lunes-la-final-premier-mexico-n5734705",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-analistas-jofre-esbri-finals-race-tello-arce-2026-11-30",
+      "publishedAt": "2026-11-30T11:14:00Z",
+      "category": "world",
+      "title": "🎯 ג'ופרה/אסברי יכולים להוציא את טייו/ארסה מגמר העונה",
+      "summary": "הגמר במקסיקו מחליט גם מי ישחק בגמר העונה בברצלונה. אם ג'ופרה/אסברי יזכו בתואר, ג'ופרה יגיע ל-4,210 נקודות ב-Race ואסברי ל-4,200, והם ייכנסו ל-16 הראשונים. אז טייו (3,760) וארסה (3,600) ייצאו מגמר העונה. אם קואייו/טאפיה ינצחו, ג'ופרה/אסברי לא יגיעו לברצלונה. ליבאק כבר הבטיח את מקומו בגמר העונה.",
+      "source": {
+        "name": "Analistas Pádel – Jordi Martinez Exposito",
+        "url": "https://www.analistaspadel.com/jofre-esbri-tello-arce-finals-mexico-major/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-mexico-major-sf-coello-tapia-bautista-bergamini-2026-11-30",
       "publishedAt": "2026-11-30T09:06:00Z",
@@ -171,30 +195,6 @@
       }
     },
     {
-      "id": "feature-must-watch-coello-tapia-bautista-bergamini-2026-11-29",
-      "publishedAt": "2026-11-29T10:26:00Z",
-      "category": "world",
-      "title": "👀 הלילה: קואייו/טאפיה מול באוטיסטה/ברגמיני בחצי הגמר",
-      "summary": "זה המשחק שאסור לפספס הלילה במקסיקו. לפי Analistas Pádel, קואייו וטאפיה הם הפייבוריטים הגדולים, והם רוצים את המייג'ור הרביעי שלהם העונה. באוטיסטה וברגמיני הם אחת ההפתעות של הטורניר: ברבע הגמר הם ניצחו את נבארו/די נינו. מה הלאה: המשחק הוא האחרון של הלילה, ואחרי הדחייה הנוספת הוא צפוי רק בבוקר, בערך 06:30 שעון ישראל, אחרי חצי הגמר של ברעה/טריאי. 📺 Red Bull TV.",
-      "source": {
-        "name": "Analistas Pádel",
-        "url": "https://www.analistaspadel.com/horario-donde-ver-semifinales-mexico-major/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "calendar-analistas-where-watch-mexico-semis-2026-11-29",
-      "publishedAt": "2026-11-29T10:26:00Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את חצי הגמר במקסיקו הלילה",
-      "summary": "חצי הגמר של מייג'ור מקסיקו משוחק הלילה, אחרי הדחייה בגלל הגשם. עדכון: לפי El Universal ההתחלה נדחתה ל-02:00 שעון ישראל. המשחק הראשון: סאנצ'ס/אוסטרו נגד חוסמריה/באה גונסלס, ואחריו אלפונסו/ליבאק נגד ז'ופרה/אסברי. ברעה/טריאי נגד קלבו/קלאודיה פרננדס, ואחריהם קואייו/טאפיה נגד באוטיסטה/ברגמיני. איפה לראות: בספרד ב-Red Bull TV (חינם) וגם ב-Movistar Plus+; באמריקה הלטינית ב-ESPN וב-Disney+. מה הלאה: הגמרים ביום שני ב-18:00 שעון מקסיקו (02:00 בלילה שבין שני לשלישי שעון ישראל).",
-      "source": {
-        "name": "Analistas Pádel",
-        "url": "https://www.analistaspadel.com/horario-donde-ver-semifinales-mexico-major/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-rain-outdoor-limits-acapulco-2026-11-29",
       "publishedAt": "2026-11-29T08:23:42Z",
       "category": "opinion",
@@ -227,18 +227,6 @@
       "source": {
         "name": "Analistas Pádel – ג'ורדי מרטינס",
         "url": "https://www.analistaspadel.com/milagro-alfonso-libaak-finals-barcelona/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelspain-soto-borja-acapulco-economy-2026-11-28",
-      "publishedAt": "2026-11-28T10:20:00Z",
-      "category": "opinion",
-      "title": "🌴 מייסד הפאדל: הפאדל עוזר לאקפולקו לקום מחדש",
-      "summary": "איגנסיו סוטו בורחה, ממייסדי ענף הפאדל, דיבר במייג'ור מקסיקו באקפולקו. לדבריו, הפאדל הוא תופעה עולמית שיוצרת מקומות עבודה: בניית מגרשים, מועדונים, ציוד וטורנירים. לדעתו, הטורניר עוזר לאקפולקו להחזיר תיירים אחרי אסונות טבע, וגם למלונות, למסעדות ולחנויות. הוא הזכיר שהפאדל נולד באקפולקו ב-1969.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-internacional/836289/ignacio-soto-borja-destaca-el-impacto-del-padel-en-la-economia-y-el-turismo-de-acapulco/",
         "lang": "ספרדית"
       }
     },
