@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:33:11Z",
+  "updatedAt": "2026-11-30T22:32:17Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
@@ -52,6 +52,18 @@
       "source": {
         "name": "Analistas Pádel (איוון לופס)",
         "url": "https://www.analistaspadel.com/gemma-triay-y-delfi-brea-reinas-de-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-publimetro-fernandez-third-acapulco-title-2026-11-30",
+      "publishedAt": "2026-11-30T15:15:00Z",
+      "category": "world",
+      "title": "🎯 קלאודיה פרננדס רוצה תואר שלישי ברצף באקפולקו",
+      "summary": "קלאודיה פרננדס זכתה באקפולקו ב-2024 וב-2025. הלילה היא משחקת שוב בגמר שם, הפעם עם מרטינה קלבו, ומנסה לזכות בפעם השלישית ברצף. לפי Publimetro, זה הגמר השישי של קלבו/פרננדס ב-10 טורנירים יחד. מה הלאה: הגמר נגד חוסמריה/גונסלס ב-02:00 (שעון ישראל), ב-Red Bull TV.",
+      "source": {
+        "name": "Publimetro מקסיקו",
+        "url": "https://www.publimetro.com.mx/deportes/2026/11/30/mexico-major-premier-padel-de-acapulco-define-a-sus-finalistas-horarios-donde-ver-y-todo-lo-que-debes-saber/",
         "lang": "ספרדית"
       }
     },
@@ -252,18 +264,6 @@
       "source": {
         "name": "PadelReview",
         "url": "https://padelreview.es/premier-padel/gemma-triay-delfi-brea-numeros-1-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-eluniversal-mexico-semis-delayed-again-2026-11-29",
-      "publishedAt": "2026-11-29T21:54:00Z",
-      "category": "world",
-      "title": "🌧️ שוב דחייה באקפולקו: חצי הגמר מתחיל ב-02:00",
-      "summary": "חצי הגמר של מייג'ור מקסיקו נדחה פעם שנייה בגלל הגשם. לפי El Universal, המשחקים מתחילים ביום ראשון ב-18:00 שעון מקסיקו, שעתיים אחרי השעה הקודמת. בשעון ישראל זה 02:00 בלילה. הגמרים נשארים ביום שני ב-18:00 שעון מקסיקו. מה הלאה: ארבעה משחקים הלילה, וקואייו/טאפיה משחקים באחרון. 📺 Red Bull TV.",
-      "source": {
-        "name": "El Universal",
-        "url": "https://www.eluniversal.com.mx/deportes/semifinales-del-mexico-major-premier-padel-cambian-de-horario-esta-es-la-nueva-programacion/",
         "lang": "ספרדית"
       }
     },
