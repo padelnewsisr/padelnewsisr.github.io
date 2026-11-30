@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:45:00Z",
+  "updatedAt": "2026-11-30T14:32:53Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
@@ -18,6 +18,30 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-jofre-esbri-first-major-final-2026-11-30",
+      "publishedAt": "2026-11-30T13:52:46Z",
+      "category": "opinion",
+      "title": "💬 ג'ופרה ואסברי ב-Padel Magazine: \"עוד לא מבינים\" שהגענו לגמר",
+      "summary": "ג'ופרה ואסברי דיברו עם Padel Magazine אחרי העלייה לגמר המייג'ור הראשון שלהם. אסברי אמר שזה גדול הרבה יותר ממה שדמיינו. הם סיפרו שבמערכה הראשונה הרגישו לא טוב בגוף ובראש, אבל לא שינו טקטיקה – רק נלחמו על כל נקודה. ג'ופרה אמר שהפערים בין השחקנים נסגרים, וכל ניצחון דורש מאמץ גדול. מה הלאה: הלילה בגמר נגד קואייו/טאפיה, לא לפני 04:00.",
+      "source": {
+        "name": "Padel Magazine – בנז'מן דופוי",
+        "url": "https://padelmagazine.fr/mexico-major-nous-narrivons-pas-encore-a-realiser-jofre-et-esbri-savourent-leur-premiere-finale-en-major/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "calendar-padeladdict-where-to-watch-mexico-finals-2026-11-30",
+      "publishedAt": "2026-11-30T12:07:14Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות הלילה את גמרי מקסיקו",
+      "summary": "הגמרים של מייג'ור מקסיקו משוחקים הלילה (בין שני לשלישי). 👩 גמר הנשים: 02:00 שעון ישראל. 👨 גמר הגברים: לא לפני 04:00. בעולם: Red Bull TV בחינם, חוץ מכמה מדינות שיש בהן ערוץ אחר. במזרח התיכון וצפון אפריקה: beIN SPORTS ו-TOD. בספרד: Red Bull TV ו-Movistar Plus+. הכתבה לא אומרת מה זמין בישראל.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/horarios-partidos-donde-ver-finales-mexico-major-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-sitioandino-tapia-coello-four-majors-2026-11-30",
       "publishedAt": "2026-11-30T11:22:00Z",
@@ -63,6 +87,18 @@
       }
     },
     {
+      "id": "world-padelmagazine-el4set-libaak-alfonso-2027-2026-11-30",
+      "publishedAt": "2026-11-30T09:00:44Z",
+      "category": "world",
+      "title": "🤝 ליבאק ואלפונסו ממשיכים יחד גם ב-2027",
+      "summary": "לפי el4Set, הזוג הארגנטינאי ליבאק/אלפונסו ימשיך לשחק יחד בעונה הבאה. הם התחילו לשחק יחד בקיץ 2026. השנה הם הגיעו לגמר דובאי P1 ולחצי הגמר בכווית ובמקסיקו. אלפונסו כבר עלה לגמר העונה בברצלונה (10–13.12) – בפעם הראשונה בקריירה.",
+      "source": {
+        "name": "Padel Magazine (על ידיעה של el4Set)",
+        "url": "https://padelmagazine.fr/libaak-alfonso-lassociation-qui-cartonne-en-fin-de-saison-va-continuer-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "results-mexico-major-sf-calvo-fernandez-brea-triay-2026-11-30",
       "publishedAt": "2026-11-30T08:25:00Z",
       "category": "results",
@@ -80,6 +116,18 @@
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836356/claudia-fernandez-y-martina-calvo-tumban-a-las-numero-uno-y-se-citan-con-paula-y-bea-en-la-final-del-major/",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-lebron-augsburger-15-errors-2026-11-30",
+      "publishedAt": "2026-11-30T07:21:00Z",
+      "category": "opinion",
+      "title": "💬 ב-Padel Magazine: 15 טעויות ב-20 דקות ללברון/אוגסבורגר",
+      "summary": "הכתב אנטואן טריקולה מ-Padel Magazine בדק את ההפסד של לברון/אוגסבורגר לג'ופרה/אסברי ברבע הגמר במקסיקו. במערכה הראשונה (2-6) הם עשו 15 טעויות ישירות בכ-20 דקות – כמעט שתיים בכל משחקון. לדעתו, כוח במכה עובד רק כשבוחרים את הכדור הנכון. הוא מוסיף שגם ההגנה והלחץ של ג'ופרה/אסברי גרמו לחלק מהטעויות. השאלה שלו: איך הזוג ישמור על דיוק לפני שהמערכה הראשונה כבר אבודה.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/15-fautes-directes-en-20-minutes-le-paradoxe-lebron-augsburger-au-mexico-major/",
+        "lang": "צרפתית"
       }
     },
     {
@@ -183,18 +231,6 @@
       }
     },
     {
-      "id": "feature-padelreview-brea-triay-one-win-from-no1-2026-11-29",
-      "publishedAt": "2026-11-29T13:47:53Z",
-      "category": "world",
-      "title": "👑 ברעה/טריאי: ניצחון אחד ממקום 1 של העונה",
-      "summary": "אם ברעה וטריאי ינצחו הלילה בחצי הגמר במקסיקו, המקום הראשון במרוץ העונה (Race) יהיה שלהן בוודאות. לפי Padel Review, הן מובילות עם 14,740 נקודות. במקום השני סאנצ'ס/אוסטרו עם 12,320. ניצחון בחצי הגמר נותן להן לפחות 15,220 נקודות, וסאנצ'ס/אוסטרו לא יכולות לעבור את זה גם אם יזכו במקסיקו ובגמר העונה בברצלונה. מה הלאה: ברעה/טריאי נגד קלבו/קלאודיה פרננדס, המשחק השלישי של הלילה, לא לפני 03:00 שעון ישראל · 📺 Red Bull TV.",
-      "source": {
-        "name": "Padel Review (Imanol Cano)",
-        "url": "https://padelreview.es/premier-padel/brea-triay-numero-1-race-2026-semis-mexico-major/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-rain-outdoor-limits-acapulco-2026-11-29",
       "publishedAt": "2026-11-29T08:23:42Z",
       "category": "opinion",
@@ -215,18 +251,6 @@
       "source": {
         "name": "PadelReview – אימנול קאנו",
         "url": "https://padelreview.es/actualidad/fede-chingotto-entrevista-valores-hijo-lesion-galan/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-analistas-miracle-alfonso-libaak-2026-11-28",
-      "publishedAt": "2026-11-28T13:04:00Z",
-      "category": "opinion",
-      "title": "✨ ב-Analistas Pádel: הנס של אלפונסו וליבאק",
-      "summary": "הכתב ג'ורדי מרטינס ב-Analistas Pádel מתאר את הדרך של אלפונסו/ליבאק לגמר העונה כמו נס. בספטמבר, אחרי הפסד בסיבוב הראשון בפריז, הסיכוי שלהם היה פחות מ-1%. אחר כך הגיעו רבעי גמר, חצי גמר בכווית וגמר בדובאי P1. באקפולקו הם ניצחו את סטופאצ'וק/סאנס 7-6, 4-6, 6-4 ואת ליאל/גררו 7-6, 7-5. מה הלאה: אלפונסו כבר בפנים. לדעת הכותב, ליבאק כמעט בטוח – ניצחון הלילה על ג'ופרה/אסברי יסגור את זה.",
-      "source": {
-        "name": "Analistas Pádel – ג'ורדי מרטינס",
-        "url": "https://www.analistaspadel.com/milagro-alfonso-libaak-finals-barcelona/",
         "lang": "ספרדית"
       }
     },
@@ -333,7 +357,7 @@
   ],
   "rankings": {
     "date": "23.11.2026",
-    "checkedAt": "2026-11-29T14:33:33Z",
+    "checkedAt": "2026-11-30T14:32:53Z",
     "men": [
       {
         "rank": 1,
