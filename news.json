@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:32:07Z",
+  "updatedAt": "2026-12-01T18:35:26Z",
   "live": {},
   "items": [
     {
@@ -11,6 +11,18 @@
       "source": {
         "name": "Padel Addict · אנחל גונסלס",
         "url": "https://www.padeladdict.com/mexico-major-un-masculino-sin-suspense-y-un-femenino-sin-duena/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-cupra-fip-finals-tarragona-draw-sanchez-ustero-out-2026-12-01",
+      "publishedAt": "2026-12-01T13:37:00Z",
+      "category": "world",
+      "title": "😮 סאנצ'ס/אוסטרו פרשו מגמר ה-FIP בטרגונה",
+      "summary": "הפתעה ברגע האחרון: אריאנה סאנצ'ס ואנדראה אוסטרו לא ישחקו ב-Cupra FIP Finals בטרגונה. לא נמסרה סיבה רשמית. עכשיו המדורגות ראשונות הן קלדרה/גואנגה, ובגברים קוקי נייטו/ג'ון סאנס. יש 16 זוגות גברים ו-16 זוגות נשים: שמינית גמר ביום חמישי 3.12 והגמרים ביום ראשון 6.12. מה הלאה: בספרד משדרים ב-TV3, Movistar+ ו-Red Bull TV.",
+      "source": {
+        "name": "Diari de Tarragona",
+        "url": "https://www.diaridetarragona.com/deportes/polideportivo/277130/moqueta-punto-tarragona-cupra-fip-finals-padel.html",
         "lang": "ספרדית"
       }
     },
@@ -293,7 +305,7 @@
     },
     {
       "when": "3–6.12",
-      "what": "Cupra FIP Finals בטרגונה (ספרד) – 16 זוגות גברים ו-16 זוגות נשים"
+      "what": "Cupra FIP Finals בטרגונה (ספרד) – 16 זוגות גברים ו-16 זוגות נשים; מדורגים ראשונים: נייטו/סאנס וקלדרה/גואנגה · 📺 בספרד: TV3, Movistar+, Red Bull TV"
     },
     {
       "when": "10–13.12",
@@ -369,7 +381,7 @@
   ],
   "rankings": {
     "date": "23.11.2026",
-    "checkedAt": "2026-11-30T14:32:53Z",
+    "checkedAt": "2026-12-01T18:35:26Z",
     "men": [
       {
         "rank": 1,
