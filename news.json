@@ -1,25 +1,31 @@
 {
-  "updatedAt": "2026-12-01T09:33:46Z",
-  "live": {
-    "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
-    "date": "2026-12-01",
-    "note": "🏆 הגמרים הסתיימו. 👩 חוסמריה/גונסלס אלופות מקסיקו (6-4, 6-3). 👨 קואייו/טאפיה אלופי מקסיקו (6-2, 4-6, 6-3) – הזוג הראשון שזוכה בכל 4 המייג'ורים בעונה אחת.",
-    "matches": [
-      {
-        "time": "02:00",
-        "what": "👩 גמר: קלבו/קלאודיה פרננדס נגד חוסמריה/באה גונסלס",
-        "result": "חוסמריה/גונסלס ניצחו 6-4, 6-3 🏆",
-        "live": false
-      },
-      {
-        "time": "04:00",
-        "what": "👨 גמר: קואייו/טאפיה נגד ג'ופרה/אסברי",
-        "result": "קואייו/טאפיה ניצחו 6-2, 4-6, 6-3 🏆",
-        "live": false
-      }
-    ]
-  },
+  "updatedAt": "2026-12-01T12:32:45Z",
+  "live": {},
   "items": [
+    {
+      "id": "opinion-padelstar-mexico-major-analysis-2026-12-01",
+      "publishedAt": "2026-12-01T10:15:57Z",
+      "category": "opinion",
+      "title": "💬 ב-Padelstar: קואייו וטאפיה הכי טובים כשהמשחק קשה",
+      "summary": "הכתב ראול ד. מרטין ב-Padelstar כותב: הכוח הגדול של קואייו/טאפיה הוא לנצח משחקים קשים, כשהיריב מכריח אותם לשנות תוכנית. בגמר היו להם 57 נקודות מנצחות ו-27 טעויות, מול 50 ו-31 של ג'ופרה/אסברי (נתוני FIP). לדעתו, ג'ופרה/אסברי לא היו רק אורחים בגמר, ולכן ההחמצה של גמר העונה מרה להם. הוא גם רואה בקלאודיה פרננדס ומרטינה קלבו את אחד הזוגות הכי מעניינים בסבב – 6 גמרים בכ-10 טורנירים יחד. מה הלאה: גמר העונה בברצלונה, 10–13.12.",
+      "source": {
+        "name": "Padelstar (ראול ד. מרטין)",
+        "url": "https://padelstar.es/noticias-padel/mexico-major-2026-paula-bea-coello-tapia-campeones/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padeladdict-mexico-major-prize-money-2026-12-01",
+      "publishedAt": "2026-12-01T09:30:42Z",
+      "category": "world",
+      "title": "💰 48,700 יורו לכל אלוף ואלופה במקסיקו",
+      "summary": "כמה כסף קיבלו האלופים במייג'ור מקסיקו? לפי Padel Addict, כל שחקן ושחקנית שזכו בתואר קיבלו 48,700 יורו. זה נכון לקואייו ולטאפיה, וגם לחוסמריה ולבה גונסלס. כל שחקן בזוג שהפסיד בגמר קיבל 24,350 יורו, וכל שחקן שהגיע לחצי הגמר קיבל 13,525 יורו. במייג'ור יש 525,000 יורו לכל קטגוריה – אותו סכום לגברים ולנשים.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/cuanto-dinero-se-reparte-en-los-major-de-premier-padel/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padeladdict-mexico-major-numbers-2026-12-01",
       "publishedAt": "2026-12-01T08:23:28Z",
@@ -74,6 +80,10 @@
         "name": "Mundo Deportivo (פאו אלה)",
         "url": "https://www.mundodeportivo.com/padel/premier-padel/20261201/1004257676/tapia-coello-historia-mexico-agrandan-todavia-leyenda.html",
         "lang": "ספרדית"
+      },
+      "video": {
+        "url": "https://www.youtube.com/watch?v=Tw2FLIP-8Gc",
+        "name": "יוטיוב · beIN SPORTS · תקציר"
       }
     },
     {
@@ -179,54 +189,6 @@
         "name": "Padel Magazine – בנז'מן דופוי",
         "url": "https://padelmagazine.fr/mexico-major-nous-narrivons-pas-encore-a-realiser-jofre-et-esbri-savourent-leur-premiere-finale-en-major/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-galan-own-academy-2026-11-30",
-      "publishedAt": "2026-11-30T12:10:00Z",
-      "category": "world",
-      "title": "🏫 גלאן עוזב את M3 ופותח אקדמיה משלו במדריד",
-      "summary": "אלה גלאן עוזב את האקדמיה M3 אחרי 12 שנה, ומקים את \"Ale Galan Academy\". הוא יציג אותה ביום רביעי, 2.12, במדריד. מ-2027 הוא יתאמן במבנה החדש, עם צוות חדש. מה הלאה: גלאן מקווה לשחק בגמר העונה בברצלונה (10–13.12), אבל זה תלוי במצב הגוף שלו.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://www.padel-magazine.co.uk/Ale-Galan-leaves-M3-Padel-Academy-after-12-years-and-launches-his-own-project/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "calendar-padeladdict-where-to-watch-mexico-finals-2026-11-30",
-      "publishedAt": "2026-11-30T12:07:14Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות הלילה את גמרי מקסיקו",
-      "summary": "הגמרים של מייג'ור מקסיקו משוחקים הלילה (בין שני לשלישי). 👩 גמר הנשים: 02:00 שעון ישראל. 👨 גמר הגברים: לא לפני 04:00. בעולם: Red Bull TV בחינם, חוץ מכמה מדינות שיש בהן ערוץ אחר. במזרח התיכון וצפון אפריקה: beIN SPORTS ו-TOD. בספרד: Red Bull TV ו-Movistar Plus+. הכתבה לא אומרת מה זמין בישראל.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/horarios-partidos-donde-ver-finales-mexico-major-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-sitioandino-tapia-coello-four-majors-2026-11-30",
-      "publishedAt": "2026-11-30T11:22:00Z",
-      "category": "world",
-      "title": "🔥 טאפיה וקואייו: ניצחון אחד מכל 4 המייג'ורים",
-      "summary": "טאפיה/קואייו צריכים עוד ניצחון אחד כדי לזכות בכל ארבעת טורניריי המייג'ור של 2026. הם כבר זכו ברומא, בפריז ובכווית. בגמר מקסיקו הם פוגשים את ג'ופרה/אסברי, באקפולקו. הגשם דחה את חצי הגמר ביום, ולכן הגמרים עברו ליום שני. מה הלאה: הגמר לא לפני 04:00 בלילה (שעון ישראל), ב-Red Bull TV.",
-      "source": {
-        "name": "Sitio Andino",
-        "url": "https://www.sitioandino.com.ar/andino-sports/padel-agustin-tapia-va-los-cuatro-majors-y-juega-este-lunes-la-final-premier-mexico-n5734705",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-analistas-jofre-esbri-finals-race-tello-arce-2026-11-30",
-      "publishedAt": "2026-11-30T11:14:00Z",
-      "category": "world",
-      "title": "🎯 ג'ופרה/אסברי יכולים להוציא את טייו/ארסה מגמר העונה",
-      "summary": "הגמר במקסיקו מחליט גם מי ישחק בגמר העונה בברצלונה. אם ג'ופרה/אסברי יזכו בתואר, ג'ופרה יגיע ל-4,210 נקודות ב-Race ואסברי ל-4,200, והם ייכנסו ל-16 הראשונים. אז טייו (3,760) וארסה (3,600) ייצאו מגמר העונה. אם קואייו/טאפיה ינצחו, ג'ופרה/אסברי לא יגיעו לברצלונה. ליבאק כבר הבטיח את מקומו בגמר העונה.",
-      "source": {
-        "name": "Analistas Pádel – Jordi Martinez Exposito",
-        "url": "https://www.analistaspadel.com/jofre-esbri-tello-arce-finals-mexico-major/",
-        "lang": "ספרדית"
       }
     },
     {
