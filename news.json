@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:31:49Z",
+  "updatedAt": "2026-12-01T09:33:46Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
@@ -29,6 +29,30 @@
       "source": {
         "name": "Padel Addict",
         "url": "https://www.padeladdict.com/coello-y-tapia-completan-el-pleno-de-majors-y-bea-y-paula-rompen-la-sequia-en-acapulco/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelspain-josemaria-gonzalez-patience-final-2026-12-01",
+      "publishedAt": "2026-12-01T06:36:00Z",
+      "category": "opinion",
+      "title": "💬 ב-Padel Spain: הסבלנות של בה ופאולה ניצחה את הגמר",
+      "summary": "לפי מערכת Padel Spain, כולם ציפו לגמר צמוד, אבל חוסמריה/גונסלס ניצחו די בקלות. הכותבים אומרים שהן היו סבלניות, תקפו בדרכים שונות ושיפרו את ההגנה במערכה השנייה. לדעתם קלבו/פרננדס היו פחות חדות מאשר בחצי הגמר, עם משחק לא יציב וחוסר ריכוז. הגמר נמשך שעה ו-44 דקות. מה הלאה: גמר העונה בברצלונה.",
+      "source": {
+        "name": "Padel Spain (מערכת)",
+        "url": "https://www.padelspain.net/padel-profesional/836382/sonrisa-eterna-de-bea-y-paula-en-el-major-de-mexico/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelspain-coello-tapia-golden-major-machines-2026-12-01",
+      "publishedAt": "2026-12-01T06:31:00Z",
+      "category": "opinion",
+      "title": "💬 ב-Padel Spain: קואייו וטאפיה – \"שתי מכונות\" שנבנו לנצח",
+      "summary": "מערכת Padel Spain קוראת לטאפיה ולקואייו \"שתי מכונות\" שיודעות לנצח בכל תנאי משחק. לדעתם, ארבעת המייג'ורים של 2026 הם \"גולדן מייג'ור\" – הישג שאף זוג לא השיג לפניהם. הכותבים מחמיאים גם לג'ופרה/אסברי: ההגנה והלחץ שלהם ברשת הפכו את הגמר לקשה. לפי הכתבה, אחרי 3-3 במערכה השלישית ג'ופרה/אסברי התעייפו והתחילו לטעות.",
+      "source": {
+        "name": "Padel Spain (מערכת)",
+        "url": "https://www.padelspain.net/padel-profesional/836384/arturo-coello-y-agustin-tapia-un-titulo-historico-para-lograr-el-golden-major/",
         "lang": "ספרדית"
       }
     },
