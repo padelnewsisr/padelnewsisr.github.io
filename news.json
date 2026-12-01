@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:55:00Z",
+  "updatedAt": "2026-12-01T09:31:49Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
@@ -20,6 +20,18 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padeladdict-mexico-major-numbers-2026-12-01",
+      "publishedAt": "2026-12-01T08:23:28Z",
+      "category": "world",
+      "title": "🎯 המספרים של מקסיקו: שיאים בגמר ובטבלה",
+      "summary": "מייג'ור מקסיקו שבר כמה שיאים. ג'ופרה/אסברי הם הזוג עם הדירוג הנמוך ביותר שהגיע אי פעם לגמר מייג'ור. חוסמריה/גונסלס זכו ב-6 תארים ב-91 ימים באביב, ואז הפסידו 5 גמרים ברצף – התואר במקסיקו הגיע אחרי 155 ימים בלי תואר. עכשיו הן עקפו את סאנצ'ס/אוסטרו ב-Race. למה זה חשוב: בגמר העונה בברצלונה הן ילחמו על מקום 2 בסוף השנה.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/coello-y-tapia-completan-el-pleno-de-majors-y-bea-y-paula-rompen-la-sequia-en-acapulco/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-mexico-major-final-coello-tapia-jofre-esbri-2026-12-01",
       "publishedAt": "2026-12-01T05:54:53Z",
@@ -194,58 +206,6 @@
       }
     },
     {
-      "id": "results-mexico-major-sf-coello-tapia-bautista-bergamini-2026-11-30",
-      "publishedAt": "2026-11-30T09:06:00Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 קואייו/טאפיה שרדו מערכה קשה ועלו לגמר מקסיקו",
-      "summary": "קואייו/טאפיה ניצחו את באוטיסטה/ברגמיני 7-6, 6-2 בחצי הגמר. במערכה הראשונה באוטיסטה/ברגמיני לחצו הרבה זמן, והיא הוכרעה בטייברייק. במערכה השנייה קואייו/טאפיה העלו קצב ושלטו. למה זה חשוב: הם יכולים לזכות בכל 4 המייג'ורים של העונה. מה הלאה: גמר נגד ג'ופרה/אסברי, לא לפני 04:00 בלילה שעון ישראל, Red Bull TV.",
-      "matches": [
-        {
-          "winner": "קואייו/טאפיה",
-          "loser": "באוטיסטה/ברגמיני",
-          "score": "7-6, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836365/coello-y-tapia-sobreviven-al-susto-y-buscaran-en-acapulco-una-conquista-historica/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-el4set-libaak-alfonso-2027-2026-11-30",
-      "publishedAt": "2026-11-30T09:00:44Z",
-      "category": "world",
-      "title": "🤝 ליבאק ואלפונסו ממשיכים יחד גם ב-2027",
-      "summary": "לפי el4Set, הזוג הארגנטינאי ליבאק/אלפונסו ימשיך לשחק יחד בעונה הבאה. הם התחילו לשחק יחד בקיץ 2026. השנה הם הגיעו לגמר דובאי P1 ולחצי הגמר בכווית ובמקסיקו. אלפונסו כבר עלה לגמר העונה בברצלונה (10–13.12) – בפעם הראשונה בקריירה.",
-      "source": {
-        "name": "Padel Magazine (על ידיעה של el4Set)",
-        "url": "https://padelmagazine.fr/libaak-alfonso-lassociation-qui-cartonne-en-fin-de-saison-va-continuer-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-mexico-major-sf-calvo-fernandez-brea-triay-2026-11-30",
-      "publishedAt": "2026-11-30T08:25:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "😱 👩 קלבו/פרננדס ריסקו את מספר 1 ועלו לגמר",
-      "summary": "מרטינה קלבו וקלאודיה פרננדס ניצחו את ברעה/טריאי, הזוג מספר 1 בעולם, 6-2, 6-2 בחצי הגמר במקסיקו. המשחק נמשך בערך שעה ו-20 דקות. זה הניצחון השלישי שלהן מול ברעה/טריאי (3-2 במפגשים). ברעה/טריאי יסיימו את העונה במקום 1 גם אחרי ההפסד. מה הלאה: הגמר נגד חוסמריה/באה גונסלס, כמו בגמר דובאי – הלילה ב-02:00 שעון ישראל, Red Bull TV.",
-      "matches": [
-        {
-          "winner": "קלבו/קלאודיה פרננדס",
-          "loser": "ברעה/טריאי",
-          "score": "6-2, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836356/claudia-fernandez-y-martina-calvo-tumban-a-las-numero-uno-y-se-citan-con-paula-y-bea-en-la-final-del-major/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-lebron-augsburger-15-errors-2026-11-30",
       "publishedAt": "2026-11-30T07:21:00Z",
       "category": "opinion",
@@ -267,18 +227,6 @@
         "name": "PadelReview – אימנול קאנו",
         "url": "https://padelreview.es/premier-padel/previa-sanchez-ustero-josemaria-bea-gonzalez-semis-mexico-major/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-rain-outdoor-limits-acapulco-2026-11-29",
-      "publishedAt": "2026-11-29T08:23:42Z",
-      "category": "opinion",
-      "title": "🌧️ ב-Padel Magazine: הגשם מראה את הבעיה של טורניר בחוץ",
-      "summary": "לדעת Padel Magazine (בנז'מן דופואי), הגשם באקפולקו מראה כמה טורניר במגרש פתוח תלוי במזג האוויר. יום אחד של גשם הזיז את כל הלו\"ז של טורניר מייג'ור. לפי הכתבה, למגרש בחוץ יש אווירה טובה, אבל יש בו סיכון שקשה לשלוט בו. הכתבה מציינת שאין טורניר Premier Padel בשבוע הבא, ולכן הדחייה לא אמורה לפגוע בהכנות לגמר העונה בברצלונה (10–13.12).",
-      "source": {
-        "name": "Padel Magazine (Benjamin Dupouy)",
-        "url": "https://padelmagazine.fr/mexico-major-les-demi-finales-reportees-a-cause-de-la-pluie-les-limites-des-tournois-en-exterieur/",
-        "lang": "צרפתית"
       }
     },
     {
