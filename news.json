@@ -1,14 +1,15 @@
 {
-  "updatedAt": "2026-11-30T22:32:17Z",
+  "updatedAt": "2026-12-01T03:45:00Z",
   "live": {
     "title": "מייג'ור מקסיקו באקפולקו – הגמרים",
     "date": "2026-12-01",
-    "note": "🏆 הלילה הגמרים. חצי הגמר: קלבו/פרננדס ניצחו את ברעה/טריאי 6-2, 6-2; קואייו/טאפיה ניצחו את באוטיסטה/ברגמיני 7-6, 6-2. 📺 איפה לראות: Red Bull TV (בעולם, חוץ ממדינות שיש בהן ערוץ אחר); יוטיוב של Premier Padel במדינות בלי זכויות שידור.",
+    "note": "🏆 הלילה הגמרים. 👩 חוסמריה/גונסלס אלופות מקסיקו (6-4, 6-3). חצי הגמר: קלבו/פרננדס ניצחו את ברעה/טריאי 6-2, 6-2; קואייו/טאפיה ניצחו את באוטיסטה/ברגמיני 7-6, 6-2. 📺 איפה לראות: Red Bull TV (בעולם, חוץ ממדינות שיש בהן ערוץ אחר); יוטיוב של Premier Padel במדינות בלי זכויות שידור.",
     "matches": [
       {
         "time": "02:00",
         "what": "👩 גמר: קלבו/קלאודיה פרננדס נגד חוסמריה/באה גונסלס",
-        "result": ""
+        "result": "חוסמריה/גונסלס ניצחו 6-4, 6-3 🏆",
+        "live": false
       },
       {
         "time": "04:00",
@@ -18,6 +19,26 @@
     ]
   },
   "items": [
+    {
+      "id": "results-mexico-major-final-josemaria-gonzalez-calvo-fernandez-2026-12-01",
+      "publishedAt": "2026-12-01T03:40:00Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩🏆 חוסמריה/גונסלס אלופות מייג'ור מקסיקו!",
+      "summary": "פאולה חוסמריה ובה גונסלס זכו בגמר מייג'ור מקסיקו באקפולקו. הן ניצחו את מרטינה קלבו/קלאודיה פרננדס 6-4, 6-3 בשתי מערכות. לפי הדיווח, זה התואר השביעי שלהן העונה והתואר הראשון שלהן ברמת מייג'ור. קלבו/פרננדס הדיחו בחצי הגמר את מספר 1, ברעה/טריאי, אבל לא הצליחו בגמר. מה הלאה: גמר העונה בברצלונה, 10–13.12.",
+      "matches": [
+        {
+          "winner": "חוסמריה/גונסלס",
+          "loser": "קלבו/פרננדס",
+          "score": "6-4, 6-3"
+        }
+      ],
+      "source": {
+        "name": "Potosinoticias",
+        "url": "https://potosinoticias.com/2026/11/30/bea-gonzalez-y-paula-josemaria-conquistan-el-mexico-major-en-acapulco/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-eluniversal-mane-padel-growth-mexico-2026-11-30",
       "publishedAt": "2026-11-30T19:15:22Z",
@@ -236,38 +257,6 @@
       }
     },
     {
-      "id": "results-mexico-major-sf-josemaria-gonzalez-sanchez-ustero-2026-11-30",
-      "publishedAt": "2026-11-30T03:14:54Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 חוסמריה/גונסלס בגמר מקסיקו אחרי קרב של 2:40 שעות",
-      "summary": "פאולה חוסמריה ובאה גונסלס ניצחו את ארי סאנצ'ס ואנדראה אוסטרו בחצי הגמר: 6-2, 6-7, 6-3. במערכה הראשונה הן שלטו. סאנצ'ס/אוסטרו לקחו את המערכה השנייה בטייברייק (7-4), אבל חוסמריה/גונסלס חזרו וסגרו במערכה השלישית. המשחק נמשך 2 שעות ו-40 דקות, אחרי יום דחייה בגלל גשם. חוסמריה/גונסלס מובילות עכשיו 6-5 במפגשים העונה, וגם הבטיחו את מקום 2 בגמר העונה בברצלונה. מה הלאה: הגמר ביום שני 30.11 ב-18:00 שעון מקסיקו (02:00 בלילה שבין שני לשלישי שעון ישראל), מול המנצחות של ברעה/טריאי נגד קלבו/פרננדס.",
-      "matches": [
-        {
-          "winner": "פאולה חוסמריה/באה גונסלס",
-          "loser": "ארי סאנצ'ס/אנדראה אוסטרו",
-          "score": "6-2, 6-7, 6-3"
-        }
-      ],
-      "source": {
-        "name": "PadelReview",
-        "url": "https://padelreview.es/premier-padel/josemaria-bea-gonzalez-final-mexico-major/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelreview-brea-triay-number-one-2026-2026-11-30",
-      "publishedAt": "2026-11-30T03:14:54Z",
-      "category": "world",
-      "title": "👑 רשמי: ברעה/טריאי הזוג מספר 1 של 2026",
-      "summary": "דלפי ברעה וג'מה טריאי יסיימו את 2026 במקום הראשון במירוץ של העונה, כבר בלי ספק. הסיבה: סאנצ'ס/אוסטרו, הזוג היחיד שעוד יכול היה להשיג אותן, הפסידו בחצי הגמר במקסיקו. לפי PadelReview זו השנה השנייה ברציפות שהן מסיימות במקום 1. מה הלאה: ברעה/טריאי עוד משחקות הלילה בחצי הגמר מול קלבו/קלאודיה פרננדס.",
-      "source": {
-        "name": "PadelReview",
-        "url": "https://padelreview.es/premier-padel/gemma-triay-delfi-brea-numeros-1-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelreview-preview-sanchez-ustero-josemaria-gonzalez-2026-11-29",
       "publishedAt": "2026-11-29T19:21:12Z",
       "category": "opinion",
@@ -289,18 +278,6 @@
         "name": "Padel Magazine (Benjamin Dupouy)",
         "url": "https://padelmagazine.fr/mexico-major-les-demi-finales-reportees-a-cause-de-la-pluie-les-limites-des-tournois-en-exterieur/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelreview-chingotto-interview-father-galan-2026-11-29",
-      "publishedAt": "2026-11-29T00:04:05Z",
-      "category": "opinion",
-      "title": "👶 צ'ינגוטו ב-PadelReview: אני עומד להיות אבא",
-      "summary": "פדה צ'ינגוטו נתן ראיון ארוך ל-PadelReview (אימנול קאנו) בשבוע של מייג'ור מקסיקו. הוא מספר שהוא ואשתו מחכים לילד, ושהוא רוצה ללמד אותו התמדה, אהבה וכבוד. על הפציעה של גלאן הוא אומר שהכי קשה זה לא לדעת מתי יחזור. הוא מודה שטעה: הוא לא ידע מתי נגמר הזמן לרשום בן זוג חדש לטורניר. לדבריו, אם גלאן לא יוכל לשחק בגמר העונה בברצלונה, הוא ישחק עם מי שיהיה פנוי ובכל צד שצריך.",
-      "source": {
-        "name": "PadelReview – אימנול קאנו",
-        "url": "https://padelreview.es/actualidad/fede-chingotto-entrevista-valores-hijo-lesion-galan/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -343,10 +320,10 @@
   ],
   "watch": [
     {
-      "label": "גמרי מקסיקו – נשים וגברים",
+      "label": "גמר הגברים במקסיקו – קואייו/טאפיה נגד ג׳ופרה/אסברי",
       "url": "https://www.redbull.com/int-en/events/premier-padel-mexico-major",
       "live": false,
-      "note": "Red Bull TV · 02:00 נשים · 04:00 גברים"
+      "note": "Red Bull TV · 04:00"
     }
   ],
   "israeliPlayers": [
