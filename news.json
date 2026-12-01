@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-01T12:32:45Z",
+  "updatedAt": "2026-12-01T14:33:14Z",
   "live": {},
   "items": [
+    {
+      "id": "world-analistas-coello-60-titles-equals-galan-2026-12-01",
+      "publishedAt": "2026-12-01T12:10:41Z",
+      "category": "world",
+      "title": "🔥 קואייו הגיע ל-60 תארים – בדיוק כמו גלאן",
+      "summary": "ארטורו קואייו זכה בתואר ה-60 שלו בקריירה, עם הזכייה במייג'ור מקסיקו. עכשיו הוא במקום החמישי בכל הזמנים, יחד עם אלחנדרו גלאן. גם אגוסטין טאפיה עקף את פבלו לימה: 67 תארים מול 66, ועכשיו הוא במקום השלישי לבד. בראש הרשימה: בלסטגין (162) וחואן מרטין דיאס (116). מה הלאה: בגמר העונה בברצלונה (10–13.12) קואייו יכול לעבור את גלאן.",
+      "profile": {
+        "icon": "🏆",
+        "flag": "🇪🇸",
+        "name": "ארטורו קואייו",
+        "line": "בגיל 24 כבר בין 5 הגדולים בהיסטוריה",
+        "stat": "60 תארים"
+      },
+      "source": {
+        "name": "Analistas Pádel",
+        "url": "https://www.analistaspadel.com/arturo-coello-iguala-galan-60-titulos/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelstar-mexico-major-analysis-2026-12-01",
       "publishedAt": "2026-12-01T10:15:57Z",
@@ -23,6 +42,30 @@
       "source": {
         "name": "Padel Addict",
         "url": "https://www.padeladdict.com/cuanto-dinero-se-reparte-en-los-major-de-premier-padel/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-yanguas-guerrero-salazar-virseda-finals-2026-12-01",
+      "publishedAt": "2026-12-01T08:47:20Z",
+      "category": "world",
+      "title": "🆕 זוגות חדשים לגמר העונה: ינגואס/גררו וסלאסר/וירסדה",
+      "summary": "מייק ינגואס ופראן גררו עלו לגמר העונה, אבל בלי השותפים הקבועים שלהם (קוקי נייטו וחאבי לאל). לכן הם ישחקו יחד בברצלונה. שניהם משחקים בדרך כלל בצד ימין, ולכן אחד מהם יצטרך לעבור לשמאל. בנשים, אלחנדרה סלאסר תשחק עם ורוניקה וירסדה. למה זה חשוב: זה הטורניר האחרון של סלאסר (40) לפני הפרישה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padel-magazine.es/Primera-final-de-p%C3%A1del%3A-Yanguas-Guerrero-y-Salazar-Virseda--dos-parejas-sin-precedentes-para-el-%C3%BAltimo-torneo-del-a%C3%B1o./",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-finals-barcelona-16-qualified-2026-12-01",
+      "publishedAt": "2026-12-01T08:30:26Z",
+      "category": "world",
+      "title": "✅ נסגרה הרשימה: 16 הזוגות של גמר העונה בברצלונה",
+      "summary": "אחרי מקסיקו ידועים כל 8 זוגות הגברים ו-8 זוגות הנשים בגמר העונה בברצלונה (10–13.12). בגברים: טאפיה/קואייו, גלאן/צ'ינגוטו, לברון/אוגסבורגר, ינגואס/גררו, ליבאק/אלפונסו וטייו/ארסה, וגם סטופאצ'וק, נבארו, סאנס ודי נינו. בנשים: טריאי/ברעה, חוסמריה/גונסלס, סאנצ'ס/אוסטרו, פרננדס/קאלבו, גינארט/אלונסו וסלאסר/וירסדה, וגם אראוז'ו, ינסן, אורטגה ואיקרדו. ג'ופרה/אסברי נשארו בחוץ. מה הלאה: המשחקים מתחילים ישר מרבע הגמר.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padel-magazine.es/Primeras-finales-de-p%C3%A1del-2026%3A-ya-se-conocen-los-16-clasificados./",
         "lang": "ספרדית"
       }
     },
