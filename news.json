@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:33:23Z",
+  "updatedAt": "2026-12-01T22:45:00Z",
   "live": {},
   "items": [
     {
@@ -12,6 +12,18 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/agustin-tapia-depasse-pablo-lima-et-entre-dans-le-top-3-des-joueurs-les-plus-titres-de-lhistoire/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-cope-coello-tapia-legend-josemaria-major-2026-12-01",
+      "publishedAt": "2026-12-01T15:03:00Z",
+      "category": "opinion",
+      "title": "💬 קואייו ב-COPE: \"אגוסטין שיחק כמו אגדה\"",
+      "summary": "אחרי הזכייה במייג'ור מקסיקו, ארתורו קואייו שיבח את השותף שלו. הוא אמר שטאפיה שיחק \"כמו אגדה\". קואייו גם בירך את ג'ופרה ואסברי, ואמר שהם שלטו בחלק מהמשחק. פאולה חוסמריה אמרה: \"ניצחנו הרבה טורנירים השנה, אבל חסר לנו מייג'ור\". מה הלאה: גמר העונה בברצלונה, 10–13.12.",
+      "source": {
+        "name": "COPE (Álvar Madrid)",
+        "url": "https://www.cope.es/deportes/padel/noticias/coello-tapia-firman-pleno-historico-majors-mexico-agrandan-leyenda-20261201_3486066.html",
+        "lang": "ספרדית"
       }
     },
     {
@@ -286,6 +298,10 @@
     }
   ],
   "upcoming": [
+    {
+      "when": "2.12",
+      "what": "אלחנדרו גלאן מציג את האקדמיה החדשה שלו לצעירים – BamVolea, מדריד (אחרי 12 שנים ב-M3)"
+    },
     {
       "when": "3–5.12",
       "what": "גמר ליגת RCC ביקטרינבורג (רוסיה) – 24 זוגות, בהם סטופאצ'וק/צ'ינגוטו ולברון/אוגסבורגר"
