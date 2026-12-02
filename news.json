@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-02T09:33:15Z",
+  "updatedAt": "2026-12-02T12:31:39Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-calvo-fernandez-numbers-2026-12-02",
+      "publishedAt": "2026-12-02T11:04:00Z",
+      "category": "opinion",
+      "title": "🎯 ב-Padel Magazine: קלבו/פרננדס – הכי טובות מאז יולי?",
+      "summary": "פרנק ביניסטי כותב ב-Padel Magazine: קלבו/פרננדס לא מספר 1 בעולם, אבל המספרים שלהן מרשימים. בדירוג וירטואלי מסוף יולי ועד מקסיקו הן ראשונות עם 7,220 נקודות, לפני סאנצ'ס/אוסטרו וטריאי/ברעה. ב-7 הטורנירים הראשונים יחד: 20 ניצחונות ו-5 הפסדים, 4 גמרים ו-2 תארים. לדעתו, ב-2027 יהיה מאבק של ארבעה זוגות על הפסגה.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/calvo-fernandez-elle-ne-sont-pas-numeros-un-mondiales-mais-leurs-chiffres-disent-autre-chose/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padeladdict-yanguas-labyrinth-finals-2026-12-02",
+      "publishedAt": "2026-12-02T11:03:12Z",
+      "category": "opinion",
+      "title": "💬 ב-Padel Addict: המבוך של ינגואס לפני גמר העונה",
+      "summary": "הכתבת אדריאנה דיאס פרס כותבת ב-Padel Addict: כמעט כל הזוגות בגמר העונה תלויים במייק ינגואס. השותף שלו קוקי נייטו לא עלה, ולכן הוא כנראה ישחק עם פראן גררו – זוג חדש לגמרי. לדבריה, גלאן בספק בגלל פציעה ביד ימין. אם גלאן לא ישחק, ינגואס עשוי לשחק עם צ'ינגוטו. שום דבר עוד לא רשמי.",
+      "source": {
+        "name": "Padel Addict (אדריאנה דיאס פרס)",
+        "url": "https://www.padeladdict.com/yanguas-finals-barcelona-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-coki-nieto-misses-finals-2027-2026-12-02",
       "publishedAt": "2026-12-02T09:19:00Z",
@@ -12,6 +36,18 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/prive-des-finals-de-barcelone-coki-nieto-a-la-recherche-dun-nouveau-souffle-pour-2027/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padeladdict-finals-barcelona-16-qualified-2026-12-02",
+      "publishedAt": "2026-12-02T09:00:49Z",
+      "category": "world",
+      "title": "🏆 זה סופי: 16 השחקנים ו-16 השחקניות בגמר העונה",
+      "summary": "הרשימה של גמר העונה בברצלונה סגורה. בגברים: טאפיה/קואייו, צ'ינגוטו/גלאן, אוגסבורגר/לברון, סטופאצ'וק/סאנס, נבארו/די נינו, אלפונסו/ליבאק וטייו/ארסה. ינגואס וגררו עלו בלי בן זוג קבוע. בנשים: ברעה/טריאי, חוסמריה/גונסלס, סאנצ'ס/אוסטרו, וגם קלבו, פרננדס, אראוז'ו, ינסן, אורטגה, איקרדו, גינארט, אלונסו, סלאסר ווירסדה. ארנצה אוסורו היא המחליפה הראשונה. מה הלאה: הגמר ב-10–13.12 בארנה Palau Sant Jordi.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/clasificados-finals-barcelona-2026/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -114,25 +150,6 @@
       "source": {
         "name": "Diari de Tarragona",
         "url": "https://www.diaridetarragona.com/deportes/polideportivo/277130/moqueta-punto-tarragona-cupra-fip-finals-padel.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-analistas-coello-60-titles-equals-galan-2026-12-01",
-      "publishedAt": "2026-12-01T12:10:41Z",
-      "category": "world",
-      "title": "🔥 קואייו הגיע ל-60 תארים – בדיוק כמו גלאן",
-      "summary": "ארטורו קואייו זכה בתואר ה-60 שלו בקריירה, עם הזכייה במייג'ור מקסיקו. עכשיו הוא במקום החמישי בכל הזמנים, יחד עם אלחנדרו גלאן. גם אגוסטין טאפיה עקף את פבלו לימה: 67 תארים מול 66, ועכשיו הוא במקום השלישי לבד. בראש הרשימה: בלסטגין (162) וחואן מרטין דיאס (116). מה הלאה: בגמר העונה בברצלונה (10–13.12) קואייו יכול לעבור את גלאן.",
-      "profile": {
-        "icon": "🏆",
-        "flag": "🇪🇸",
-        "name": "ארטורו קואייו",
-        "line": "בגיל 24 כבר בין 5 הגדולים בהיסטוריה",
-        "stat": "60 תארים"
-      },
-      "source": {
-        "name": "Analistas Pádel",
-        "url": "https://www.analistaspadel.com/arturo-coello-iguala-galan-60-titulos/",
         "lang": "ספרדית"
       }
     },
