@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-02T03:32:49Z",
+  "updatedAt": "2026-12-02T07:31:44Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-galan-new-brand-logo-2026-12-02",
+      "publishedAt": "2026-12-02T05:19:00Z",
+      "category": "world",
+      "title": "✨ גלאן חושף מותג ולוגו חדשים – פרויקט חדש בדרך?",
+      "summary": "אלחנדרו גלאן הציג תדמית חדשה ולוגו אישי חדש. זה קרה אחרי שעזב את האקדמיה M3, שבה היה 12 שנים. בסרטון ההצגה הוא חוזר להתחלה שלו – משחק פאדל במגרש בשכונה שבה גדל. Padel Spain שואלים אם יבוא גם פרויקט חדש תחת השם שלו. אין עדיין אישור לכך. מה הלאה: היום ב-17:00 (שעון ישראל) גלאן מציג את האקדמיה החדשה שלו לצעירים במדריד.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836428/nuevo-logo-nueva-marca-y-nuevos-proyectos-para-ale-galan/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-finals-women-salazar-farewell-2026-12-02",
+      "publishedAt": "2026-12-02T05:00:00Z",
+      "category": "world",
+      "title": "👋 עלה סלאסר נפרדת: גמר העונה בברצלונה הוא הטורניר האחרון שלה",
+      "summary": "גמר העונה בברצלונה יהיה הטורניר המקצועי האחרון של אלחנדרה סלאסר. היא תשחק עם ורוניקה וירסדה – הזוג השמיני בטורניר. במקום הראשון: טריאי/ברעה, עם 7 תארים העונה ו-15 גמרים. במקום השני: גונסלס/חוסמריה, גם הן עם 7 תארים. אחריהן: סאנצ'ס/אוסטרו (5 תארים), שישחקו בבית בברצלונה, ופרננדס/קאלבו (3 תארים). מה הלאה: הגמר בברצלונה ב-10–13.12.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836420/16-jugadoras-un-ultimo-titulo-y-una-despedida-ale-salazar-cierra-su-historia-en-las-finals/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-tapia-67-titles-passes-lima-2026-12-01",
       "publishedAt": "2026-12-01T20:20:02Z",
@@ -166,42 +190,6 @@
       }
     },
     {
-      "id": "results-mexico-major-final-coello-tapia-jofre-esbri-2026-12-01",
-      "publishedAt": "2026-12-01T05:54:53Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨🏆 היסטוריה! טאפיה/קואייו זכו בכל 4 המייג'ורים של 2026",
-      "summary": "קואייו/טאפיה ניצחו בגמר מייג'ור מקסיקו את ג'ופרה/אסברי 6-2, 4-6, 6-3. הם הזוג הראשון שזוכה בכל ארבעת המייג'ורים באותה עונה (רומא, פריז, כווית ומקסיקו). את המערכה הראשונה הם לקחו בפחות מ-20 דקות. ג'ופרה/אסברי לקחו את השנייה עם לובים ולחץ ברשת, אבל במערכה השלישית, אחרי 3-3, טאפיה/קואייו ברחו. הגמר נמשך שעה ו-44 דקות. זה התואר ה-14 שלהם השנה; לטאפיה יש עכשיו 67 תארים (מקום 3 בהיסטוריה), וקואייו הגיע ל-60 – שיא משותף עם גלאן בין הספרדים.",
-      "matches": [
-        {
-          "winner": "קואייו/טאפיה",
-          "loser": "ג'ופרה/אסברי",
-          "score": "6-2, 4-6, 6-3"
-        }
-      ],
-      "source": {
-        "name": "Mundo Deportivo (פאו אלה)",
-        "url": "https://www.mundodeportivo.com/padel/premier-padel/20261201/1004257676/tapia-coello-historia-mexico-agrandan-todavia-leyenda.html",
-        "lang": "ספרדית"
-      },
-      "video": {
-        "url": "https://www.youtube.com/watch?v=Tw2FLIP-8Gc",
-        "name": "יוטיוב · beIN SPORTS · תקציר"
-      }
-    },
-    {
-      "id": "world-mundodeportivo-tello-arce-qualify-finals-barcelona-2026-12-01",
-      "publishedAt": "2026-12-01T05:54:53Z",
-      "category": "world",
-      "title": "✅ טייו/ארסה בפנים: הם יגיעו לגמר העונה בברצלונה",
-      "summary": "ההפסד של ג'ופרה/אסברי בגמר מקסיקו קבע: טייו וארסה מקבלים את המקום האחרון בגמר העונה. אם ג'ופרה/אסברי היו זוכים בתואר, הם היו לוקחים את המקום. גמר העונה (Premier Padel Finals) ייערך בברצלונה ב-10–13.12. מה הלאה: 16 הזוגות הטובים בעונה ייפגשו שם.",
-      "source": {
-        "name": "Mundo Deportivo (פאו אלה)",
-        "url": "https://www.mundodeportivo.com/padel/premier-padel/20261201/1004257676/tapia-coello-historia-mexico-agrandan-todavia-leyenda.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-eluniversal-mane-padel-growth-mexico-2026-11-30",
       "publishedAt": "2026-11-30T19:15:22Z",
       "category": "opinion",
@@ -246,18 +234,6 @@
       "source": {
         "name": "Padel Magazine – בנז'מן דופוי",
         "url": "https://padelmagazine.fr/mexico-major-nous-narrivons-pas-encore-a-realiser-jofre-et-esbri-savourent-leur-premiere-finale-en-major/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-lebron-augsburger-15-errors-2026-11-30",
-      "publishedAt": "2026-11-30T07:21:00Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Magazine: 15 טעויות ב-20 דקות ללברון/אוגסבורגר",
-      "summary": "הכתב אנטואן טריקולה מ-Padel Magazine בדק את ההפסד של לברון/אוגסבורגר לג'ופרה/אסברי ברבע הגמר במקסיקו. במערכה הראשונה (2-6) הם עשו 15 טעויות ישירות בכ-20 דקות – כמעט שתיים בכל משחקון. לדעתו, כוח במכה עובד רק כשבוחרים את הכדור הנכון. הוא מוסיף שגם ההגנה והלחץ של ג'ופרה/אסברי גרמו לחלק מהטעויות. השאלה שלו: איך הזוג ישמור על דיוק לפני שהמערכה הראשונה כבר אבודה.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/15-fautes-directes-en-20-minutes-le-paradoxe-lebron-augsburger-au-mexico-major/",
         "lang": "צרפתית"
       }
     },
