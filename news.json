@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-02T12:31:39Z",
+  "updatedAt": "2026-12-02T14:32:18Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-esbri-jofre-one-set-from-history-2026-12-02",
+      "publishedAt": "2026-12-02T13:45:57Z",
+      "category": "opinion",
+      "title": "😮 ב-Padel Magazine: אסברי/ג'ופרה – מערכה אחת מהיסטוריה",
+      "summary": "לפי Padel Magazine (מאסאו זרהאט), אסברי וג'ופרה היו קרובים מאוד להפתעה הכי גדולה של העונה. הם היו מדורגים 13 בטורניר, והגיעו לגמר המייג'ור במקסיקו אחרי ניצחונות על נייטו/ינגואס, לברון/אוגסבורגר ואלפונסו/ליבאק. בגמר הם הפסידו לטאפיה/קואייו רק במערכה השלישית. עכשיו הם עולים למקומות 22 ו-23 בעולם. המאמן שלהם, דוד גרסיה, אמר שהם יכולים להתחרות מול כל זוג בסבב. למה זה חשוב: לפי המגזין, זה סימן חזק לקראת 2027.",
+      "source": {
+        "name": "Padel Magazine (מאסאו זרהאט)",
+        "url": "https://padelmagazine.fr/esbri-jofre-a-un-set-de-bouleverser-lhistoire-de-premier-padel/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-calvo-fernandez-numbers-2026-12-02",
       "publishedAt": "2026-12-02T11:04:00Z",
@@ -142,18 +154,6 @@
       }
     },
     {
-      "id": "world-cupra-fip-finals-tarragona-draw-sanchez-ustero-out-2026-12-01",
-      "publishedAt": "2026-12-01T13:37:00Z",
-      "category": "world",
-      "title": "😮 סאנצ'ס/אוסטרו פרשו מגמר ה-FIP בטרגונה",
-      "summary": "הפתעה ברגע האחרון: אריאנה סאנצ'ס ואנדראה אוסטרו לא ישחקו ב-Cupra FIP Finals בטרגונה. לא נמסרה סיבה רשמית. עכשיו המדורגות ראשונות הן קלדרה/גואנגה, ובגברים קוקי נייטו/ג'ון סאנס. יש 16 זוגות גברים ו-16 זוגות נשים: שמינית גמר ביום חמישי 3.12 והגמרים ביום ראשון 6.12. מה הלאה: בספרד משדרים ב-TV3, Movistar+ ו-Red Bull TV.",
-      "source": {
-        "name": "Diari de Tarragona",
-        "url": "https://www.diaridetarragona.com/deportes/polideportivo/277130/moqueta-punto-tarragona-cupra-fip-finals-padel.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelstar-mexico-major-analysis-2026-12-01",
       "publishedAt": "2026-12-01T10:15:57Z",
       "category": "opinion",
@@ -235,18 +235,6 @@
         "name": "Padel Magazine (בנז'מן דופוי)",
         "url": "https://www.padel-magazine.co.uk/Mexico-Major-Josemaria-and-Gonzalez-are-savoring-their-qualification-for-the-final.-Paula-is-one-of-the-best-partners-I%27ve-ever-had./",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-jofre-esbri-first-major-final-2026-11-30",
-      "publishedAt": "2026-11-30T13:52:46Z",
-      "category": "opinion",
-      "title": "💬 ג'ופרה ואסברי ב-Padel Magazine: \"עוד לא מבינים\" שהגענו לגמר",
-      "summary": "ג'ופרה ואסברי דיברו עם Padel Magazine אחרי העלייה לגמר המייג'ור הראשון שלהם. אסברי אמר שזה גדול הרבה יותר ממה שדמיינו. הם סיפרו שבמערכה הראשונה הרגישו לא טוב בגוף ובראש, אבל לא שינו טקטיקה – רק נלחמו על כל נקודה. ג'ופרה אמר שהפערים בין השחקנים נסגרים, וכל ניצחון דורש מאמץ גדול. מה הלאה: הלילה בגמר נגד קואייו/טאפיה, לא לפני 04:00.",
-      "source": {
-        "name": "Padel Magazine – בנז'מן דופוי",
-        "url": "https://padelmagazine.fr/mexico-major-nous-narrivons-pas-encore-a-realiser-jofre-et-esbri-savourent-leur-premiere-finale-en-major/",
-        "lang": "צרפתית"
       }
     },
     {
