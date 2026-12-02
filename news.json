@@ -1,37 +1,67 @@
 {
-  "updatedAt": "2026-12-02T20:32:12Z",
+  "updatedAt": "2026-12-02T22:33:01Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
     "date": "2026-12-03",
-    "note": "📺 איפה לראות: בספרד TV3, Movistar+ ו-Red Bull TV · בעולם: יוטיוב של FIP. שעות לפי שעון ישראל; חלק מהמשחקים בלי שעה מדויקת.",
+    "note": "📺 איפה לראות: כל המשחקים בשידור חי ביוטיוב של FIP · המגרש המרכזי גם ב-Movistar+, Esport3/3Cat ו-beIN Sports. שעון ישראל; רוב המשחקים בלי שעה מדויקת – לפי הסדר.",
     "matches": [
       {
         "time": "10:00",
-        "what": "👩 איגלסיאס/מונטס נגד גאיארדו/גימט (המשחק השלישי של הבוקר)",
+        "what": "👩 ולסקו/אאוחניו נגד דומינגס/בלבר (פותחות את המגרש המרכזי)",
+        "result": "",
+        "live": false
+      },
+      {
+        "time": "10:00",
+        "what": "👩 גימט/גאיארדו נגד איגלסיאס/מונטס (המשחק השלישי במגרש המרכזי)",
+        "result": "",
+        "live": false
+      },
+      {
+        "time": "16:00",
+        "what": "👩 קלרינה סנטוס/טרזה נבארו נגד אסקסנה/אוסורו (לא לפני 16:00)",
         "result": "",
         "live": false
       },
       {
         "time": "18:00",
-        "what": "👨 נייטו/סאנס נגד טונט סאנס/אינסה (לא לפני 18:00)",
+        "what": "👨 נייטו/סאנס נגד אינסה/טונט סאנס (לא לפני 18:00, מגרש מרכזי)",
         "result": "",
         "live": false
       },
       {
         "time": "18:00",
-        "what": "👨 רוגלן/אראגון נגד מרקוס גונסלס/דוד גרסיה (לא לפני 18:00)",
+        "what": "👨 אראגון/רוגלן נגד מרקוס גונסלס/גרסיה (לא לפני 18:00, מגרש 2)",
         "result": "",
         "live": false
       },
       {
         "time": "18:00",
-        "what": "👨 אסברי/ברגמיני נגד מונטייל/סנטיגוסה (המשחק השלישי של אחר הצהריים)",
+        "what": "👩 קלדרה/גואנגה נגד ואנו/קסטיון (אחרי נייטו/סאנס)",
+        "result": "",
+        "live": false
+      },
+      {
+        "time": "18:00",
+        "what": "👨 מונטייל/סנטיגוסה נגד אסברי/ברגמיני (המשחק האחרון במגרש המרכזי)",
         "result": "",
         "live": false
       }
     ]
   },
   "items": [
+    {
+      "id": "calendar-elneverazo-cupra-fip-finals-tarragona-watch-2026-12-02",
+      "publishedAt": "2026-12-02T22:08:34Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות את Cupra FIP Finals בטרגונה",
+      "summary": "היום (חמישי, 3.12) מתחיל בטרגונה (ספרד) גמר סבב Cupra FIP – 16 זוגות גברים ו-16 זוגות נשים, עד 6.12. 📺 כל המשחקים בשני המגרשים בשידור חי ביוטיוב הרשמי של FIP. משחקי המגרש המרכזי גם ב-Movistar+ (ספרד), Esport3 ו-3Cat (קטלוניה), beIN Sports (ארה\"ב, אסיה, המזרח התיכון וצפון אפריקה) ו-Padel Channel (רוסיה). המקור לא אומר אם יש שידור בערוץ ישראלי. המשחקים מתחילים ב-10:00 שעון ישראל.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/horarios-y-retransmision-de-los-octavos-de-final-de-las-cupra-fip-finals-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-diaridetarragona-cupra-fip-finals-day1-schedule-2026-12-03",
       "publishedAt": "2026-12-02T19:42:00Z",
@@ -45,6 +75,18 @@
       }
     },
     {
+      "id": "opinion-analistaspadel-triay-salazar-last-dance-2026-12-02",
+      "publishedAt": "2026-12-02T18:49:32Z",
+      "category": "opinion",
+      "title": "💬 ב-AnalistasPadel: טריאי/סלאסר – \"ריקוד אחרון\" בברצלונה",
+      "summary": "הכתב ז'ורדי מרטינס באתר AnalistasPadel קורא לחזרה של טריאי וסלאסר \"אחד הרגעים המיוחדים\" של סוף העונה. לפי הכתבה, דלפי ברעה הודיעה שהיא לא משחקת מסיבות בריאות. יחד זכו טריאי וסלאסר ב-23 תארים, היו מקום 1 בעולם ב-2021 וב-2022, וזכו בגמר העונה 2022 באותו אולם בברצלונה. לדעת הכותב, הן צריכות לבנות מחדש את ההבנה במגרש אחרי יותר משלוש שנים בנפרד – אבל עצם ההופעה חשובה, בלי קשר לתוצאה. מה הלאה: גמר העונה ב-10–13.12.",
+      "source": {
+        "name": "AnalistasPadel (ז'ורדי מרטינס)",
+        "url": "https://www.analistaspadel.com/triay-salazar-juntas-finals-barcelona-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-pablo-lima-galan-vs-coello-2026-12-02",
       "publishedAt": "2026-12-02T18:03:00Z",
       "category": "opinion",
@@ -54,18 +96,6 @@
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/pablo-lima-rejoint-le-clan-galan-un-choix-loin-detre-anodin-face-a-arturo-coello/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "calendar-elneverazo-cupra-fip-finals-tarragona-watch-2026-12-02",
-      "publishedAt": "2026-12-02T17:55:23Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את Cupra FIP Finals בטרגונה",
-      "summary": "מחר (3.12) מתחיל בטרגונה (ספרד) גמר סבב Cupra FIP – 16 זוגות גברים ו-16 זוגות נשים, עד 6.12. יותר מ-30 שחקנים מ-50 הטובים בעולם משתתפים. המדורגים ראשונים: נייטו/סאנס אצל הגברים, קלדרה/גואנגה אצל הנשים. 📺 איפה לראות: שני המגרשים הראשיים בשידור חי ביוטיוב הרשמי של FIP. המקור לא אומר אם השידור זמין בישראל. מה הלאה: 225 נקודות בדירוג FIP למנצחים.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/las-cupra-fip-finals-2026-reunen-a-mas-de-30-jugadores-del-top-50-mundial-en-tarragona/",
-        "lang": "ספרדית"
       }
     },
     {
