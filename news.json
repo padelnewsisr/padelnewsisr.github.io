@@ -1,16 +1,46 @@
 {
-  "updatedAt": "2026-12-02T18:32:59Z",
-  "live": {},
+  "updatedAt": "2026-12-02T20:32:12Z",
+  "live": {
+    "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
+    "date": "2026-12-03",
+    "note": "📺 איפה לראות: בספרד TV3, Movistar+ ו-Red Bull TV · בעולם: יוטיוב של FIP. שעות לפי שעון ישראל; חלק מהמשחקים בלי שעה מדויקת.",
+    "matches": [
+      {
+        "time": "10:00",
+        "what": "👩 איגלסיאס/מונטס נגד גאיארדו/גימט (המשחק השלישי של הבוקר)",
+        "result": "",
+        "live": false
+      },
+      {
+        "time": "18:00",
+        "what": "👨 נייטו/סאנס נגד טונט סאנס/אינסה (לא לפני 18:00)",
+        "result": "",
+        "live": false
+      },
+      {
+        "time": "18:00",
+        "what": "👨 רוגלן/אראגון נגד מרקוס גונסלס/דוד גרסיה (לא לפני 18:00)",
+        "result": "",
+        "live": false
+      },
+      {
+        "time": "18:00",
+        "what": "👨 אסברי/ברגמיני נגד מונטייל/סנטיגוסה (המשחק השלישי של אחר הצהריים)",
+        "result": "",
+        "live": false
+      }
+    ]
+  },
   "items": [
     {
-      "id": "calendar-elneverazo-cupra-fip-finals-tarragona-watch-2026-12-02",
-      "publishedAt": "2026-12-02T17:55:23Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את Cupra FIP Finals בטרגונה",
-      "summary": "מחר (3.12) מתחיל בטרגונה (ספרד) גמר סבב Cupra FIP – 16 זוגות גברים ו-16 זוגות נשים, עד 6.12. יותר מ-30 שחקנים מ-50 הטובים בעולם משתתפים. המדורגים ראשונים: נייטו/סאנס אצל הגברים, קלדרה/גואנגה אצל הנשים. 📺 איפה לראות: שני המגרשים הראשיים בשידור חי ביוטיוב הרשמי של FIP. המקור לא אומר אם השידור זמין בישראל. מה הלאה: 225 נקודות בדירוג FIP למנצחים.",
+      "id": "world-diaridetarragona-cupra-fip-finals-day1-schedule-2026-12-03",
+      "publishedAt": "2026-12-02T19:42:00Z",
+      "category": "world",
+      "title": "👀 מחר בטרגונה: נייטו/סאנס פותחים את Cupra FIP Finals",
+      "summary": "גמר העונה של סבב Cupra FIP מתחיל מחר (חמישי, 3.12) בטרגונה, עם 16 זוגות גברים ו-16 זוגות נשים. המדורגים ראשונים נייטו/סאנס פוגשים את טונט סאנס/פרן אינסה, זוג מקומי עם הזמנה, לא לפני 18:00 (שעון ישראל). באותה שעה: רוגלן/אראגון נגד מרקוס גונסלס/דוד גרסיה, ואחריהם אסברי/ברגמיני (מדורגים 3) נגד מונטייל/סנטיגוסה. אצל הנשים, איגלסיאס/מונטס (מדורגות 2) משחקות במשחק השלישי של הבוקר נגד גאיארדו/גימט – היום מתחיל ב-10:00. מה הלאה: רבע גמר בשישי, חצי גמר בשבת וגמר בראשון.",
       "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/las-cupra-fip-finals-2026-reunen-a-mas-de-30-jugadores-del-top-50-mundial-en-tarragona/",
+        "name": "Diari de Tarragona",
+        "url": "https://www.diaridetarragona.com/deportes/polideportivo/277271/horarios-emparejamientos-octavos-cupra-fip-finals-tarragona.html",
         "lang": "ספרדית"
       }
     },
@@ -24,6 +54,18 @@
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/pablo-lima-rejoint-le-clan-galan-un-choix-loin-detre-anodin-face-a-arturo-coello/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "calendar-elneverazo-cupra-fip-finals-tarragona-watch-2026-12-02",
+      "publishedAt": "2026-12-02T17:55:23Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות את Cupra FIP Finals בטרגונה",
+      "summary": "מחר (3.12) מתחיל בטרגונה (ספרד) גמר סבב Cupra FIP – 16 זוגות גברים ו-16 זוגות נשים, עד 6.12. יותר מ-30 שחקנים מ-50 הטובים בעולם משתתפים. המדורגים ראשונים: נייטו/סאנס אצל הגברים, קלדרה/גואנגה אצל הנשים. 📺 איפה לראות: שני המגרשים הראשיים בשידור חי ביוטיוב הרשמי של FIP. המקור לא אומר אם השידור זמין בישראל. מה הלאה: 225 נקודות בדירוג FIP למנצחים.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/las-cupra-fip-finals-2026-reunen-a-mas-de-30-jugadores-del-top-50-mundial-en-tarragona/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -178,18 +220,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-tapia-67-titles-passes-lima-2026-12-01",
-      "publishedAt": "2026-12-01T20:20:02Z",
-      "category": "world",
-      "title": "🔥 טאפיה עקף את פבלו לימה: 67 תארים, מקום 3 בהיסטוריה",
-      "summary": "אגוסטין טאפיה זכה במייג'ור מקסיקו עם ארטורו קואייו. זה התואר המקצועי ה-67 שלו. הוא עקף את פבלו לימה (66) ועלה למקום השלישי בכל הזמנים. לפניו רק בלסטגין (162) וחואן מרטין דיאס (116). 45 תארים הוא זכה ב-Premier Padel ו-22 ב-World Padel Tour. מה הלאה: גמר העונה בברצלונה, 10–13.12 – ניצחון שם ייתן לו תואר מספר 68.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/agustin-tapia-depasse-pablo-lima-et-entre-dans-le-top-3-des-joueurs-les-plus-titres-de-lhistoire/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-cope-coello-tapia-legend-josemaria-major-2026-12-01",
       "publishedAt": "2026-12-01T15:03:00Z",
       "category": "opinion",
@@ -258,18 +288,6 @@
       "source": {
         "name": "Padel Spain (מערכת)",
         "url": "https://www.padelspain.net/padel-profesional/836384/arturo-coello-y-agustin-tapia-un-titulo-historico-para-lograr-el-golden-major/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-eluniversal-mane-padel-growth-mexico-2026-11-30",
-      "publishedAt": "2026-11-30T19:15:22Z",
-      "category": "opinion",
-      "title": "💬 נשיא פדרציית מקסיקו: \"אנחנו בדרך הנכונה\", אבל צריך לגדול",
-      "summary": "חורחה מנייה, נשיא פדרציית הפאדל של מקסיקו, דיבר עם El Universal לפני הגמרים באקפולקו. לדבריו, מה שמייחד את המייג'ור במקסיקו הוא הקהל החם והאווירה. לפי הכתבה, ההכנסות לאזור מהטורניר הן יותר מ-250 מיליון פסו, ובמקסיקו יש 720 מועדונים ו-2,560 מגרשים (לפי דו\"ח FIP של 2025). לדעתו המדינה עדיין צריכה לגדול, והדבר החשוב הוא לקדם את הפאדל מלמטה ולהפוך אותו לנגיש לכולם.",
-      "source": {
-        "name": "El Universal (מריה דאבלוס סוריאנו)",
-        "url": "https://www.eluniversal.com.mx/deportes/definidas-las-finales-del-mexico-major-premier-padel-jorge-mane-destaca-crecimiento-del-padel-en-el-pais/",
         "lang": "ספרדית"
       }
     },
