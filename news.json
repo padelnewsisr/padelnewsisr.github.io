@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:32:48Z",
+  "updatedAt": "2026-12-03T14:32:47Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
     "date": "2026-12-03",
@@ -56,6 +56,18 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-finals-galan-chingotto-libaak-alfonso-qf-2026-12-03",
+      "publishedAt": "2026-12-03T13:54:23Z",
+      "category": "opinion",
+      "title": "💬 ב-Padel Magazine: גלאן חוזר – ומיד מבחן קשה",
+      "summary": "מקסאו זרהט ב-Padel Magazine כותב: לגלאן/צ'ינגוטו אין משחק חימום בגמר העונה בברצלונה. גלאן חוזר אחרי כמה שבועות בלי משחקים, ומולם ברבע הגמר אלפונסו/ליבאק – זוג ארגנטינאי בכושר טוב. לדעתו גם ארסה/טיו הם סכנה אמיתית ללברון/אוגסבורגר, ומעניין לראות איך גררו/ינגואס ישחקו יחד. בגמר העונה יש רק 8 זוגות, ולכן כל משחק חשוב מההתחלה. מה הלאה: רבעי הגמר ב-10–11.12.",
+      "source": {
+        "name": "Padel Magazine – Maceo Zerhat",
+        "url": "https://padelmagazine.fr/barcelona-finals-galan-et-chingotto-a-lepreuve-de-libaak-et-alfonso-des-les-quarts/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-elneverazo-finals-barcelona-2026-qf-draw-2026-12-03",
       "publishedAt": "2026-12-03T12:01:53Z",
