@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:45:00Z",
+  "updatedAt": "2026-12-03T22:32:16Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
     "date": "2026-12-03",
@@ -8,7 +8,8 @@
       {
         "time": "10:00",
         "what": "👩 ולסקו/אאוחניו נגד דומינגס/בלבר (פותחות את המגרש המרכזי)",
-        "result": ""
+        "result": "ולסקו/אאוחניו ניצחו 6-3, 6-1",
+        "live": false
       },
       {
         "time": "11:30",
@@ -19,7 +20,8 @@
       {
         "time": "10:00",
         "what": "👩 גימט/גאיארדו נגד איגלסיאס/מונטס (המשחק השלישי במגרש המרכזי)",
-        "result": ""
+        "result": "איגלסיאס/מונטס ניצחו 6-3, 6-3",
+        "live": false
       },
       {
         "time": "16:00",
@@ -29,26 +31,95 @@
       {
         "time": "18:00",
         "what": "👨 נייטו/סאנס נגד אינסה/טונט סאנס (לא לפני 18:00, מגרש מרכזי)",
-        "result": ""
+        "result": "נייטו/סאנס ניצחו (6-0 במערכה השנייה)",
+        "live": false
       },
       {
         "time": "18:00",
         "what": "👨 אראגון/רוגלן נגד מרקוס גונסלס/גרסיה (לא לפני 18:00, מגרש 2)",
-        "result": ""
+        "result": "אראגון/רוגלן ניצחו 7-6, 6-7, 7-6",
+        "live": false
       },
       {
         "time": "18:00",
         "what": "👩 קלדרה/גואנגה נגד ואנו/קסטיון (אחרי נייטו/סאנס)",
-        "result": ""
+        "result": "קלדרה/גואנגה ניצחו 6-3, 7-6",
+        "live": false
       },
       {
         "time": "18:00",
         "what": "👨 מונטייל/סנטיגוסה נגד אסברי/ברגמיני (המשחק האחרון במגרש המרכזי)",
-        "result": ""
+        "result": "אסברי/ברגמיני ניצחו 4-6, 6-3, 7-5",
+        "live": false
       }
     ]
   },
   "items": [
+    {
+      "id": "results-diaridetarragona-cupra-fip-finals-r16-men-2026-12-03",
+      "publishedAt": "2026-12-03T21:21:00Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 טרגונה: המדורגים 4 הודחו, נייטו/סאנס עם 6-0",
+      "summary": "הפתעה ב-Cupra FIP Finals: מוריניו/מקסי סאנצ'ס הדיחו את המדורגים רביעיים אבאטה/חאבי גרסיה, 6-2, 6-4. נייטו/סאנס, המדורגים ראשונים, ניצחו את אינסה/טונט סאנס – את המערכה השנייה סגרו 6-0. אראגון/רוגלן ניצחו את מרקוס גונסלס/דייגו גרסיה בשלושה שוברי שוויון: 7-6, 6-7, 7-6, אחרי כמעט 3 שעות (2:47). אסברי/ברגמיני חזרו מפיגור במערכה וניצחו את מונטייל/סנטיגוסה 4-6, 6-3, 7-5. מומו גונסלס/אדו אלונסו (מדורגים 2) ניצחו את פינדה/פרננדס 6-3, 6-3. מה הלאה: היום (שישי) רבע גמר – נייטו/סאנס נגד אראגון/רוגלן, בערך 17:00 שעון ישראל.",
+      "matches": [
+        {
+          "winner": "מוריניו/מקסי סאנצ'ס",
+          "loser": "אבאטה/חאבי גרסיה",
+          "score": "6-2, 6-4"
+        },
+        {
+          "winner": "אראגון/רוגלן",
+          "loser": "מרקוס גונסלס/דייגו גרסיה",
+          "score": "7-6, 6-7, 7-6"
+        },
+        {
+          "winner": "אסברי/ברגמיני",
+          "loser": "מונטייל/סנטיגוסה",
+          "score": "4-6, 6-3, 7-5"
+        },
+        {
+          "winner": "מומו גונסלס/אדו אלונסו",
+          "loser": "פינדה/פרננדס",
+          "score": "6-3, 6-3"
+        }
+      ],
+      "source": {
+        "name": "Diari de Tarragona",
+        "url": "https://www.diaridetarragona.com/deportes/polideportivo/277385/albert-roglan-gana-pase-cuartos-final-cua-fip-finals-tarragona.html",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "results-diaridetarragona-cupra-fip-finals-r16-women-2026-12-03",
+      "publishedAt": "2026-12-03T21:21:00Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩 טרגונה: קלדרה/גואנגה ניצחו בשובר שוויון",
+      "summary": "המדורגות ראשונות קלדרה/גואנגה עלו לרבע הגמר של Cupra FIP Finals. הן ניצחו את ואנו/קסטיון 6-3, 7-6 (שובר שוויון 7-3). ולסקו/אאוחניו (מדורגות 2) ניצחו את דומינגס/בלבר 6-3, 6-1. איגלסיאס/מונטס ניצחו את גימט/גאיארדו 6-3, 6-3. מה הלאה: רבעי הגמר היום (שישי), כל המשחקים ביוטיוב של FIP.",
+      "matches": [
+        {
+          "winner": "קלדרה/גואנגה",
+          "loser": "ואנו/קסטיון",
+          "score": "6-3, 7-6"
+        },
+        {
+          "winner": "ולסקו/אאוחניו",
+          "loser": "דומינגס/בלבר",
+          "score": "6-3, 6-1"
+        },
+        {
+          "winner": "איגלסיאס/מונטס",
+          "loser": "גימט/גאיארדו",
+          "score": "6-3, 6-3"
+        }
+      ],
+      "source": {
+        "name": "Diari de Tarragona",
+        "url": "https://www.diaridetarragona.com/deportes/polideportivo/277385/albert-roglan-gana-pase-cuartos-final-cua-fip-finals-tarragona.html",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "calendar-padeladdict-premier-padel-finals-barcelona-watch-2026-12-03",
       "publishedAt": "2026-12-03T20:04:03Z",
@@ -253,18 +324,6 @@
       "source": {
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/portada/actualidad/836463/ale-galan-presenta-aim-greater-su-nueva-academia-de-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "calendar-elneverazo-cupra-fip-finals-tarragona-watch-2026-12-02",
-      "publishedAt": "2026-12-02T22:08:34Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את Cupra FIP Finals בטרגונה",
-      "summary": "היום (חמישי, 3.12) מתחיל בטרגונה (ספרד) גמר סבב Cupra FIP – 16 זוגות גברים ו-16 זוגות נשים, עד 6.12. 📺 כל המשחקים בשני המגרשים בשידור חי ביוטיוב הרשמי של FIP. משחקי המגרש המרכזי גם ב-Movistar+ (ספרד), Esport3 ו-3Cat (קטלוניה), beIN Sports (ארה\"ב, אסיה, המזרח התיכון וצפון אפריקה) ו-Padel Channel (רוסיה). המקור לא אומר אם יש שידור בערוץ ישראלי. המשחקים מתחילים ב-10:00 שעון ישראל.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/horarios-y-retransmision-de-los-octavos-de-final-de-las-cupra-fip-finals-2026/",
         "lang": "ספרדית"
       }
     },
