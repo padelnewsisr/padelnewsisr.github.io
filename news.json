@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:32:08Z",
+  "updatedAt": "2026-12-03T07:33:31Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
     "date": "2026-12-03",
@@ -8,6 +8,12 @@
       {
         "time": "10:00",
         "what": "👩 ולסקו/אאוחניו נגד דומינגס/בלבר (פותחות את המגרש המרכזי)",
+        "result": "",
+        "live": false
+      },
+      {
+        "time": "11:30",
+        "what": "👨 גישאר/חנס נגד בראונה/פיוטו (המשחק השני במגרש המרכזי, בערך 11:30)",
         "result": "",
         "live": false
       },
@@ -355,7 +361,14 @@
       "what": "Red Bull Padel Cross במדריד – לברון, גלאן, נבארו, סטופאצ'וק, ינגואס ואוגסבורגר, אחד על אחד · 📺 Red Bull TV"
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "label": "Cupra FIP Finals – שמינית הגמר בטרגונה",
+      "url": "https://www.youtube.com/@padelfip/live",
+      "live": false,
+      "note": "יוטיוב FIP · מ-10:00"
+    }
+  ],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
