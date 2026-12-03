@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:33:31Z",
+  "updatedAt": "2026-12-03T09:32:01Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
     "date": "2026-12-03",
@@ -56,6 +56,49 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-el4set-navarro-coach-future-2026-12-03",
+      "publishedAt": "2026-12-03T08:55:12Z",
+      "category": "opinion",
+      "title": "💬 ב-el4Set: פאקיטו נבארו רוצה להיות מאמן",
+      "summary": "פאקיטו נבארו, לשעבר מספר 1 בעולם, אמר בראיון ל-el4Set שהוא חושב להיות מאמן יום אחד. בעבר הוא אמר שלא, אבל עכשיו הוא לא פוסל. נבארו מודה שהאופי החזק שלו יכול להקשות: \"אני לא סובל אפילו את עצמי\", אמר בחיוך. הוא אמר שאולי יאמן נבחרת, אבל לא עכשיו. לדבריו, היום המאמנים חולקים נסיעות, ולכן העבודה פחות מעייפת.",
+      "source": {
+        "name": "Padel Magazine (על ראיון של נבארו ב-el4Set)",
+        "url": "https://padelmagazine.fr/paquito-navarro-jaimerais-essayer-detre-entraineur-a-un-moment-de-ma-vie/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-aimar-goni-rise-2026-12-03",
+      "publishedAt": "2026-12-03T08:40:11Z",
+      "category": "opinion",
+      "title": "⭐ ב-Padel Magazine: איימר גוני – הכוכב החדש של ספרד",
+      "summary": "Padel Magazine קורא לאיימר גוני (21) אחד הכישרונות הגדולים של הדור שלו. לפני שנה וחצי לא היו לו נקודות FIP בכלל. ב-P1 טרגונה 2025 הוא הגיע לרבע הגמר אחרי ניצחון על נבארו/ברגמיני. במונדיאל בקטאר הוא שיחק עם לברון בנקודה הראשונה של הגמר נגד ארגנטינה, אחרי שגלאן נפצע – וספרד זכתה. מה הלאה: לפי הכתבה, עכשיו הוא צריך להוכיח את עצמו ב-Premier Padel.",
+      "profile": {
+        "icon": "⭐",
+        "flag": "🇪🇸",
+        "name": "איימר גוני",
+        "line": "מאפס נקודות לאלוף העולם עם ספרד",
+        "stat": "בן 21"
+      },
+      "source": {
+        "name": "Padel Magazine – מאסאו זרהט",
+        "url": "https://padelmagazine.fr/aimar-goni-lascension-fulgurante-du-nouveau-prodige-espagnol/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-nieto-sanz-why-pairs-split-2026-12-03",
+      "publishedAt": "2026-12-03T07:47:00Z",
+      "category": "opinion",
+      "title": "💬 ב-Padel Magazine: למה נייטו/סאנס נפרדו למרות הכישרון",
+      "summary": "הפרשן אנטואן טריקולה ב-Padel Magazine בודק את הזוג נייטו/סאנס, שחוזר היום לטורניר אחד בטרגונה. ב-2024 הם ניצחו 70% מהמשחקים וזכו ב-2 תארים, כולל גמר העונה נגד טאפיה/קואייו. ב-2026, לפני טרגונה: 23 ניצחונות, 14 הפסדים (62%) ואף תואר. לדעתו, הפרידה היא לא בגלל חוסר כישרון – אלא כי לא הסכימו איך לחזור לרמה. מה הלאה: בגמר העונה בברצלונה סאנס ישחק עם סטופאצ'וק.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/nieto-sanz-pourquoi-une-paire-capable-de-gagner-peut-aussi-echouer-et-se-separer/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-cupra-fip-finals-preview-guichard-geens-2026-12-03",
       "publishedAt": "2026-12-03T07:21:28Z",
@@ -225,30 +268,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-coki-nieto-misses-finals-2027-2026-12-02",
-      "publishedAt": "2026-12-02T09:19:00Z",
-      "category": "world",
-      "title": "😔 קוקי נייטו לא ישחק בגמר העונה בברצלונה",
-      "summary": "קוקי נייטו, אלוף גמר העונה של 2024, לא העפיל לגמר העונה בברצלונה. הוא הפסיד בשמינית הגמר של מייג'ור מקסיקו לג'ופרה/אסברי, וזה סגר את הסיכוי שלו. העונה שלו הייתה קשה: פציעות ושתי החלפות שותף – קודם ז'ון סאנס, ואחר כך שוב מיגל ינגואס. ברשתות החברתיות הוא כתב שאין תירוצים, \"רק עבודה\". מה הלאה: נייטו מסתכל כבר על 2027, ואולי יעבור לשחק בצד ימין.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/prive-des-finals-de-barcelone-coki-nieto-a-la-recherche-dun-nouveau-souffle-pour-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padeladdict-finals-barcelona-16-qualified-2026-12-02",
-      "publishedAt": "2026-12-02T09:00:49Z",
-      "category": "world",
-      "title": "🏆 זה סופי: 16 השחקנים ו-16 השחקניות בגמר העונה",
-      "summary": "הרשימה של גמר העונה בברצלונה סגורה. בגברים: טאפיה/קואייו, צ'ינגוטו/גלאן, אוגסבורגר/לברון, סטופאצ'וק/סאנס, נבארו/די נינו, אלפונסו/ליבאק וטייו/ארסה. ינגואס וגררו עלו בלי בן זוג קבוע. בנשים: ברעה/טריאי, חוסמריה/גונסלס, סאנצ'ס/אוסטרו, וגם קלבו, פרננדס, אראוז'ו, ינסן, אורטגה, איקרדו, גינארט, אלונסו, סלאסר ווירסדה. עדכון: דלפי ברעה פרשה בגלל פציעה, ולכן ארנצה אוסורו נכנסת (עם וירסדה), וטריאי תשחק עם סלאסר. מה הלאה: הגמר ב-10–13.12 בארנה Palau Sant Jordi.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/clasificados-finals-barcelona-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-finals-barcelona-tapia-coello-other-planet-2026-12-02",
       "publishedAt": "2026-12-02T08:24:00Z",
       "category": "opinion",
@@ -313,18 +332,6 @@
         "name": "Padelstar (ראול ד. מרטין)",
         "url": "https://padelstar.es/noticias-padel/mexico-major-2026-paula-bea-coello-tapia-campeones/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-coello-tapia-reed-2026-12-01",
-      "publishedAt": "2026-12-01T08:49:33Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Magazine: טאפיה/קואייו מתכופפים – ואז שוברים",
-      "summary": "אנטואן טריקולה ב-Padel Magazine כותב שטאפיה וקואייו הם כמו קנה סוף: מתכופפים ולא נשברים. בחצי הגמר מול ברגמיני/באוטיסטה הם היו בפיגור 4-3 בטייברייק, וניצחו את המערכה 7-5. גם בסיבוב הקודם הם הפסידו מערכה, וסיימו את המשחק ב-6-0. לדעתו, הכוח שלהם הוא להישאר בתוך המשחק גם כשהם לא במיטבם.",
-      "source": {
-        "name": "Padel Magazine UK · Antoine Tricolet",
-        "url": "https://www.padel-magazine.co.uk/Coello-tapia--like-the-reed--they-bend-and-then-break-the-others/",
-        "lang": "אנגלית"
       }
     },
     {
