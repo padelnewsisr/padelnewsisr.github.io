@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:33:04Z",
+  "updatedAt": "2026-12-03T20:45:00Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
     "date": "2026-12-03",
@@ -50,6 +50,18 @@
   },
   "items": [
     {
+      "id": "calendar-padeladdict-premier-padel-finals-barcelona-watch-2026-12-03",
+      "publishedAt": "2026-12-03T20:04:03Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות את גמר העונה בברצלונה",
+      "summary": "גמר העונה של Premier Padel ייערך ב-10–13.12 בפאלאו סנט ז'ורדי בברצלונה. לפי Padel Addict, כל המשחקים – מרבע הגמר ועד הגמרים – ישודרו בשידור חי ובחינם ב-Red Bull TV, ב-244 מדינות וטריטוריות (הכתבה לא מפרטת על ישראל). רבעי הגמר ב-10 וב-11.12 מ-14:00, חצאי הגמר ב-12.12 מ-12:00, והגמרים ב-13.12 מ-12:00 (שעון ישראל). לאלופים: 1,500 נקודות בדירוג FIP.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/premier-padel-finals-2026-guia/",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "world-padelmagazine-lebron-platinum-blond-2026-12-03",
       "publishedAt": "2026-12-03T16:15:15Z",
       "category": "world",
@@ -83,6 +95,18 @@
         "name": "Padel Magazine – Maceo Zerhat",
         "url": "https://padelmagazine.fr/barcelona-finals-galan-et-chingotto-a-lepreuve-de-libaak-et-alfonso-des-les-quarts/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazineit-rcc-master-final-russia-2026-12-03",
+      "publishedAt": "2026-12-03T13:30:56Z",
+      "category": "world",
+      "title": "💰 150 אלף יורו ושתי מכוניות: כוכבי הפאדל משחקים ברוסיה",
+      "summary": "היום (3.12) התחיל גמר ליגת RCC ביקטרינבורג שברוסיה, עד 5.12. משחקים בו 24 זוגות, בהם סטופאצ'וק/צ'ינגוטו, לברון/אוגסבורגר, נבארו/די נינו וגוני עם טיטו אלמנדי. הסיבה העיקרית להגעת הכוכבים לפי Padel Magazine איטליה: פרס ענק שמממן איש העסקים הרוסי איגור אלטושקין – 150 אלף יורו ושתי מכוניות ספורט לזוכים, 100 אלף יורו למקום השני ו-80 אלף למקום השלישי. המגזין גם שואל בכותרת: האם נכון לשחק טורניר ברוסיה?",
+      "source": {
+        "name": "Padel Magazine (איטליה)",
+        "url": "https://padelmagazine.it/news/e-giusto-giocare-un-torneo-in-russia/",
+        "lang": "איטלקית"
       }
     },
     {
@@ -245,18 +269,6 @@
       }
     },
     {
-      "id": "world-diaridetarragona-cupra-fip-finals-day1-schedule-2026-12-03",
-      "publishedAt": "2026-12-02T19:42:00Z",
-      "category": "world",
-      "title": "👀 מחר בטרגונה: נייטו/סאנס פותחים את Cupra FIP Finals",
-      "summary": "גמר העונה של סבב Cupra FIP מתחיל מחר (חמישי, 3.12) בטרגונה, עם 16 זוגות גברים ו-16 זוגות נשים. המדורגים ראשונים נייטו/סאנס פוגשים את טונט סאנס/פרן אינסה, זוג מקומי עם הזמנה, לא לפני 18:00 (שעון ישראל). באותה שעה: רוגלן/אראגון נגד מרקוס גונסלס/דוד גרסיה, ואחריהם אסברי/ברגמיני (מדורגים 3) נגד מונטייל/סנטיגוסה. אצל הנשים, איגלסיאס/מונטס (מדורגות 2) משחקות במשחק השלישי של הבוקר נגד גאיארדו/גימט – היום מתחיל ב-10:00. מה הלאה: רבע גמר בשישי, חצי גמר בשבת וגמר בראשון.",
-      "source": {
-        "name": "Diari de Tarragona",
-        "url": "https://www.diaridetarragona.com/deportes/polideportivo/277271/horarios-emparejamientos-octavos-cupra-fip-finals-tarragona.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-analistaspadel-triay-salazar-last-dance-2026-12-02",
       "publishedAt": "2026-12-02T18:49:32Z",
       "category": "opinion",
@@ -393,14 +405,7 @@
       "what": "Red Bull Padel Cross במדריד – לברון, גלאן, נבארו, סטופאצ'וק, ינגואס ואוגסבורגר, אחד על אחד · 📺 Red Bull TV"
     }
   ],
-  "watch": [
-    {
-      "label": "Cupra FIP Finals – שמינית הגמר בטרגונה",
-      "url": "https://www.youtube.com/@padelfip/live",
-      "live": false,
-      "note": "יוטיוב FIP · מ-10:00"
-    }
-  ],
+  "watch": [],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
