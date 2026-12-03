@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:32:41Z",
+  "updatedAt": "2026-12-03T18:33:04Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
     "date": "2026-12-03",
@@ -8,50 +8,43 @@
       {
         "time": "10:00",
         "what": "👩 ולסקו/אאוחניו נגד דומינגס/בלבר (פותחות את המגרש המרכזי)",
-        "result": "",
-        "live": false
+        "result": ""
       },
       {
         "time": "11:30",
-        "what": "👨 גישאר/חנס נגד בראונה/פיוטו (המשחק השני במגרש המרכזי, בערך 11:30)",
+        "what": "👨 גישאר/חנס נגד באראונה/פיוטו (המשחק השני במגרש המרכזי, בערך 11:30)",
         "result": "גישאר/חנס ניצחו 6-3, 7-5",
         "live": false
       },
       {
         "time": "10:00",
         "what": "👩 גימט/גאיארדו נגד איגלסיאס/מונטס (המשחק השלישי במגרש המרכזי)",
-        "result": "",
-        "live": false
+        "result": ""
       },
       {
         "time": "16:00",
         "what": "👩 קלרינה סנטוס/טרזה נבארו נגד אסקסנה/אוסורו (לא לפני 16:00)",
-        "result": "",
-        "live": false
+        "result": ""
       },
       {
         "time": "18:00",
         "what": "👨 נייטו/סאנס נגד אינסה/טונט סאנס (לא לפני 18:00, מגרש מרכזי)",
-        "result": "",
-        "live": false
+        "result": ""
       },
       {
         "time": "18:00",
         "what": "👨 אראגון/רוגלן נגד מרקוס גונסלס/גרסיה (לא לפני 18:00, מגרש 2)",
-        "result": "",
-        "live": false
+        "result": ""
       },
       {
         "time": "18:00",
         "what": "👩 קלדרה/גואנגה נגד ואנו/קסטיון (אחרי נייטו/סאנס)",
-        "result": "",
-        "live": false
+        "result": ""
       },
       {
         "time": "18:00",
         "what": "👨 מונטייל/סנטיגוסה נגד אסברי/ברגמיני (המשחק האחרון במגרש המרכזי)",
-        "result": "",
-        "live": false
+        "result": ""
       }
     ]
   },
@@ -90,6 +83,18 @@
         "name": "Padel Magazine – Maceo Zerhat",
         "url": "https://padelmagazine.fr/barcelona-finals-galan-et-chingotto-a-lepreuve-de-libaak-et-alfonso-des-les-quarts/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-finals-barcelona-women-draw-number-two-2026-12-03",
+      "publishedAt": "2026-12-03T13:14:00Z",
+      "category": "world",
+      "title": "👩 גמר העונה בברצלונה: הקרב על המקום השני",
+      "summary": "ההגרלה של הנשים בגמר העונה בברצלונה יצאה. בחמישי, 10.12: חוסמריה/גונסלס נגד אלונסו/גינארט, וטריאי/סלאסר נגד אראוז'ו/אורטגה. בשישי, 11.12: פרננדס/קאלבו נגד וירסדה/אוסורו, וסאנצ'ס/אוסטרו נגד איקרדו/ינסן. לפי Padel Spain, הטורניר יכריע גם מי יסיים את השנה במקום 2 בעולם. מה הלאה: 📺 Red Bull TV, בחינם.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836493/las-finals-de-barcelona-ya-tienen-cruces-vuelve-galan-y-el-padel-femenino-se-prepara-para-una-batalla-por-el-numero-dos/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -273,18 +278,6 @@
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/pablo-lima-rejoint-le-clan-galan-un-choix-loin-detre-anodin-face-a-arturo-coello/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padeladdict-pablo-lima-coach-chingotto-galan-2027-2026-12-02",
-      "publishedAt": "2026-12-02T17:36:07Z",
-      "category": "world",
-      "title": "🔥 פבלו לימה יאמן את צ'ינגוטו/גלאן ב-2027",
-      "summary": "לצ'ינגוטו וגלאן יש מאמן חדש לעונה הבאה: האגדה הברזילאית פבלו לימה. ההודעה נחשפה בהשקת האקדמיה החדשה של גלאן במדריד. המאמן הקודם, חורחה מרטינס, עוזב כדי להתמקד באקדמיה שלו ובמשפחה. לימה יישב על הספסל בטורנירים, ואלברטו רואיס ארנסה יחליף אותו כשהוא לא יגיע. מאז 2024 לימה הוא מאמן נבחרת ברזיל. למה זה חשוב: זו העבודה הראשונה שלו עם זוג מהצמרת של Premier Padel.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/pablo-lima-sera-el-entrenador-de-chingotto-y-galan-en-2027/",
-        "lang": "ספרדית"
       }
     },
     {
