@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:32:01Z",
+  "updatedAt": "2026-12-03T12:32:48Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 1 (שמינית גמר)",
     "date": "2026-12-03",
@@ -14,7 +14,7 @@
       {
         "time": "11:30",
         "what": "👨 גישאר/חנס נגד בראונה/פיוטו (המשחק השני במגרש המרכזי, בערך 11:30)",
-        "result": "",
+        "result": "גישאר/חנס ניצחו 6-3, 7-5",
         "live": false
       },
       {
@@ -56,6 +56,50 @@
     ]
   },
   "items": [
+    {
+      "id": "world-elneverazo-finals-barcelona-2026-qf-draw-2026-12-03",
+      "publishedAt": "2026-12-03T12:01:53Z",
+      "category": "world",
+      "title": "🔥 ההגרלה יצאה: טאפיה/קואייו מול נבארו/די נינו בברצלונה",
+      "summary": "נקבעו משחקי רבע הגמר בגמר העונה בברצלונה (Palau Sant Jordi). גברים, יום חמישי 10.12: טאפיה/קואייו (1) נגד נבארו/די נינו (6), וסטופאצ'וק/סאנס (4) נגד גרו/ינגואס (5). יום שישי 11.12: צ'ינגוטו/גלאן (2) נגד אלפונסו/ליבאק (7), ולברון/אוגסבורגר (3) נגד ארסה/טייו (8). נשים: גונסלס/חוסמריה (1) נגד אלונסו/גינארט (7), וסלאסר/טריאי (4) נגד אורטגה/אראוז'ו (5) ביום חמישי; סאנצ'ס/אוסטרו (2) נגד איקרדו/ינסן (6), וקלבו/פרננדס (3) נגד אוסורו/וירסדה (8) ביום שישי. מה הלאה: המשחקים יתחילו ב-10.12.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/sorteados-los-cruces-de-las-premier-padel-finals-barcelona-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fip-tour-french-13-titles-2026-12-03",
+      "publishedAt": "2026-12-03T11:43:00Z",
+      "category": "world",
+      "title": "🎯 המספר של היום: 13 תארי FIP לצרפתים ב-2026",
+      "summary": "תשעה שחקנים ושחקניות מצרפת זכו השנה ב-13 תארים בסבב FIP: שבעה FIP Silver ושישה FIP Bronze. המובילה היא לאה גודלייה עם חמישה תארים, 31 ניצחונות ושישה הפסדים. גם דילן גישאר זכה בשני תארים. בין הזוכים יש שחקנים צעירים מאוד, בני 17 ו-18. למה זה חשוב: ב-2027 מתוכננים בצרפת 16 טורנירי FIP.",
+      "source": {
+        "name": "Padel Magazine (Maceo Zerhat)",
+        "url": "https://padelmagazine.fr/fip-tour-neuf-francais-titres-en-2026-la-nouvelle-generation-prend-son-envol/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "results-padelmagazine-cupra-fip-finals-guichard-geens-r16-2026-12-03",
+      "publishedAt": "2026-12-03T11:17:10Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 גישאר/חנס הדיחו שני שחקני טופ 50 בטרגונה",
+      "summary": "הפתעה ביום הראשון של Cupra FIP Finals בטרגונה: דילן גישאר (צרפת) וקלמנט חנס (בלגיה) ניצחו את בראונה/פיוטו 6-3, 7-5 ועלו לרבע הגמר. בראונה מדורג 35 בעולם ופיוטו 46. במערכה הראשונה גישאר שלט באלכסון שלו. במערכה השנייה הם פיגרו 5-3, שברו את ההגשה וניצחו ארבעה משחקונים ברצף. מה הלאה: ברבע הגמר הם יפגשו את המנצחים של מומו גונסלס/אדו אלונסו (מדורגים 2) נגד פינדה/פרננדס לנצ'ה.",
+      "matches": [
+        {
+          "winner": "גישאר/חנס",
+          "loser": "בראונה/פיוטו",
+          "score": "6-3, 7-5"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/cupra-fip-finals-guichard-et-geens-soffrent-deux-membres-du-top-50-et-filent-en-quarts/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-el4set-navarro-coach-future-2026-12-03",
       "publishedAt": "2026-12-03T08:55:12Z",
@@ -323,18 +367,6 @@
       }
     },
     {
-      "id": "opinion-padelstar-mexico-major-analysis-2026-12-01",
-      "publishedAt": "2026-12-01T10:15:57Z",
-      "category": "opinion",
-      "title": "💬 ב-Padelstar: קואייו וטאפיה הכי טובים כשהמשחק קשה",
-      "summary": "הכתב ראול ד. מרטין ב-Padelstar כותב: הכוח הגדול של קואייו/טאפיה הוא לנצח משחקים קשים, כשהיריב מכריח אותם לשנות תוכנית. בגמר היו להם 57 נקודות מנצחות ו-27 טעויות, מול 50 ו-31 של ג'ופרה/אסברי (נתוני FIP). לדעתו, ג'ופרה/אסברי לא היו רק אורחים בגמר, ולכן ההחמצה של גמר העונה מרה להם. הוא גם רואה בקלאודיה פרננדס ומרטינה קלבו את אחד הזוגות הכי מעניינים בסבב – 6 גמרים בכ-10 טורנירים יחד. מה הלאה: גמר העונה בברצלונה, 10–13.12.",
-      "source": {
-        "name": "Padelstar (ראול ד. מרטין)",
-        "url": "https://padelstar.es/noticias-padel/mexico-major-2026-paula-bea-coello-tapia-campeones/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -361,7 +393,7 @@
     },
     {
       "when": "10–13.12",
-      "what": "גמר העונה בברצלונה (Palau Sant Jordi) – 16 השחקנים והשחקניות הטובים ב-Race"
+      "what": "גמר העונה בברצלונה (Palau Sant Jordi) – 16 השחקנים והשחקניות הטובים ב-Race · רבע גמר 10–11.12 מ-14:00, חצי גמר 12.12 מ-12:00, גמרים 13.12 · 📺 Red Bull TV, בחינם (בעולם)"
     },
     {
       "when": "13.2.2027",
