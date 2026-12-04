@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:32:58Z",
+  "updatedAt": "2026-12-04T18:33:26Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 2 (רבעי גמר)",
     "date": "2026-12-04",
@@ -75,6 +75,18 @@
         "name": "Padel Magazine (מאסאו זרהאט)",
         "url": "https://padelmagazine.fr/natividad-lopez-diaz-nous-arrivons-a-la-fin-de-la-saison-completement-epuisees/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-vibrandopadel-andy-murray-advantage-title-2027-2026-12-04",
+      "publishedAt": "2026-12-04T13:34:00Z",
+      "category": "opinion",
+      "title": "💬 אנדי מארי: \"נהיה במאבק על התואר\" ב-2027",
+      "summary": "אנדי מארי, אלוף הטניס לשעבר, הוא בין הבעלים של קבוצת הפאדל AD/Vantage. בהודעה הרשמית של Hexagon World Series הוא אומר שהקבוצה מקווה להיות שוב במאבק על התואר. לדבריו, טוב שכל ארבעת האלופים נשארים: ברעה, קאלבו, די נינו וטייו – הם מוכשרים ומכירים זה את זה. מארי מצפה לעונה קשה יותר, כי ב-2027 יהיו 4 תחנות ולא שבוע אחד במדריד. מה הלאה: התחנה הראשונה במדריד, 21–24.1.2027.",
+      "source": {
+        "name": "Vibrando Pádel (על הודעה של Hexagon World Series)",
+        "url": "https://vibrandopadel.com/andy-murray-padel-hexagon-world-series",
+        "lang": "ספרדית"
       }
     },
     {
@@ -389,18 +401,6 @@
         "name": "AnalistasPadel (ז'ורדי מרטינס)",
         "url": "https://www.analistaspadel.com/triay-salazar-juntas-finals-barcelona-2026/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-pablo-lima-galan-vs-coello-2026-12-02",
-      "publishedAt": "2026-12-02T18:03:00Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Magazine: למה לימה הוא בחירה חכמה נגד קואייו",
-      "summary": "לדעת פרנק ביניסטי ב-Padel Magazine, הגעת פבלו לימה לגלאן חשובה במאבק על המקום הראשון מול טאפיה/קואייו. לימה שיחק עם גלאן ב-2019 וזכו יחד ב-4 תארים. כמו קואייו, גם לימה הוא שמאלי ששיחק בצד ימין. הכותב חושב שהניסיון הזה יעזור לצ'ינגוטו נגד הסמאשים של קואייו. אבל הוא מדגיש: אין הוכחה שזו הסיבה שבחרו בו.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/pablo-lima-rejoint-le-clan-galan-un-choix-loin-detre-anodin-face-a-arturo-coello/",
-        "lang": "צרפתית"
       }
     },
     {
