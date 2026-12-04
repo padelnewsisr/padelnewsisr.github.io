@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:32:40Z",
+  "updatedAt": "2026-12-04T12:32:51Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 2 (רבעי גמר)",
     "date": "2026-12-04",
@@ -51,6 +51,30 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padeladdict-finals-atypical-pairs-yanguas-guerrero-2026-12-04",
+      "publishedAt": "2026-12-04T11:14:21Z",
+      "category": "world",
+      "title": "🔀 ינגואס/גררו: זוג \"מוזר\" בגמר העונה – ולא בפעם הראשונה",
+      "summary": "בגמר העונה בברצלונה ינגואס וגררו משחקים יחד. השותפים הקבועים שלהם, קוקי נייטו וחאבי לאל, לא נכנסו ל-16 הטובים. שניהם משחקים בצד ימין, אז אחד מהם יצטרך לעבור לצד שמאל. לפי Padel Addict, אם גלאן לא יחלים לגמרי מהפציעה ביד, ייתכן שינוי: לאל ישחק עם גררו, וצ'ינגוטו עם ינגואס. גם אצל הנשים יש זוג חדש-ישן: טריאי וסלאסר, בטורניר האחרון בקריירה של סלאסר. למה זה חשוב: הכתבה מזכירה שזוגות מאולתרים הם כבר מסורת בגמר העונה.",
+      "source": {
+        "name": "Padel Addict (אדריאנה דיאס פרס)",
+        "url": "https://www.padeladdict.com/parejas-atipicas-finals-master-final/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-belasteguin-messi-tevez-jubilee-2026-12-04",
+      "publishedAt": "2026-12-04T09:58:44Z",
+      "category": "world",
+      "title": "⚽ בלסטגין ומסי יחד על הדשא של בוקה?",
+      "summary": "פרננדו בלסטגין, אגדת הפאדל, הוזמן למשחק הפרידה של כוכב הכדורגל קרלוס טבס. המשחק ייערך ב-20 בדצמבר באצטדיון לה בומבונרה בבואנוס איירס. לפי הכתבה, ליונל מסי כבר אישר שיגיע. בלסטגין פרש מפאדל מקצועני בדצמבר 2024, והפעם הוא צפוי לשחק עם נעלי כדורגל ולא עם מחבט.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padel-magazine.es/Fernando-Belasteguin-y-Lionel-Messi-se-reunieron-para-el-jubileo-de-Carlos-Tevez/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-guichard-geens-vs-gonzalez-alonso-preview-2026-12-04",
       "publishedAt": "2026-12-04T08:32:00Z",
@@ -242,50 +266,6 @@
       }
     },
     {
-      "id": "world-elneverazo-finals-barcelona-2026-qf-draw-2026-12-03",
-      "publishedAt": "2026-12-03T12:01:53Z",
-      "category": "world",
-      "title": "🔥 ההגרלה יצאה: טאפיה/קואייו מול נבארו/די נינו בברצלונה",
-      "summary": "נקבעו משחקי רבע הגמר בגמר העונה בברצלונה (Palau Sant Jordi). גברים, יום חמישי 10.12: טאפיה/קואייו (1) נגד נבארו/די נינו (6), וסטופאצ'וק/סאנס (4) נגד גרו/ינגואס (5). יום שישי 11.12: צ'ינגוטו/גלאן (2) נגד אלפונסו/ליבאק (7), ולברון/אוגסבורגר (3) נגד ארסה/טייו (8). נשים: גונסלס/חוסמריה (1) נגד אלונסו/גינארט (7), וסלאסר/טריאי (4) נגד אורטגה/אראוז'ו (5) ביום חמישי; סאנצ'ס/אוסטרו (2) נגד איקרדו/ינסן (6), וקלבו/פרננדס (3) נגד אוסורו/וירסדה (8) ביום שישי. מה הלאה: המשחקים יתחילו ב-10.12.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/sorteados-los-cruces-de-las-premier-padel-finals-barcelona-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fip-tour-french-13-titles-2026-12-03",
-      "publishedAt": "2026-12-03T11:43:00Z",
-      "category": "world",
-      "title": "🎯 המספר של היום: 13 תארי FIP לצרפתים ב-2026",
-      "summary": "תשעה שחקנים ושחקניות מצרפת זכו השנה ב-13 תארים בסבב FIP: שבעה FIP Silver ושישה FIP Bronze. המובילה היא לאה גודלייה עם חמישה תארים, 31 ניצחונות ושישה הפסדים. גם דילן גישאר זכה בשני תארים. בין הזוכים יש שחקנים צעירים מאוד, בני 17 ו-18. למה זה חשוב: ב-2027 מתוכננים בצרפת 16 טורנירי FIP.",
-      "source": {
-        "name": "Padel Magazine (Maceo Zerhat)",
-        "url": "https://padelmagazine.fr/fip-tour-neuf-francais-titres-en-2026-la-nouvelle-generation-prend-son-envol/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-padelmagazine-cupra-fip-finals-guichard-geens-r16-2026-12-03",
-      "publishedAt": "2026-12-03T11:17:10Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 גישאר/חנס הדיחו שני שחקני טופ 50 בטרגונה",
-      "summary": "הפתעה ביום הראשון של Cupra FIP Finals בטרגונה: דילן גישאר (צרפת) וקלמנט חנס (בלגיה) ניצחו את בראונה/פיוטו 6-3, 7-5 ועלו לרבע הגמר. בראונה מדורג 35 בעולם ופיוטו 46. במערכה הראשונה גישאר שלט באלכסון שלו. במערכה השנייה הם פיגרו 5-3, שברו את ההגשה וניצחו ארבעה משחקונים ברצף. מה הלאה: ברבע הגמר הם יפגשו את המנצחים של מומו גונסלס/אדו אלונסו (מדורגים 2) נגד פינדה/פרננדס לנצ'ה.",
-      "matches": [
-        {
-          "winner": "גישאר/חנס",
-          "loser": "בראונה/פיוטו",
-          "score": "6-3, 7-5"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/cupra-fip-finals-guichard-et-geens-soffrent-deux-membres-du-top-50-et-filent-en-quarts/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-el4set-navarro-coach-future-2026-12-03",
       "publishedAt": "2026-12-03T08:55:12Z",
       "category": "opinion",
@@ -386,30 +366,6 @@
         "name": "Padel Magazine (מאסאו זרהאט)",
         "url": "https://padelmagazine.fr/esbri-jofre-a-un-set-de-bouleverser-lhistoire-de-premier-padel/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-calvo-fernandez-numbers-2026-12-02",
-      "publishedAt": "2026-12-02T11:04:00Z",
-      "category": "opinion",
-      "title": "🎯 ב-Padel Magazine: קלבו/פרננדס – הכי טובות מאז יולי?",
-      "summary": "פרנק ביניסטי כותב ב-Padel Magazine: קלבו/פרננדס לא מספר 1 בעולם, אבל המספרים שלהן מרשימים. בדירוג וירטואלי מסוף יולי ועד מקסיקו הן ראשונות עם 7,220 נקודות, לפני סאנצ'ס/אוסטרו וטריאי/ברעה. ב-7 הטורנירים הראשונים יחד: 20 ניצחונות ו-5 הפסדים, 4 גמרים ו-2 תארים. לדעתו, ב-2027 יהיה מאבק של ארבעה זוגות על הפסגה.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/calvo-fernandez-elle-ne-sont-pas-numeros-un-mondiales-mais-leurs-chiffres-disent-autre-chose/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-yanguas-labyrinth-finals-2026-12-02",
-      "publishedAt": "2026-12-02T11:03:12Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Addict: המבוך של ינגואס לפני גמר העונה",
-      "summary": "הכתבת אדריאנה דיאס פרס כותבת ב-Padel Addict: כמעט כל הזוגות בגמר העונה תלויים במייק ינגואס. השותף שלו קוקי נייטו לא עלה, ולכן הוא כנראה ישחק עם פראן גררו – זוג חדש לגמרי. לדבריה, גלאן בספק בגלל פציעה ביד ימין. אם גלאן לא ישחק, ינגואס עשוי לשחק עם צ'ינגוטו. שום דבר עוד לא רשמי.",
-      "source": {
-        "name": "Padel Addict (אדריאנה דיאס פרס)",
-        "url": "https://www.padeladdict.com/yanguas-finals-barcelona-2026/",
-        "lang": "ספרדית"
       }
     },
     {
