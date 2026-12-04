@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:50:00Z",
+  "updatedAt": "2026-12-04T07:45:00Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 2 (רבעי גמר)",
     "date": "2026-12-04",
@@ -52,14 +52,26 @@
   },
   "items": [
     {
-      "id": "calendar-elneverazo-cupra-fip-finals-qf-schedule-2026-12-04",
-      "publishedAt": "2026-12-03T22:32:36Z",
-      "category": "calendar",
-      "title": "👀 היום בטרגונה: 8 רבעי גמר, הכול ביוטיוב של FIP",
-      "summary": "היום (שישי) רבעי הגמר של Cupra FIP Finals בטרגונה – 4 של גברים ו-4 של נשים. במגרש המרכזי מ-11:00: ולסקו/אאוחניו נגד סאינס/מנקיו, אחריהן מומו גונסלס/אלונסו נגד גישאר/חנס, ואז פאסיו/בידאוריה נגד אסקסנה/אוסורו. לא לפני 17:00: קלדרה/גואנגה נגד אגדה פרס/לובו, אחריהן נייטו/סאנס נגד אראגון/רוגלן, ובסוף סינטס/סמורה נגד אסברי/ברגמיני. במגרש 2 מ-11:00: בוררו/מרקטי נגד איגלסיאס/מונטס, ואחריהן פול הרננדס/קסטניו נגד מוריניו/מקסי סאנצ'ס. 📺 איפה לראות: כל המשחקים ביוטיוב של FIP. המגרש המרכזי גם ב-Movistar+, Esport3/3Cat ו-beIN Sports (ארה\"ב, אסיה, המזרח התיכון). שעון ישראל.",
+      "id": "opinion-padelmagazine-guichard-geens-no-limits-2026-12-04",
+      "publishedAt": "2026-12-04T07:13:00Z",
+      "category": "opinion",
+      "title": "💬 גישאר/חנס ב-Padel Magazine: \"לא שמים לעצמנו גבולות\"",
+      "summary": "הזוג הצרפתי-בלגי גישאר/חנס ניצח 6-3, 7-5 את באראונה/פיוטו בשמינית הגמר בטרגונה, למרות פיגור 3-5 במערכה השנייה. דילן גישאר אומר שהגיע עייף אחרי מקסיקו, אבל רצה לסיים טוב את העונה. לדבריו, הוא התחיל את השנה בערך במקום 135 בעולם ושיפר מאוד את הדירוג. קלמנט חנס אומר שהשינוי הגדול הוא בראש: עכשיו הוא מרגיש שמקומו בטבלה הראשית. הם מתכננים להמשיך ביחד ב-2027. מה הלאה: היום ברבע הגמר נגד מומו גונסלס/אדו אלונסו, המדורגים 2.",
       "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/horarios-y-retransmision-de-los-cuartos-de-final-de-las-cupra-fip-finals-2026/",
+        "name": "Padel Magazine (ראיון)",
+        "url": "https://padelmagazine.fr/dylan-guichard-et-clement-geens-le-but-cest-de-ne-pas-se-fixer-de-limites/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelspain-nuria-rodriguez-referees-2026-12-04",
+      "publishedAt": "2026-12-04T06:26:00Z",
+      "category": "opinion",
+      "title": "💬 נוריה רודריגס ב-Padel Spain: \"גם השופטים צריכים להשתפר\"",
+      "summary": "השחקנית הספרדייה נוריה רודריגס אומרת שהשופטים טעו נגדה ונגד בת הזוג שלה כמה פעמים העונה. לדבריה, שופטים יכולים לטעות, אבל גם השחקנים וגם הסבב צריכים לעבוד כדי שיהיו פחות טעויות. היא כמעט עלתה לגמר העונה, אחרי שהתחילה את השנה נמוך בדירוג. לדעתה, ארבעה זוגות שנלחמים על המקום הראשון זה טוב מאוד לפאדל של הנשים. היא בוחרת במרטינה קלבו כצעירה שתגיע ראשונה למקום הראשון, לפני אנדראה אוסטרו.",
+      "source": {
+        "name": "Padel Spain (ראיון)",
+        "url": "https://www.padelspain.net/entrevistas/836510/nuria-rodriguez-los-arbitros-se-pueden-equivocar-pero-jugadores-y-circuito-debemos-poner-de-nuestra-parte-para-mejorar/",
         "lang": "ספרדית"
       }
     },
@@ -130,6 +142,18 @@
       "source": {
         "name": "El Neverazo",
         "url": "https://www.elneverazo.com/maxi-sanchez-blasco-arranca-con-fuerza-la-defensa-del-titulo-en-las-cupra-fip-finals-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "calendar-elneverazo-cupra-fip-finals-qf-schedule-2026-12-04",
+      "publishedAt": "2026-12-03T22:32:36Z",
+      "category": "calendar",
+      "title": "👀 היום בטרגונה: 8 רבעי גמר, הכול ביוטיוב של FIP",
+      "summary": "היום (שישי) רבעי הגמר של Cupra FIP Finals בטרגונה – 4 של גברים ו-4 של נשים. במגרש המרכזי מ-11:00: ולסקו/אאוחניו נגד סאינס/מנקיו, אחריהן מומו גונסלס/אלונסו נגד גישאר/חנס, ואז פאסיו/בידאוריה נגד אסקסנה/אוסורו. לא לפני 17:00: קלדרה/גואנגה נגד אגדה פרס/לובו, אחריהן נייטו/סאנס נגד אראגון/רוגלן, ובסוף סינטס/סמורה נגד אסברי/ברגמיני. במגרש 2 מ-11:00: בוררו/מרקטי נגד איגלסיאס/מונטס, ואחריהן פול הרננדס/קסטניו נגד מוריניו/מקסי סאנצ'ס. 📺 איפה לראות: כל המשחקים ביוטיוב של FIP. המגרש המרכזי גם ב-Movistar+, Esport3/3Cat ו-beIN Sports (ארה\"ב, אסיה, המזרח התיכון). שעון ישראל.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/horarios-y-retransmision-de-los-cuartos-de-final-de-las-cupra-fip-finals-2026/",
         "lang": "ספרדית"
       }
     },
@@ -293,18 +317,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-cupra-fip-finals-preview-guichard-geens-2026-12-03",
-      "publishedAt": "2026-12-03T07:21:28Z",
-      "category": "world",
-      "title": "🔥 היום בטרגונה: נייטו/סאנס שוב ביחד ב-Cupra FIP Finals",
-      "summary": "Cupra FIP Finals, הטורניר האחרון של עונת FIP, מתחיל היום בטרגונה עם כל שמיניות הגמר. לפי Padel Magazine, קוקי נייטו וג'ון סאנס, שזכו יחד בגמר העונה 2024, שוב משחקים ביחד והם המדורגים ראשונים. זוג חדש שכדאי לראות: אסברי/ברגמיני (מדורגים שלישיים). הצרפתי דילן גישאר והבלגי קלמן חנס פותחים במגרש המרכזי נגד בראונה/פיוטו. מה הלאה: המנצחים פוגשים ברבע הגמר את מומו גונסלס/אדו אלונסו (מדורגים שניים).",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/cupra-fip-finals-des-retrouvailles-des-associations-inedites-et-un-francais-en-piste/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelspain-finals-16-contenders-vs-coello-tapia-2026-12-03",
       "publishedAt": "2026-12-03T07:02:14Z",
       "category": "opinion",
@@ -313,30 +325,6 @@
       "source": {
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836471/16-contendientes-a-un-gran-titulo-todos-contra-coello-y-tapia-en-el-finals/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-delfi-brea-out-finals-osoro-in-2026-12-03",
-      "publishedAt": "2026-12-03T05:00:27Z",
-      "category": "world",
-      "title": "🤕 דלפי ברעה בחוץ: לא תשחק בגמר העונה בברצלונה",
-      "summary": "דלפי ברעה הודיעה ברשתות שהיא לא תשחק בגמר העונה בברצלונה. לפי Padel Spain, היא סוחבת פציעה בקרסול מסוף העונה, ועכשיו היא שמה את ההחלמה במקום הראשון. ארנצה אוסורו, מקום 17 ב-Race, נכנסת במקומה לטורניר. בגלל זה ג'מה טריאי משחקת בברצלונה עם עלה סלאסר. מה הלאה: גמר העונה בברצלונה, 10–13.12.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836452/delfi-brea-se-pierde-las-finals-de-barcelona-y-aranza-osoro-entra-en-el-finals/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-galan-aim-greater-academy-2026-12-03",
-      "publishedAt": "2026-12-03T04:50:33Z",
-      "category": "world",
-      "title": "🎾 גלאן פותח אקדמיה: AIM Greater נפתחת ב-4 בינואר",
-      "summary": "זה הפרויקט החדש של אלה גלאן: אקדמיית פאדל לרמה גבוהה בשם AIM Greater. האקדמיה תפעל במועדון BamVolea במדריד ותיפתח רשמית ב-4.1.2027. המאמן הראשי הוא אלברטו רואיס ארנסה, וגם פבלו לימה בצוות. גלאן יפקח על שיטת האימון, אבל לא יאמן בעצמו בינתיים. יש תוכניות לשחקני תחרות, לחובבים ולמאמנים.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/portada/actualidad/836463/ale-galan-presenta-aim-greater-su-nueva-academia-de-padel/",
         "lang": "ספרדית"
       }
     },
@@ -542,7 +530,7 @@
   ],
   "rankings": {
     "date": "30.11.2026",
-    "checkedAt": "2026-12-02T09:33:15Z",
+    "checkedAt": "2026-12-04T07:35:00Z",
     "men": [
       {
         "rank": 1,
