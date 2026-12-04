@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:45:00Z",
+  "updatedAt": "2026-12-04T09:32:40Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 2 (רבעי גמר)",
     "date": "2026-12-04",
@@ -51,6 +51,18 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-guichard-geens-vs-gonzalez-alonso-preview-2026-12-04",
+      "publishedAt": "2026-12-04T08:32:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: גישאר/חנס יכולים להפתיע את המדורגים 2",
+      "summary": "ב-Padel Magazine (מאסאו זרהאט) מנתחים את רבע הגמר של היום בטרגונה: גישאר/חנס נגד מומו גונסלס/אדו אלונסו, המדורגים 2. לדעת הכותב, הספרדים הם הפייבוריטים, אבל הסגנון שלהם יכול להתאים לצמד הצרפתי-בלגי. גונסלס/אלונסו חזקים בנקודות ארוכות, אבל חסר להם כוח בסיום הנקודה. גישאר אמר: עם אותה גישה כמו אתמול, 'אנחנו יכולים להפריע להם מאוד'. מה הלאה: המנצחים יפגשו בחצי הגמר את המנצחים של מוריניו/מקסי סאנצ'ס נגד פול הרננדס/קסטניו.",
+      "source": {
+        "name": "Padel Magazine (מאסאו זרהאט)",
+        "url": "https://padel-magazine.es/Finales-de-la-Cupra-FIP%3A-%C2%BFPodr%C3%A1n-Guichard-y-Geens-remontar-el-liderato-de-la-Serie-2/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-guichard-geens-no-limits-2026-12-04",
       "publishedAt": "2026-12-04T07:13:00Z",
@@ -398,37 +410,6 @@
         "name": "Padel Addict (אדריאנה דיאס פרס)",
         "url": "https://www.padeladdict.com/yanguas-finals-barcelona-2026/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-finals-barcelona-tapia-coello-other-planet-2026-12-02",
-      "publishedAt": "2026-12-02T08:24:00Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Magazine: טאפיה/קואייו \"בכוכב אחר\" – ומי אחריהם?",
-      "summary": "הכתב מאסאו זרהט ב-Padel Magazine כותב שטאפיה/קואייו הם הפייבוריטים הברורים לגמר העונה בברצלונה (10–13.12). לדבריו, רק ארבעה זוגות ניצחו אותם העונה, ורק שניים מהם יהיו בברצלונה: גלאן/צ'ינגוטו ולברון/אוגסבורגר. הוא מזהיר שגלאן חוזר מפציעה ביד ימין, ושגלאן/צ'ינגוטו לא שיחקו יחד מאז מילאנו. לדעתו, טייו/ארסה וליבאק/אלפונסו יכולים להפתיע. הטורניר מתחיל ברבע הגמר, ולכן הביטחון העצמי חשוב יותר מהדירוג.",
-      "source": {
-        "name": "Padel Magazine (מאסאו זרהט)",
-        "url": "https://padelmagazine.fr/finals-de-barcelone-tapia-coello-sur-une-autre-planete-et-derriere/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-tino-libaak-phenomenon-2026-12-02",
-      "publishedAt": "2026-12-02T08:06:00Z",
-      "category": "opinion",
-      "title": "⭐ ב-Padel Magazine: טינו ליבאק – התופעה הארגנטינאית",
-      "summary": "Padel Magazine מציג את טינו ליבאק, בן 21 מארגנטינה, לפני גמר העונה הראשון שלו בברצלונה. לדעת הכתב, הכיסוי שלו במגרש, הוויבורה והסמאש שלו מיוחדים מאוד. מאז הקיץ הוא משחק עם גונסלו אלפונסו: חצי גמר במייג'ור כווית, גמר בדובאי P1 וחצי גמר במייג'ור מקסיקו. ליבאק אומר שהוא רוצה להיות מספר 1 בעולם. למה זה חשוב: לפי הכתב, כדאי לעקוב אחריו ב-2027.",
-      "profile": {
-        "icon": "⭐",
-        "flag": "🇦🇷",
-        "name": "טינו ליבאק",
-        "line": "בן 21, גמר עונה ראשון בברצלונה",
-        "stat": "מקום 14 בעולם"
-      },
-      "source": {
-        "name": "Padel Magazine (מאסאו זרהט)",
-        "url": "https://padelmagazine.fr/tino-libaak-le-phenomene-argentin-qui-na-pas-fini-de-nous-surprendre/",
-        "lang": "צרפתית"
       }
     },
     {
