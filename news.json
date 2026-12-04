@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:34:30Z",
+  "updatedAt": "2026-12-04T16:32:58Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 2 (רבעי גמר)",
     "date": "2026-12-04",
@@ -75,6 +75,18 @@
         "name": "Padel Magazine (מאסאו זרהאט)",
         "url": "https://padelmagazine.fr/natividad-lopez-diaz-nous-arrivons-a-la-fin-de-la-saison-completement-epuisees/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-vibrandopadel-advantage-hexagon-2027-roster-2026-12-04",
+      "publishedAt": "2026-12-04T13:34:00Z",
+      "category": "world",
+      "title": "🏆 הקבוצה של אנדי מארי שומרת על כל הכוכבים ל-2027",
+      "summary": "AD/Vantage, האלופה של ה-Hexagon Cup, לא משנה את הסגל. דלפי ברעה ומרטינה קאלבו, מרטין די נינו וחואן טייו – כולם נשארים. הקבוצה מייצגת את בריטניה, ובין הבעלים שלה טניסאי העבר אנדי מארי והמתאגרף אנתוני ג'ושוע. מה הלאה: האירוע הראשון של Hexagon 2027 במדריד, 21–24.1.2027.",
+      "source": {
+        "name": "Vibrando Pádel",
+        "url": "https://vibrandopadel.com/advantage-padel-team-hexagon-world-series-2027",
+        "lang": "ספרדית"
       }
     },
     {
@@ -289,18 +301,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-lebron-platinum-blond-2026-12-03",
-      "publishedAt": "2026-12-03T16:15:15Z",
-      "category": "world",
-      "title": "😄 לברון קיים הבטחה: צבע את השיער לבלונד פלטינה",
-      "summary": "חואן לברון הבטיח לפני מונדיאל הפאדל: אם ספרד תזכה – הוא יצבע את השיער לבלונד פלטינה. ספרד זכתה בתואר אצל הגברים, ולברון קיים. הוא העלה לרשתות החברתיות תמונות מהמספרה ואת המראה החדש. מה הלאה: את המראה החדש הוא כנראה יציג בגמר העונה בברצלונה, עם לאו אוגסבורגר.",
-      "source": {
-        "name": "Padel Magazine (על פוסטים של לברון ברשתות)",
-        "url": "https://padelmagazine.fr/juan-lebron-tient-parole-el-lobo-passe-au-blond-platine-apres-le-mondial/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-analistaspadel-finals-barcelona-galan-lebron-semi-2026-12-03",
       "publishedAt": "2026-12-03T14:45:50Z",
       "category": "opinion",
@@ -400,18 +400,6 @@
       "source": {
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/pablo-lima-rejoint-le-clan-galan-un-choix-loin-detre-anodin-face-a-arturo-coello/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-triay-salazar-last-tango-2026-12-02",
-      "publishedAt": "2026-12-02T16:04:00Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Magazine: טריאי/סלאסר – \"טנגו אחרון\" אחרי 23 תארים",
-      "summary": "לפי Padel Magazine (פרנק בינסטי), החיבור מחדש של טריאי וסלאסר הוא פרידה סמלית ומתאימה. ביחד הן זכו ב-23 תארים בין 2021 ל-2023, ו-12 מהם ב-2022. הן היו מקום 1 בעולם שתי עונות, וזכו בגמר העונה בברצלונה ב-2022. לדעת הכותב, ההיסטוריה והסגנון המשלים שלהן הם יתרון. אבל הן לא שיחקו ביחד יותר משלוש שנים, וזה חיסרון.",
-      "source": {
-        "name": "Padel Magazine (פרנק בינסטי)",
-        "url": "https://padelmagazine.fr/23-titres-une-separation-douloureuse-et-un-dernier-tango-lincroyable-histoire-de-triay-salazar/",
         "lang": "צרפתית"
       }
     },
