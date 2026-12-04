@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:33:39Z",
+  "updatedAt": "2026-12-04T14:33:17Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 2 (רבעי גמר)",
     "date": "2026-12-04",
@@ -20,12 +20,14 @@
       {
         "time": "11:00",
         "what": "👨 מומו גונסלס/אדו אלונסו נגד גישאר/חנס (מגרש מרכזי, אחרי המשחק הראשון)",
-        "result": ""
+        "result": "מומו גונסלס/אלונסו ניצחו 4-6, 6-2, 6-2",
+        "live": false
       },
       {
         "time": "11:00",
         "what": "👨 פול הרננדס/קסטניו נגד מוריניו/מקסי סאנצ'ס (מגרש 2, אחרי המשחק הראשון)",
-        "result": ""
+        "result": "מוריניו/מקסי סאנצ'ס ניצחו 6-2, 6-1",
+        "live": false
       },
       {
         "time": "11:00",
@@ -51,6 +53,87 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelmagazine-rcc-league-2027-200k-prize-2026-12-04",
+      "publishedAt": "2026-12-04T14:25:10Z",
+      "category": "world",
+      "title": "💰 ליגת הפאדל הרוסית: 200 אלף יורו לאלופים ב-2027",
+      "summary": "ליגת RCC הרוסית מתכננת 5 טורנירים ב-2027, כולם ביקטרינבורג. לפי Padel Magazine, טיטו אלמנדי אמר שהאלופים יקבלו 200 אלף יורו ומכוניות יוקרה. פרטי הפרסים עוד לא פורסמו רשמית. את הליגה מממן איש העסקים איגור אלטושקין. הכתבה מזכירה שהליגה פועלת בזמן מלחמה באוקראינה וסנקציות על רוסיה. השבוע משחקים שם כוכבים כמו צ'ינגוטו, לברון, סטופאצ'וק, אוגסבורגר, נבארו ודי נינו.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/rcc-padel-league-le-circuit-russe-veut-frapper-fort-en-2027-avec-des-primes-xxl-jusqua-200-000e-des-voitures-de-luxe-les-joueurs-valident-malgre-le-contexte-international/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-nati-lopez-exhausted-season-2026-12-04",
+      "publishedAt": "2026-12-04T13:58:00Z",
+      "category": "opinion",
+      "title": "💬 נטי לופס ב-Padel Magazine: \"מגיעות לסוף העונה מותשות\"",
+      "summary": "השחקנית הספרדייה נטי לופס (מקום 68 בעולם) הודחה בשמינית הגמר בטרגונה, עם איידה מרטינס. בראיון ל-Padel Magazine היא אומרת ששיחקה השנה בערך 30 טורנירים – יותר מ-22 טורנירים בעונה רגילה. לדבריה, נסיעות, מוקדמות והצורך להגן על נקודות גורמים לשחקניות להיות מותשות בסוף העונה. ב-2027 היא מתכננת לשחק פחות טורנירי FIP ולהתמקד ב-Premier Padel. היא גם אומרת שקשה למצוא ספונסרים, ושטורנירים עולים הרבה כסף.",
+      "source": {
+        "name": "Padel Magazine (מאסאו זרהאט)",
+        "url": "https://padelmagazine.fr/natividad-lopez-diaz-nous-arrivons-a-la-fin-de-la-saison-completement-epuisees/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-guichard-piotto-pas-la-para-2026-12-04",
+      "publishedAt": "2026-12-04T13:02:38Z",
+      "category": "world",
+      "title": "😅 \"Pas là\" או \"Pará\"? בלבול מצחיק בטרגונה",
+      "summary": "בשמינית הגמר בטרגונה, גישאר/חנס הובילו 6-3, 6-5, ולבאראונה/פיוטו היה שובר. באמצע הנקודה גישאר צעק לבן הזוג בצרפתית \"Pas là\" (\"לא שם\"). פיוטו הארגנטינאי הבין \"Pará\" – \"עצור\" – ועצר את המשחק. השופט החליט לשחק את הנקודה מחדש. לפי Padel Magazine זו החלטה הוגנת לשני הזוגות. גישאר/חנס ניצחו 6-3, 7-5.",
+      "matches": [
+        {
+          "winner": "גישאר/חנס",
+          "loser": "באראונה/פיוטו",
+          "score": "6-3, 7-5"
+        }
+      ],
+      "gender": "men",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/pas-la-ou-para-lincroyable-malentendu-entre-guichard-et-piotto-aux-fip-finals/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-navarro-retires-spain-national-team-2026-12-04",
+      "publishedAt": "2026-12-04T12:54:50Z",
+      "category": "world",
+      "title": "🇪🇸 פאקיטו נבארו נפרד מנבחרת ספרד",
+      "summary": "פאקיטו נבארו הודיע שהוא מפסיק לשחק בנבחרת ספרד. הוא פרסם סרטון של התאחדות הפאדל הספרדית, שצולם במגרש באגואדולסה, שם גדל כשחקן. בסרטון הוא כותב מכתב לאמא שלו ומספר על הגאווה ללבוש את חולצת הנבחרת. לפי Padel Spain: 18 שנים מאז 2008, 9 אליפויות עולם ו-4 תארי אלוף עולם. ההודעה מגיעה כמה שבועות אחרי שספרד זכתה במונדיאל הפאדל בדוחה.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/portada/actualidad/836525/el-duende-de-paquito-navarro-cuelga-la-camiseta-de-la-seleccion-espanola/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "results-padelstar-cupra-fip-finals-qf-men-morning-2026-12-04",
+      "publishedAt": "2026-12-04T12:46:02Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 טרגונה: מוריניו/מקסי סאנצ'ס ומומו/אלונסו בחצי הגמר",
+      "summary": "שני רבעי הגמר הראשונים של הגברים ב-Cupra FIP Finals הסתיימו. האלופים של השנה שעברה, מוריניו/מקסי סאנצ'ס, ניצחו בקלות את פול הרננדס/קסטניו 6-2, 6-1. מומו גונסלס/אדו אלונסו (מדורגים 2) הפסידו במערכה הראשונה לגישאר/חנס, אבל חזרו וניצחו 4-6, 6-2, 6-2. לפי Padel Magazine, במערכה השנייה היה שוויון עד 3-2, ואז הספרדים לקחו שליטה. מה הלאה: שני הזוגות ייפגשו בחצי הגמר בשבת (5.12), החל מ-13:00 שעון ישראל, ביוטיוב של FIP.",
+      "matches": [
+        {
+          "winner": "מומו גונסלס/אדו אלונסו",
+          "loser": "גישאר/חנס",
+          "score": "4-6, 6-2, 6-2"
+        },
+        {
+          "winner": "מוריניו/מקסי סאנצ'ס",
+          "loser": "פול הרננדס/קסטניו",
+          "score": "6-2, 6-1"
+        }
+      ],
+      "source": {
+        "name": "Padelstar",
+        "url": "https://padelstar.es/noticias-padel/cupra-fip-finals-tarragona-2026-resultados-horarios/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padeladdict-finals-atypical-pairs-yanguas-guerrero-2026-12-04",
       "publishedAt": "2026-12-04T11:14:21Z",
@@ -242,30 +325,6 @@
       }
     },
     {
-      "id": "world-padelmagazineit-rcc-master-final-russia-2026-12-03",
-      "publishedAt": "2026-12-03T13:30:56Z",
-      "category": "world",
-      "title": "💰 150 אלף יורו ושתי מכוניות: כוכבי הפאדל משחקים ברוסיה",
-      "summary": "היום (3.12) התחיל גמר ליגת RCC ביקטרינבורג שברוסיה, עד 5.12. משחקים בו 24 זוגות, בהם סטופאצ'וק/צ'ינגוטו, לברון/אוגסבורגר, נבארו/די נינו וגוני עם טיטו אלמנדי. הסיבה העיקרית להגעת הכוכבים לפי Padel Magazine איטליה: פרס ענק שמממן איש העסקים הרוסי איגור אלטושקין – 150 אלף יורו ושתי מכוניות ספורט לזוכים, 100 אלף יורו למקום השני ו-80 אלף למקום השלישי. המגזין גם שואל בכותרת: האם נכון לשחק טורניר ברוסיה?",
-      "source": {
-        "name": "Padel Magazine (איטליה)",
-        "url": "https://padelmagazine.it/news/e-giusto-giocare-un-torneo-in-russia/",
-        "lang": "איטלקית"
-      }
-    },
-    {
-      "id": "world-padelspain-finals-barcelona-women-draw-number-two-2026-12-03",
-      "publishedAt": "2026-12-03T13:14:00Z",
-      "category": "world",
-      "title": "👩 גמר העונה בברצלונה: הקרב על המקום השני",
-      "summary": "ההגרלה של הנשים בגמר העונה בברצלונה יצאה. בחמישי, 10.12: חוסמריה/גונסלס נגד אלונסו/גינארט, וטריאי/סלאסר נגד אראוז'ו/אורטגה. בשישי, 11.12: פרננדס/קאלבו נגד וירסדה/אוסורו, וסאנצ'ס/אוסטרו נגד איקרדו/ינסן. לפי Padel Spain, הטורניר יכריע גם מי יסיים את השנה במקום 2 בעולם. מה הלאה: 📺 Red Bull TV, בחינם.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836493/las-finals-de-barcelona-ya-tienen-cruces-vuelve-galan-y-el-padel-femenino-se-prepara-para-una-batalla-por-el-numero-dos/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-el4set-navarro-coach-future-2026-12-03",
       "publishedAt": "2026-12-03T08:55:12Z",
       "category": "opinion",
@@ -353,18 +412,6 @@
       "source": {
         "name": "Padel Magazine (פרנק בינסטי)",
         "url": "https://padelmagazine.fr/23-titres-une-separation-douloureuse-et-un-dernier-tango-lincroyable-histoire-de-triay-salazar/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-esbri-jofre-one-set-from-history-2026-12-02",
-      "publishedAt": "2026-12-02T13:45:57Z",
-      "category": "opinion",
-      "title": "😮 ב-Padel Magazine: אסברי/ג'ופרה – מערכה אחת מהיסטוריה",
-      "summary": "לפי Padel Magazine (מאסאו זרהאט), אסברי וג'ופרה היו קרובים מאוד להפתעה הכי גדולה של העונה. הם היו מדורגים 13 בטורניר, והגיעו לגמר המייג'ור במקסיקו אחרי ניצחונות על נייטו/ינגואס, לברון/אוגסבורגר ואלפונסו/ליבאק. בגמר הם הפסידו לטאפיה/קואייו רק במערכה השלישית. עכשיו הם עולים למקומות 22 ו-23 בעולם. המאמן שלהם, דוד גרסיה, אמר שהם יכולים להתחרות מול כל זוג בסבב. למה זה חשוב: לפי המגזין, זה סימן חזק לקראת 2027.",
-      "source": {
-        "name": "Padel Magazine (מאסאו זרהאט)",
-        "url": "https://padelmagazine.fr/esbri-jofre-a-un-set-de-bouleverser-lhistoire-de-premier-padel/",
         "lang": "צרפתית"
       }
     },
