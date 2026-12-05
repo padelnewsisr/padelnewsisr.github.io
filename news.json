@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:32:40Z",
+  "updatedAt": "2026-12-05T03:33:29Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 3 (חצאי גמר)",
     "date": "2026-12-05",
@@ -32,6 +32,18 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-elneverazo-roglan-aragon-idols-tarragona-2026-12-04",
+      "publishedAt": "2026-12-04T21:43:26Z",
+      "category": "opinion",
+      "title": "💬 רוגלן אחרי ההפתעה: \"ניצחנו את האלילים שלנו\"",
+      "summary": "אלברט רוגלן ומנו אראגון (מקום 81 ו-82 בעולם) הדיחו את נייטו/סאנס 6-4, 6-4 ברבע הגמר בטרגונה. רוגלן אמר ל-El Neverazo שהיריבים הם \"שני שחקנים יוצאי דופן\" ואלילים בשבילם. הוא שמח במיוחד לנצח בבית, בטרגונה, מול המשפחה והחברים. אראגון אמר שהם רוצים לחזור למגרש ולתת הכול. מה הלאה: היום (5.12) חצי גמר נגד אסברי/ברגמיני, המשחק האחרון במגרש המרכזי.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/roglan-y-aragon-eliminan-a-coki-y-sanz-en-las-cupra-fip-finals/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-diaridetarragona-cupra-fip-finals-qf-men-evening-2026-12-04",
       "publishedAt": "2026-12-04T21:02:00Z",
@@ -138,6 +150,18 @@
         "name": "Vibrando Pádel",
         "url": "https://vibrandopadel.com/advantage-padel-team-hexagon-world-series-2027",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-eric-pottier-quest-awards-2026-12-04",
+      "publishedAt": "2026-12-04T13:12:00Z",
+      "category": "opinion",
+      "title": "💬 אריק פוטייה: \"שנה הבאה 500 אורחים, ולמה לא 1,000?\"",
+      "summary": "אריק פוטייה, מייסד World Padel Quest, ארגן בצרפת את טקס הפרסים הראשון Padel Quest Awards. ב-Padel Magazine הוא אמר שהמטרה היא לעזור בכסף לשחקנים צעירים מצרפת לשחק בטורנירים בעולם. לדבריו, נסיעות ומלונות הם המכשול הגדול, והוא מחפש נותני חסות. בטקס זכו טאפיה ובאה גונסלס בפרסים הבינלאומיים.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/eric-pottier-on-veut-etre-500-lannee-prochaine-et-pourquoi-pas-1-000/",
+        "lang": "צרפתית"
       }
     },
     {
@@ -254,76 +278,6 @@
       "source": {
         "name": "Padel Spain (ראיון)",
         "url": "https://www.padelspain.net/entrevistas/836510/nuria-rodriguez-los-arbitros-se-pueden-equivocar-pero-jugadores-y-circuito-debemos-poner-de-nuestra-parte-para-mejorar/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-diaridetarragona-cupra-fip-finals-r16-men-2026-12-03",
-      "publishedAt": "2026-12-03T22:42:26Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 טרגונה: המדורגים 4 הודחו, נייטו/סאנס עם 6-0",
-      "summary": "הפתעה ב-Cupra FIP Finals: מוריניו/מקסי סאנצ'ס בלאסקו, האלופים של השנה שעברה, הדיחו את המדורגים רביעיים אבאטה/חאבי גרסיה, 6-2, 6-4. נייטו/סאנס (מדורגים 1) ניצחו את אינסה/טונט סאנס 6-4, 6-0. אראגון/רוגלן ניצחו את מרקוס גונסלס/דייגו גרסיה בשלושה שוברי שוויון, 7-6, 6-7, 7-6, אחרי 2:47 שעות. אסברי/ברגמיני חזרו מפיגור וניצחו את מונטייל/סנטיגוסה 4-6, 6-3, 7-5. עוד עלו: מומו גונסלס/אדו אלונסו, פול הרננדס/קסטניו וסינטס/קוקיטו סמורה (7-6, 7-6). מה הלאה: היום רבע גמר – נייטו/סאנס נגד אראגון/רוגלן, לא לפני 17:00 שעון ישראל, ביוטיוב של FIP.",
-      "matches": [
-        {
-          "winner": "מוריניו/מקסי סאנצ'ס",
-          "loser": "אבאטה/חאבי גרסיה",
-          "score": "6-2, 6-4"
-        },
-        {
-          "winner": "נייטו/סאנס",
-          "loser": "אינסה/טונט סאנס",
-          "score": "6-4, 6-0"
-        },
-        {
-          "winner": "אראגון/רוגלן",
-          "loser": "מרקוס גונסלס/דייגו גרסיה",
-          "score": "7-6, 6-7, 7-6"
-        },
-        {
-          "winner": "אסברי/ברגמיני",
-          "loser": "מונטייל/סנטיגוסה",
-          "score": "4-6, 6-3, 7-5"
-        }
-      ],
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/maxi-sanchez-blasco-arranca-con-fuerza-la-defensa-del-titulo-en-las-cupra-fip-finals-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-diaridetarragona-cupra-fip-finals-r16-women-2026-12-03",
-      "publishedAt": "2026-12-03T22:42:26Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 טרגונה: האלופה אוסורו פתחה בניצחון גדול",
-      "summary": "אראנסה אוסורו, האלופה של השנה שעברה, פתחה טוב את הגנת התואר ב-Cupra FIP Finals. היא וקלאודיה אסקסנה (מדורגות 4) ניצחו את קלרינה סנטוס/טרזה נבארו 6-4, 6-1. המדורגות ראשונות קלדרה/גואנגה ניצחו את ואנו/קסטיון 6-3, 7-6. גם סאינס/מנקיו ניצחו 6-2, 6-2, וולסקו/אאוחניו ניצחו 6-3, 6-1. עוד עלו לרבע הגמר: איגלסיאס/מונטס, בוררו/מרקטי, פאסיו/בידאוריה ואגדה פרס/מרינה לובו. מה הלאה: רבעי הגמר היום מ-11:00 שעון ישראל, ביוטיוב של FIP.",
-      "matches": [
-        {
-          "winner": "אוסורו/אסקסנה",
-          "loser": "קלרינה סנטוס/טרזה נבארו",
-          "score": "6-4, 6-1"
-        },
-        {
-          "winner": "קלדרה/גואנגה",
-          "loser": "ואנו/קסטיון",
-          "score": "6-3, 7-6"
-        },
-        {
-          "winner": "סאינס/מנקיו",
-          "loser": "פורטיה/ורה",
-          "score": "6-2, 6-2"
-        },
-        {
-          "winner": "ולסקו/אאוחניו",
-          "loser": "דומינגס/בלבר",
-          "score": "6-3, 6-1"
-        }
-      ],
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/maxi-sanchez-blasco-arranca-con-fuerza-la-defensa-del-titulo-en-las-cupra-fip-finals-2026/",
         "lang": "ספרדית"
       }
     },
