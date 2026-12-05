@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:35:00Z",
+  "updatedAt": "2026-12-05T09:32:04Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 3 (חצאי גמר)",
     "date": "2026-12-05",
@@ -32,6 +32,42 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-navarro-letter-mother-2026-12-05",
+      "publishedAt": "2026-12-05T08:32:04Z",
+      "category": "opinion",
+      "title": "💬 פאקיטו נבארו נפרד מהנבחרת במכתב לאמא שלו",
+      "summary": "פאקיטו נבארו (37) הודיע שהוא מפסיק לשחק בנבחרת ספרד – במכתב לאמא שלו. הוא קרא את המכתב על המגרש באגואדולסה (אלמריה), שם התחיל לשחק כילד. במכתב הוא נזכר במונדיאל הראשון שלו ב-2008, בגיל 19, ומודה לפדרציה, למאמנים ולחברים לנבחרת. 18 שנים בנבחרת, 9 אליפויות עולם ו-4 תארי עולם. מה הלאה: הוא ממשיך ב-Premier Padel ומשחק עם די נינו בגמר העונה בברצלונה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/paquito-navarro-annonce-sa-retraite-internationale-dans-une-lettre-a-sa-mere-je-nai-jamais-oublie-dou-je-viens/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-galan-lebron-no-relationship-2026-12-05",
+      "publishedAt": "2026-12-05T08:20:42Z",
+      "category": "opinion",
+      "title": "💬 גלאן על לברון: \"אין בינינו שום קשר, חבל\"",
+      "summary": "אלה גלאן דיבר בראיון לערוץ Teledeporte בטקס של מגזין Esquire בספרד. הוא אמר שעד היום אין לו קשר עם השותף הקודם שלו חואן לברון, וש\"חבל\" שכך. לדבריו הם רק עמיתים ויריבים במגרש, אבל הוא עדיין מכבד אותו ואוהב אותו בגלל מה שעברו יחד. השניים נפרדו באביב 2024, אחרי שלוש עונות רצופות במקום הראשון בעולם. מה הלאה: גלאן חוזר מפציעה ביד ימין ומשחק עם צ'ינגוטו בגמר העונה בברצלונה (10–13.12) – ושם ייתכן חצי גמר מול לברון.",
+      "source": {
+        "name": "Padel Magazine (על ראיון של גלאן ל-Teledeporte)",
+        "url": "https://padelmagazine.fr/ale-galan-revient-sur-sa-relation-avec-juan-lebron-nous-navons-toujours-aucune-relation-cest-dommage/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "calendar-padelmagazine-where-to-watch-cupra-fip-finals-semis-2026-12-05",
+      "publishedAt": "2026-12-05T07:47:35Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות את חצאי הגמר בטרגונה היום",
+      "summary": "היום (5.12) חצאי הגמר של Cupra FIP Finals בטרגונה, כולם במגרש המרכזי. 13:00 (שעון ישראל): ולסקו/אאוחניו נגד איגלסיאס/מונטס, ואחריו מוריניו/מקסי סאנצ'ס נגד מומו גונסלס/אדו אלונסו. לא לפני 17:00: קלדרה/גואנגה נגד פאסיו/בידאוריה, ואחריו רוגלן/אראגון נגד אסברי/ברגמיני. 📺 לפי Padel Magazine: שידור חי בחינם ביוטיוב הרשמי של FIP.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/ou-voir-les-demi-finales-des-cupra-fip-finals-programme-horaires-et-diffusion-en-direct/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-elneverazo-roglan-aragon-idols-tarragona-2026-12-04",
       "publishedAt": "2026-12-04T21:43:26Z",
@@ -306,49 +342,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-el4set-navarro-coach-future-2026-12-03",
-      "publishedAt": "2026-12-03T08:55:12Z",
-      "category": "opinion",
-      "title": "💬 ב-el4Set: פאקיטו נבארו רוצה להיות מאמן",
-      "summary": "פאקיטו נבארו, לשעבר מספר 1 בעולם, אמר בראיון ל-el4Set שהוא חושב להיות מאמן יום אחד. בעבר הוא אמר שלא, אבל עכשיו הוא לא פוסל. נבארו מודה שהאופי החזק שלו יכול להקשות: \"אני לא סובל אפילו את עצמי\", אמר בחיוך. הוא אמר שאולי יאמן נבחרת, אבל לא עכשיו. לדבריו, היום המאמנים חולקים נסיעות, ולכן העבודה פחות מעייפת.",
-      "source": {
-        "name": "Padel Magazine (על ראיון של נבארו ב-el4Set)",
-        "url": "https://padelmagazine.fr/paquito-navarro-jaimerais-essayer-detre-entraineur-a-un-moment-de-ma-vie/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-aimar-goni-rise-2026-12-03",
-      "publishedAt": "2026-12-03T08:40:11Z",
-      "category": "opinion",
-      "title": "⭐ ב-Padel Magazine: איימר גוני – הכוכב החדש של ספרד",
-      "summary": "Padel Magazine קורא לאיימר גוני (21) אחד הכישרונות הגדולים של הדור שלו. לפני שנה וחצי לא היו לו נקודות FIP בכלל. ב-P1 טרגונה 2025 הוא הגיע לרבע הגמר אחרי ניצחון על נבארו/ברגמיני. במונדיאל בקטאר הוא שיחק עם לברון בנקודה הראשונה של הגמר נגד ארגנטינה, אחרי שגלאן נפצע – וספרד זכתה. מה הלאה: לפי הכתבה, עכשיו הוא צריך להוכיח את עצמו ב-Premier Padel.",
-      "profile": {
-        "icon": "⭐",
-        "flag": "🇪🇸",
-        "name": "איימר גוני",
-        "line": "מאפס נקודות לאלוף העולם עם ספרד",
-        "stat": "בן 21"
-      },
-      "source": {
-        "name": "Padel Magazine – מאסאו זרהט",
-        "url": "https://padelmagazine.fr/aimar-goni-lascension-fulgurante-du-nouveau-prodige-espagnol/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-nieto-sanz-why-pairs-split-2026-12-03",
-      "publishedAt": "2026-12-03T07:47:00Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Magazine: למה נייטו/סאנס נפרדו למרות הכישרון",
-      "summary": "הפרשן אנטואן טריקולה ב-Padel Magazine בודק את הזוג נייטו/סאנס, שחוזר היום לטורניר אחד בטרגונה. ב-2024 הם ניצחו 70% מהמשחקים וזכו ב-2 תארים, כולל גמר העונה נגד טאפיה/קואייו. ב-2026, לפני טרגונה: 23 ניצחונות, 14 הפסדים (62%) ואף תואר. לדעתו, הפרידה היא לא בגלל חוסר כישרון – אלא כי לא הסכימו איך לחזור לרמה. מה הלאה: בגמר העונה בברצלונה סאנס ישחק עם סטופאצ'וק.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/nieto-sanz-pourquoi-une-paire-capable-de-gagner-peut-aussi-echouer-et-se-separer/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -454,7 +447,7 @@
   ],
   "rankings": {
     "date": "30.11.2026",
-    "checkedAt": "2026-12-04T07:35:00Z",
+    "checkedAt": "2026-12-05T09:32:04Z",
     "men": [
       {
         "rank": 1,
