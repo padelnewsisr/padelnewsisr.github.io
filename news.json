@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:45:00Z",
+  "updatedAt": "2026-12-05T22:33:59Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · גמרים",
     "date": "2026-12-06",
@@ -20,6 +20,53 @@
     ]
   },
   "items": [
+    {
+      "id": "calendar-elneverazo-where-to-watch-cupra-fip-finals-final-2026-12-05",
+      "publishedAt": "2026-12-05T21:44:43Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות את הגמרים בטרגונה מחר",
+      "summary": "מחר (6.12) הגמרים של Cupra FIP Finals בטרגונה, במגרש המרכזי. 👩 גמר הנשים: ולסקו/אאוחניו נגד קלדרה/גואנגה, ב-12:00 שעון ספרד (13:00 בישראל). 👨 גמר הגברים: אסברי/ברגמיני נגד מוריניו/מקסי סאנצ'ס, לא לפני 14:00 שעון ספרד (15:00 בישראל). כל הגמרים בשידור חי ביוטיוב של FIP – בכל העולם. בספרד גם Movistar+, Esport3 ו-3Cat; בארה\"ב, באסיה ובמזרח התיכון וצפון אפריקה – beIN Sports.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/horarios-y-retransmision-de-las-finales-de-las-cupra-fip-finals-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "results-padelmagazine-p2000-orleans-women-qf-2026-12-05",
+      "publishedAt": "2026-12-05T20:41:49Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩 😮 צרפת: זוג מהמוקדמות הגיע לחצי הגמר באורליאן",
+      "summary": "רונדו/גרסיה הגיעו מהמוקדמות, ועכשיו הן בחצי הגמר של טורניר P2000 לנשים באורליאן (צרפת). ברבע הגמר הן ניצחו את המדורגות 4 דושן/טונדה 6-1, 7-5. לפני כן הן ניצחו גם את המדורגות 5. גם בוטו/לפבר (מדורגות 2) עלו – אחרי שהפסידו במערכה הראשונה. מה הלאה: חצאי הגמר מחר (6.12) מ-9:30 שעון צרפת (10:30 בישראל): בוניאר/מנסאר (מדורגות 1) נגד רונדו/גרסיה, ובוטו/לפבר נגד דנשו/סירגן. שידור חי ביוטיוב של Padel Mag TV.",
+      "matches": [
+        {
+          "winner": "רונדו/גרסיה",
+          "loser": "דושן/טונדה",
+          "score": "6-1, 7-5"
+        },
+        {
+          "winner": "בוטו/לפבר",
+          "loser": "טורפן/דוויד-בורדייה",
+          "score": "3-6, 7-6, 6-3"
+        },
+        {
+          "winner": "דנשו/סירגן",
+          "loser": "לבנז/אמאטו",
+          "score": "6-2, 6-1"
+        },
+        {
+          "winner": "בוניאר/מנסאר",
+          "loser": "דוטריא/ונדאל",
+          "score": "6-3, 6-2"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/p2000-orleans-rondot-garcia-issues-des-qualifications-creent-la-surprise-et-se-hissent-en-demi-finale/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "results-padelmagazineit-rcc-master-final-lebron-augsburger-2026-12-05",
       "publishedAt": "2026-12-05T19:00:47Z",
@@ -164,18 +211,6 @@
       }
     },
     {
-      "id": "calendar-padelmagazine-where-to-watch-cupra-fip-finals-semis-2026-12-05",
-      "publishedAt": "2026-12-05T07:47:35Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את חצאי הגמר בטרגונה היום",
-      "summary": "היום (5.12) חצאי הגמר של Cupra FIP Finals בטרגונה, כולם במגרש המרכזי. 13:00 (שעון ישראל): ולסקו/אאוחניו נגד איגלסיאס/מונטס, ואחריו מוריניו/מקסי סאנצ'ס נגד מומו גונסלס/אדו אלונסו. לא לפני 17:00: קלדרה/גואנגה נגד פאסיו/בידאוריה, ואחריו רוגלן/אראגון נגד אסברי/ברגמיני. 📺 לפי Padel Magazine: שידור חי בחינם ביוטיוב הרשמי של FIP.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/ou-voir-les-demi-finales-des-cupra-fip-finals-programme-horaires-et-diffusion-en-direct/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-elneverazo-roglan-aragon-idols-tarragona-2026-12-04",
       "publishedAt": "2026-12-04T21:43:26Z",
       "category": "opinion",
@@ -184,66 +219,6 @@
       "source": {
         "name": "El Neverazo",
         "url": "https://www.elneverazo.com/roglan-y-aragon-eliminan-a-coki-y-sanz-en-las-cupra-fip-finals/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-diaridetarragona-cupra-fip-finals-qf-men-evening-2026-12-04",
-      "publishedAt": "2026-12-04T21:02:00Z",
-      "category": "results",
-      "gender": "men",
-      "title": "😱 👨 טרגונה: רוגלן/אראגון הדיחו את המדורגים 1 נייטו/סאנס",
-      "summary": "הפתעה גדולה ברבע הגמר: אלברט רוגלן ומנו אראגון ניצחו את קוקי נייטו וג'ון סאנס, המדורגים ראשונים, 6-4, 6-4. המשחק נמשך שעה ו-20 דקות. במערכה השנייה היה 4-4, ואז רוגלן/אראגון שברו וסגרו. רוגלן משחק בבית בטרגונה, מול המשפחה והחברים. גם אסברי/ברגמיני עלו לחצי הגמר: 7-6, 6-3 על סינטס/קוקיטו סמורה. מה הלאה: בשבת 5.12 רוגלן/אראגון נגד אסברי/ברגמיני – המשחק האחרון של היום, אחרי 17:00 (שעון ישראל), ביוטיוב של FIP.",
-      "matches": [
-        {
-          "winner": "רוגלן/אראגון",
-          "loser": "נייטו/סאנס",
-          "score": "6-4, 6-4"
-        },
-        {
-          "winner": "אסברי/ברגמיני",
-          "loser": "סינטס/קוקיטו סמורה",
-          "score": "7-6, 6-3"
-        }
-      ],
-      "source": {
-        "name": "Diari de Tarragona",
-        "url": "https://www.diaridetarragona.com/deportes/polideportivo/277474/campanada-albert-roglan-manu-aragon-cupra-fip-finals-tarragona.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-diaridetarragona-cupra-fip-finals-qf-women-2026-12-04",
-      "publishedAt": "2026-12-04T21:02:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 טרגונה: האלופה אוסורו בחוץ, קלדרה/גואנגה חזרו וניצחו",
-      "summary": "אוסורו, האלופה של 2025, הודחה ברבע הגמר: פאסיו/בידאוריה ניצחו אותה ואת אסקסנה 6-3, 6-3. המדורגות ראשונות קלדרה/גואנגה הפסידו במערכה הראשונה, אבל חזרו וניצחו את אגדה פרס/מרינה לובו 4-6, 6-3, 6-2. ולסקו/אאוחניו ניצחו בקלות את סאינס/מנקיו 6-0, 6-3. איגלסיאס/מונטס ניצחו את בוררו/מרקטי בשלוש מערכות: 1-6, 7-5, 6-3. מה הלאה: חצאי הגמר בשבת 5.12 – ולסקו/אאוחניו נגד איגלסיאס/מונטס ב-13:00, וקלדרה/גואנגה נגד פאסיו/בידאוריה לא לפני 17:00 (שעון ישראל).",
-      "matches": [
-        {
-          "winner": "פאסיו/בידאוריה",
-          "loser": "אסקסנה/אוסורו",
-          "score": "6-3, 6-3"
-        },
-        {
-          "winner": "קלדרה/גואנגה",
-          "loser": "אגדה פרס/מרינה לובו",
-          "score": "4-6, 6-3, 6-2"
-        },
-        {
-          "winner": "ולסקו/אאוחניו",
-          "loser": "סאינס/מנקיו",
-          "score": "6-0, 6-3"
-        },
-        {
-          "winner": "איגלסיאס/מונטס",
-          "loser": "בוררו/מרקטי",
-          "score": "1-6, 7-5, 6-3"
-        }
-      ],
-      "source": {
-        "name": "Diari de Tarragona",
-        "url": "https://www.diaridetarragona.com/deportes/polideportivo/277474/campanada-albert-roglan-manu-aragon-cupra-fip-finals-tarragona.html",
         "lang": "ספרדית"
       }
     },
