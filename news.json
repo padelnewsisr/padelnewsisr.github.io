@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:34:23Z",
+  "updatedAt": "2026-12-05T14:34:28Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 3 (חצאי גמר)",
     "date": "2026-12-05",
@@ -8,26 +8,22 @@
       {
         "time": "13:00",
         "what": "👩 ולסקו/אאוחניו נגד איגלסיאס/מונטס",
-        "result": "",
-        "live": true
+        "result": ""
       },
       {
         "time": "13:00",
         "what": "👨 מוריניו/מקסי סאנצ'ס נגד מומו גונסלס/אדו אלונסו (אחרי המשחק הראשון)",
-        "result": "",
-        "live": false
+        "result": ""
       },
       {
         "time": "17:00",
         "what": "👩 קלדרה/גואנגה נגד פאסיו/בידאוריה (לא לפני 17:00)",
-        "result": "",
-        "live": false
+        "result": ""
       },
       {
         "time": "17:00",
         "what": "👨 רוגלן/אראגון נגד אסברי/ברגמיני (אחרי קלדרה/גואנגה)",
-        "result": "",
-        "live": false
+        "result": ""
       }
     ]
   },
@@ -176,18 +172,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-rcc-league-2027-200k-prize-2026-12-04",
-      "publishedAt": "2026-12-04T14:25:10Z",
-      "category": "world",
-      "title": "💰 ליגת הפאדל הרוסית: 200 אלף יורו לאלופים ב-2027",
-      "summary": "ליגת RCC הרוסית מתכננת 5 טורנירים ב-2027, כולם ביקטרינבורג. לפי Padel Magazine, טיטו אלמנדי אמר שהאלופים יקבלו 200 אלף יורו ומכוניות יוקרה. פרטי הפרסים עוד לא פורסמו רשמית. את הליגה מממן איש העסקים איגור אלטושקין. הכתבה מזכירה שהליגה פועלת בזמן מלחמה באוקראינה וסנקציות על רוסיה. השבוע משחקים שם כוכבים כמו צ'ינגוטו, לברון, סטופאצ'וק, אוגסבורגר, נבארו ודי נינו.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/rcc-padel-league-le-circuit-russe-veut-frapper-fort-en-2027-avec-des-primes-xxl-jusqua-200-000e-des-voitures-de-luxe-les-joueurs-valident-malgre-le-contexte-international/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-nati-lopez-exhausted-season-2026-12-04",
       "publishedAt": "2026-12-04T13:58:00Z",
       "category": "opinion",
@@ -212,18 +196,6 @@
       }
     },
     {
-      "id": "world-vibrandopadel-advantage-hexagon-2027-roster-2026-12-04",
-      "publishedAt": "2026-12-04T13:34:00Z",
-      "category": "world",
-      "title": "🏆 הקבוצה של אנדי מארי שומרת על כל הכוכבים ל-2027",
-      "summary": "AD/Vantage, האלופה של ה-Hexagon Cup, לא משנה את הסגל. דלפי ברעה ומרטינה קאלבו, מרטין די נינו וחואן טייו – כולם נשארים. הקבוצה מייצגת את בריטניה, ובין הבעלים שלה טניסאי העבר אנדי מארי והמתאגרף אנתוני ג'ושוע. מה הלאה: האירוע הראשון של Hexagon 2027 במדריד, 21–24.1.2027.",
-      "source": {
-        "name": "Vibrando Pádel",
-        "url": "https://vibrandopadel.com/advantage-padel-team-hexagon-world-series-2027",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-eric-pottier-quest-awards-2026-12-04",
       "publishedAt": "2026-12-04T13:12:00Z",
       "category": "opinion",
@@ -233,63 +205,6 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/eric-pottier-on-veut-etre-500-lannee-prochaine-et-pourquoi-pas-1-000/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-guichard-piotto-pas-la-para-2026-12-04",
-      "publishedAt": "2026-12-04T13:02:38Z",
-      "category": "world",
-      "title": "😅 \"Pas là\" או \"Pará\"? בלבול מצחיק בטרגונה",
-      "summary": "בשמינית הגמר בטרגונה, גישאר/חנס הובילו 6-3, 6-5, ולבאראונה/פיוטו היה שובר. באמצע הנקודה גישאר צעק לבן הזוג בצרפתית \"Pas là\" (\"לא שם\"). פיוטו הארגנטינאי הבין \"Pará\" – \"עצור\" – ועצר את המשחק. השופט החליט לשחק את הנקודה מחדש. לפי Padel Magazine זו החלטה הוגנת לשני הזוגות. גישאר/חנס ניצחו 6-3, 7-5.",
-      "matches": [
-        {
-          "winner": "גישאר/חנס",
-          "loser": "באראונה/פיוטו",
-          "score": "6-3, 7-5"
-        }
-      ],
-      "gender": "men",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/pas-la-ou-para-lincroyable-malentendu-entre-guichard-et-piotto-aux-fip-finals/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-navarro-retires-spain-national-team-2026-12-04",
-      "publishedAt": "2026-12-04T12:54:50Z",
-      "category": "world",
-      "title": "🇪🇸 פאקיטו נבארו נפרד מנבחרת ספרד",
-      "summary": "פאקיטו נבארו הודיע שהוא מפסיק לשחק בנבחרת ספרד. הוא פרסם סרטון של התאחדות הפאדל הספרדית, שצולם במגרש באגואדולסה, שם גדל כשחקן. בסרטון הוא כותב מכתב לאמא שלו ומספר על הגאווה ללבוש את חולצת הנבחרת. לפי Padel Spain: 18 שנים מאז 2008, 9 אליפויות עולם ו-4 תארי אלוף עולם. ההודעה מגיעה כמה שבועות אחרי שספרד זכתה במונדיאל הפאדל בדוחה.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/portada/actualidad/836525/el-duende-de-paquito-navarro-cuelga-la-camiseta-de-la-seleccion-espanola/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-padelstar-cupra-fip-finals-qf-men-morning-2026-12-04",
-      "publishedAt": "2026-12-04T12:46:02Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 טרגונה: מוריניו/מקסי סאנצ'ס ומומו/אלונסו בחצי הגמר",
-      "summary": "שני רבעי הגמר הראשונים של הגברים ב-Cupra FIP Finals הסתיימו. האלופים של השנה שעברה, מוריניו/מקסי סאנצ'ס, ניצחו בקלות את פול הרננדס/קסטניו 6-2, 6-1. מומו גונסלס/אדו אלונסו (מדורגים 2) הפסידו במערכה הראשונה לגישאר/חנס, אבל חזרו וניצחו 4-6, 6-2, 6-2. לפי Padel Magazine, במערכה השנייה היה שוויון עד 3-2, ואז הספרדים לקחו שליטה. מה הלאה: שני הזוגות ייפגשו בחצי הגמר בשבת (5.12), החל מ-13:00 שעון ישראל, ביוטיוב של FIP.",
-      "matches": [
-        {
-          "winner": "מומו גונסלס/אדו אלונסו",
-          "loser": "גישאר/חנס",
-          "score": "4-6, 6-2, 6-2"
-        },
-        {
-          "winner": "מוריניו/מקסי סאנצ'ס",
-          "loser": "פול הרננדס/קסטניו",
-          "score": "6-2, 6-1"
-        }
-      ],
-      "source": {
-        "name": "Padelstar",
-        "url": "https://padelstar.es/noticias-padel/cupra-fip-finals-tarragona-2026-resultados-horarios/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -341,18 +256,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-finals-galan-chingotto-libaak-alfonso-qf-2026-12-03",
-      "publishedAt": "2026-12-03T13:54:23Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Magazine: גלאן חוזר – ומיד מבחן קשה",
-      "summary": "מקסאו זרהט ב-Padel Magazine כותב: לגלאן/צ'ינגוטו אין משחק חימום בגמר העונה בברצלונה. גלאן חוזר אחרי כמה שבועות בלי משחקים, ומולם ברבע הגמר אלפונסו/ליבאק – זוג ארגנטינאי בכושר טוב. לדעתו גם ארסה/טיו הם סכנה אמיתית ללברון/אוגסבורגר, ומעניין לראות איך גררו/ינגואס ישחקו יחד. בגמר העונה יש רק 8 זוגות, ולכן כל משחק חשוב מההתחלה. מה הלאה: רבעי הגמר ב-10–11.12.",
-      "source": {
-        "name": "Padel Magazine – Maceo Zerhat",
-        "url": "https://padelmagazine.fr/barcelona-finals-galan-et-chingotto-a-lepreuve-de-libaak-et-alfonso-des-les-quarts/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -394,8 +297,8 @@
     {
       "label": "חצאי הגמר בטרגונה – Cupra FIP Finals",
       "url": "https://www.youtube.com/@padelfip/live",
-      "live": true,
-      "note": "יוטיוב FIP · משודר עכשיו"
+      "live": false,
+      "note": "יוטיוב FIP · מושב הערב מ-17:00"
     }
   ],
   "israeliPlayers": [
