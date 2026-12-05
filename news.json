@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:34:51Z",
+  "updatedAt": "2026-12-05T16:40:00Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 3 (חצאי גמר)",
     "date": "2026-12-05",
@@ -14,13 +14,14 @@
       {
         "time": "13:00",
         "what": "👨 מוריניו/מקסי סאנצ'ס נגד מומו גונסלס/אדו אלונסו (אחרי המשחק הראשון)",
-        "result": "",
-        "live": true
+        "result": "מוריניו/סאנצ'ס ניצחו 4-6, 6-2, 6-4 · בגמר מחר",
+        "live": false
       },
       {
         "time": "17:00",
         "what": "👩 קלדרה/גואנגה נגד פאסיו/בידאוריה (לא לפני 17:00)",
-        "result": ""
+        "result": "",
+        "live": true
       },
       {
         "time": "17:00",
@@ -30,6 +31,31 @@
     ]
   },
   "items": [
+    {
+      "id": "results-padelmagazine-cupra-fip-finals-sf-2026-12-05",
+      "publishedAt": "2026-12-05T15:42:36Z",
+      "category": "results",
+      "gender": "both",
+      "title": "👨👩 טרגונה: האלופים מוריניו/סאנצ'ס חזרו והדיחו את המדורגים 2",
+      "summary": "👨 מוריניו/מקסי סאנצ'ס ניצחו את מומו גונסלס/אדו אלונסו 4-6, 6-2, 6-4, אחרי שעה ו-52 דקות. הספרדים לקחו את המערכה הראשונה. אחר כך הארגנטינאים השתלטו, עם הרבה סמאשים מוצלחים. במערכה השלישית הגיעה שבירה ב-5-4, והם סגרו את המשחק. 👩 בחצי הגמר של הנשים ולסקו/אאוחניו ניצחו את איגלסיאס/מונטס 7-6, 6-4. מה הלאה: הגמרים מחר (6.12) ביוטיוב של FIP. מוריניו/סאנצ'ס יפגשו את המנצחים של רוגלן/אראגון נגד אסברי/ברגמיני.",
+      "matches": [
+        {
+          "winner": "מוריניו/מקסי סאנצ'ס",
+          "loser": "מומו גונסלס/אדו אלונסו",
+          "score": "4-6, 6-2, 6-4"
+        },
+        {
+          "winner": "ולסקו/אאוחניו",
+          "loser": "איגלסיאס/מונטס",
+          "score": "7-6, 6-4"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padel-magazine.co.uk/Cupra-FIP-Finals%3A-Argentinians-Mourino-Sanchez-Blasco-overturn-TS2-Gonzalez-Alonso-and-secure-a-final-in-Tarragona/",
+        "lang": "אנגלית"
+      }
+    },
     {
       "id": "results-vibrandopadel-ppl-finals-miami-qf-2026-12-05",
       "publishedAt": "2026-12-05T09:10:00Z",
@@ -63,6 +89,18 @@
         "name": "Vibrando Pádel",
         "url": "https://vibrandopadel.com/ppl-finals-miami-cuartos",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-hexagon-cup-2027-advantage-roster-2026-12-05",
+      "publishedAt": "2026-12-05T08:48:11Z",
+      "category": "world",
+      "title": "🏆 הקבוצה של אנדי מארי שומרת על האלופים להקסגון 2027",
+      "summary": "קבוצת AD/Vantage של אנדי מארי משאירה את ארבעת השחקנים שזכו בהקסגון 2026: דלפי ברעה, מרטינה קאלבו, מרטין די נינו וחואן טייו. ההקסגון 2027 ייערך ב-21–24.1.2027 בקחה מחיקה במדריד. זה השלב הראשון מתוך ארבעה בסדרה עולמית חדשה, שתסתיים באבו דאבי באוקטובר 2027. בקבוצה של רפא נדאל צפויות לשחק טריאי וחוסמריה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padel-magazine.co.uk/Hexagon-Cup-2027%3A-AD-Vantage-Padel-Team-Dandy-Murray-is-banking-on-continuity-with-Brea-Calvo-Di-Nenno-and-Tello-to-defend-its-title./",
+        "lang": "אנגלית"
       }
     },
     {
@@ -242,18 +280,6 @@
       "source": {
         "name": "Padel Spain (ראיון)",
         "url": "https://www.padelspain.net/entrevistas/836510/nuria-rodriguez-los-arbitros-se-pueden-equivocar-pero-jugadores-y-circuito-debemos-poner-de-nuestra-parte-para-mejorar/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-analistaspadel-finals-barcelona-galan-lebron-semi-2026-12-03",
-      "publishedAt": "2026-12-03T14:45:50Z",
-      "category": "opinion",
-      "title": "💬 ב-AnalistasPadel: חצי גמר גלאן מול לברון – הלהיט של ברצלונה",
-      "summary": "הפרשן חורדי מרטינס מ-AnalistasPadel ניתח את ההגרלה של גמר העונה. לדעתו, הפתיחה של טאפיה/קואייו מול נבארו/די נינו קשה: לזוג המנוסה יש מספיק ניסיון כדי להקשות על המדורגים ראשונים. הכי מעניין בעיניו: חצי גמר אפשרי בין גלאן/צ'ינגוטו ללברון/אוגסבורגר. אצל הנשים הוא מזהיר שאורטגה/אראוז'ו יכולות להקשות על טריאי/סלאסר כבר ברבע הגמר.",
-      "source": {
-        "name": "AnalistasPadel – חורדי מרטינס",
-        "url": "https://www.analistaspadel.com/cuadros-premier-padel-finals-barcelona-2026/",
         "lang": "ספרדית"
       }
     },
