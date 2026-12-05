@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:34:05Z",
+  "updatedAt": "2026-12-05T12:34:23Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 3 (חצאי גמר)",
     "date": "2026-12-05",
@@ -9,7 +9,7 @@
         "time": "13:00",
         "what": "👩 ולסקו/אאוחניו נגד איגלסיאס/מונטס",
         "result": "",
-        "live": false
+        "live": true
       },
       {
         "time": "13:00",
@@ -394,8 +394,8 @@
     {
       "label": "חצאי הגמר בטרגונה – Cupra FIP Finals",
       "url": "https://www.youtube.com/@padelfip/live",
-      "live": false,
-      "note": "יוטיוב FIP · 13:00"
+      "live": true,
+      "note": "יוטיוב FIP · משודר עכשיו"
     }
   ],
   "israeliPlayers": [
