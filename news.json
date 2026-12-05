@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:33:29Z",
+  "updatedAt": "2026-12-05T07:35:00Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 3 (חצאי גמר)",
     "date": "2026-12-05",
@@ -349,18 +349,6 @@
       }
     },
     {
-      "id": "opinion-padelspain-finals-16-contenders-vs-coello-tapia-2026-12-03",
-      "publishedAt": "2026-12-03T07:02:14Z",
-      "category": "opinion",
-      "title": "💬 ב-Padel Spain: כולם נגד טאפיה/קואייו בגמר העונה",
-      "summary": "מערכת Padel Spain מנתחת את 8 זוגות הגברים בגמר העונה בברצלונה. לדעתם, טאפיה/קואייו הם הפייבוריטים הברורים: 14 תארים העונה ו-19 גמרים. לפי הכתבה, רק צ'ינגוטו/גלאן כבר הוכיחו שהם יכולים לנצח אותם – אבל השאלה היא איך גלאן יחזור מהפציעה. הם רואים בלברון/אוגסבורגר זוג מסוכן במשחק אחד, ובטייו/ארסה הפתעה אפשרית ברבע הגמר.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836471/16-contendientes-a-un-gran-titulo-todos-contra-coello-y-tapia-en-el-finals/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -394,7 +382,14 @@
       "what": "Red Bull Padel Cross במדריד – לברון, גלאן, נבארו, סטופאצ'וק, ינגואס ואוגסבורגר, אחד על אחד · 📺 Red Bull TV"
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "label": "חצאי הגמר בטרגונה – Cupra FIP Finals",
+      "url": "https://www.youtube.com/@padelfip/live",
+      "live": false,
+      "note": "יוטיוב FIP · 13:00"
+    }
+  ],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
