@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:34:28Z",
+  "updatedAt": "2026-12-05T14:34:51Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · יום 3 (חצאי גמר)",
     "date": "2026-12-05",
@@ -8,12 +8,14 @@
       {
         "time": "13:00",
         "what": "👩 ולסקו/אאוחניו נגד איגלסיאס/מונטס",
-        "result": ""
+        "result": "ולסקו/אאוחניו ניצחו 7-6, 6-4 · בגמר מחר",
+        "live": false
       },
       {
         "time": "13:00",
         "what": "👨 מוריניו/מקסי סאנצ'ס נגד מומו גונסלס/אדו אלונסו (אחרי המשחק הראשון)",
-        "result": ""
+        "result": "",
+        "live": true
       },
       {
         "time": "17:00",
@@ -297,8 +299,8 @@
     {
       "label": "חצאי הגמר בטרגונה – Cupra FIP Finals",
       "url": "https://www.youtube.com/@padelfip/live",
-      "live": false,
-      "note": "יוטיוב FIP · מושב הערב מ-17:00"
+      "live": true,
+      "note": "יוטיוב FIP · משודר עכשיו"
     }
   ],
   "israeliPlayers": [
