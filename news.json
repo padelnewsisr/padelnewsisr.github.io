@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-06T20:40:00Z",
-  "live": {
-    "title": "ליגת PPL · מיאמי · גמרים",
-    "date": "2026-12-06",
-    "note": "📺 איפה לראות: לפי הליגה, המשחקים בשידור ביוטיוב של Pro Padel League. גמר הגברים ב-21:00 (שעון ישראל), ואחריו גמר הנשים.",
-    "matches": [
-      {
-        "time": "21:00",
-        "what": "👨 גמר: מקסיקו (גאלה/ארסה) נגד DC (ארויו/ליבאק)",
-        "result": ""
-      },
-      {
-        "time": "",
-        "what": "👩 גמר (אחרי גמר הגברים): ניו יורק (סאיס/טלאבן) נגד סן דייגו (ינסן/וירסדה)",
-        "result": ""
-      }
-    ]
-  },
+  "updatedAt": "2026-12-06T22:32:32Z",
+  "live": {},
   "items": [
     {
       "id": "results-padelmagazine-p2000-orleans-women-qf-2026-12-05",
@@ -151,18 +135,6 @@
       }
     },
     {
-      "id": "calendar-elneverazo-where-to-watch-cupra-fip-finals-final-2026-12-05",
-      "publishedAt": "2026-12-05T21:44:43Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את הגמרים בטרגונה מחר",
-      "summary": "מחר (6.12) הגמרים של Cupra FIP Finals בטרגונה, במגרש המרכזי. 👩 גמר הנשים: ולסקו/אאוחניו נגד קלדרה/גואנאגה, ב-12:00 שעון ספרד (13:00 בישראל). 👨 גמר הגברים: אסברי/ברגמיני נגד מוריניו/מקסי סאנצ'ס, לא לפני 14:00 שעון ספרד (15:00 בישראל). כל הגמרים בשידור חי ביוטיוב של FIP – בכל העולם. בספרד גם Movistar+, Esport3 ו-3Cat; בארה\"ב, באסיה ובמזרח התיכון וצפון אפריקה – beIN Sports.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/horarios-y-retransmision-de-las-finales-de-las-cupra-fip-finals-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padeladdict-argentine-rookies-finals-2026-12-05",
       "publishedAt": "2026-12-05T13:07:19Z",
       "category": "opinion",
@@ -223,18 +195,6 @@
       }
     },
     {
-      "id": "opinion-elneverazo-roglan-aragon-idols-tarragona-2026-12-04",
-      "publishedAt": "2026-12-04T21:43:26Z",
-      "category": "opinion",
-      "title": "💬 רוגלן אחרי ההפתעה: \"ניצחנו את האלילים שלנו\"",
-      "summary": "אלברט רוגלן ומנו אראגון (מקום 81 ו-82 בעולם) הדיחו את נייטו/סאנס 6-4, 6-4 ברבע הגמר בטרגונה. רוגלן אמר ל-El Neverazo שהיריבים הם \"שני שחקנים יוצאי דופן\" ואלילים בשבילם. הוא שמח במיוחד לנצח בבית, בטרגונה, מול המשפחה והחברים. אראגון אמר שהם רוצים לחזור למגרש ולתת הכול. מה הלאה: היום (5.12) חצי גמר נגד אסברי/ברגמיני, המשחק האחרון במגרש המרכזי.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/roglan-y-aragon-eliminan-a-coki-y-sanz-en-las-cupra-fip-finals/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -252,10 +212,6 @@
   ],
   "upcoming": [
     {
-      "when": "6.12 · 21:00",
-      "what": "גמרי ליגת PPL במיאמי: 👨 מקסיקו נגד DC, ואחריו 👩 ניו יורק נגד סן דייגו · 📺 יוטיוב של Pro Padel League"
-    },
-    {
       "when": "10–13.12",
       "what": "גמר העונה בברצלונה (Palau Sant Jordi) – 16 השחקנים והשחקניות הטובים ב-Race · רבע גמר 10–11.12 מ-14:00, חצי גמר 12.12 מ-12:00, גמרים 13.12 · 📺 Red Bull TV, בחינם (בעולם)"
     },
@@ -264,14 +220,7 @@
       "what": "Red Bull Padel Cross במדריד – לברון, גלאן, נבארו, סטופאצ'וק, ינגואס ואוגסבורגר, אחד על אחד · 📺 Red Bull TV"
     }
   ],
-  "watch": [
-    {
-      "label": "גמרי ליגת PPL במיאמי",
-      "url": "https://www.youtube.com/@propadelleague",
-      "live": false,
-      "note": "YouTube · Pro Padel League · 21:00"
-    }
-  ],
+  "watch": [],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
