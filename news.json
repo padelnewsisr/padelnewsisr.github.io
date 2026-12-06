@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:40:00Z",
+  "updatedAt": "2026-12-06T16:50:00Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · גמרים",
     "date": "2026-12-06",
@@ -20,6 +20,36 @@
     ]
   },
   "items": [
+    {
+      "id": "results-padelmagazine-p2000-orleans-women-qf-2026-12-05",
+      "publishedAt": "2026-12-06T14:58:59Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩 🏆 אורליאן: בוניאר/מנסאר אלופות בלי להפסיד מערכה",
+      "summary": "בוניאר/מנסאר (מדורגות 1) זכו בטורניר P2000 לנשים באורליאן (צרפת). בגמר הן ניצחו את דנשו/סירגן (מדורגות 3) 6-3, 6-0 ב-46 דקות בלבד. בכל הטורניר הן לא הפסידו אף מערכה, וויתרו רק על 12 משחקונים. מנסאר הובילה בהתקפה עם הנחתות וווליים. זה התואר הראשון ברמת P2000 לשתיהן. בחצי הגמר דנשו/סירגן הדיחו את המדורגות 2 בוטו/לפבר 3-6, 6-4, 6-3.",
+      "matches": [
+        {
+          "winner": "בוניאר/מנסאר",
+          "loser": "דנשו/סירגן",
+          "score": "6-3, 6-0"
+        },
+        {
+          "winner": "דנשו/סירגן",
+          "loser": "בוטו/לפבר",
+          "score": "3-6, 6-4, 6-3"
+        },
+        {
+          "winner": "בוניאר/מנסאר",
+          "loser": "רונדו/גרסיה",
+          "score": "6-2, 6-0"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine – בנג'מין דופואי",
+        "url": "https://padelmagazine.fr/p2000-dames-4padel-orleans-fleury-bognard-mansart-survolent-la-finale-et-decrochent-le-titre-apres-un-tournoi-parfaitement-maitrise/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "results-cupra-fip-finals-tarragona-finals-2026-12-06",
       "publishedAt": "2026-12-06T14:40:00Z",
@@ -135,36 +165,6 @@
       }
     },
     {
-      "id": "results-padelmagazine-p2000-orleans-women-qf-2026-12-05",
-      "publishedAt": "2026-12-06T14:58:59Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 🏆 אורליאן: בוניאר/מנסאר אלופות בלי להפסיד מערכה",
-      "summary": "בוניאר/מנסאר (מדורגות 1) זכו בטורניר P2000 לנשים באורליאן (צרפת). בגמר הן ניצחו את דנשו/סירגן (מדורגות 3) 6-3, 6-0 ב-46 דקות בלבד. בכל הטורניר הן לא הפסידו אף מערכה, וויתרו רק על 12 משחקונים. מנסאר הובילה בהתקפה עם הנחתות וווליים. זה התואר הראשון ברמת P2000 לשתיהן. בחצי הגמר דנשו/סירגן הדיחו את המדורגות 2 בוטו/לפבר 3-6, 6-4, 6-3.",
-      "matches": [
-        {
-          "winner": "בוניאר/מנסאר",
-          "loser": "דנשו/סירגן",
-          "score": "6-3, 6-0"
-        },
-        {
-          "winner": "דנשו/סירגן",
-          "loser": "בוטו/לפבר",
-          "score": "3-6, 6-4, 6-3"
-        },
-        {
-          "winner": "בוניאר/מנסאר",
-          "loser": "רונדו/גרסיה",
-          "score": "6-2, 6-0"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine – בנג'מין דופואי",
-        "url": "https://padelmagazine.fr/p2000-dames-4padel-orleans-fleury-bognard-mansart-survolent-la-finale-et-decrochent-le-titre-apres-un-tournoi-parfaitement-maitrise/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "results-padelmagazineit-rcc-master-final-lebron-augsburger-2026-12-05",
       "publishedAt": "2026-12-05T19:00:47Z",
       "category": "results",
@@ -222,6 +222,18 @@
         "name": "StudyPadel – תוצאות Cupra FIP Finals",
         "url": "https://www.studypadel.com/tournaments/2026/cupra-fip-finals",
         "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "opinion-padeladdict-argentine-rookies-finals-2026-12-05",
+      "publishedAt": "2026-12-05T13:07:19Z",
+      "category": "opinion",
+      "title": "💬 Padel Addict: שלושה ארגנטינאים צעירים מגיעים לגמר העונה",
+      "summary": "לפי ניתוח של Padel Addict, ארסה, ליבאק ואלפונסו ישחקו בפעם הראשונה בגמר העונה בברצלונה. ארסה הגיע בזכות יציבות – הישג השיא שלו היה גמר המייג'ור בכווית עם טייו. ליבאק, בן 21 בלבד, סיים במקום 14 ב-Race, ועם אלפונסו הגיע לגמר בדובאי. לדעת האתר, 2026 היא השנה שבה השלושה נכנסו לצמרת – דור חדש לארגנטינה.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/rookies-premier-padel-finals-2026/",
+        "lang": "ספרדית"
       }
     },
     {
