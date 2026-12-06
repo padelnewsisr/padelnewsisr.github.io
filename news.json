@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:55:00Z",
+  "updatedAt": "2026-12-06T16:40:00Z",
   "live": {
     "title": "Cupra FIP Finals · טרגונה · גמרים",
     "date": "2026-12-06",
@@ -47,36 +47,31 @@
     },
     {
       "id": "results-padelmagazine-p2000-rivesaltes-men-qf-2026-12-06",
-      "publishedAt": "2026-12-06T07:44:30Z",
+      "publishedAt": "2026-12-06T12:22:32Z",
       "category": "results",
       "gender": "men",
-      "title": "👨 😮 צרפת: המדורגים 6 הדיחו את המדורגים 3 בריבזאלט",
-      "summary": "הפתעה ברבע הגמר של טורניר P2000 לגברים בריבזאלט (צרפת): גורצוניאן/מוץ (מדורגים 6) ניצחו את סרן/פיליו (מדורגים 3) 6-4, 7-6. גם המדורגים 1 בסו/קורן והמדורגים 2 סקטנה/סואסקון עלו לחצי הגמר. מה הלאה: חצי הגמר היום מ-12:00 (שעון ישראל), והגמר ב-15:00. שידור חי ב-Padel Mag TV.",
+      "title": "👨 😱 ריבזאלט: בן 15 הדיח את המדורגים 1!",
+      "summary": "הפתעה גדולה בחצי הגמר של טורניר P2000 לגברים בריבזאלט (צרפת): בורונאד/הוארד דה לה מאר (מדורגים 4) ניצחו את המדורגים 1 בסו/קורן 3-6, 6-3, 6-2 – אחרי שהפסידו במערכה הראשונה. סשה הוארד דה לה מאר הוא רק בן 15. בחצי הגמר השני סקטנה/סואסקון (מדורגים 2) ניצחו את גורצוניאן/מוץ 7-6, 2-6, 6-1. מה הלאה: גמר בין צעירים לוותיקים – בורונאד/הוארד דה לה מאר נגד סקטנה/סואסקון ב-15:30 (שעון ישראל), שידור חי ב-Padel Mag TV.",
       "matches": [
+        {
+          "winner": "בורונאד/הוארד דה לה מאר",
+          "loser": "בסו/קורן",
+          "score": "3-6, 6-3, 6-2"
+        },
+        {
+          "winner": "סקטנה/סואסקון",
+          "loser": "גורצוניאן/מוץ",
+          "score": "7-6, 2-6, 6-1"
+        },
         {
           "winner": "גורצוניאן/מוץ",
           "loser": "סרן/פיליו",
           "score": "6-4, 7-6"
-        },
-        {
-          "winner": "סקטנה/סואסקון",
-          "loser": "פורישון/דקנויד",
-          "score": "6-3, 2-6, 7-5"
-        },
-        {
-          "winner": "בורונאד/הוארד דה לה מאר",
-          "loser": "מארי/הוגונאנק",
-          "score": "6-4, 6-7, 7-5"
-        },
-        {
-          "winner": "בסו/קורן",
-          "loser": "סוזאנה/קוטורייה",
-          "score": "6-3, 6-4"
         }
       ],
       "source": {
         "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/p2000-via-padel-rivesaltes-gortzounian-motz-font-tomber-seurin-filho-place-aux-demi-finales/",
+        "url": "https://padelmagazine.fr/p2000-viapadel-rivesaltes-boronad-huard-de-la-marre-font-tomber-la-ts1-et-retrouvent-scatena-suescun-pour-finale-entre-jeunesse-et-experience/",
         "lang": "צרפתית"
       }
     },
@@ -141,12 +136,17 @@
     },
     {
       "id": "results-padelmagazine-p2000-orleans-women-qf-2026-12-05",
-      "publishedAt": "2026-12-06T10:41:59Z",
+      "publishedAt": "2026-12-06T14:58:59Z",
       "category": "results",
       "gender": "women",
-      "title": "👩 😮 אורליאן: המדורגות 3 הדיחו את המדורגות 2 בדרך לגמר",
-      "summary": "הפתעה בחצי הגמר של טורניר P2000 לנשים באורליאן (צרפת): דנשו/סירגן (מדורגות 3) ניצחו את בוטו/לפבר (מדורגות 2) 3-6, 6-4, 6-3 – אחרי שהפסידו במערכה הראשונה. המדורגות 1 בוניאר/מנסאר ניצחו בקלות 6-2, 6-0 את רונדו/גרסיה, שהגיעו מהמוקדמות. המשחק לקח רק 54 דקות. מה הלאה: הגמר היום – בוניאר/מנסאר נגד דנשו/סירגן ב-15:00 (שעון ישראל), שידור חי ב-Padel Mag TV.",
+      "title": "👩 🏆 אורליאן: בוניאר/מנסאר אלופות בלי להפסיד מערכה",
+      "summary": "בוניאר/מנסאר (מדורגות 1) זכו בטורניר P2000 לנשים באורליאן (צרפת). בגמר הן ניצחו את דנשו/סירגן (מדורגות 3) 6-3, 6-0 ב-46 דקות בלבד. בכל הטורניר הן לא הפסידו אף מערכה, וויתרו רק על 12 משחקונים. מנסאר הובילה בהתקפה עם הנחתות וווליים. זה התואר הראשון ברמת P2000 לשתיהן. בחצי הגמר דנשו/סירגן הדיחו את המדורגות 2 בוטו/לפבר 3-6, 6-4, 6-3.",
       "matches": [
+        {
+          "winner": "בוניאר/מנסאר",
+          "loser": "דנשו/סירגן",
+          "score": "6-3, 6-0"
+        },
         {
           "winner": "דנשו/סירגן",
           "loser": "בוטו/לפבר",
@@ -159,9 +159,9 @@
         }
       ],
       "source": {
-        "name": "Padel Magazine",
-        "url": "https://padel-magazine.co.uk/p2000-4padel-orleans-fleury-denecheau-sirgant-overturn-the-ts2-bognard-mansart-unfold-and-advance-to-the-final/",
-        "lang": "אנגלית"
+        "name": "Padel Magazine – בנג'מין דופואי",
+        "url": "https://padelmagazine.fr/p2000-dames-4padel-orleans-fleury-bognard-mansart-survolent-la-finale-et-decrochent-le-titre-apres-un-tournoi-parfaitement-maitrise/",
+        "lang": "צרפתית"
       }
     },
     {
