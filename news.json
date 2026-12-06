@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:32:44Z",
+  "updatedAt": "2026-12-06T20:40:00Z",
   "live": {
     "title": "ליגת PPL · מיאמי · גמרים",
     "date": "2026-12-06",
@@ -160,31 +160,6 @@
         "name": "El Neverazo",
         "url": "https://www.elneverazo.com/horarios-y-retransmision-de-las-finales-de-las-cupra-fip-finals-2026/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-padelmagazineit-rcc-master-final-lebron-augsburger-2026-12-05",
-      "publishedAt": "2026-12-05T19:00:47Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 💰 לברון/אוגסבורגר זכו ב-150 אלף יורו ברוסיה",
-      "summary": "לברון/אוגסבורגר זכו בגמר ליגת RCC ביקטרינבורג (רוסיה). הם הפסידו במערכה הראשונה וחזרו לנצח את סטופאצ'וק/צ'ינגוטו 3-6, 6-1, 7-5. לפי Padel Magazine Italia זה היה המשחק הארוך והיפה של הסוף שבוע. הפרס: 150 אלף יורו לזוג ושתי מכוניות פורשה. סטופאצ'וק/צ'ינגוטו קיבלו 100 אלף יורו. במקום השלישי: גוני/אלמנדי ניצחו את אגירה/קמפניולו 6-3, 6-1. זה טורניר לא רשמי (לא של Premier Padel). מה הלאה: גמר העונה בברצלונה, 10–13.12.",
-      "matches": [
-        {
-          "winner": "לברון/אוגסבורגר",
-          "loser": "סטופאצ'וק/צ'ינגוטו",
-          "score": "3-6, 6-1, 7-5"
-        },
-        {
-          "winner": "גוני/אלמנדי",
-          "loser": "אגירה/קמפניולו",
-          "score": "6-3, 6-1"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine Italia",
-        "url": "https://padelmagazine.it/news/augsburger-lebron-fanno-jackpot-in-russia-il-premio-e-da-capogiro/",
-        "lang": "איטלקית"
       }
     },
     {
