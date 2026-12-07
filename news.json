@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-07T03:33:06Z",
+  "updatedAt": "2026-12-07T07:32:44Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-eugenio-youngest-champion-cupra-finals-2026-12-07",
+      "publishedAt": "2026-12-07T06:00:00Z",
+      "category": "world",
+      "title": "⭐ בת 18 בלבד: ראקל אאוחניו – האלופה הצעירה בהיסטוריה",
+      "summary": "ראקל אאוחניו, בת 18, היא האלופה הצעירה ביותר בתולדות ה-Cupra FIP Finals. עם ג'ימנה ולסקו (22) היא ניצחה בגמר בטרגונה את קלדרה/גואנאגה 6-3, 6-2. בכל הטורניר הן הפסידו רק מערכה אחת, בחצי הגמר. אאוחניו סיימה את 2026 עם 7 תארים בסבב Cupra FIP. למה זה חשוב: כוכבת צעירה חדשה בפאדל הספרדי.",
+      "profile": {
+        "icon": "⭐",
+        "flag": "🇪🇸",
+        "name": "ראקל אאוחניו",
+        "line": "אלופת Cupra FIP Finals בגיל 18",
+        "stat": "7 תארים בסבב Cupra FIP ב-2026"
+      },
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836555/raquel-eugenio-y-jimena-velasco-conquistan-tarragona-y-cierran-el-ano-con-un-titulo-de-oro/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-padelmagazine-p2000-orleans-women-qf-2026-12-05",
       "publishedAt": "2026-12-06T14:58:59Z",
@@ -85,53 +104,6 @@
         "name": "Padel Magazine (בנז'מן דופוי)",
         "url": "https://padelmagazine.fr/p2000-viapadel-rivesaltes-boronad-huard-de-la-marre-surclassent-scatena-suescun-en-finale-sacha-huard-de-la-marre-devient-le-plus-jeune-vainqueur-dun-p2000-a-seulement-15-ans/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-padel-quest-awards-tapia-bea-2026-12-06",
-      "publishedAt": "2026-12-06T07:18:00Z",
-      "category": "world",
-      "title": "🏆 טאפיה ובאה גונסלס – השחקנים הטובים בעולם בפרסי צרפת",
-      "summary": "בטקס Padel Quest Awards בצרפת נבחר אגוסטין טאפיה לשחקן הטוב בעולם. קואייו במקום השני, גלאן שלישי וצ'ינגוטו רביעי. אצל הנשים זכתה באה גונסלס, לפני קלאודיה פרננדס, אנדראה אוסטרו ודלפינה ברעה. בטקס חילקו 22 פרסים, וגם פרס לפאדל בכיסא גלגלים – לדוריאן נבארו.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/padel-quest-awards-2026-le-palmares-complet-des-22-trophees-de-thomas-leygue-a-agustin-tapia/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-vibrandopadel-ppl-finals-miami-sf-2026-12-06",
-      "publishedAt": "2026-12-06T06:19:44Z",
-      "category": "results",
-      "gender": "both",
-      "title": "👨👩 ליגת PPL במיאמי: מקסיקו ו-DC בגמר הגברים",
-      "summary": "חצאי הגמר של ליגת PPL במיאמי (ארה\"ב) הסתיימו. אצל הגברים: מקסיקו (גאלה/ארסה) ניצחה את פלורידה 6-3, 6-3, ו-DC (ארויו/ליבאק) ניצחה את ניו יורק 6-2, 7-6. אצל הנשים: סן דייגו (ינסן/וירסדה) עלתה לגמר אחרי 6-2, 6-7, 11-9 מול פלורידה, וניו יורק ניצחה את DC 7-6, 6-2. מה הלאה: הגמרים נקבעו ל-6.12 – גמר הגברים בשעה 21:00 (שעון ישראל), ואחריו גמר הנשים. התוצאות עוד לא פורסמו.",
-      "matches": [
-        {
-          "winner": "מקסיקו (גאלה/ארסה)",
-          "loser": "פלורידה (דה פסקואל/הרננדס)",
-          "score": "6-3, 6-3"
-        },
-        {
-          "winner": "DC (ארויו/ליבאק)",
-          "loser": "ניו יורק",
-          "score": "6-2, 7-6"
-        },
-        {
-          "winner": "סן דייגו (ינסן/וירסדה)",
-          "loser": "פלורידה",
-          "score": "6-2, 6-7, 11-9"
-        },
-        {
-          "winner": "ניו יורק",
-          "loser": "DC",
-          "score": "7-6, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Vibrando Pádel",
-        "url": "https://vibrandopadel.com/ppl-the-finals-miami-semifinales",
-        "lang": "ספרדית"
       }
     },
     {
@@ -285,7 +257,7 @@
   ],
   "rankings": {
     "date": "30.11.2026",
-    "checkedAt": "2026-12-06T07:33:42Z",
+    "checkedAt": "2026-12-07T07:32:44Z",
     "men": [
       {
         "rank": 1,
