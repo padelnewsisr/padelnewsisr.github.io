@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-07T12:33:11Z",
+  "updatedAt": "2026-12-07T14:32:18Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-augsburger-career-best-5-2026-12-07",
+      "publishedAt": "2026-12-07T12:42:54Z",
+      "category": "world",
+      "title": "🚀 אוגסבורגר במקום 5 בעולם – השיא של הקריירה",
+      "summary": "לאו אוגסבורגר מארגנטינה עלה למקום 5 בדירוג העולמי של FIP. זה הדירוג הכי גבוה שלו אי פעם. הוא חולק את המקום עם השותף שלו חואן לברון – לשניהם 8,200 נקודות. לפי Padel Magazine, הם הזוג השלישי בעולם, אחרי קואייו/טאפיה וגלאן/צ'ינגוטו. ב-2026 הם זכו בשני תארים: בריסל P2 באפריל ודובאי P1 בנובמבר. מה הלאה: גמר העונה בברצלונה, 10–13.12.",
+      "profile": {
+        "icon": "🚀",
+        "flag": "🇦🇷",
+        "name": "לאו אוגסבורגר",
+        "line": "השיא של הקריירה",
+        "stat": "מקום 5 בעולם · 8,200 נק׳"
+      },
+      "source": {
+        "name": "Padel Magazine – בנג'מין דופואי",
+        "url": "https://padelmagazine.fr/leo-augsburger-atteint-la-5e-place-mondiale-son-meilleur-classement-en-carriere/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelspain-pair-dance-goni-alonso-2026-12-07",
       "publishedAt": "2026-12-07T12:10:19Z",
@@ -99,6 +118,36 @@
       }
     },
     {
+      "id": "results-padelmagazine-p2000-rivesaltes-men-2026-12-07",
+      "publishedAt": "2026-12-07T08:00:47Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 😮 בן 15 בלבד: סשה וארד דה לה מאר זוכה ב-P2000",
+      "summary": "סשה וארד דה לה מאר, בן 15, הוא הזוכה הצעיר ביותר אי פעם בטורניר P2000 בצרפת. הוא ויואן בורונאד (מדורגים 4) זכו בטורניר בריבזאלט. בגמר הם ניצחו את סקטנה/סואסקון (מדורגים 2) 6-3, 6-1. בחצי הגמר הם חזרו מפיגור במערכה וניצחו את המדורגים ראשונים באסו/קורן 3-6, 6-3, 6-2. לפי Padel Magazine, ליריבים בגמר חסרה רעננות אחרי שני משחקים של שלוש מערכות.",
+      "matches": [
+        {
+          "winner": "בורונאד/וארד דה לה מאר",
+          "loser": "סקטנה/סואסקון",
+          "score": "6-3, 6-1"
+        },
+        {
+          "winner": "בורונאד/וארד דה לה מאר",
+          "loser": "באסו/קורן",
+          "score": "3-6, 6-3, 6-2"
+        },
+        {
+          "winner": "בורונאד/וארד דה לה מאר",
+          "loser": "מארי/אוגונק",
+          "score": "6-4, 6-7, 7-5"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine – בנג'מין דופואי",
+        "url": "https://padelmagazine.fr/p2000-orleans-et-rivesaltes-retour-sur-un-week-end-marque-par-la-demonstration-de-mansart-bognard-et-le-record-de-boronad-huard-de-la-marre/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "world-padelspain-eugenio-youngest-champion-cupra-finals-2026-12-07",
       "publishedAt": "2026-12-07T06:00:00Z",
       "category": "world",
@@ -170,18 +219,6 @@
         "name": "StudyPadel – תוצאות Cupra FIP Finals 2026",
         "url": "https://www.studypadel.com/tournaments/2026/cupra-fip-finals",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-argentine-rookies-finals-2026-12-05",
-      "publishedAt": "2026-12-05T13:07:19Z",
-      "category": "opinion",
-      "title": "💬 Padel Addict: שלושה ארגנטינאים צעירים מגיעים לגמר העונה",
-      "summary": "לפי ניתוח של Padel Addict, ארסה, ליבאק ואלפונסו ישחקו בפעם הראשונה בגמר העונה בברצלונה. ארסה הגיע בזכות יציבות – הישג השיא שלו היה גמר המייג'ור בכווית עם טייו. ליבאק, בן 21 בלבד, סיים במקום 14 ב-Race, ועם אלפונסו הגיע לגמר בדובאי. לדעת האתר, 2026 היא השנה שבה השלושה נכנסו לצמרת – דור חדש לארגנטינה.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/rookies-premier-padel-finals-2026/",
-        "lang": "ספרדית"
       }
     },
     {
