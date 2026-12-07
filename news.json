@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:34:17Z",
+  "updatedAt": "2026-12-07T16:33:33Z",
   "live": {},
   "items": [
     {
@@ -31,6 +31,18 @@
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836578/empieza-el-baile-de-parejas-goni-y-alonso-abren-la-veda-de-las-separaciones/",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-arce-libaak-alfonso-finals-debut-2026-12-07",
+      "publishedAt": "2026-12-07T11:50:00Z",
+      "category": "world",
+      "title": "🆕 שלושה ארגנטינאים חדשים בגמר העונה: ארסה, ליבאק ואלפונסו",
+      "summary": "שלושה שחקנים משחקים בפעם הראשונה בגמר העונה של Premier Padel בברצלונה: מקסי ארסה, טינו ליבאק וגונסה אלפונסו. בדירוג העונה אלפונסו במקום 13, ליבאק במקום 14 וארסה במקום 16. ליבאק ואלפונסו משחקים יחד: הגיעו לחצי גמר במדריד, בכווית ובמקסיקו, ולגמר בדובאי. ארסה הגיע עם חואן טייו לגמר המייג'ור בכווית – התוצאה הטובה שלו השנה. מה הלאה: ארסה/טייו נגד לברון/אוגסבורגר, ואלפונסו/ליבאק נגד גלאן/צ'ינגוטו, ברבע הגמר ב-11.12.",
+      "source": {
+        "name": "Padel Magazine (בנז'מן דופוי)",
+        "url": "https://padelmagazine.fr/arce-libaak-et-alfonso-les-trois-nouveaux-visages-des-premier-padel-finals/",
+        "lang": "צרפתית"
       }
     },
     {
@@ -188,61 +200,6 @@
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836555/raquel-eugenio-y-jimena-velasco-conquistan-tarragona-y-cierran-el-ano-con-un-titulo-de-oro/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-padelmagazine-p2000-orleans-women-qf-2026-12-05",
-      "publishedAt": "2026-12-06T14:58:59Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 🏆 אורליאן: בוניאר/מנסאר אלופות בלי להפסיד מערכה",
-      "summary": "בוניאר/מנסאר (מדורגות 1) זכו בטורניר P2000 לנשים באורליאן (צרפת). בגמר הן ניצחו את דנשו/סירגן (מדורגות 3) 6-3, 6-0 ב-46 דקות בלבד. בכל הטורניר הן לא הפסידו אף מערכה, וויתרו רק על 12 משחקונים. מנסאר הובילה בהתקפה עם הנחתות וווליים. זה התואר הראשון ברמת P2000 לשתיהן. בחצי הגמר דנשו/סירגן הדיחו את המדורגות 2 בוטו/לפבר 3-6, 6-4, 6-3.",
-      "matches": [
-        {
-          "winner": "בוניאר/מנסאר",
-          "loser": "דנשו/סירגן",
-          "score": "6-3, 6-0"
-        },
-        {
-          "winner": "דנשו/סירגן",
-          "loser": "בוטו/לפבר",
-          "score": "3-6, 6-4, 6-3"
-        },
-        {
-          "winner": "בוניאר/מנסאר",
-          "loser": "רונדו/גרסיה",
-          "score": "6-2, 6-0"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine – בנג'מין דופואי",
-        "url": "https://padelmagazine.fr/p2000-dames-4padel-orleans-fleury-bognard-mansart-survolent-la-finale-et-decrochent-le-titre-apres-un-tournoi-parfaitement-maitrise/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-cupra-fip-finals-tarragona-finals-2026-12-06",
-      "publishedAt": "2026-12-06T14:40:00Z",
-      "category": "results",
-      "gender": "both",
-      "title": "👨👩 🏆 טרגונה: מקסי סאנצ'ס שוב אלוף, ולסקו/אאוחניו אלופות",
-      "summary": "מקסי סאנצ'ס ופדה מוריניו ניצחו בקלות את אסברי/ברגמיני 6-1, 6-2 בגמר ה-Cupra FIP Finals בטרגונה (ספרד). מקסי סאנצ'ס זוכה בטורניר הזה בפעם השנייה ברצף – ב-2025 הוא זכה עם חוסה חימנס. בגמר הנשים ג'ימנה ולסקו ורקל אאוחניו (מדורגות 3) ניצחו את המדורגות ראשונות קלדרה/גואנאגה 6-3, 6-2. בגמר הזה אאוחניו ניצחה את קלדרה, השותפה שאיתה זכתה במלייה לפני כחודש. למה זה חשוב: זה הטורניר האחרון של עונת FIP, והאלופים מקבלים 225 נקודות דירוג.",
-      "matches": [
-        {
-          "winner": "מוריניו/מקסי סאנצ'ס",
-          "loser": "אסברי/ברגמיני",
-          "score": "6-1, 6-2"
-        },
-        {
-          "winner": "ולסקו/אאוחניו",
-          "loser": "קלדרה/גואנאגה",
-          "score": "6-3, 6-2"
-        }
-      ],
-      "source": {
-        "name": "StudyPadel – תוצאות Cupra FIP Finals 2026",
-        "url": "https://www.studypadel.com/tournaments/2026/cupra-fip-finals",
-        "lang": "אנגלית"
       }
     },
     {
