@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-07T07:32:44Z",
+  "updatedAt": "2026-12-07T09:32:00Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-champion-academy-name-2026-12-07",
+      "publishedAt": "2026-12-07T08:48:51Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: אקדמיה עם שם של אלוף – מה באמת קונים?",
+      "summary": "אנטואן טריקולה מ-Padel Magazine כותב על אקדמיות שנושאות שם של אלוף, כמו האקדמיה החדשה של אלחנדרו גלאן (נפתחת ב-4.1.2027). לדעתו, להתאמן באקדמיה של אלוף לא אומר להתאמן עם האלוף עצמו. הוא ממליץ לבדוק מי המאמן, כמה תלמידים יש לכל מאמן, ואיך בודקים את ההתקדמות. לדבריו, השם של האלוף הוא הבטחה – והאקדמיה צריכה לקיים אותה בכל אימון.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/creer-son-academie-que-vend-vraiment-le-nom-dun-champion/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-stupaczuk-sanz-2027-2026-12-07",
+      "publishedAt": "2026-12-07T08:20:51Z",
+      "category": "world",
+      "title": "🤝 סטופאצ'וק נשאר עם ג'ון סאנס גם ב-2027",
+      "summary": "פרנקו סטופאצ'וק אישר: הוא ימשיך לשחק עם ג'ון סאנס בעונה הבאה. הם התחילו לשחק יחד אחרי הקיץ, בטורניר P1 במדריד. מאז הגיעו לשני גמרים, חצי גמר אחד ושלושה רבעי גמר. סטופאצ'וק ביקש מ-Premier Padel ומ-FIP לפרסם כבר את לוח הטורנירים של 2027. מה הלאה: בגמר העונה בברצלונה המאמן על הספסל יהיה כריסטיאן אריאס, המאמן של סאנס.",
+      "source": {
+        "name": "Padel Magazine (ראיון ל-Mundo Deportivo)",
+        "url": "https://padelmagazine.fr/stupaczuk-confirme-quil-continuera-avec-jon-sanz-en-2027-lobjectif-est-de-poursuivre-avec-joni/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-el4set-augsburger-chingotto-brother-2026-12-07",
+      "publishedAt": "2026-12-07T08:12:04Z",
+      "category": "opinion",
+      "title": "💬 ראיון ב-el4Set: אוגסבורגר – \"צ'ינגוטו כמו אח קטן\"",
+      "summary": "לאו אוגסבורגר דיבר בראיון ל-el4Set על החברים שלו מארגנטינה. הוא אמר שהוא בודק מה שלום צ'ינגוטו אחרי משחקים וברגעים קשים, ושצ'ינגוטו הוא בשבילו \"כמו אח קטן\". לדבריו גם צ'ינגוטו וגם טאפיה אמרו לו מילים טובות אחרי משחקים נגדו. אוגסבורגר אמר שהוא מודה על החברות הזאת, למרות התחרות במגרש.",
+      "source": {
+        "name": "Padel Magazine (על ראיון של el4Set)",
+        "url": "https://padelmagazine.fr/leo-augsburger-se-confie-sur-sa-relation-avec-chingotto-je-le-considere-comme-un-petit-frere/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-eugenio-youngest-champion-cupra-finals-2026-12-07",
       "publishedAt": "2026-12-07T06:00:00Z",
@@ -139,30 +175,6 @@
       "source": {
         "name": "Padel Magazine (על ראיון ב-La Víbora Pádel)",
         "url": "https://padelmagazine.fr/nuria-rodriguez-les-decisions-arbitrales-nous-ont-penalisees-cest-un-point-que-le-circuit-doit-ameliorer/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-navarro-letter-mother-2026-12-05",
-      "publishedAt": "2026-12-05T08:32:04Z",
-      "category": "opinion",
-      "title": "💬 פאקיטו נבארו נפרד מהנבחרת במכתב לאמא שלו",
-      "summary": "פאקיטו נבארו (37) הודיע שהוא מפסיק לשחק בנבחרת ספרד – במכתב לאמא שלו. הוא קרא את המכתב על המגרש באגואדולסה (אלמריה), שם התחיל לשחק כילד. במכתב הוא נזכר במונדיאל הראשון שלו ב-2008, בגיל 19, ומודה לפדרציה, למאמנים ולחברים לנבחרת. 18 שנים בנבחרת, 9 אליפויות עולם ו-4 תארי עולם. מה הלאה: הוא ממשיך ב-Premier Padel ומשחק עם די נינו בגמר העונה בברצלונה.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/paquito-navarro-annonce-sa-retraite-internationale-dans-une-lettre-a-sa-mere-je-nai-jamais-oublie-dou-je-viens/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-galan-lebron-no-relationship-2026-12-05",
-      "publishedAt": "2026-12-05T08:20:42Z",
-      "category": "opinion",
-      "title": "💬 גלאן על לברון: \"אין בינינו שום קשר, חבל\"",
-      "summary": "אלה גלאן דיבר בראיון לערוץ Teledeporte בטקס של מגזין Esquire בספרד. הוא אמר שעד היום אין לו קשר עם השותף הקודם שלו חואן לברון, וש\"חבל\" שכך. לדבריו הם רק עמיתים ויריבים במגרש, אבל הוא עדיין מכבד אותו ואוהב אותו בגלל מה שעברו יחד. השניים נפרדו באביב 2024, אחרי שלוש עונות רצופות במקום הראשון בעולם. מה הלאה: גלאן חוזר מפציעה ביד ימין ומשחק עם צ'ינגוטו בגמר העונה בברצלונה (10–13.12) – ושם ייתכן חצי גמר מול לברון.",
-      "source": {
-        "name": "Padel Magazine (על ראיון של גלאן ל-Teledeporte)",
-        "url": "https://padelmagazine.fr/ale-galan-revient-sur-sa-relation-avec-juan-lebron-nous-navons-toujours-aucune-relation-cest-dommage/",
         "lang": "צרפתית"
       }
     },
