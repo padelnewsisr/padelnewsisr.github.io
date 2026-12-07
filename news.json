@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:33:42Z",
+  "updatedAt": "2026-12-07T14:34:17Z",
   "live": {},
   "items": [
     {
@@ -54,6 +54,18 @@
       "source": {
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836571/alejandra-alonso-pone-fin-a-su-etapa-en-la-gustavo-pratto-academy-tras-cinco-anos/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-libertaddigital-yanguas-goni-analysis-2026-12-07",
+      "publishedAt": "2026-12-07T10:37:53Z",
+      "category": "opinion",
+      "title": "💬 Libertad Digital: למה ינגואס בחר דווקא בגוני",
+      "summary": "לדעת העיתונאי סרחיו ולנטין ב-Libertad Digital, ינגואס (24) וגוני (20) הם אחד הזוגות המעניינים של 2027. לדבריו, לינגואס היה חסר שחקן שסוגר נקודות מלמעלה מול ארבעת הזוגות הטובים. גוני גבוה, חזק באוויר ואמיץ – וזה משחרר את ינגואס לבנות נקודות מצד ימין. לפי הכתבה, עם קוקי נייטו ינגואס הגיע לתקרה, למרות 67.6% ניצחונות וגמר במדריד P1. המטרה הראשונה שלהם: להיכנס לשמונה הזוגות המדורגים הראשונים.",
+      "source": {
+        "name": "Libertad Digital – סרחיו ולנטין",
+        "url": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-07/mike-yanguas-rompe-la-baraja-y-ficha-a-la-mayor-joya-del-padel-espanol-para-asaltar-el-numero-1-7502736/",
         "lang": "ספרדית"
       }
     },
@@ -348,7 +360,7 @@
   ],
   "rankings": {
     "date": "30.11.2026",
-    "checkedAt": "2026-12-07T12:33:11Z",
+    "checkedAt": "2026-12-07T14:34:17Z",
     "men": [
       {
         "rank": 1,
