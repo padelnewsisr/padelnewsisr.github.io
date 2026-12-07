@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-07T16:33:33Z",
+  "updatedAt": "2026-12-07T18:40:00Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-miami-p1-2027-us-wildcards-2026-12-07",
+      "publishedAt": "2026-12-07T16:16:23Z",
+      "category": "world",
+      "title": "🇺🇸 מיאמי P1 2027: כרטיסי כניסה לשחקנים אמריקאים",
+      "summary": "טורניר Premier Padel במיאמי פותח דרך חדשה לשחקנים מארה\"ב. בשיתוף עם התאחדות הפאדל האמריקאית (USA Padel) יוצא פרויקט \"Road to Miami\": שחקנים אמריקאים יוכלו לזכות בכרטיסי כניסה (wild cards) להגרלות הטורניר. הכללים ומספר הכרטיסים יפורסמו בשבועות הקרובים. מה הלאה: מיאמי P1 ייערך ב-22–28 במרץ 2027 – העצירה היחידה של הסבב בארה\"ב.",
+      "source": {
+        "name": "Padel Magazine (הודעה לעיתונות)",
+        "url": "https://padelmagazine.fr/miami-premier-padel-p1-2027-des-wild-cards-pour-accelerer-le-developpement-du-padel-americain/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-augsburger-career-best-5-2026-12-07",
       "publishedAt": "2026-12-07T12:42:54Z",
@@ -316,80 +328,80 @@
     }
   ],
   "rankings": {
-    "date": "30.11.2026",
-    "checkedAt": "2026-12-07T14:34:17Z",
+    "date": "07.12.2026",
+    "checkedAt": "2026-12-07T18:40:00Z",
     "men": [
       {
         "rank": 1,
         "name": "ארטורו קואייו",
         "country": "ESP",
-        "points": 20320
+        "points": 18820
       },
       {
         "rank": 1,
         "name": "אגוסטין טאפיה",
         "country": "ARG",
-        "points": 20320
+        "points": 18820
       },
       {
         "rank": 3,
         "name": "אלחנדרו גלאן",
         "country": "ESP",
-        "points": 12880
+        "points": 11980
       },
       {
         "rank": 3,
         "name": "פדריקו צ'ינגוטו",
         "country": "ARG",
-        "points": 12880
+        "points": 11980
       },
       {
         "rank": 5,
         "name": "חואן לברון",
         "country": "ESP",
-        "points": 8200
+        "points": 8020
       },
       {
         "rank": 5,
         "name": "לאנדרו אוגסבורגר",
         "country": "ARG",
-        "points": 8200
+        "points": 8020
       },
       {
         "rank": 7,
         "name": "פרנקו סטופצ'וק",
         "country": "ARG",
-        "points": 6000
+        "points": 5490
       },
       {
         "rank": 8,
-        "name": "פקיטו נבארו",
+        "name": "מיגל יאנגואס",
         "country": "ESP",
-        "points": 4900
+        "points": 4680
       },
       {
         "rank": 9,
-        "name": "מיגל יאנגואס",
+        "name": "פקיטו נבארו",
         "country": "ESP",
-        "points": 4860
+        "points": 4522
       },
       {
         "rank": 10,
-        "name": "מרטין די נֶנו",
-        "country": "ARG",
-        "points": 4850
+        "name": "ז'ון סאנס",
+        "country": "ESP",
+        "points": 4425
       },
       {
         "rank": 11,
-        "name": "ז'ון סאנס",
-        "country": "ESP",
-        "points": 4780
+        "name": "מרטין די נֶנו",
+        "country": "ARG",
+        "points": 4295
       },
       {
         "rank": 12,
         "name": "פראן גררו",
         "country": "ESP",
-        "points": 4430
+        "points": 4205
       },
       {
         "rank": 13,
@@ -405,39 +417,39 @@
       },
       {
         "rank": 15,
-        "name": "חבייר לאל",
-        "country": "ESP",
-        "points": 3800
-      },
-      {
-        "rank": 16,
         "name": "חואן טייו",
         "country": "ARG",
         "points": 3760
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "לוקאס ברגמיני",
         "country": "BRA",
-        "points": 3750
+        "points": 3615
       },
       {
-        "rank": 18,
-        "name": "קוקי נייטו",
-        "country": "ESP",
-        "points": 3690
-      },
-      {
-        "rank": 19,
-        "name": "מומו גונסלס",
-        "country": "ESP",
-        "points": 3670
-      },
-      {
-        "rank": 20,
+        "rank": 17,
         "name": "מקסי ארסה",
         "country": "ARG",
         "points": 3600
+      },
+      {
+        "rank": 18,
+        "name": "חבייר לאל",
+        "country": "ESP",
+        "points": 3575
+      },
+      {
+        "rank": 19,
+        "name": "חואנלו אסברי",
+        "country": "ESP",
+        "points": 3490
+      },
+      {
+        "rank": 20,
+        "name": "מומו גונסלס",
+        "country": "ESP",
+        "points": 3470
       }
     ],
     "women": [
@@ -445,121 +457,121 @@
         "rank": 1,
         "name": "ג'מה טריאי",
         "country": "ESP",
-        "points": 15460
+        "points": 14740
       },
       {
         "rank": 1,
         "name": "דלפי ברעה",
         "country": "ARG",
-        "points": 15460
+        "points": 14740
       },
       {
         "rank": 3,
         "name": "ביאה גונסלס",
         "country": "ESP",
-        "points": 14080
+        "points": 12760
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "פאולה חוסמריה",
         "country": "ESP",
-        "points": 13180
+        "points": 12760
+      },
+      {
+        "rank": 5,
+        "name": "אנדראה אוסטרו",
+        "country": "ESP",
+        "points": 12320
       },
       {
         "rank": 5,
         "name": "אריאנה סאנצ'ס",
         "country": "ESP",
-        "points": 12920
-      },
-      {
-        "rank": 6,
-        "name": "אנדראה אוסטרו",
-        "country": "ESP",
-        "points": 12720
+        "points": 12320
       },
       {
         "rank": 7,
         "name": "קלאודיה פרננדס",
         "country": "ESP",
-        "points": 11570
+        "points": 10160
       },
       {
         "rank": 8,
         "name": "מרטינה קלבו",
         "country": "ESP",
-        "points": 9740
+        "points": 9515
       },
       {
         "rank": 9,
         "name": "סופיה אראוז'ו",
         "country": "POR",
-        "points": 5680
+        "points": 5370
       },
       {
         "rank": 10,
         "name": "קלאודיה ינסן",
         "country": "ARG",
-        "points": 5265
+        "points": 4950
       },
       {
         "rank": 11,
         "name": "מרתה אורטגה",
         "country": "ESP",
-        "points": 4950
+        "points": 4725
       },
       {
         "rank": 12,
         "name": "תמרה איקרדו",
         "country": "ESP",
-        "points": 4785
+        "points": 4515
       },
       {
         "rank": 13,
         "name": "מרינה גינרט",
         "country": "ESP",
-        "points": 4020
+        "points": 3800
       },
       {
         "rank": 14,
         "name": "אלחנדרה אלונסו",
         "country": "ESP",
-        "points": 3690
+        "points": 3470
       },
       {
         "rank": 15,
         "name": "אלחנדרה סלסר",
         "country": "ESP",
-        "points": 3330
+        "points": 3110
       },
       {
         "rank": 16,
-        "name": "ורוניקה וירסדה",
+        "name": "ביאטריס קלדרה",
         "country": "ESP",
-        "points": 3180
+        "points": 2995
       },
       {
         "rank": 17,
-        "name": "ארנצאסו אוסורו",
-        "country": "ARG",
-        "points": 3135
+        "name": "ורוניקה וירסדה",
+        "country": "ESP",
+        "points": 2990
       },
       {
         "rank": 18,
-        "name": "נוריה רודריגס",
+        "name": "ראקל אאוחניו",
         "country": "ESP",
-        "points": 2965
+        "points": 2960
       },
       {
         "rank": 19,
-        "name": "ג'וליה דל פוצו",
-        "country": "ITA",
-        "points": 2910
+        "name": "ארנצאסו אוסורו",
+        "country": "ARG",
+        "points": 2955
       },
       {
         "rank": 20,
-        "name": "ביאטריס קלדרה",
+        "name": "נוריה רודריגס",
         "country": "ESP",
-        "points": 2905
+        "points": 2940
       }
     ],
     "ilpa": {
