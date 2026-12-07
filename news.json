@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-07T20:32:40Z",
+  "updatedAt": "2026-12-07T22:32:32Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-guichard-70-world-2026-12-07",
+      "publishedAt": "2026-12-07T20:53:24Z",
+      "category": "world",
+      "title": "🇫🇷 דילן גישאר: מקום 70 בעולם – שיא אישי",
+      "summary": "הצרפתי דילן גישאר (26, שמאלי) סיים את עונת 2026 במקום 70 בדירוג העולמי של FIP. זה השיא שלו בקריירה. לפני 2026 הוא אף פעם לא היה בטופ 100. השנה: 56 ניצחונות ב-85 משחקים ו-2 תארים עם הבלגי קלמנט חינס (FIP Bronze הוטן ו-FIP Silver פלרמו). מה הלאה: לפי Padel Magazine, המטרה ב-2027 היא טופ 50 – שיא לפאדל הצרפתי (בנג'מן טיסון הגיע למקום 57 ב-2023).",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/dylan-guichard-70e-mondial-en-route-vers-un-top-50-historique-pour-le-padel-francais/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-miami-p1-2027-us-wildcards-2026-12-07",
       "publishedAt": "2026-12-07T16:16:23Z",
