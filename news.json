@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T03:31:47Z",
+  "updatedAt": "2026-12-08T07:32:34Z",
   "live": {},
   "items": [
+    {
+      "id": "calendar-where-to-watch-premier-padel-finals-2026",
+      "publishedAt": "2026-12-07T23:26:05Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות את גמר העונה בברצלונה",
+      "summary": "גמר העונה של Premier Padel בברצלונה: 10–13.12, באולם פלאו סנט ג'ורדי. 📺 Red Bull TV משדר בחינם את כל המשחקים, מרבע הגמר ועד הגמרים. לפי El Neverazo, ישראל לא נמצאת ברשימת המדינות החסומות. בספרד: גם Movistar Plus+. באמריקה הלטינית: ESPN / Disney+. במזרח התיכון, צפון אפריקה וארה\"ב: beIN Sports. באיטליה: Sky. בפורטוגל: Sport TV. במדינות בלי ערוץ: יוטיוב של Premier Padel. שעון ישראל: רבעי הגמר ב-10.12 וב-11.12 מ-14:00. המשחק שאסור לפספס: טאפיה/קואייו נגד נבארו/די נינו, חמישי 10.12, אחרי 18:00. חצאי הגמר בשבת 12.12 מ-12:00. הגמרים ביום ראשון 13.12: הנשים לא לפני 17:00, ואחריהן הגברים.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/horarios-donde-ver-premier-padel-finals-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padeladdict-finals-prize-money-2026-12-08",
       "publishedAt": "2026-12-07T23:05:47Z",
@@ -118,18 +130,6 @@
       }
     },
     {
-      "id": "calendar-where-to-watch-premier-padel-finals-2026",
-      "publishedAt": "2026-12-07T10:02:32Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את גמר העונה בברצלונה",
-      "summary": "גמר העונה של Premier Padel בברצלונה: 10–13.12. 📺 ב-Red Bull TV בחינם עד 31.12. ישראל לא נמצאת ברשימת המדינות החסומות שמפרסם El Neverazo. בספרד: גם Movistar Plus+. בצרפת, בלגיה, הולנד ושווייץ: Canal+. באמריקה הלטינית: ESPN / Disney+. במדינות בלי ערוץ: יוטיוב של Premier Padel. המשחק שאסור לפספס: טאפיה/קואייו נגד נבארו/די נינו, חמישי 10.12, לא לפני 18:00. לפי Padel Addict: חצאי הגמר בשבת 12.12 מ-12:00, הגמרים ביום ראשון 13.12 – הנשים לא לפני 17:00 ואחריהן הגברים. הכול באולם פלאו סנט ג'ורדי.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/premier-padel-finals-2026-horarios-y-donde-ver-los-partidos-en-directo/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-rcc-league-russia-2026-12-07",
       "publishedAt": "2026-12-07T09:40:54Z",
       "category": "opinion",
@@ -222,25 +222,6 @@
         "name": "Padel Magazine – בנג'מין דופואי",
         "url": "https://padelmagazine.fr/p2000-orleans-et-rivesaltes-retour-sur-un-week-end-marque-par-la-demonstration-de-mansart-bognard-et-le-record-de-boronad-huard-de-la-marre/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-eugenio-youngest-champion-cupra-finals-2026-12-07",
-      "publishedAt": "2026-12-07T06:00:00Z",
-      "category": "world",
-      "title": "⭐ בת 18 בלבד: ראקל אאוחניו – האלופה הצעירה בהיסטוריה",
-      "summary": "ראקל אאוחניו, בת 18, היא האלופה הצעירה ביותר בתולדות ה-Cupra FIP Finals. עם ג'ימנה ולסקו (22) היא ניצחה בגמר בטרגונה את קלדרה/גואנאגה 6-3, 6-2. בכל הטורניר הן הפסידו רק מערכה אחת, בחצי הגמר. אאוחניו סיימה את 2026 עם 7 תארים בסבב Cupra FIP. למה זה חשוב: כוכבת צעירה חדשה בפאדל הספרדי.",
-      "profile": {
-        "icon": "⭐",
-        "flag": "🇪🇸",
-        "name": "ראקל אאוחניו",
-        "line": "אלופת Cupra FIP Finals בגיל 18",
-        "stat": "7 תארים בסבב Cupra FIP ב-2026"
-      },
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836555/raquel-eugenio-y-jimena-velasco-conquistan-tarragona-y-cierran-el-ano-con-un-titulo-de-oro/",
-        "lang": "ספרדית"
       }
     },
     {
