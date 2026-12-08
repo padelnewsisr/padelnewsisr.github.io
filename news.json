@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-08T20:34:14Z",
+  "updatedAt": "2026-12-08T22:32:44Z",
   "live": {},
   "items": [
+    {
+      "id": "world-actupadel-arce-leal-pair-2027-2026-12-08",
+      "publishedAt": "2026-12-08T21:57:54Z",
+      "category": "world",
+      "title": "🔄 זוג חדש ל-2027: ארסה ולאל יחד?",
+      "summary": "לפי דיווח, מקסי ארסה וחאבי לאל ישחקו יחד ב-2027. ארסה במקום 17 בעולם ולאל במקום 18 – יחד 7,175 נקודות. לאל החמיץ את גמר העונה בברצלונה בהפרש של 25 נקודות בלבד מארסה. השחקנים עוד לא אישרו בעצמם. מה הלאה: ארסה משחק עכשיו עם חואן טיו, ולאל שיחק עם פראן גררו.",
+      "source": {
+        "name": "Actu Padel (לפי Veinte Diez Padel)",
+        "url": "https://actu-padel.com/en/javi-leal-maxi-arce-pair-2027/",
+        "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fip-promises-2027-france-2026-12-08",
+      "publishedAt": "2026-12-08T21:05:21Z",
+      "category": "world",
+      "title": "🧒 FIP Promises 2027: ארבעה טורנירי צעירים בצרפת",
+      "summary": "בצרפת יתקיימו ב-2027 ארבעה טורנירים של FIP Promises – הסבב הבינלאומי לשחקנים צעירים. התאריכים: ליון 19–21.2, מנוסק 16–18.4, פריז 16–18.7 (הטורניר הבכיר ביותר מהארבעה) וטארב 22–24.10. זה לוח שנה זמני, ו-FIP עוד צריכה לאשר אותו.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-promises-2027-quatre-tournois-en-france-de-lyon-a-tarbes-en-passant-par-manosque-et-paris/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-arce-leal-top8-2026-12-08",
+      "publishedAt": "2026-12-08T20:31:31Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: ארסה/לאל יכולים להגיע לטופ 8?",
+      "summary": "לדעת פרנק ביניסטי ב-Padel Magazine, לזוג ארסה/לאל יש בסיס חזק. ארסה שמאלי שמשחק בצד ימין, ולאל ימני שמשחק בצד שמאל – שניהם יכולים לתקוף באמצע. שניהם בגובה 1.75 מטר, לכן לדעתו הם יסמכו על מהירות. הוא מציין שגם טיו/גררו עשויים להיות זוג חדש, אבל שום דבר עוד לא רשמי.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/mercato-2027-arce-leal-une-nouvelle-paire-pour-bousculer-le-top-8-mondial/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fip-2027-france-calendar-2026-12-08",
       "publishedAt": "2026-12-08T17:30:19Z",
@@ -132,18 +168,6 @@
         "name": "Padel Addict",
         "url": "https://www.padeladdict.com/premios-premier-padel-finals/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-guichard-70-world-2026-12-07",
-      "publishedAt": "2026-12-07T20:53:24Z",
-      "category": "world",
-      "title": "🇫🇷 דילן גישאר: מקום 70 בעולם – שיא אישי",
-      "summary": "הצרפתי דילן גישאר (26, שמאלי) סיים את עונת 2026 במקום 70 בדירוג העולמי של FIP. זה השיא שלו בקריירה. לפני 2026 הוא אף פעם לא היה בטופ 100. השנה: 56 ניצחונות ב-85 משחקים ו-2 תארים עם הבלגי קלמנט חינס (FIP Bronze הוטן ו-FIP Silver פלרמו). מה הלאה: לפי Padel Magazine, המטרה ב-2027 היא טופ 50 – שיא לפאדל הצרפתי (בנג'מן טיסון הגיע למקום 57 ב-2023).",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/dylan-guichard-70e-mondial-en-route-vers-un-top-50-historique-pour-le-padel-francais/",
-        "lang": "צרפתית"
       }
     },
     {
