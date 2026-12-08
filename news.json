@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-08T07:32:34Z",
+  "updatedAt": "2026-12-08T09:32:30Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fip-ranking-josemaria-3-coki-out-2026-12-08",
+      "publishedAt": "2026-12-08T08:13:52Z",
+      "category": "world",
+      "title": "📉 קוקי נייטו יצא מהטופ 20 בעולם",
+      "summary": "דירוג FIP החדש יצא, והפתעה אחת בולטת: קוקי נייטו ירד 3 מקומות, למקום 21. פאולה חוסמריה חזרה למקום 3 בעולם, יחד עם ביאה גונסלס (12,760 נקודות). אצל הגברים: ינגואס עלה למקום 8, ז'ון סאנס נכנס לטופ 10, ודי נינו ירד למקום 11. חואנלו אסברי במקום 19 – השיא של הקריירה שלו. מה הלאה: גמר העונה בברצלונה (10–13.12) ישנה שוב את הדירוג האחרון של 2026.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/classement-fip-paula-josemaria-retrouve-la-3e-place-mondiale-coki-nieto-sort-du-top-20/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-keny-valigiani-15-interview-2026-12-08",
+      "publishedAt": "2026-12-08T07:40:00Z",
+      "category": "opinion",
+      "title": "💬 בן 15 שעזב את הבית בגיל 12 בשביל הפאדל",
+      "summary": "ראיון ב-Padel Magazine (פרנק ביניסטי) עם קני ואליג'יאני פלנטן, שחקן צרפתי בן 15. הוא מספר שעזב את הבית בגיל 12 כדי להתאמן במרכז הלאומי בווישי, ואומר שזו הייתה \"בחירה מחושבת\". לדבריו, הראש הוא בערך 70% מהפאדל, והדבר שהוא הכי צריך לשפר הוא שליטה בתסכול אחרי טעויות. החודש הוא זכה בשני טורנירי P500 וקפץ בדירוג הצרפתי ממקום 819 ל-629. המטרה שלו: בסוף להגיע לסבב המקצועני.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/keny-valigiani-falentin-15-ans-je-suis-parti-de-chez-moi-a-12-ans-pour-atteindre-mes-objectifs-le-top-200-dans-le-viseur/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "calendar-where-to-watch-premier-padel-finals-2026",
       "publishedAt": "2026-12-07T23:26:05Z",
@@ -154,30 +178,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-finals-unlikely-pairs-history-2026-12-07",
-      "publishedAt": "2026-12-07T08:36:16Z",
-      "category": "world",
-      "title": "🎯 גמר העונה: הזוגות המפתיעים בהיסטוריה של הטורניר",
-      "summary": "לגמר העונה עולים לפי דירוג אישי, לא לפי זוג. לכן לפעמים נוצרים זוגות חדשים לטורניר אחד. השנה בברצלונה ישחקו יחד ינגואס וגררו, וטריאי תשחק עם אלחנדרה סלסר כי דלפי ברעה לא משחקת. ב-2022 צ'ינגוטו ודי נינו התאחדו והגיעו עד הגמר. ב-2024 ברעה שיחקה עם ורוניקה וירסדה וזכתה במקום השלישי.",
-      "source": {
-        "name": "Padel Magazine (בנז'מן דופוי)",
-        "url": "https://padelmagazine.fr/premier-padel-finals-ces-paires-improbables-qui-ont-marque-lhistoire-du-tournoi-des-maitres-de-paquito-rico-en-passant-par-di-nenno-chingotto/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-stupaczuk-sanz-2027-2026-12-07",
-      "publishedAt": "2026-12-07T08:20:51Z",
-      "category": "world",
-      "title": "🤝 סטופאצ'וק נשאר עם ג'ון סאנס גם ב-2027",
-      "summary": "פרנקו סטופאצ'וק אישר: הוא ימשיך לשחק עם ג'ון סאנס בעונה הבאה. הם התחילו לשחק יחד אחרי הקיץ, בטורניר P1 במדריד. מאז הגיעו לשני גמרים, חצי גמר אחד ושלושה רבעי גמר. סטופאצ'וק ביקש מ-Premier Padel ומ-FIP לפרסם כבר את לוח הטורנירים של 2027. מה הלאה: בגמר העונה בברצלונה המאמן על הספסל יהיה כריסטיאן אריאס, המאמן של סאנס.",
-      "source": {
-        "name": "Padel Magazine (ראיון ל-Mundo Deportivo)",
-        "url": "https://padelmagazine.fr/stupaczuk-confirme-quil-continuera-avec-jon-sanz-en-2027-lobjectif-est-de-poursuivre-avec-joni/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-el4set-augsburger-chingotto-brother-2026-12-07",
       "publishedAt": "2026-12-07T08:12:04Z",
       "category": "opinion",
@@ -186,41 +186,6 @@
       "source": {
         "name": "Padel Magazine (על ראיון של el4Set)",
         "url": "https://padelmagazine.fr/leo-augsburger-se-confie-sur-sa-relation-avec-chingotto-je-le-considere-comme-un-petit-frere/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-padelmagazine-p2000-rivesaltes-men-2026-12-07",
-      "publishedAt": "2026-12-07T08:00:47Z",
-      "category": "results",
-      "gender": "both",
-      "title": "👨👩 😮 בן 15 בלבד זוכה ב-P2000, ומנסאר/בונייאר שולטות",
-      "summary": "סשה וארד דה לה מאר, בן 15, הוא הזוכה הצעיר ביותר אי פעם בטורניר P2000 בצרפת. הוא ויואן בורונאד (מדורגים 4) זכו בטורניר בריבזאלט. בגמר הם ניצחו את סקטנה/סואסקון (מדורגים 2) 6-3, 6-1. בחצי הגמר הם חזרו מפיגור במערכה וניצחו את המדורגים ראשונים באסו/קורן 3-6, 6-3, 6-2. לפי Padel Magazine, ליריבים בגמר חסרה רעננות אחרי שני משחקים של שלוש מערכות. ובנשים, באורלאן: בונייאר/מנסאר (מדורגות 1) זכו בגמר 6-3, 6-0 על דנשו/סירז'ן (מדורגות 3), תוך 46 דקות בלבד.",
-      "matches": [
-        {
-          "winner": "בורונאד/וארד דה לה מאר",
-          "loser": "סקטנה/סואסקון",
-          "score": "6-3, 6-1"
-        },
-        {
-          "winner": "בונייאר/מנסאר",
-          "loser": "דנשו/סירז'ן",
-          "score": "6-3, 6-0"
-        },
-        {
-          "winner": "בורונאד/וארד דה לה מאר",
-          "loser": "באסו/קורן",
-          "score": "3-6, 6-3, 6-2"
-        },
-        {
-          "winner": "בורונאד/וארד דה לה מאר",
-          "loser": "מארי/אוגונק",
-          "score": "6-4, 6-7, 7-5"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine – בנג'מין דופואי",
-        "url": "https://padelmagazine.fr/p2000-orleans-et-rivesaltes-retour-sur-un-week-end-marque-par-la-demonstration-de-mansart-bognard-et-le-record-de-boronad-huard-de-la-marre/",
         "lang": "צרפתית"
       }
     },
