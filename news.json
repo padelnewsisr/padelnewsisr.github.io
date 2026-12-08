@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:32:08Z",
+  "updatedAt": "2026-12-08T12:34:06Z",
   "live": {},
   "items": [
     {
@@ -150,6 +150,18 @@
       "source": {
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/creer-son-academie-que-vend-vraiment-le-nom-dun-champion/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-finals-unlikely-pairs-history-2026-12-07",
+      "publishedAt": "2026-12-07T08:36:16Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: זוגות מפתיעים בגמר העונה – זו מסורת",
+      "summary": "לפי Padel Magazine, כמעט בכל שנה יש בגמר העונה זוגות לא צפויים. הסיבה: רק 16 השחקנים הטובים בדירוג העונה עולים, ולפעמים לשחקן אין בן זוג שעלה איתו. דוגמאות מהעבר: צ'ינגוטו ודי נינו הגיעו יחד לגמר ב-2022, וברעה ווירסדה זכו במקום השלישי ב-2024. השנה: ינגואס וגררו משחקים יחד, ושניהם רגילים לשחק בצד ימין. וטריאי חוזרת לשחק עם סלסר, בטורניר האחרון של סלסר בקריירה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/premier-padel-finals-ces-paires-improbables-qui-ont-marque-lhistoire-du-tournoi-des-maitres-de-paquito-rico-en-passant-par-di-nenno-chingotto/",
         "lang": "צרפתית"
       }
     },
