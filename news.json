@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T16:34:27Z",
+  "updatedAt": "2026-12-08T18:32:27Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fip-2027-france-calendar-2026-12-08",
+      "publishedAt": "2026-12-08T17:30:19Z",
+      "category": "world",
+      "title": "🗓️ צרפת 2027: 15 טורנירי FIP, כולל פלטינום בליון",
+      "summary": "איגוד הטניס הצרפתי פרסם את לוח 2027: 15 טורנירי FIP בצרפת, מינואר עד נובמבר. יש 8 טורנירי ברונזה, 5 סילבר (אחד עוד לא סופי), גולד אחד בברסט (3–9.5) ופלטינום אחד בליון (11–17.10). העונה בצרפת נפתחת בסילבר בקאן (18–24.1). בנוסף, 2 טורנירי Premier Padel: בורדו P2 (14–20.6) ו-Paris Major (6–12.9). למה זה חשוב: FIP עוד צריכה לאשר את התאריכים.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/calendrier-fip-2027-les-premieres-dates-devoilees-en-france-de-caen-a-lyon-en-passant-par-brest/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fip-ranking-french-guichard-chamisso-mansart-2026-12-08",
       "publishedAt": "2026-12-08T15:14:38Z",
