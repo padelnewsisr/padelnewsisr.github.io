@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T09:32:30Z",
+  "updatedAt": "2026-12-08T12:32:08Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-neop-370k-games-night-morning-2026-12-08",
+      "publishedAt": "2026-12-08T11:46:00Z",
+      "category": "world",
+      "title": "🎯 370 אלף משחקי פאדל: 7% מתחילים אחרי 22:00",
+      "summary": "חברת Neop בדקה 370,000 משחקי פאדל ב-291 מועדונים בצרפת, בלגיה ושווייץ בשנת 2026. רוב המשחקים (43%) מתחילים בין 17:00 ל-21:00. רק 5.9% מהמשחקים מתחילים לפני 9:00 בבוקר, ו-7.3% מתחילים אחרי 22:00 בלילה. החברה מעריכה שמגרשים ריקים בבוקר שווים יותר מ-10 מיליון יורו בשנה בצרפת. למה זה חשוב: לפי הנתונים, בבוקר יש הרבה מגרשים פנויים – ומועדונים יכולים להרוויח מזה.",
+      "source": {
+        "name": "Padel Magazine (הודעה לעיתונות של Neop)",
+        "url": "https://padelmagazine.fr/plus-de-10-millions-deuros-dorment-encore-dans-les-clubs-rien-que-le-matin-ce-que-370-000-parties-de-padel-nous-revelent/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fip-ranking-josemaria-3-coki-out-2026-12-08",
       "publishedAt": "2026-12-08T08:13:52Z",
@@ -106,42 +118,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-arce-libaak-alfonso-finals-debut-2026-12-07",
-      "publishedAt": "2026-12-07T11:50:00Z",
-      "category": "world",
-      "title": "🆕 שלושה ארגנטינאים חדשים בגמר העונה: ארסה, ליבאק ואלפונסו",
-      "summary": "שלושה שחקנים משחקים בפעם הראשונה בגמר העונה של Premier Padel בברצלונה: מקסי ארסה, טינו ליבאק וגונסה אלפונסו. בדירוג העונה אלפונסו במקום 13, ליבאק במקום 14 וארסה במקום 16. ליבאק ואלפונסו משחקים יחד: הגיעו לחצי גמר במדריד, בכווית ובמקסיקו, ולגמר בדובאי. ארסה הגיע עם חואן טייו לגמר המייג'ור בכווית – התוצאה הטובה שלו השנה. מה הלאה: ארסה/טייו נגד לברון/אוגסבורגר, ואלפונסו/ליבאק נגד גלאן/צ'ינגוטו, ברבע הגמר ב-11.12.",
-      "source": {
-        "name": "Padel Magazine (בנז'מן דופוי)",
-        "url": "https://padelmagazine.fr/arce-libaak-et-alfonso-les-trois-nouveaux-visages-des-premier-padel-finals/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padeladdict-yanguas-goni-new-pair-2027-2026-12-07",
-      "publishedAt": "2026-12-07T11:41:31Z",
-      "category": "world",
-      "title": "🤝 זוג חדש ל-2027: ינגואס וגוני משחקים יחד",
-      "summary": "מייק ינגואס ואיימר גוני יהיו זוג בסבב Premier Padel בעונת 2027. שניהם ספרדים וצעירים. ינגואס נפרד מקוקי נייטו, וגוני נפרד מאדו אלונסו. לפי Padel Addict, ינגואס סיים את 2026 בערך במקום 11 בעולם. המטרה הראשונה שלהם: להיכנס לשמונה הזוגות המדורגים הראשונים.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/yanguas-goni-nueva-pareja-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-alejandra-alonso-leaves-pratto-academy-2026-12-07",
-      "publishedAt": "2026-12-07T11:00:40Z",
-      "category": "world",
-      "title": "👋 אלחנדרה אלונסו עוזבת את האקדמיה של גוסטבו פראטו",
-      "summary": "אלחנדרה אלונסו (מקום 14 בעולם) הודיעה שהיא עוזבת את האקדמיה של גוסטבו פראטו אחרי חמש שנים. היא הגיעה לשם כילדה. היא הודתה למאמנים גוסטבו פראטו ורודרי קאסאדו. עוד לא ידוע לאן היא עוברת. מה הלאה: היא עוד לא סיפרה איפה תתאמן בעונה הבאה.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836571/alejandra-alonso-pone-fin-a-su-etapa-en-la-gustavo-pratto-academy-tras-cinco-anos/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-libertaddigital-yanguas-goni-analysis-2026-12-07",
       "publishedAt": "2026-12-07T10:37:53Z",
       "category": "opinion",
@@ -174,6 +150,18 @@
       "source": {
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/creer-son-academie-que-vend-vraiment-le-nom-dun-champion/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-mundodeportivo-stupaczuk-sanz-2027-calendar-2026-12-07",
+      "publishedAt": "2026-12-07T08:20:51Z",
+      "category": "opinion",
+      "title": "💬 סטופאצ'וק: \"ממשיכים עם ז'וני\" – ומבקש לוח שנה ל-2027",
+      "summary": "פרנקו סטופאצ'וק אמר בראיון ל-Mundo Deportivo שהוא ימשיך לשחק עם ז'ון סאנס גם ב-2027. לדבריו, המטרה היא להמשיך יחד ולהתכונן לעונה הבאה. הוא גם ביקר את Premier Padel ואת FIP: עדיין אין לוח טורנירים רשמי ל-2027, והשחקנים צריכים אותו כדי לתכנן. הראיון נעשה בגמר ליגת RCC ברוסיה. מה הלאה: בגמר העונה בברצלונה המאמן של סאנס, כריסטיאן אריאס, יישב על הספסל שלהם.",
+      "source": {
+        "name": "Padel Magazine (על ראיון ב-Mundo Deportivo)",
+        "url": "https://padelmagazine.fr/stupaczuk-confirme-quil-continuera-avec-jon-sanz-en-2027-lobjectif-est-de-poursuivre-avec-joni/",
         "lang": "צרפתית"
       }
     },
