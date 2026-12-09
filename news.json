@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:33:49Z",
+  "updatedAt": "2026-12-09T14:33:01Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -28,6 +28,30 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padeladdict-palau-sant-jordi-conditions-finals-2026-12-09",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Addict: מה המגרש בפאלאו סנט ג'ורדי מגלה",
+      "summary": "העיתונאית אדריאנה דיאס פרס ב-Padel Addict מנתחת את התנאים בגמר העונה בברצלונה. לדבריה, יש מגרש אחד בלבד באולם סגור, אותו משטח כמו ב-2025, ולכן כל המשחקים נערכים באותם תנאים. היא מזכירה שבאולם הזה היו גם הפתעות: ב-2024 הזוג מספר 1 הפסיד בגמר. לדעתה כדאי לשים לב לטעויות בתחילת המשחקים, ולזוגות החדשים – כמו גררו/ינגואס וטריאי/סלאזר – אחרי המערכה הראשונה.",
+      "source": {
+        "name": "Padel Addict – אדריאנה דיאס פרס",
+        "url": "https://www.padeladdict.com/finals-barcelona-condiciones-clima-pista-bola/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-calvo-fernandez-2027-continuity-2026-12-09",
+      "publishedAt": "2026-12-09T13:39:48Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: קאלבו ופרננדס – היציבות בתוך הסערה",
+      "summary": "לפי Padel Magazine, מרטינה קאלבו (18) וקלאודיה פרננדס (20) ימשיכו לשחק יחד גם ב-2027. העיתון מסתמך על דיווחים בספרד, ועדיין אין הודעה רשמית. לדעת הכותב, הן הזוג היחיד מבין ארבעת הזוגות הטובים בעולם שלא נפרד. הן זכו ב-3 תארים בפחות מחצי שנה, וכך יוכלו לשפר את המשחק בחורף במקום לבנות זוג חדש.",
+      "source": {
+        "name": "Padel Magazine – מאסאו זרהאט",
+        "url": "https://www.padel-magazine.co.uk/Martina-Calvo-and-Claudia-Fernandez%3A-Continuity-as-a-strength-in-a-women%27s-circuit-undergoing-a-revolution/",
+        "lang": "אנגלית"
+      }
+    },
     {
       "id": "world-padelspain-dagestan-makhachev-hasbulla-padel-2026-12-09",
       "publishedAt": "2026-12-09T12:12:37Z",
@@ -85,6 +109,18 @@
       "source": {
         "name": "Padel Addict",
         "url": "https://www.padeladdict.com/tello-arce-2027-cambio-cromos/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-okdiario-galan-returns-finals-salazar-last-dance-2026-12-09",
+      "publishedAt": "2026-12-09T10:13:35Z",
+      "category": "world",
+      "title": "💪 גלאן חוזר למגרש אחרי כמעט חודשיים",
+      "summary": "אלחנדרו גלאן נפצע באצבע של יד ימין בסוף אוקטובר. הוא החמיץ את המייג'ור בכווית, את P1 בדובאי ואת מונדיאל הפאדל. ביום שישי הוא חוזר עם צ'ינגוטו בגמר העונה בברצלונה, נגד אלפונסו/ליבאק במשחק האחרון של היום. לפי OKDiario, גמר העונה הוא גם הטורניר האחרון של אלחנדרה סלאזר, שמשחקת בו עם ג'מה טריאי.",
+      "source": {
+        "name": "OKDiario – טוני סנחואן",
+        "url": "https://okdiario.com/deportes/ale-galan-regresa-pistas-casi-dos-meses-despues-unas-finals-last-dance-salazar-triay-21363366",
         "lang": "ספרדית"
       }
     },
