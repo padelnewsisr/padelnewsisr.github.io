@@ -1,7 +1,81 @@
 {
-  "updatedAt": "2026-12-09T07:33:54Z",
-  "live": {},
+  "updatedAt": "2026-12-09T09:32:45Z",
+  "live": {
+    "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
+    "date": "2026-12-10",
+    "note": "📺 איפה לראות: Red Bull TV. המשחקים בפאלאו סנט ג'ורדי.",
+    "matches": [
+      {
+        "time": "14:00",
+        "what": "👩 חוסמריה/גונסלס נגד אלונסו/גינרט",
+        "result": ""
+      },
+      {
+        "time": "",
+        "what": "👨 גררו/ינגואס נגד סטופאצ'וק/סאנס (אחרי המשחק הקודם)",
+        "result": ""
+      },
+      {
+        "time": "18:00",
+        "what": "👩 אורטגה/אראוז'ו נגד טריאי/סלאזר (לא לפני 18:00)",
+        "result": ""
+      },
+      {
+        "time": "",
+        "what": "👨 טאפיה/קואייו נגד נבארו/די נינו (אחרי המשחק הקודם)",
+        "result": ""
+      }
+    ]
+  },
   "items": [
+    {
+      "id": "opinion-padelmagazine-barcelona-padel-capital-2026-12-09",
+      "publishedAt": "2026-12-09T09:30:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: למה ברצלונה היא בירת הפאדל",
+      "summary": "אנטואן טריקולה כותב שגמר העונה הוא רק החלק הגלוי. בקטלוניה יש יותר מ-31 אלף שחקנים רשומים ו-384 מועדונים, ומגרשי הפאדל הראשונים שם נבנו כבר ב-1984. ביום הגמר של 2025 הגיעו יותר מ-15,200 צופים. לדבריו, ברצלונה מארחת את הגמר שנה שלישית ברציפות – אבל אין עדיין הסכם קבוע לשנים הבאות.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/premier-padel-finals-2026-pourquoi-barcelone-est-devenue-une-capitale-mondiale-du-padel/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-edu-alonso-el4set-coello-chingotto-lebron-2026-12-09",
+      "publishedAt": "2026-12-09T08:34:00Z",
+      "category": "opinion",
+      "title": "💬 אדו אלונסו ב-el4Set: \"מול קואייו אין שום מקום\"",
+      "summary": "השחקן אדו אלונסו דיבר בפודקאסט של el4Set על שלושה שחקני צד ימין: קואייו, צ'ינגוטו ולברון. לדבריו קואייו הכי קשה – הוא מכסה את כל המגרש, ובמגרש מהיר כמעט אי אפשר לתקוף אותו. צ'ינגוטו לפעמים מתסכל עוד יותר: מעט מכות מנצחות, הרבה דיוק, עד שהיריב מתעייף וטועה. לברון, לדבריו, משחק כמו שחקן צד שמאל – תוקפני, מהיר ועם סמאש חזק.",
+      "source": {
+        "name": "Padel Magazine – מאסאו זרהאט (על פודקאסט של el4Set)",
+        "url": "https://padelmagazine.fr/edu-alonso-decrypte-le-jeu-de-coello-chingotto-et-lebron-la-sensation-cest-quil-ny-a-aucun-espace/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-laporta-camp-nou-padel-stars-2026-12-09",
+      "publishedAt": "2026-12-09T08:09:00Z",
+      "category": "world",
+      "title": "⚽ כוכבי הפאדל בקאמפ נואו – אורחים של לאפורטה",
+      "summary": "יום לפני גמר העונה, כוכבי פאדל ישבו ביציע של ברצלונה. נשיא ברצלונה, חואן לאפורטה, הזמין אותם למשחק ליגת האלופות נגד מנצ'סטר סיטי. ברצלונה ניצחה 2-1. הגיעו סלאזר, ארי סאנצ'ס, ג'ון סאנס ואוגסבורגר, וגם נשיא FIP לואיג'י קאררו. מה הלאה: גמר העונה בפאלאו סנט ג'ורדי, 10–13.12.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/les-stars-du-padel-recues-par-joan-laporta-au-camp-nou-avant-les-finals-de-barcelone/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-4padel-debelmas-dessenis-2026-12-09",
+      "publishedAt": "2026-12-09T07:55:00Z",
+      "category": "opinion",
+      "title": "💬 ראשי 4PADEL: \"טורנירים בלי נשמה לא מעניינים אותנו\"",
+      "summary": "גיום דבלמה ומארק דסני מרשת המועדונים 4PADEL בצרפת ענו לוויכוחים על מחירים וטורנירים. דבלמה אומר שרוב השחקנים רוצים להכיר אנשים וליהנות, לא לרדוף אחרי נקודות דירוג. לדבריו מחיר ההרשמה לטורנירים לא השתנה 10 שנים, והבעיה היא התקציב הכולל. הם גם עובדים על שיטה להחזיר לחץ לכדורים משומשים, כדי שיחזיקו יותר זמן.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/prix-tournois-et-concurrence-quel-padel-pour-les-joueurs-debelmas-dessenis-4padel-repondent-aux-debats-du-padel-francais/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-triay-brea-split-report-2026-12-09",
       "publishedAt": "2026-12-09T06:35:00Z",
@@ -159,18 +233,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-fip-ranking-josemaria-3-coki-out-2026-12-08",
-      "publishedAt": "2026-12-08T08:13:52Z",
-      "category": "world",
-      "title": "📉 קוקי נייטו יצא מהטופ 20 בעולם",
-      "summary": "דירוג FIP החדש יצא, והפתעה אחת בולטת: קוקי נייטו ירד 3 מקומות, למקום 21. פאולה חוסמריה חזרה למקום 3 בעולם, יחד עם ביאה גונסלס (12,760 נקודות). אצל הגברים: ינגואס עלה למקום 8, ז'ון סאנס נכנס לטופ 10, ודי נינו ירד למקום 11. חואנלו אסברי במקום 19 – השיא של הקריירה שלו. מה הלאה: גמר העונה בברצלונה (10–13.12) ישנה שוב את הדירוג האחרון של 2026.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/classement-fip-paula-josemaria-retrouve-la-3e-place-mondiale-coki-nieto-sort-du-top-20/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-keny-valigiani-15-interview-2026-12-08",
       "publishedAt": "2026-12-08T07:40:00Z",
       "category": "opinion",
@@ -227,54 +289,6 @@
       "source": {
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/rcc-padel-league-en-russie-150-000-e-des-porsche-et-des-questions-qui-derangent/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-champion-academy-name-2026-12-07",
-      "publishedAt": "2026-12-07T08:48:51Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: אקדמיה עם שם של אלוף – מה באמת קונים?",
-      "summary": "אנטואן טריקולה מ-Padel Magazine כותב על אקדמיות שנושאות שם של אלוף, כמו האקדמיה החדשה של אלחנדרו גלאן (נפתחת ב-4.1.2027). לדעתו, להתאמן באקדמיה של אלוף לא אומר להתאמן עם האלוף עצמו. הוא ממליץ לבדוק מי המאמן, כמה תלמידים יש לכל מאמן, ואיך בודקים את ההתקדמות. לדבריו, השם של האלוף הוא הבטחה – והאקדמיה צריכה לקיים אותה בכל אימון.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/creer-son-academie-que-vend-vraiment-le-nom-dun-champion/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-finals-unlikely-pairs-history-2026-12-07",
-      "publishedAt": "2026-12-07T08:36:16Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: זוגות מפתיעים בגמר העונה – זו מסורת",
-      "summary": "לפי Padel Magazine, כמעט בכל שנה יש בגמר העונה זוגות לא צפויים. הסיבה: רק 16 השחקנים הטובים בדירוג העונה עולים, ולפעמים לשחקן אין בן זוג שעלה איתו. דוגמאות מהעבר: צ'ינגוטו ודי נינו הגיעו יחד לגמר ב-2022, וברעה ווירסדה זכו במקום השלישי ב-2024. השנה: ינגואס וגררו משחקים יחד, ושניהם רגילים לשחק בצד ימין. וטריאי חוזרת לשחק עם סלסר, בטורניר האחרון של סלסר בקריירה.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/premier-padel-finals-ces-paires-improbables-qui-ont-marque-lhistoire-du-tournoi-des-maitres-de-paquito-rico-en-passant-par-di-nenno-chingotto/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-mundodeportivo-stupaczuk-sanz-2027-calendar-2026-12-07",
-      "publishedAt": "2026-12-07T08:20:51Z",
-      "category": "opinion",
-      "title": "💬 סטופאצ'וק: \"ממשיכים עם ז'וני\" – ומבקש לוח שנה ל-2027",
-      "summary": "פרנקו סטופאצ'וק אמר בראיון ל-Mundo Deportivo שהוא ימשיך לשחק עם ז'ון סאנס גם ב-2027. לדבריו, המטרה היא להמשיך יחד ולהתכונן לעונה הבאה. הוא גם ביקר את Premier Padel ואת FIP: עדיין אין לוח טורנירים רשמי ל-2027, והשחקנים צריכים אותו כדי לתכנן. הראיון נעשה בגמר ליגת RCC ברוסיה. מה הלאה: בגמר העונה בברצלונה המאמן של סאנס, כריסטיאן אריאס, יישב על הספסל שלהם.",
-      "source": {
-        "name": "Padel Magazine (על ראיון ב-Mundo Deportivo)",
-        "url": "https://padelmagazine.fr/stupaczuk-confirme-quil-continuera-avec-jon-sanz-en-2027-lobjectif-est-de-poursuivre-avec-joni/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-el4set-augsburger-chingotto-brother-2026-12-07",
-      "publishedAt": "2026-12-07T08:12:04Z",
-      "category": "opinion",
-      "title": "💬 ראיון ב-el4Set: אוגסבורגר – \"צ'ינגוטו כמו אח קטן\"",
-      "summary": "לאו אוגסבורגר דיבר בראיון ל-el4Set על החברים שלו מארגנטינה. הוא אמר שהוא בודק מה שלום צ'ינגוטו אחרי משחקים וברגעים קשים, ושצ'ינגוטו הוא בשבילו \"כמו אח קטן\". לדבריו גם צ'ינגוטו וגם טאפיה אמרו לו מילים טובות אחרי משחקים נגדו. אוגסבורגר אמר שהוא מודה על החברות הזאת, למרות התחרות במגרש.",
-      "source": {
-        "name": "Padel Magazine (על ראיון של el4Set)",
-        "url": "https://padelmagazine.fr/leo-augsburger-se-confie-sur-sa-relation-avec-chingotto-je-le-considere-comme-un-petit-frere/",
         "lang": "צרפתית"
       }
     },
