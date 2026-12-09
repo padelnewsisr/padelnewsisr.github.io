@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:32:44Z",
+  "updatedAt": "2026-12-09T22:32:41Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -28,6 +28,49 @@
     ]
   },
   "items": [
+    {
+      "id": "calendar-padeladdict-must-watch-qf-day1-finals-2026-12-10",
+      "publishedAt": "2026-12-09T21:08:33Z",
+      "category": "calendar",
+      "title": "👀 היום בברצלונה: טאפיה/קואייו נגד נבארו/די נינו",
+      "summary": "היום (חמישי, 10.12) מתחילים רבעי הגמר של גמר העונה בפאלאו סנט ג'ורדי. ב-14:00 שעון ישראל: חוסמריה/גונסלס נגד אלונסו/גינרט, ואחריהן גררו/ינגואס נגד סטופאצ'וק/סאנס. לא לפני 18:00: אורטגה/אראוז'ו נגד טריאי/סלאזר, ואחריהן טאפיה/קואייו נגד נבארו/די נינו. איפה לראות: Red Bull TV בחינם בספרד ובהרבה מדינות (ישראל לא ברשימת המדינות החסומות שהמקור מפרסם).",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/horarios-partidos-donde-ver-cuartos-premier-padel-finals-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-bein-coello-tapia-14-of-23-finals-2026-12-09",
+      "publishedAt": "2026-12-09T20:21:43Z",
+      "category": "world",
+      "title": "🎯 המספר של היום: 14 תארים מתוך 23",
+      "summary": "טאפיה וקואייו זכו ב-14 מתוך 23 טורנירי Premier Padel ב-2026, כולל כל ארבעת ה-Major. הם יסיימו במקום הראשון במירוץ של FIP בפעם הרביעית ברצף. מול גלאן/צ'ינגוטו הם ניצחו בששת הגמרים האחרונים. למה זה חשוב: בברצלונה הם מנסים לזכות שוב בגמר העונה ולסגור שנה היסטורית.",
+      "profile": {
+        "icon": "🔥",
+        "flag": "🇪🇸🇦🇷",
+        "name": "טאפיה/קואייו",
+        "line": "מנסים לסגור שנה היסטורית בברצלונה",
+        "stat": "14 תארים ב-2026"
+      },
+      "source": {
+        "name": "beIN Sports",
+        "url": "https://www.beinsports.com/es-us/padel-padel/padel/articles/arturo-coello-y-agust%C3%ADn-tapia-buscan-cerrar-un-a%C3%B1o-hist%C3%B3rico-en-las-premier-padel-finals-de-barcelona-2026-12-09",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padeladdict-tello-arce-split-official-2026-12-09",
+      "publishedAt": "2026-12-09T17:00:45Z",
+      "category": "world",
+      "title": "💔 רשמי: ארסה וטלו נפרדים אחרי גמר העונה",
+      "summary": "מקסי ארסה הודיע ברשתות החברתיות: גמר העונה בברצלונה יהיה הטורניר האחרון שלו עם חואן טלו. ארסה הודה לטלו על המאמץ והרגעים המשותפים. ברבע הגמר הם פוגשים את לברון/אוגסבורגר (שישי, 11.12). לפי Padel Addict, ב-2027 ארסה צפוי לשחק עם חאבי לאל וטלו עם פראן גררו – זה עוד לא רשמי. מה הלאה: רבע הגמר ביום שישי, אחרי 14:00 שעון ישראל, ב-Red Bull TV.",
+      "source": {
+        "name": "Padel Addict (על פוסט של מקסי ארסה)",
+        "url": "https://www.padeladdict.com/tello-arce-2027-cambio-cromos/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padeladdict-palau-sant-jordi-conditions-finals-2026-12-09",
       "publishedAt": "2026-12-09T14:00:00Z",
@@ -194,18 +237,6 @@
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836595/usa-padel-y-miami-premier-padel-p1-se-unen-para-impulsar-el-padel-estadounidense/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fip-promises-2027-france-2026-12-08",
-      "publishedAt": "2026-12-08T21:05:21Z",
-      "category": "world",
-      "title": "🧒 FIP Promises 2027: ארבעה טורנירי צעירים בצרפת",
-      "summary": "בצרפת יתקיימו ב-2027 ארבעה טורנירים של FIP Promises – הסבב הבינלאומי לשחקנים צעירים. התאריכים: ליון 19–21.2, מנוסק 16–18.4, פריז 16–18.7 (הטורניר הבכיר ביותר מהארבעה) וטארב 22–24.10. זה לוח שנה זמני, ו-FIP עוד צריכה לאשר אותו.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-promises-2027-quatre-tournois-en-france-de-lyon-a-tarbes-en-passant-par-manosque-et-paris/",
-        "lang": "צרפתית"
       }
     },
     {
