@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:32:45Z",
+  "updatedAt": "2026-12-09T12:32:24Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -28,6 +28,54 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelspain-dagestan-makhachev-hasbulla-padel-2026-12-09",
+      "publishedAt": "2026-12-09T12:12:37Z",
+      "category": "world",
+      "title": "🥊 הפאדל הגיע לדאגסטן – עם מחצ'ב וחסבולה",
+      "summary": "הפאדל מגיע לדאגסטן שברוסיה. לוחם ה-UFC איסלאם מחצ'ב הוא הבעלים של מועדון פאדל שם. במועדון היה קורס של כמה ימים עם המאמן דניאל גמארה, וגם הבלוגר המפורסם חסבולה השתתף. השחקן הארגנטינאי מיגל למפרטי שיחק שם משחקי ראווה במשך יומיים.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-internacional/836608/el-padel-se-une-a-la-ufc-con-hasbulla-y-makhachev-en-la-exotica-y-lejana-daguestan/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-triay-brea-split-report-2026-12-09",
+      "publishedAt": "2026-12-09T12:05:45Z",
+      "category": "world",
+      "title": "💥 רעידת אדמה אצל הנשים: טריאי עם חוסמריה, גונסלס עם אוסטרו",
+      "summary": "לפי דיווחים בספרד, טריאי ובריאה ייפרדו אחרי שתי עונות במקום הראשון ו-16 תארים יחד. הסיבה: בריאה פצועה, ולפי הדיווחים אולי תצטרך ניתוח ותחזור רק בסביבות מרץ. לפי Libertad Digital, ואחריו Marca ו-Mundo Deportivo, טריאי תשחק ב-2027 עם פאולה חוסמריה, ובאה גונסלס תשחק עם אנדראה אוסטרו. ארי סאנצ'ס נשארת בינתיים בלי בת זוג. פרננדס/קאלבו ממשיכות יחד. השחקניות עוד לא אישרו רשמית.",
+      "source": {
+        "name": "Padel Magazine (על דיווחי Libertad Digital, Marca ו-Mundo Deportivo)",
+        "url": "https://padelmagazine.fr/triay-josemaria-gonzalez-ustero-le-seisme-se-confirme-dans-le-padel-feminin/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fip-france-2027-caen-nantes-bandol-2026-12-09",
+      "publishedAt": "2026-12-09T11:47:36Z",
+      "category": "world",
+      "title": "🗓️ צרפת 2027: עוד שלושה טורנירי FIP",
+      "summary": "עונת FIP בצרפת תיפתח ב-FIP Silver בקאן, בשבוע 18–24.1.2027 (שנה שלישית, עלה מרמת ברונזה). ב-22–28.2 יהיה FIP Bronze חדש במועדון Le Set ליד נאנט. ב-28.6–4.7 יהיה FIP Silver בבנדול, בפעם הרביעית. התאריכים עוד צריכים אישור סופי של FIP.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-silver-bandol-2027-le-rendez-vous-varois-rempile-pour-une-quatrieme-edition/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-actupadel-arce-leal-pair-2027-2026-12-08",
+      "publishedAt": "2026-12-09T10:31:45Z",
+      "category": "world",
+      "title": "🔄 החלפת זוגות: ארסה עם לאל, טייו עם גררו?",
+      "summary": "לפי Padel Addict, חואן טייו ומקסי ארסה צפויים להיפרד אחרי גמר העונה. הדיווח מבוסס על החשבונות @veintediez ו-el4Set. ארסה ישחק ב-2027 עם חאבי לאל, וטייו עם פראן גררו. זה עוד לא רשמי. מה הלאה: בגמר העונה בברצלונה ארסה/טייו פוגשים את לברון/אוגסבורגר ב-11.12.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/tello-arce-2027-cambio-cromos/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-barcelona-padel-capital-2026-12-09",
       "publishedAt": "2026-12-09T09:30:00Z",
@@ -77,18 +125,6 @@
       }
     },
     {
-      "id": "world-padelspain-triay-brea-split-report-2026-12-09",
-      "publishedAt": "2026-12-09T06:35:00Z",
-      "category": "world",
-      "title": "💥 דיווח: טריאי ובריאה ייפרדו בסוף העונה?",
-      "summary": "לפי דיווח ב-Libertad Digital, ג'מה טריאי ודלפי בריאה לא ישחקו יחד ב-2027. Padel Spain מדגיש: שתיהן עוד לא אישרו. הסיבה לפי הדיווח: בריאה נפצעה בגיד אכילס ותהיה בחוץ כ-4 חודשים. לפי השמועות, פאולה חוסמריה יכולה להיות הבת זוג החדשה של טריאי. למה זה חשוב: יחד הן זכו ב-16 תארים בשנתיים.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836612/gemma-y-delfi-posible-separacion-se-avecina-un-terremoto-en-el-padel-femenino/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "world-padelspain-usa-padel-miami-p1-2027-2026-12-09",
       "publishedAt": "2026-12-09T05:00:00Z",
       "category": "world",
@@ -98,18 +134,6 @@
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836595/usa-padel-y-miami-premier-padel-p1-se-unen-para-impulsar-el-padel-estadounidense/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-actupadel-arce-leal-pair-2027-2026-12-08",
-      "publishedAt": "2026-12-08T21:57:54Z",
-      "category": "world",
-      "title": "🔄 זוג חדש ל-2027: ארסה ולאל יחד?",
-      "summary": "לפי דיווח, מקסי ארסה וחאבי לאל ישחקו יחד ב-2027. ארסה במקום 17 בעולם ולאל במקום 18 – יחד 7,175 נקודות. לאל החמיץ את גמר העונה בברצלונה בהפרש של 25 נקודות בלבד מארסה. השחקנים עוד לא אישרו בעצמם. מה הלאה: ארסה משחק עכשיו עם חואן טיו, ולאל שיחק עם פראן גררו.",
-      "source": {
-        "name": "Actu Padel (לפי Veinte Diez Padel)",
-        "url": "https://actu-padel.com/en/javi-leal-maxi-arce-pair-2027/",
-        "lang": "אנגלית"
       }
     },
     {
@@ -197,18 +221,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-neop-370k-games-night-morning-2026-12-08",
-      "publishedAt": "2026-12-08T11:46:00Z",
-      "category": "world",
-      "title": "🎯 370 אלף משחקי פאדל: 7% מתחילים אחרי 22:00",
-      "summary": "חברת Neop בדקה 370,000 משחקי פאדל ב-291 מועדונים בצרפת, בלגיה ושווייץ בשנת 2026. רוב המשחקים (43%) מתחילים בין 17:00 ל-21:00. רק 5.9% מהמשחקים מתחילים לפני 9:00 בבוקר, ו-7.3% מתחילים אחרי 22:00 בלילה. החברה מעריכה שמגרשים ריקים בבוקר שווים יותר מ-10 מיליון יורו בשנה בצרפת. למה זה חשוב: לפי הנתונים, בבוקר יש הרבה מגרשים פנויים – ומועדונים יכולים להרוויח מזה.",
-      "source": {
-        "name": "Padel Magazine (הודעה לעיתונות של Neop)",
-        "url": "https://padelmagazine.fr/plus-de-10-millions-deuros-dorment-encore-dans-les-clubs-rien-que-le-matin-ce-que-370-000-parties-de-padel-nous-revelent/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-actupadel-triay-salazar-regrets-2026-12-08",
       "publishedAt": "2026-12-08T11:07:00Z",
       "category": "opinion",
@@ -254,42 +266,6 @@
         "name": "Padel Tonic",
         "url": "https://padeltonic.net/padel-news/46918/historical-rankings-and-milestones-on-the-line-ahead-of-2026-premier-padel-finals-in-barcelona/",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelspain-pair-dance-goni-alonso-2026-12-07",
-      "publishedAt": "2026-12-07T12:10:19Z",
-      "category": "opinion",
-      "title": "💬 Padel Spain: \"ריקוד הזוגות\" ל-2027 כבר התחיל",
-      "summary": "לדעת מערכת Padel Spain, הפרידה של גוני מאדו אלונסו פותחת את עונת ההחלפות לקראת 2027. גוני בן 20 בלבד, אלוף עולם, והגיע השנה לחצי גמר מייג'ור בכווית. לפי האתר, אם גוני וינגואס יהיו זוג – זה זוג שיכול להגיע לטופ 5. השאלה הפתוחה: עם מי ישחקו עכשיו אדו אלונסו וקוקי נייטו?",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836578/empieza-el-baile-de-parejas-goni-y-alonso-abren-la-veda-de-las-separaciones/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-libertaddigital-yanguas-goni-analysis-2026-12-07",
-      "publishedAt": "2026-12-07T10:37:53Z",
-      "category": "opinion",
-      "title": "💬 Libertad Digital: למה ינגואס בחר דווקא בגוני",
-      "summary": "לדעת העיתונאי סרחיו ולנטין ב-Libertad Digital, ינגואס (24) וגוני (20) הם אחד הזוגות המעניינים של 2027. לדבריו, לינגואס היה חסר שחקן שסוגר נקודות מלמעלה מול ארבעת הזוגות הטובים. גוני גבוה, חזק באוויר ואמיץ – וזה משחרר את ינגואס לבנות נקודות מצד ימין. לפי הכתבה, עם קוקי נייטו ינגואס הגיע לתקרה, למרות 67.6% ניצחונות וגמר במדריד P1. המטרה הראשונה שלהם: להיכנס לשמונה הזוגות המדורגים הראשונים.",
-      "source": {
-        "name": "Libertad Digital – סרחיו ולנטין",
-        "url": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-07/mike-yanguas-rompe-la-baraja-y-ficha-a-la-mayor-joya-del-padel-espanol-para-asaltar-el-numero-1-7502736/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-rcc-league-russia-2026-12-07",
-      "publishedAt": "2026-12-07T09:40:54Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: ליגה ברוסיה, 150 אלף יורו ושאלות קשות",
-      "summary": "לברון ואוגסבורגר זכו בגמר ליגת RCC ביקטרינבורג שברוסיה. הפרס לזוכים: 150 אלף יורו. מערכת Padel Magazine כותבת שהתומך הראשי של הליגה והחברה שלו נמצאים תחת סנקציות של ארה\"ב, בריטניה והאיחוד האירופי. לדעתם, ה-FIP צריכה להגיד בפומבי מה העמדה שלה על האירוע. הם מדגישים: הסנקציות לא מוכיחות שהשחקנים עשו משהו רע.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/rcc-padel-league-en-russie-150-000-e-des-porsche-et-des-questions-qui-derangent/",
-        "lang": "צרפתית"
       }
     },
     {
