@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:33:57Z",
+  "updatedAt": "2026-12-09T16:32:41Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -86,6 +86,18 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/fip-silver-bandol-2027-le-rendez-vous-varois-rempile-pour-une-quatrieme-edition/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padeladdict-women-pairs-2027-domino-2026-12-09",
+      "publishedAt": "2026-12-09T11:33:34Z",
+      "category": "opinion",
+      "title": "💬 Padel Addict: אפקט דומינו אצל הנשים ב-2027",
+      "summary": "לפי ניתוח של Padel Addict, שלושה מארבעת הזוגות הטובים בעולם אצל הנשים עלולים להתפרק. הסיבה היא לא תוצאות רעות – אלא הפציעה של ברעה, שצריכה ניתוח בגיד אכילס וצפויה להיעדר כ-4 חודשים. לפי הדיווחים טריאי תשחק עם חוסמריה, וגונסלס עם אוסטרו. רק פרננדס/קאלבו נשארות יחד. לדעת האתר, השאלה הגדולה היא עם מי תשחק סאנצ'ס – וזה יכול לשנות עוד זוגות. מה הלאה: אין עדיין הודעה רשמית מהשחקניות; גמר העונה בברצלונה הוא הטורניר האחרון של חלק מהזוגות.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/parejas-femeninas-premier-padel-2027/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -229,18 +241,6 @@
       "source": {
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/calendrier-fip-2027-les-premieres-dates-devoilees-en-france-de-caen-a-lyon-en-passant-par-brest/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fip-ranking-french-guichard-chamisso-mansart-2026-12-08",
-      "publishedAt": "2026-12-08T15:14:38Z",
-      "category": "world",
-      "title": "🇫🇷 דירוג FIP: שיא אישי לגישאר ולגי דה שאמיסו",
-      "summary": "בצרפת חוגגים עליות בדירוג העולמי לפני סוף העונה. דילן גישאר עלה למקום 70 – הדירוג הכי טוב שלו. אוליבייה גי דה שאמיסו עלה למקום 186 – גם הוא שיא אישי. אצל הנשים אליקס קולומבון היא הצרפתייה הכי גבוהה, במקום 42, וקלרה מנסאר עלתה למקום 159 אחרי שלושה חצאי גמר בטורנירי FIP. למה זה חשוב: זה כמעט הדירוג האחרון של 2026.",
-      "source": {
-        "name": "Padel Magazine (Benjamin Dupouy)",
-        "url": "https://padelmagazine.fr/classement-fip-belles-progressions-de-guichard-guy-de-chamisso-et-mansart-en-cette-fin-de-saison-2026/",
         "lang": "צרפתית"
       }
     },
