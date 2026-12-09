@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:33:01Z",
+  "updatedAt": "2026-12-09T14:33:57Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -242,6 +242,18 @@
         "name": "Padel Magazine (Benjamin Dupouy)",
         "url": "https://padelmagazine.fr/classement-fip-belles-progressions-de-guichard-guy-de-chamisso-et-mansart-en-cette-fin-de-saison-2026/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelpaper-rcc-league-russia-criticism-2026-12-08",
+      "publishedAt": "2026-12-08T13:38:29Z",
+      "category": "opinion",
+      "title": "💬 ביקורת על כוכבי פאדל ששיחקו ברוסיה",
+      "summary": "לפי The Padel Paper, טורניר הגמר של ליגת RCC ברוסיה נקרא \"הטורניר העשיר ביותר\" בפאדל המקצועני. לברון/אוגסבורגר זכו בו, וקיבלו 150 אלף אירו וגם מכוניות. נותנת החסות העיקרית היא חברה רוסית שקיבלה סנקציות מבריטניה, ארה\"ב, קנדה והאיחוד האירופי. מועדון פאדל בריגה (לטביה) כתב שההשתתפות בטורניר כזה בזמן המלחמה היא \"בושה\". לפי העיתון, יש עוד ועוד ביקורת על השחקנים שהשתתפו.",
+      "source": {
+        "name": "The Padel Paper – מייק דייל",
+        "url": "https://thepadelpaper.com/rcc-padel-league-juan-lebron-leo-augsburger/",
+        "lang": "אנגלית"
       }
     },
     {
