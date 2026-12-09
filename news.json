@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-09T03:33:55Z",
+  "updatedAt": "2026-12-09T07:32:24Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-triay-brea-split-report-2026-12-09",
+      "publishedAt": "2026-12-09T06:35:00Z",
+      "category": "world",
+      "title": "💥 דיווח: טריאי ובריאה ייפרדו בסוף העונה?",
+      "summary": "לפי דיווח ב-Libertad Digital, ג'מה טריאי ודלפי בריאה לא ישחקו יחד ב-2027. Padel Spain מדגיש: שתיהן עוד לא אישרו. הסיבה לפי הדיווח: בריאה נפצעה בגיד אכילס ותהיה בחוץ כ-4 חודשים. לפי השמועות, פאולה חוסמריה יכולה להיות הבת זוג החדשה של טריאי. למה זה חשוב: יחד הן זכו ב-16 תארים בשנתיים.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836612/gemma-y-delfi-posible-separacion-se-avecina-un-terremoto-en-el-padel-femenino/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-usa-padel-miami-p1-2027-2026-12-09",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "category": "world",
+      "title": "🇺🇸 מיאמי P1 2027: שיתוף פעולה עם USA Padel",
+      "summary": "טורניר Premier Padel במיאמי חתם על שיתוף פעולה עם איגוד הפאדל של ארה\"ב. הטורניר ייערך ב-22–28 במרץ 2027. זה הטורניר היחיד של הסבב בארה\"ב. יש גם תוכנית חדשה: שחקנים אמריקאים יוכלו לקבל הזמנה (Wild Card) לטבלה הראשית. הפרטים יפורסמו בהמשך.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836595/usa-padel-y-miami-premier-padel-p1-se-unen-para-impulsar-el-padel-estadounidense/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-actupadel-arce-leal-pair-2027-2026-12-08",
       "publishedAt": "2026-12-08T21:57:54Z",
