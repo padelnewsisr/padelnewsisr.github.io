@@ -1,37 +1,45 @@
 {
-  "updatedAt": "2026-12-10T20:33:06Z",
+  "updatedAt": "2026-12-10T22:50:00Z",
   "live": {
-    "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
-    "date": "2026-12-10",
-    "note": "📺 איפה לראות: Red Bull TV. המשחקים בפאלאו סנט ג'ורדי. מחר (11.12) עוד 4 רבעי גמר מ-14:00.",
+    "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום שני",
+    "date": "2026-12-11",
+    "note": "📺 איפה לראות: Red Bull TV בעולם; יוטיוב של Premier Padel במדינות בלי ערוץ. המשחקים בפאלאו סנט ג'ורדי. מחר (12.12) חצאי הגמר.",
     "matches": [
       {
         "time": "14:00",
-        "what": "👩 חוסמריה/גונסלס נגד אלונסו/גינרט",
-        "result": "חוסמריה/גונסלס ניצחו 3-6, 6-0, 6-2",
-        "live": false
+        "what": "👩 איקרדו/ינסן נגד סאנצ'ס/אוסטרו",
+        "result": ""
       },
       {
         "time": "",
-        "what": "👨 גררו/ינגואס נגד סטופאצ'וק/סאנס (אחרי המשחק הקודם)",
-        "result": "סטופאצ'וק/סאנס ניצחו 6-2, 6-4",
-        "live": false
+        "what": "👨 לברון/אוגסבורגר נגד ארסה/טייו (אחרי המשחק הקודם)",
+        "result": ""
       },
       {
         "time": "18:00",
-        "what": "👩 אורטגה/אראוז'ו נגד טריאי/סלאזר",
-        "result": "אורטגה/אראוז'ו עלו – טריאי נפצעה ופרשה",
-        "live": false
+        "what": "👩 פרננדס/קאלבו נגד אוסורו/וירסדה (לא לפני 18:00)",
+        "result": ""
       },
       {
         "time": "",
-        "what": "👨 טאפיה/קואייו נגד נבארו/די נינו (אחרי המשחק הקודם)",
-        "result": "טאפיה/קואייו ניצחו 6-1, 6-2",
-        "live": false
+        "what": "👨 גלאן/צ'ינגוטו נגד אלפונסו/ליבאק (אחרי המשחק הקודם)",
+        "result": ""
       }
     ]
   },
   "items": [
+    {
+      "id": "calendar-elneverazo-must-watch-qf-day2-finals-2026-12-11",
+      "publishedAt": "2026-12-10T21:44:06Z",
+      "category": "calendar",
+      "title": "👀 היום בברצלונה: גלאן/צ'ינגוטו נגד אלפונסו/ליבאק",
+      "summary": "היום (שישי, 11.12) נמשכים רבעי הגמר של גמר העונה. ב-14:00 שעון ישראל: איקרדו/ינסן נגד סאנצ'ס/אוסטרו, ואחריהן לברון/אוגסבורגר נגד ארסה/טייו – המשחק האחרון של ארסה וטייו כזוג. לא לפני 18:00: פרננדס/קאלבו נגד אוסורו/וירסדה, ואחריהן גלאן/צ'ינגוטו נגד אלפונסו/ליבאק. איפה לראות: Red Bull TV בעולם, ויוטיוב של Premier Padel במדינות בלי ערוץ; beIN Sports ו-TOD באזור המזרח התיכון וצפון אפריקה (המקור לא אומר מה פתוח בישראל).",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/premier-padel-finals-2026-horarios-y-retransmision-de-la-segunda-jornada-de-los-cuartos-de-final/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-finals-qf-tapia-coello-navarro-dinenno-2026-12-10",
       "publishedAt": "2026-12-10T20:01:00Z",
@@ -92,6 +100,18 @@
         "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
         "name": "Red Bull TV · שידור חוזר מלא",
         "type": "replay"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-stupaczuk-sanz-2027-together-2026-12-10",
+      "publishedAt": "2026-12-10T17:44:02Z",
+      "category": "opinion",
+      "title": "💬 סטופאצ'וק וסאנס: \"נמשיך יחד גם ב-2027\"",
+      "summary": "אחרי הניצחון 6-2, 6-4 על גררו/ינגואס, סטופאצ'וק וסאנס אמרו ל-Padel Magazine שהם מתחילים את 2027 יחד. סאנס אמר שיש לזוג \"פוטנציאל טוב מאוד\" ושהעיקר הוא לתמוך בבן הזוג. סטופאצ'וק אמר שהם יכולים לתת עוד הרבה, אבל צריך להראות את זה במגרש ולא רק לדבר. לפי הכתבה, הכושר הגופני שלהם עזר להם במגרש האיטי בברצלונה. מה הלאה: בחצי הגמר בשבת הם פוגשים את טאפיה/קואייו.",
+      "source": {
+        "name": "Padel Magazine (Maceo Zerhat)",
+        "url": "https://padelmagazine.fr/premier-padel-finals-stupaczuk-et-sanz-deroulent-face-a-guerrero-yanguas-et-se-projettent-deja-sur-2027/",
+        "lang": "צרפתית"
       }
     },
     {
@@ -274,18 +294,6 @@
         "name": "Padel Magazine – פרנק ביניסטי",
         "url": "https://padelmagazine.fr/trois-defaites-aucun-set-gagne-navarro-et-di-nenno-peuvent-ils-enfin-renverser-coello-et-tapia/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "calendar-padeladdict-must-watch-qf-day1-finals-2026-12-10",
-      "publishedAt": "2026-12-09T21:08:33Z",
-      "category": "calendar",
-      "title": "👀 היום בברצלונה: טאפיה/קואייו נגד נבארו/די נינו",
-      "summary": "היום (חמישי, 10.12) מתחילים רבעי הגמר של גמר העונה בפאלאו סנט ג'ורדי. ב-14:00 שעון ישראל: חוסמריה/גונסלס נגד אלונסו/גינרט, ואחריהן גררו/ינגואס נגד סטופאצ'וק/סאנס. לא לפני 18:00: אורטגה/אראוז'ו נגד טריאי/סלאזר, ואחריהן טאפיה/קואייו נגד נבארו/די נינו. איפה לראות: Red Bull TV בחינם בספרד ובהרבה מדינות (ישראל לא ברשימת המדינות החסומות שהמקור מפרסם).",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/horarios-partidos-donde-ver-cuartos-premier-padel-finals-2026/",
-        "lang": "ספרדית"
       }
     },
     {
