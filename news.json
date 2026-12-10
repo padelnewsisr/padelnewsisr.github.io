@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:32:26Z",
+  "updatedAt": "2026-12-10T12:32:43Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -28,6 +28,18 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-triay-salazar-reunion-day1-preview-2026-12-10",
+      "publishedAt": "2026-12-10T08:54:23Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: טריאי וסלאזר – הלב של היום הראשון",
+      "summary": "לדעת Padel Magazine, המשחק הגדול של היום הוא טריאי/סלאזר נגד אורטגה/אראוז'ו. שתיים שהיו מספר 1 בעולם חוזרות לשחק יחד, וזה הטורניר האחרון של סלאזר. לפי הכתבה, חוסמריה/גונסלס פייבוריטיות במשחק הפתיחה, והמשחק שלהן חשוב במרוץ על המקום השני בעולם. טאפיה/קואייו פייבוריטים ברורים נגד נבארו/די נינו. מה הלאה: המשחק של טריאי/סלאזר לא לפני 18:00 (שעון ישראל), ב-Red Bull TV.",
+      "source": {
+        "name": "Padel Magazine (Maceo Zerhat)",
+        "url": "https://padelmagazine.fr/premier-padel-finals-les-retrouvailles-de-triay-salazar-au-coeur-de-la-premiere-journee-a-barcelone/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-actupadel-arce-leal-pair-2027-2026-12-08",
       "publishedAt": "2026-12-10T08:42:55Z",
@@ -109,6 +121,18 @@
       "source": {
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836640/delfi-brea-operada-del-tendon-de-aquiles-sin-fecha-para-su-regreso-a-las-pistas/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-cold-injuries-tennis-elbow-2026-12-10",
+      "publishedAt": "2026-12-10T05:00:29Z",
+      "category": "world",
+      "title": "🥶 קר בחוץ? כך תשמרו על הגוף בפאדל",
+      "summary": "פיזיותרפיסט ספרדי מזהיר: בחורף יש יותר פציעות בפאדל. בקור השרירים פחות גמישים, הגידים קשים יותר והכדורים מאבדים לחץ – ולכן מכים חזק יותר. הפציעות הנפוצות: \"מרפק טניס\" ופציעות בשריר השוק. העצה: חימום של 15–20 דקות, תרגילי כוח במשך השבוע, לשתות מים ולהתלבש חם אחרי המשחק.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-amateur/836623/el-frio-dispara-el-riesgo-de-lesiones-en-el-padel-el-codo-de-tenista-entre-las-mas-frecuentes/",
         "lang": "ספרדית"
       }
     },
@@ -204,42 +228,6 @@
       }
     },
     {
-      "id": "world-padelspain-dagestan-makhachev-hasbulla-padel-2026-12-09",
-      "publishedAt": "2026-12-09T12:12:37Z",
-      "category": "world",
-      "title": "🥊 הפאדל הגיע לדאגסטן – עם מחצ'ב וחסבולה",
-      "summary": "הפאדל מגיע לדאגסטן שברוסיה. לוחם ה-UFC איסלאם מחצ'ב הוא הבעלים של מועדון פאדל שם. במועדון היה קורס של כמה ימים עם המאמן דניאל גמארה, וגם הבלוגר המפורסם חסבולה השתתף. השחקן הארגנטינאי מיגל למפרטי שיחק שם משחקי ראווה במשך יומיים.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-internacional/836608/el-padel-se-une-a-la-ufc-con-hasbulla-y-makhachev-en-la-exotica-y-lejana-daguestan/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-triay-brea-split-report-2026-12-09",
-      "publishedAt": "2026-12-09T12:05:45Z",
-      "category": "world",
-      "title": "💥 רעידת אדמה אצל הנשים: טריאי עם חוסמריה, גונסלס עם אוסטרו",
-      "summary": "לפי דיווחים בספרד, טריאי ובריאה ייפרדו אחרי שתי עונות במקום הראשון ו-16 תארים יחד. הסיבה: בריאה פצועה, ולפי הדיווחים אולי תצטרך ניתוח ותחזור רק בסביבות מרץ. לפי Libertad Digital, ואחריו Marca ו-Mundo Deportivo, טריאי תשחק ב-2027 עם פאולה חוסמריה, ובאה גונסלס תשחק עם אנדראה אוסטרו. ארי סאנצ'ס נשארת בינתיים בלי בת זוג. פרננדס/קאלבו ממשיכות יחד. השחקניות עוד לא אישרו רשמית.",
-      "source": {
-        "name": "Padel Magazine (על דיווחי Libertad Digital, Marca ו-Mundo Deportivo)",
-        "url": "https://padelmagazine.fr/triay-josemaria-gonzalez-ustero-le-seisme-se-confirme-dans-le-padel-feminin/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fip-france-2027-caen-nantes-bandol-2026-12-09",
-      "publishedAt": "2026-12-09T11:47:36Z",
-      "category": "world",
-      "title": "🗓️ צרפת 2027: עוד שלושה טורנירי FIP",
-      "summary": "עונת FIP בצרפת תיפתח ב-FIP Silver בקאן, בשבוע 18–24.1.2027 (שנה שלישית, עלה מרמת ברונזה). ב-22–28.2 יהיה FIP Bronze חדש במועדון Le Set ליד נאנט. ב-28.6–4.7 יהיה FIP Silver בבנדול, בפעם הרביעית. התאריכים עוד צריכים אישור סופי של FIP.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-silver-bandol-2027-le-rendez-vous-varois-rempile-pour-une-quatrieme-edition/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padeladdict-women-pairs-2027-domino-2026-12-09",
       "publishedAt": "2026-12-09T11:33:34Z",
       "category": "opinion",
@@ -248,30 +236,6 @@
       "source": {
         "name": "Padel Addict",
         "url": "https://www.padeladdict.com/parejas-femeninas-premier-padel-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "calendar-elneverazo-where-to-watch-premier-padel-finals-2026-12-09",
-      "publishedAt": "2026-12-09T11:09:53Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות את גמר העונה בברצלונה",
-      "summary": "גמר העונה של Premier Padel מתחיל מחר, 10.12, בפאלאו סנט ג'ורדי בברצלונה. בעולם הוא משודר ב-Red Bull TV, חוץ מכמה מדינות. במדינות שבהן לא נמכרו זכויות שידור, אפשר לראות ביוטיוב. בספרד הוא ב-Movistar Plus+ ובדרום אמריקה ב-ESPN ו-Disney+. המקור לא אומר במפורש מה זמין בישראל. מה הלאה: רבעי הגמר ב-10–11.12, חצאי הגמר ב-12.12, והגמרים ב-13.12.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/premier-padel-finals-2026-los-mejores-jugadores-del-circuito-se-citan-en-el-ultimo-torneo-de-la-temporada/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-okdiario-galan-returns-finals-salazar-last-dance-2026-12-09",
-      "publishedAt": "2026-12-09T10:13:35Z",
-      "category": "world",
-      "title": "💪 גלאן חוזר למגרש אחרי כמעט חודשיים",
-      "summary": "אלחנדרו גלאן נפצע באצבע של יד ימין בסוף אוקטובר. הוא החמיץ את המייג'ור בכווית, את P1 בדובאי ואת מונדיאל הפאדל. ביום שישי הוא חוזר עם צ'ינגוטו בגמר העונה בברצלונה, נגד אלפונסו/ליבאק במשחק האחרון של היום. לפי OKDiario, גמר העונה הוא גם הטורניר האחרון של אלחנדרה סלאזר, שמשחקת בו עם ג'מה טריאי.",
-      "source": {
-        "name": "OKDiario – טוני סנחואן",
-        "url": "https://okdiario.com/deportes/ale-galan-regresa-pistas-casi-dos-meses-despues-unas-finals-last-dance-salazar-triay-21363366",
         "lang": "ספרדית"
       }
     },
@@ -357,42 +321,6 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/racheter-un-club-plutot-quen-construire-un-la-prochaine-bataille-economique-du-padel/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-allemandi-15-tournaments-2026-12-08",
-      "publishedAt": "2026-12-08T12:18:00Z",
-      "category": "opinion",
-      "title": "💬 טיטו אלמנדי: \"לשחק פחות ולהרוויח יותר\"",
-      "summary": "טיטו אלמנדי, אלוף עולם פעמיים עם ארגנטינה, אמר ל-Mundo Deportivo שיש יותר מדי טורנירים בסבב. לדעתו רוב השחקנים היו בוחרים בכ-15 טורנירים בשנה, אם ההכנסה תישאר. אלמנדי הוא גם המנהל המקצועי של ליגת RCC ברוסיה. Actu Padel מזהיר: פחות טורנירים בלי לחלק מחדש את הפרסים יפגעו בשחקנים בדירוג נמוך.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/en/tito-allemandi-professional-padel-calendar-prize-money/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-triay-salazar-regrets-2026-12-08",
-      "publishedAt": "2026-12-08T11:07:00Z",
-      "category": "opinion",
-      "title": "💬 טריאי וסלאזר: חרטות לפני הטורניר האחרון",
-      "summary": "טריאי וסלאזר משחקות שוב יחד בגמר העונה בברצלונה – הטורניר האחרון של סלאזר (בת 40). Actu Padel אסף מה הן אמרו בעבר: סלאזר שאלה אם הייתה צריכה להגיד \"כן\" לטריאי בסוף 2023. טריאי אמרה שהייתה רוצה לסיים את השותפות ביניהן בדרך טובה יותר. יחד הן זכו ב-23 תארים והיו מספר 1 בעולם ב-2021 וב-2022. מה הלאה: רבע גמר נגד אורטגה/אראוז'ו ביום חמישי, 10.12.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/en/triazar-gemma-triay-alejandra-salazar-farewell/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-chingotto-galan-2027-2026-12-08",
-      "publishedAt": "2026-12-08T10:24:00Z",
-      "category": "opinion",
-      "title": "💬 צ'ינגוטו: \"רוצה להיות מספר 1 – עם אלה\"",
-      "summary": "צ'ינגוטו אמר בראיון ל-Marca שהוא ממשיך עם גלאן גם ב-2027. הוא עוד לא היה מספר 1 בעולם, ועדיין רוצה להגיע לשם – ביחד עם גלאן. הוא גם הודה שקשה לו יותר להתאושש פיזית. לפי Actu Padel, הפער מטאפיה/קואייו בדירוג הוא 6,840 נקודות. המאמנים החדשים שלהם: פבלו לימה ואלברטו רואיס ארנסה. מה הלאה: רבע גמר העונה נגד אלפונסו/ליבאק ביום שישי, 11.12.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/en/chingotto-galan-2027-world-cup-number-one/",
-        "lang": "אנגלית"
       }
     },
     {
