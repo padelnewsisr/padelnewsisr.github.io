@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:32:43Z",
+  "updatedAt": "2026-12-10T12:33:16Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -381,7 +381,14 @@
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "label": "🔴 גמר העונה בברצלונה – רבעי הגמר, יום 1",
+      "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
+      "live": true,
+      "note": "Red Bull TV · שידור חי מ-14:00"
+    }
+  ],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
