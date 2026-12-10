@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:32:41Z",
+  "updatedAt": "2026-12-10T03:32:27Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -28,6 +28,18 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-navarro-dinenno-vs-coello-tapia-h2h-2026-12-10",
+      "publishedAt": "2026-12-09T23:01:44Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: 0 מערכות מול טאפיה/קואייו – יש סיכוי לנבארו/די נינו?",
+      "summary": "הכתב פרנק ביניסטי ב-Padel Magazine בודק את רבע הגמר של היום בברצלונה. השנה נבארו/די נינו הפסידו 3 פעמים לטאפיה/קואייו (בורדו, מלאגה, לונדון) ולא לקחו אפילו מערכה אחת: 6-0 במערכות, 36-17 במשחקונים. לדעתו, כדי לנצח הם צריכים לובים טובים יותר, פחות טעויות במעברים ויותר זמן ליד הרשת. הוא מזכיר שב-2024 קוקי נייטו וג'ון סאנס ניצחו את טאפיה/קואייו בגמר של אותו טורניר. מה הלאה: המשחק הוא האחרון היום, אחרי משחק הנשים של 18:00.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/trois-defaites-aucun-set-gagne-navarro-et-di-nenno-peuvent-ils-enfin-renverser-coello-et-tapia/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "calendar-padeladdict-must-watch-qf-day1-finals-2026-12-10",
       "publishedAt": "2026-12-09T21:08:33Z",
@@ -333,18 +345,6 @@
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/keny-valigiani-falentin-15-ans-je-suis-parti-de-chez-moi-a-12-ans-pour-atteindre-mes-objectifs-le-top-200-dans-le-viseur/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padeltonic-finals-records-salazar-galan-2026-12-07",
-      "publishedAt": "2026-12-07T23:28:38Z",
-      "category": "opinion",
-      "title": "💬 Padel Tonic: סלאזר יכולה להגיע ל-7 תארים בגמר העונה",
-      "summary": "לפי Padel Tonic, גמר העונה בברצלונה יכול לשנות את טבלת השיאים. סלאזר מחזיקה בשיא: 6 תארים בגמר העונה. זה הטורניר האחרון בקריירה שלה, והיא משחקת עם טריאי – ניצחון ייתן לה תואר שביעי. אצל הגברים בלסטגין מוביל עם 8, וגלאן (3 תארים) יכול להגיע ל-4 עם צ'ינגוטו. טאפיה/קואייו יכולים להיות הזוג הראשון שזוכה פעמיים ברצף מאז גלאן/לברון ב-2021–2022.",
-      "source": {
-        "name": "Padel Tonic",
-        "url": "https://padeltonic.net/padel-news/46918/historical-rankings-and-milestones-on-the-line-ahead-of-2026-premier-padel-finals-in-barcelona/",
-        "lang": "אנגלית"
       }
     },
     {
