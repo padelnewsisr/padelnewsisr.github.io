@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-10T18:31:49Z",
+  "updatedAt": "2026-12-10T20:31:45Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
-    "note": "📺 איפה לראות: Red Bull TV. המשחקים בפאלאו סנט ג'ורדי.",
+    "note": "📺 איפה לראות: Red Bull TV. המשחקים בפאלאו סנט ג'ורדי. מחר (11.12) עוד 4 רבעי גמר מ-14:00.",
     "matches": [
       {
         "time": "14:00",
@@ -26,11 +26,44 @@
       {
         "time": "",
         "what": "👨 טאפיה/קואייו נגד נבארו/די נינו (אחרי המשחק הקודם)",
-        "result": ""
+        "result": "טאפיה/קואייו ניצחו 6-1, 6-2",
+        "live": false
       }
     ]
   },
   "items": [
+    {
+      "id": "results-finals-qf-tapia-coello-navarro-dinenno-2026-12-10",
+      "publishedAt": "2026-12-10T20:01:00Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 🔥 טאפיה/קואייו מחצו: 6-1, 6-2 בתוך שעה",
+      "summary": "מספר 1 בעולם פתחו את גמר העונה בברצלונה בניצחון קל מאוד. ארטורו קואייו ואגוסטין טאפיה ניצחו את נבארו/די נינו 6-1, 6-2. המשחק נמשך קצת יותר משעה. לפי EFE, היתרון שלהם היה ברור מההתחלה ועד הסוף. מה הלאה: בחצי הגמר בשבת (12.12) הם יפגשו את סטופאצ'וק/סאנס.",
+      "matches": [
+        {
+          "winner": "טאפיה/קואייו",
+          "loser": "נבארו/די נינו",
+          "score": "6-1, 6-2"
+        }
+      ],
+      "source": {
+        "name": "Infobae (EFE)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/10/coello-y-tapia-arrasan-en-su-estreno-y-lanzan-un-aviso-en-las-finales/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-ortega-araujo-triay-injury-reaction-2026-12-10",
+      "publishedAt": "2026-12-10T18:48:54Z",
+      "category": "opinion",
+      "title": "💬 אורטגה ואראוז'ו: \"לא רוצים לנצח ככה\"",
+      "summary": "מרטה אורטגה וסופיה אראוז'ו עלו לחצי הגמר אחרי שטריאי נפצעה. ב-Padel Magazine הן אמרו שהיו מעדיפות לנצח על המגרש. אראוז'ו אמרה שסלאזר לא הייתה צריכה לסיים את הקריירה כך, ואיחלה לטריאי החלמה מהירה. אורטגה, שהיא גם רופאה, רצה לעזור לטריאי, אבל לא נתנה אבחנה. לדבריה, הקביים מראים שהפציעה כנראה קשה.",
+      "source": {
+        "name": "Padel Magazine (Maceo Zerhat)",
+        "url": "https://padelmagazine.fr/ortega-et-araujo-apres-la-blessure-de-triay-ale-ne-meritait-pas-de-terminer-sa-carriere-de-cette-facon/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "results-finals-qf-ortega-araujo-triay-salazar-injury-2026-12-10",
       "publishedAt": "2026-12-10T18:07:00Z",
@@ -236,25 +269,6 @@
       }
     },
     {
-      "id": "world-bein-coello-tapia-14-of-23-finals-2026-12-09",
-      "publishedAt": "2026-12-09T20:21:43Z",
-      "category": "world",
-      "title": "🎯 המספר של היום: 14 תארים מתוך 23",
-      "summary": "טאפיה וקואייו זכו ב-14 מתוך 23 טורנירי Premier Padel ב-2026, כולל כל ארבעת ה-Major. הם יסיימו במקום הראשון במירוץ של FIP בפעם הרביעית ברצף. מול גלאן/צ'ינגוטו הם ניצחו בששת הגמרים האחרונים. למה זה חשוב: בברצלונה הם מנסים לזכות שוב בגמר העונה ולסגור שנה היסטורית.",
-      "profile": {
-        "icon": "🔥",
-        "flag": "🇪🇸🇦🇷",
-        "name": "טאפיה/קואייו",
-        "line": "מנסים לסגור שנה היסטורית בברצלונה",
-        "stat": "14 תארים ב-2026"
-      },
-      "source": {
-        "name": "beIN Sports",
-        "url": "https://www.beinsports.com/es-us/padel-padel/padel/articles/arturo-coello-y-agust%C3%ADn-tapia-buscan-cerrar-un-a%C3%B1o-hist%C3%B3rico-en-las-premier-padel-finals-de-barcelona-2026-12-09",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padeltonic-prediction-ortega-araujo-vs-triay-salazar-2026-12-09",
       "publishedAt": "2026-12-09T15:18:26Z",
       "category": "opinion",
@@ -339,18 +353,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-arce-leal-top8-2026-12-08",
-      "publishedAt": "2026-12-08T20:31:31Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: ארסה/לאל יכולים להגיע לטופ 8?",
-      "summary": "לדעת פרנק ביניסטי ב-Padel Magazine, לזוג ארסה/לאל יש בסיס חזק. ארסה שמאלי שמשחק בצד ימין, ולאל ימני שמשחק בצד שמאל – שניהם יכולים לתקוף באמצע. שניהם בגובה 1.75 מטר, לכן לדעתו הם יסמכו על מהירות. הוא מציין שגם טיו/גררו עשויים להיות זוג חדש, אבל שום דבר עוד לא רשמי.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/mercato-2027-arce-leal-une-nouvelle-paire-pour-bousculer-le-top-8-mondial/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -400,14 +402,7 @@
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
     }
   ],
-  "watch": [
-    {
-      "label": "🔴 גמר העונה בברצלונה – רבעי הגמר, יום 1",
-      "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
-      "live": true,
-      "note": "Red Bull TV · שידור חי מ-14:00"
-    }
-  ],
+  "watch": [],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
