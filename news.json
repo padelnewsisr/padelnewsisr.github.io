@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:33:15Z",
+  "updatedAt": "2026-12-10T07:32:03Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -28,6 +28,30 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-lebron-galan-semi-clash-finals-2026-12-10",
+      "publishedAt": "2026-12-10T07:01:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: לברון נגד גלאן – קרב אחרון בברצלונה?",
+      "summary": "פרנק ביניסטי ב-Padel Magazine כותב שלברון/אוגסבורגר וגלאן/צ'ינגוטו נמצאים באותו חצי של ההגרלה, ואולי ייפגשו בחצי הגמר. לדבריו, לגלאן/צ'ינגוטו עונה חזקה יותר: 7 תארים ו-84% ניצחונות. אבל לברון/אוגסבורגר ניצחו 3 מתוך 7 משחקים ביניהם. השאלה הגדולה לדעתו היא הכושר של גלאן, שחוזר אחרי פציעה ישר לרבע הגמר. מה הלאה: ביום שישי (11.12) לברון/אוגסבורגר נגד ארסה/טייו, וגלאן/צ'ינגוטו נגד אלפונסו/ליבאק.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/lebron-et-galan-vers-une-ultime-confrontation-aux-finals-de-barcelone-2026/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-delfi-brea-achilles-surgery-2026-12-10",
+      "publishedAt": "2026-12-10T06:00:40Z",
+      "category": "world",
+      "title": "🏥 דלפי ברעה עברה ניתוח – לא ידוע מתי תחזור",
+      "summary": "דלפי ברעה, מספר 1 בעולם עם ג'מה טריאי, עברה ניתוח בגיד אכילס ברגל ימין. היא סבלה חודשים מפציעות חוזרות ומכאבים, וקיבלה זריקות וטיפולים כדי להמשיך לשחק. ההחלטה על הניתוח התקבלה אחרי שחזרה מהמייג'ור במקסיקו. היא הודתה לטריאי על התמיכה. מה הלאה: אין עדיין תאריך חזרה, ולפי Padel Spain כנראה לא תהיה מוכנה לתחילת 2027. בגמר העונה בברצלונה טריאי משחקת עם אלחנדרה סלאזר.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836640/delfi-brea-operada-del-tendon-de-aquiles-sin-fecha-para-su-regreso-a-las-pistas/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-navarro-dinenno-vs-coello-tapia-h2h-2026-12-10",
       "publishedAt": "2026-12-09T23:01:44Z",
@@ -249,18 +273,6 @@
         "name": "Padel Magazine – פרנק ביניסטי",
         "url": "https://padelmagazine.fr/prix-tournois-et-concurrence-quel-padel-pour-les-joueurs-debelmas-dessenis-4padel-repondent-aux-debats-du-padel-francais/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-usa-padel-miami-p1-2027-2026-12-09",
-      "publishedAt": "2026-12-09T05:00:00Z",
-      "category": "world",
-      "title": "🇺🇸 מיאמי P1 2027: שיתוף פעולה עם USA Padel",
-      "summary": "טורניר Premier Padel במיאמי חתם על שיתוף פעולה עם איגוד הפאדל של ארה\"ב. הטורניר ייערך ב-22–28 במרץ 2027. זה הטורניר היחיד של הסבב בארה\"ב. יש גם תוכנית חדשה: שחקנים אמריקאים יוכלו לקבל הזמנה (Wild Card) לטבלה הראשית. הפרטים יפורסמו בהמשך.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836595/usa-padel-y-miami-premier-padel-p1-se-unen-para-impulsar-el-padel-estadounidense/",
-        "lang": "ספרדית"
       }
     },
     {
