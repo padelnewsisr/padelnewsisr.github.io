@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:31:45Z",
+  "updatedAt": "2026-12-10T20:33:06Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -50,6 +50,11 @@
         "name": "Infobae (EFE)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/10/coello-y-tapia-arrasan-en-su-estreno-y-lanzan-un-aviso-en-las-finales/",
         "lang": "ספרדית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
@@ -82,6 +87,11 @@
         "name": "Menorca.info",
         "url": "https://www.menorca.info/deportes/polideportivo/2026/12/10/2767569/maxima-preocupacion-por-gemma-triay-tras-sufrir-lesion-tendon-aquiles.html",
         "lang": "ספרדית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
@@ -90,7 +100,7 @@
       "category": "results",
       "gender": "men",
       "title": "👨 סטופאצ'וק/סאנס בחצי הגמר בברצלונה",
-      "summary": "פרנקו סטופאצ'וק וג'ון סאנס ניצחו את גררו/ינגואס 6-2, 6-4 ועלו לחצי הגמר של גמר העונה. הם ניצחו בשתי מערכות, בלי לאבד מערכה. זה היה רבע הגמר הראשון של הגברים בפאלאו סנט ג'ורדי. מה הלאה: בחצי הגמר בשבת, 12.12, הם יפגשו את המנצחים של טאפיה/קואייו נגד נבארו/די נינו (משחק הערב) · 📺 Red Bull TV.",
+      "summary": "פרנקו סטופאצ'וק וג'ון סאנס ניצחו את גררו/ינגואס 6-2, 6-4 ועלו לחצי הגמר של גמר העונה. הם ניצחו בשתי מערכות, בלי לאבד מערכה. זה היה רבע הגמר הראשון של הגברים בפאלאו סנט ג'ורדי. מה הלאה: בחצי הגמר בשבת, 12.12, הם יפגשו את טאפיה/קואייו, שניצחו הערב 6-1, 6-2 · 📺 Red Bull TV.",
       "matches": [
         {
           "winner": "סטופאצ'וק/סאנס",
@@ -102,6 +112,11 @@
         "name": "StudyPadel – תוצאות גמר העונה בברצלונה",
         "url": "https://www.studypadel.com/tournaments/2026/barcelona-finals-2026",
         "lang": "אנגלית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
@@ -122,6 +137,11 @@
         "name": "StudyPadel – תוצאות גמר העונה בברצלונה",
         "url": "https://www.studypadel.com/tournaments/2026/barcelona-finals-2026",
         "lang": "אנגלית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
