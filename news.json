@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:32:03Z",
+  "updatedAt": "2026-12-10T09:32:26Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -28,6 +28,66 @@
     ]
   },
   "items": [
+    {
+      "id": "world-actupadel-arce-leal-pair-2027-2026-12-08",
+      "publishedAt": "2026-12-10T08:42:55Z",
+      "category": "world",
+      "title": "✅ עכשיו רשמי: ארסה ולאל יחד ב-2027",
+      "summary": "מקסי ארסה אישר: בשנה הבאה הוא ישחק עם חאבי לאל. הוא אמר את זה בראיון ל-La Casa del Padel בגמר העונה בברצלונה. לפני הטורניר היו לארסה 3,600 נקודות FIP וללאל 3,575. טלו, השותף הנוכחי של ארסה, אולי יעבור לשחק עם פראן גררו – זה עוד לא אושר. מה הלאה: היום-מחר ארסה וטלו משחקים ברבע הגמר נגד לברון/אוגסבורגר.",
+      "source": {
+        "name": "Padel Magazine (Maceo Zerhat)",
+        "url": "https://padelmagazine.fr/maxi-arce-officialise-sa-nouvelle-paire-avec-javi-leal-pour-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-women-media-day-2027-pairs-2026-12-10",
+      "publishedAt": "2026-12-10T08:18:14Z",
+      "category": "opinion",
+      "title": "💬 יום התקשורת בברצלונה: השחקניות לא מגלות עם מי ישחקו",
+      "summary": "לפי Padel Magazine, עיתונאים שאלו את השחקניות המובילות על הזוגות של 2027. ארי סאנצ'ס לא ענתה. טריאי אמרה שתחליט בשבועות הקרובים. אוסטרו אמרה ש\"שום דבר עוד לא ברור\". בה גונסלס אמרה שהיא מרוכזת רק בתואר. קלאודיה פרננדס אמרה שהחלפת שותפות היא חלק מהעבודה, והיא לא לוקחת את זה אישית.",
+      "source": {
+        "name": "Padel Magazine (Maceo Zerhat)",
+        "url": "https://padelmagazine.fr/nouvelles-paires-feminines-le-mystere-sepaissit-a-barcelone/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-triay-salazar-60-titles-2026-12-10",
+      "publishedAt": "2026-12-10T08:18:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: טריאי וסלאזר במרחק 3 ניצחונות מהיסטוריה",
+      "summary": "הכתב פרנק ביניסטי ב-Padel Magazine כותב: לטריאי ולסלאזר יש 59 תארים בקריירה לכל אחת. אם יזכו בגמר העונה, יגיעו ל-60 ויעקפו את ארי סאנצ'ס (58). היום הן משחקות ברבע הגמר נגד אורטגה/אראוז'ו. לדעתו בחצי הגמר מחכות כנראה חוסמריה/גונסלס. זו ההזדמנות האחרונה של סלאזר, שתהיה בת 41 בסוף החודש.",
+      "source": {
+        "name": "Padel Magazine (Franck Binisti)",
+        "url": "https://padelmagazine.fr/triay-salazar-trois-matchs-pour-entrer-encore-un-peu-plus-dans-lhistoire/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-biggest-ranking-climbers-2026-2026-12-10",
+      "publishedAt": "2026-12-10T07:59:15Z",
+      "category": "world",
+      "title": "🎯 המספר של היום: +67 מקומות לדה פסקואל",
+      "summary": "Padel Magazine בדק מי עלה הכי הרבה בדירוג FIP העולמי ב-2026. חואן איגנסיו דה פסקואל (ארגנטינה, 22) עלה ממקום 102 למקום 35. קוקיטו סמורה (ספרד, 18) עלה ממקום 105 למקום 45. מריאנו גונסלס (פרגוואי, 19) עלה ממקום 104 למקום 49. מקסי ארסה עלה ממקום 59 למקום 17, ואימאר גוני ממקום 65 למקום 26. למה זה חשוב: ארבעה מהם בני 22 ומטה – דור חדש מגיע.",
+      "source": {
+        "name": "Padel Magazine (Maceo Zerhat)",
+        "url": "https://padelmagazine.fr/de-pascual-zamora-gonzalez-les-plus-grandes-progressions-de-la-saison-2026/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-spectator-culture-2026-12-10",
+      "publishedAt": "2026-12-10T07:34:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: האם יהיו לפאדל אוהדים כמו בכדורגל?",
+      "summary": "אנטואן טריקולה ב-Padel Magazine שואל אם אנשים יתחילו לצפות בפאדל באופן קבוע, בבר או במועדון. לדעתו יש קהל גדול בגמרים, אבל עוד אין הרגל לעקוב כל העונה. הוא כותב שקשה להראות פאדל בטלוויזיה, ושצריך יותר הילוך איטי, סטטיסטיקות והסברים. לדעתו מועדונים יכולים לארגן צפייה משותפת ולבנות קהילה.",
+      "source": {
+        "name": "Padel Magazine (Antoine Tricolet)",
+        "url": "https://padelmagazine.fr/bars-retransmissions-et-supporters-le-padel-peut-il-creer-sa-culture-de-spectateurs/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-lebron-galan-semi-clash-finals-2026-12-10",
       "publishedAt": "2026-12-10T07:01:00Z",
@@ -204,18 +264,6 @@
       }
     },
     {
-      "id": "world-actupadel-arce-leal-pair-2027-2026-12-08",
-      "publishedAt": "2026-12-09T10:31:45Z",
-      "category": "world",
-      "title": "🔄 החלפת זוגות: ארסה עם לאל, טייו עם גררו?",
-      "summary": "לפי Padel Addict, חואן טייו ומקסי ארסה צפויים להיפרד אחרי גמר העונה. הדיווח מבוסס על החשבונות @veintediez ו-el4Set. ארסה ישחק ב-2027 עם חאבי לאל, וטייו עם פראן גררו. זה עוד לא רשמי. מה הלאה: בגמר העונה בברצלונה ארסה/טייו פוגשים את לברון/אוגסבורגר ב-11.12.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/tello-arce-2027-cambio-cromos/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "world-okdiario-galan-returns-finals-salazar-last-dance-2026-12-09",
       "publishedAt": "2026-12-09T10:13:35Z",
       "category": "world",
@@ -248,18 +296,6 @@
       "source": {
         "name": "Padel Magazine – מאסאו זרהאט (על פודקאסט של el4Set)",
         "url": "https://padelmagazine.fr/edu-alonso-decrypte-le-jeu-de-coello-chingotto-et-lebron-la-sensation-cest-quil-ny-a-aucun-espace/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-laporta-camp-nou-padel-stars-2026-12-09",
-      "publishedAt": "2026-12-09T08:09:00Z",
-      "category": "world",
-      "title": "⚽ כוכבי הפאדל בקאמפ נואו – אורחים של לאפורטה",
-      "summary": "יום לפני גמר העונה, כוכבי פאדל ישבו ביציע של ברצלונה. נשיא ברצלונה, חואן לאפורטה, הזמין אותם למשחק ליגת האלופות נגד מנצ'סטר סיטי. ברצלונה ניצחה 2-1. הגיעו סלאזר, ארי סאנצ'ס, ג'ון סאנס ואוגסבורגר, וגם נשיא FIP לואיג'י קאררו. מה הלאה: גמר העונה בפאלאו סנט ג'ורדי, 10–13.12.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/les-stars-du-padel-recues-par-joan-laporta-au-camp-nou-avant-les-finals-de-barcelone/",
         "lang": "צרפתית"
       }
     },
@@ -357,18 +393,6 @@
         "name": "Actu Padel",
         "url": "https://actu-padel.com/en/chingotto-galan-2027-world-cup-number-one/",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-keny-valigiani-15-interview-2026-12-08",
-      "publishedAt": "2026-12-08T07:40:00Z",
-      "category": "opinion",
-      "title": "💬 בן 15 שעזב את הבית בגיל 12 בשביל הפאדל",
-      "summary": "ראיון ב-Padel Magazine (פרנק ביניסטי) עם קני ואליג'יאני פלנטן, שחקן צרפתי בן 15. הוא מספר שעזב את הבית בגיל 12 כדי להתאמן במרכז הלאומי בווישי, ואומר שזו הייתה \"בחירה מחושבת\". לדבריו, הראש הוא בערך 70% מהפאדל, והדבר שהוא הכי צריך לשפר הוא שליטה בתסכול אחרי טעויות. החודש הוא זכה בשני טורנירי P500 וקפץ בדירוג הצרפתי ממקום 819 ל-629. המטרה שלו: בסוף להגיע לסבב המקצועני.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/keny-valigiani-falentin-15-ans-je-suis-parti-de-chez-moi-a-12-ans-pour-atteindre-mes-objectifs-le-top-200-dans-le-viseur/",
-        "lang": "צרפתית"
       }
     },
     {
