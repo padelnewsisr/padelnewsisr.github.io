@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:33:16Z",
+  "updatedAt": "2026-12-10T14:32:48Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום ראשון",
     "date": "2026-12-10",
@@ -8,7 +8,8 @@
       {
         "time": "14:00",
         "what": "👩 חוסמריה/גונסלס נגד אלונסו/גינרט",
-        "result": ""
+        "result": "חוסמריה/גונסלס ניצחו 3-6, 6-0, 6-2",
+        "live": false
       },
       {
         "time": "",
@@ -28,6 +29,38 @@
     ]
   },
   "items": [
+    {
+      "id": "results-finals-qf-josemaria-gonzalez-alonso-guinart-2026-12-10",
+      "publishedAt": "2026-12-10T14:35:00Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩 קאמבק! חוסמריה/גונסלס בחצי הגמר בברצלונה",
+      "summary": "פאולה חוסמריה ובאה גונסלס, המדורגות ראשונות, הפסידו את המערכה הראשונה 3-6 לאלונסו/גינרט. אחר כך הן לקחו את השנייה 6-0 ואת השלישית 6-2. זה היה המשחק הראשון של גמר העונה בפאלאו סנט ג'ורדי. מה הלאה: חצאי הגמר בשבת, 12.12, מ-12:00 (שעון ישראל) · 📺 Red Bull TV.",
+      "matches": [
+        {
+          "winner": "חוסמריה/גונסלס",
+          "loser": "אלונסו/גינרט",
+          "score": "3-6, 6-0, 6-2"
+        }
+      ],
+      "source": {
+        "name": "StudyPadel – תוצאות גמר העונה בברצלונה",
+        "url": "https://www.studypadel.com/tournaments/2026/barcelona-finals-2026",
+        "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-arce-alfonso-a1-rivalry-2026-12-10",
+      "publishedAt": "2026-12-10T12:28:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: ארסה נגד אלפונסו – היריבות חוזרת?",
+      "summary": "לפי פרנק ביניסטי ב-Padel Magazine, ארסה ואלפונסו היו היריבים הגדולים של סבב A1 Padel. ב-2023 ארסה ודל ביאנקו שלטו, וב-2024 אלפונסו ואגירה לקחו מהם את המקום הראשון. מחר (11.12) ארסה/טייו נגד לברון/אוגסבורגר, ואלפונסו/ליבאק נגד גלאן/צ'ינגוטו. לדעת הכותב, אם שני הזוגות ינצחו – יהיה חצי גמר ארגנטינאי בשבת.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padel-magazine.es/Arce-y-Alfonso%3A-La-gran-rivalidad-del-p%C3%A1del-DA1-podr%C3%ADa-renacer-en-Barcelona./",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-triay-salazar-reunion-day1-preview-2026-12-10",
       "publishedAt": "2026-12-10T08:54:23Z",
@@ -297,30 +330,6 @@
         "name": "Padel Tonic",
         "url": "https://padeltonic.net/padel-news/46944/padel-can-bring-brisbane-2032-a-global-community-luigi-carraro-says-as-olympic-quest-targets-host-selection/",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelpaper-rcc-league-russia-criticism-2026-12-08",
-      "publishedAt": "2026-12-08T13:38:29Z",
-      "category": "opinion",
-      "title": "💬 ביקורת על כוכבי פאדל ששיחקו ברוסיה",
-      "summary": "לפי The Padel Paper, טורניר הגמר של ליגת RCC ברוסיה נקרא \"הטורניר העשיר ביותר\" בפאדל המקצועני. לברון/אוגסבורגר זכו בו, וקיבלו 150 אלף אירו וגם מכוניות. נותנת החסות העיקרית היא חברה רוסית שקיבלה סנקציות מבריטניה, ארה\"ב, קנדה והאיחוד האירופי. מועדון פאדל בריגה (לטביה) כתב שההשתתפות בטורניר כזה בזמן המלחמה היא \"בושה\". לפי העיתון, יש עוד ועוד ביקורת על השחקנים שהשתתפו.",
-      "source": {
-        "name": "The Padel Paper – מייק דייל",
-        "url": "https://thepadelpaper.com/rcc-padel-league-juan-lebron-leo-augsburger/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-buy-club-vs-build-2026-12-08",
-      "publishedAt": "2026-12-08T12:45:00Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: לקנות מועדון במקום לבנות?",
-      "summary": "לפי Padel Magazine (אנטואן טריקולה), המאבק הכלכלי הבא בפאדל הוא קניית מועדונים קיימים. הדוגמה: חברת Padel Haus קונה את מועדון PADELHUB בבוסטון, עם 6 מגרשים מקורים. לדעת הכותב, מועדון קיים נותן יתרון: מקום, שחקנים קבועים, שיעורים ותחרויות. אבל קנייה לא מוסיפה מגרשים חדשים, ולכן בשעות העומס עדיין צריך לבנות. המסקנה שלו: שתי הדרכים יכולות לעבוד, אם יש מקום טוב, השקעה ותוכנית עסקית נכונה.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/racheter-un-club-plutot-quen-construire-un-la-prochaine-bataille-economique-du-padel/",
-        "lang": "צרפתית"
       }
     },
     {
