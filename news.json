@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:35:32Z",
+  "updatedAt": "2026-12-11T07:40:00Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום שני",
     "date": "2026-12-11",
@@ -28,6 +28,18 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelspain-triay-achilles-rupture-2026-12-11",
+      "publishedAt": "2026-12-11T07:05:00Z",
+      "category": "world",
+      "title": "🏥 מכה קשה: טריאי קרעה את גיד אכילס",
+      "summary": "הבדיקות אישרו: לגמה טריאי יש קרע בגיד אכילס ברגל ימין. היא נפצעה אתמול ברבע הגמר בברצלונה, במשחק הפרידה של אלחנדרה סלאזר. היא תעבור ניתוח בימים הקרובים. אין עדיין זמן רשמי לחזרה. לפי Padel Spain, כנראה שתפספס את כל עונת 2027. למה זה חשוב: התוכנית של טריאי לשחק עם פאולה חוסמריה ב-2027 כבר לא בטוחה.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836659/lesion-de-larga-gravedad-de-gemma-adios-mas-que-probable-a-toda-la-temporada-2027/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "calendar-elneverazo-must-watch-qf-day2-finals-2026-12-11",
       "publishedAt": "2026-12-10T21:44:06Z",
@@ -258,30 +270,6 @@
         "name": "Padel Magazine – פרנק ביניסטי",
         "url": "https://padelmagazine.fr/lebron-et-galan-vers-une-ultime-confrontation-aux-finals-de-barcelone-2026/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-delfi-brea-achilles-surgery-2026-12-10",
-      "publishedAt": "2026-12-10T06:00:40Z",
-      "category": "world",
-      "title": "🏥 דלפי ברעה עברה ניתוח – לא ידוע מתי תחזור",
-      "summary": "דלפי ברעה, מספר 1 בעולם עם ג'מה טריאי, עברה ניתוח בגיד אכילס ברגל ימין. היא סבלה חודשים מפציעות חוזרות ומכאבים, וקיבלה זריקות וטיפולים כדי להמשיך לשחק. ההחלטה על הניתוח התקבלה אחרי שחזרה מהמייג'ור במקסיקו. היא הודתה לטריאי על התמיכה. מה הלאה: אין עדיין תאריך חזרה, ולפי Padel Spain כנראה לא תהיה מוכנה לתחילת 2027. בגמר העונה בברצלונה טריאי משחקת עם אלחנדרה סלאזר.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836640/delfi-brea-operada-del-tendon-de-aquiles-sin-fecha-para-su-regreso-a-las-pistas/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-cold-injuries-tennis-elbow-2026-12-10",
-      "publishedAt": "2026-12-10T05:00:29Z",
-      "category": "world",
-      "title": "🥶 קר בחוץ? כך תשמרו על הגוף בפאדל",
-      "summary": "פיזיותרפיסט ספרדי מזהיר: בחורף יש יותר פציעות בפאדל. בקור השרירים פחות גמישים, הגידים קשים יותר והכדורים מאבדים לחץ – ולכן מכים חזק יותר. הפציעות הנפוצות: \"מרפק טניס\" ופציעות בשריר השוק. העצה: חימום של 15–20 דקות, תרגילי כוח במשך השבוע, לשתות מים ולהתלבש חם אחרי המשחק.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-amateur/836623/el-frio-dispara-el-riesgo-de-lesiones-en-el-padel-el-codo-de-tenista-entre-las-mas-frecuentes/",
-        "lang": "ספרדית"
       }
     },
     {
