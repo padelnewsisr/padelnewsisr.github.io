@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:32:59Z",
+  "updatedAt": "2026-12-11T14:32:24Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום שני",
     "date": "2026-12-11",
@@ -29,6 +29,30 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-redbull-bein-france-2027-2026-12-11",
+      "publishedAt": "2026-12-11T14:01:50Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: גם beIN תחזור לשדר בצרפת?",
+      "summary": "Padel Magazine מעריך ש-beIN SPORTS אולי תצטרף ל-Red Bull TV בשידורי Premier Padel בצרפת ב-2027. זה עדיין לא רשמי. לדעתם זה הגיוני: beIN שידרה בצרפת כבר ב-2022, ויש לה זכויות ב-39 מדינות. גם בספרד Red Bull TV עובדת יחד עם ערוץ רגיל. למה זה חשוב: ב-2027 Red Bull TV תשדר בחינם מרבע הגמר.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/premier-padel-2027-vers-un-duo-red-bull-tv-bein-sports-en-france/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-salazar-devastated-forced-farewell-2026-12-11",
+      "publishedAt": "2026-12-11T13:24:20Z",
+      "category": "opinion",
+      "title": "💬 סלאזר אחרי הפרידה: \"הנשמה עדיין קפואה\"",
+      "summary": "עלה סלאזר כתבה ברשתות שהיא עדיין שבורה, יום אחרי המשחק האחרון שלה. הקריירה שלה נגמרה כשטריאי נפצעה ברבע הגמר בברצלונה. לדבריה, \"לא הגיע לנו\" סוף כזה. היא כתבה שהיא בטוחה שטריאי תחזור לצמרת, הודתה לה ואמרה שתהיה לצידה. מה הלאה: סלאזר מבטיחה למצוא זמן להיפרד מהאוהדים ולהודות להם.",
+      "source": {
+        "name": "Padel Magazine – מאסאו זרהאט (על פוסט של סלאזר ברשתות)",
+        "url": "https://padelmagazine.fr/alejandra-salazar-devastee-apres-ses-adieux-forces-jai-encore-lame-glacee/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-canalplus-out-redbull-france-2027-2026-12-11",
       "publishedAt": "2026-12-11T12:20:31Z",
