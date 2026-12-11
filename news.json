@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:40:00Z",
+  "updatedAt": "2026-12-11T09:40:00Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום שני",
     "date": "2026-12-11",
@@ -28,6 +28,30 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelmagazine-biggest-ranking-drops-2026-2026-12-11",
+      "publishedAt": "2026-12-11T08:21:00Z",
+      "category": "world",
+      "title": "📉 המספר של היום: 44 מקומות ירידה לחאבי רואיס",
+      "summary": "Padel Magazine בדק מי ירד הכי הרבה בדירוג העולמי של FIP ב-2026 (מפברואר עד דצמבר). אצל הגברים: חאבי רואיס ירד 44 מקומות (מ-38 ל-82), אלווארו ספרו ירד 40 מקומות (מ-50 ל-90). אצל הנשים: אנה קטרינה נוגיירה ירדה 41 מקומות (מ-40 ל-81), רבקה לופס ירדה 32 מקומות (מ-74 ל-106).",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-les-plus-grosses-chutes-au-classement-mondial-en-2026/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-galan-return-qf-day2-preview-2026-12-11",
+      "publishedAt": "2026-12-11T07:46:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: גלאן חוזר – ומול היריבים הכי קשים",
+      "summary": "הכתב מסאו זרהט כותב ב-Padel Magazine: גלאן חוזר היום לשחק אחרי פציעה ביד ושבועות בלי משחקים. לדעתו, גלאן/צ'ינגוטו הם הזוג הכי חזק אחרי טאפיה/קואייו, אבל אלפונסו/ליבאק הם \"סכנה אמיתית\". אצל הנשים, לדעתו קאלבו/פרננדס הן הפייבוריטיות הברורות. הוא מזכיר: לברון/אוגסבורגר ניצחו את טייו/ארסה בכל 4 המשחקים העונה. מה הלאה: חצאי הגמר מחר (12.12).",
+      "source": {
+        "name": "Padel Magazine – מסאו זרהט",
+        "url": "https://padelmagazine.fr/master-finals-le-retour-dale-galan-et-deux-grosses-affiches-masculines-au-programme-des-quarts/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-triay-achilles-rupture-2026-12-11",
       "publishedAt": "2026-12-11T07:05:00Z",
@@ -201,18 +225,6 @@
       }
     },
     {
-      "id": "world-actupadel-arce-leal-pair-2027-2026-12-08",
-      "publishedAt": "2026-12-10T08:42:55Z",
-      "category": "world",
-      "title": "✅ עכשיו רשמי: ארסה ולאל יחד ב-2027",
-      "summary": "מקסי ארסה אישר: בשנה הבאה הוא ישחק עם חאבי לאל. הוא אמר את זה בראיון ל-La Casa del Padel בגמר העונה בברצלונה. לפני הטורניר היו לארסה 3,600 נקודות FIP וללאל 3,575. טלו, השותף הנוכחי של ארסה, אולי יעבור לשחק עם פראן גררו – זה עוד לא אושר. מה הלאה: היום-מחר ארסה וטלו משחקים ברבע הגמר נגד לברון/אוגסבורגר.",
-      "source": {
-        "name": "Padel Magazine (Maceo Zerhat)",
-        "url": "https://padelmagazine.fr/maxi-arce-officialise-sa-nouvelle-paire-avec-javi-leal-pour-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-women-media-day-2027-pairs-2026-12-10",
       "publishedAt": "2026-12-10T08:18:14Z",
       "category": "opinion",
@@ -233,18 +245,6 @@
       "source": {
         "name": "Padel Magazine (Franck Binisti)",
         "url": "https://padelmagazine.fr/triay-salazar-trois-matchs-pour-entrer-encore-un-peu-plus-dans-lhistoire/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-biggest-ranking-climbers-2026-2026-12-10",
-      "publishedAt": "2026-12-10T07:59:15Z",
-      "category": "world",
-      "title": "🎯 המספר של היום: +67 מקומות לדה פסקואל",
-      "summary": "Padel Magazine בדק מי עלה הכי הרבה בדירוג FIP העולמי ב-2026. חואן איגנסיו דה פסקואל (ארגנטינה, 22) עלה ממקום 102 למקום 35. קוקיטו סמורה (ספרד, 18) עלה ממקום 105 למקום 45. מריאנו גונסלס (פרגוואי, 19) עלה ממקום 104 למקום 49. מקסי ארסה עלה ממקום 59 למקום 17, ואימאר גוני ממקום 65 למקום 26. למה זה חשוב: ארבעה מהם בני 22 ומטה – דור חדש מגיע.",
-      "source": {
-        "name": "Padel Magazine (Maceo Zerhat)",
-        "url": "https://padelmagazine.fr/de-pascual-zamora-gonzalez-les-plus-grandes-progressions-de-la-saison-2026/",
         "lang": "צרפתית"
       }
     },
@@ -330,42 +330,6 @@
         "name": "Padel Addict",
         "url": "https://www.padeladdict.com/parejas-femeninas-premier-padel-2027/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-barcelona-padel-capital-2026-12-09",
-      "publishedAt": "2026-12-09T09:30:00Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: למה ברצלונה היא בירת הפאדל",
-      "summary": "אנטואן טריקולה כותב שגמר העונה הוא רק החלק הגלוי. בקטלוניה יש יותר מ-31 אלף שחקנים רשומים ו-384 מועדונים, ומגרשי הפאדל הראשונים שם נבנו כבר ב-1984. ביום הגמר של 2025 הגיעו יותר מ-15,200 צופים. לדבריו, ברצלונה מארחת את הגמר שנה שלישית ברציפות – אבל אין עדיין הסכם קבוע לשנים הבאות.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/premier-padel-finals-2026-pourquoi-barcelone-est-devenue-une-capitale-mondiale-du-padel/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-edu-alonso-el4set-coello-chingotto-lebron-2026-12-09",
-      "publishedAt": "2026-12-09T08:34:00Z",
-      "category": "opinion",
-      "title": "💬 אדו אלונסו ב-el4Set: \"מול קואייו אין שום מקום\"",
-      "summary": "השחקן אדו אלונסו דיבר בפודקאסט של el4Set על שלושה שחקני צד ימין: קואייו, צ'ינגוטו ולברון. לדבריו קואייו הכי קשה – הוא מכסה את כל המגרש, ובמגרש מהיר כמעט אי אפשר לתקוף אותו. צ'ינגוטו לפעמים מתסכל עוד יותר: מעט מכות מנצחות, הרבה דיוק, עד שהיריב מתעייף וטועה. לברון, לדבריו, משחק כמו שחקן צד שמאל – תוקפני, מהיר ועם סמאש חזק.",
-      "source": {
-        "name": "Padel Magazine – מאסאו זרהאט (על פודקאסט של el4Set)",
-        "url": "https://padelmagazine.fr/edu-alonso-decrypte-le-jeu-de-coello-chingotto-et-lebron-la-sensation-cest-quil-ny-a-aucun-espace/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-4padel-debelmas-dessenis-2026-12-09",
-      "publishedAt": "2026-12-09T07:55:00Z",
-      "category": "opinion",
-      "title": "💬 ראשי 4PADEL: \"טורנירים בלי נשמה לא מעניינים אותנו\"",
-      "summary": "גיום דבלמה ומארק דסני מרשת המועדונים 4PADEL בצרפת ענו לוויכוחים על מחירים וטורנירים. דבלמה אומר שרוב השחקנים רוצים להכיר אנשים וליהנות, לא לרדוף אחרי נקודות דירוג. לדבריו מחיר ההרשמה לטורנירים לא השתנה 10 שנים, והבעיה היא התקציב הכולל. הם גם עובדים על שיטה להחזיר לחץ לכדורים משומשים, כדי שיחזיקו יותר זמן.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/prix-tournois-et-concurrence-quel-padel-pour-les-joueurs-debelmas-dessenis-4padel-repondent-aux-debats-du-padel-francais/",
-        "lang": "צרפתית"
       }
     },
     {
@@ -483,7 +447,7 @@
   ],
   "rankings": {
     "date": "07.12.2026",
-    "checkedAt": "2026-12-09T07:45:00Z",
+    "checkedAt": "2026-12-11T09:35:00Z",
     "men": [
       {
         "rank": 1,
