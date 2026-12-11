@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:40:00Z",
+  "updatedAt": "2026-12-11T12:32:27Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – רבעי הגמר, יום שני",
     "date": "2026-12-11",
@@ -28,6 +28,61 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelmagazine-canalplus-out-redbull-france-2027-2026-12-11",
+      "publishedAt": "2026-12-11T12:20:31Z",
+      "category": "world",
+      "title": "📺 Canal+ יוצא: Red Bull TV ישדר בצרפת מ-2027",
+      "summary": "לפי Padel Magazine, Canal+ לא יחדש את חוזה השידור של Premier Padel אחרי 2026. Red Bull TV יתחיל לשדר ב-2027 בצרפת, בלגיה, הולנד ופולין. במדינות אחרות, לפי הכתבה: הסיבובים הראשונים ביוטיוב, ומרבע הגמר ב-Red Bull TV. עוד לא ברור מה יהיה בחינם בצרפת.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/premier-padel-canal-tourne-la-page-red-bull-tv-prend-le-relais-en-france-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-premier-padel-record-2026-changes-2027-2026-12-11",
+      "publishedAt": "2026-12-11T12:08:33Z",
+      "category": "world",
+      "title": "📊 Premier Padel: עונת שיא – ושינויים גדולים ב-2027",
+      "summary": "Premier Padel ו-FIP הציגו בברצלונה את המספרים של 2026: 25 טורנירים ב-17 מדינות, 788 שחקנים מ-50 מדינות ויותר מ-2,300 משחקים. מ-1.1.2027 רק 21 התוצאות הטובות ייספרו בדירוג (במקום 22). בסיבובים הראשונים של Major, P1 ו-P2 יקבלו יותר נקודות. Premier Padel תנהל לבד את זכויות השידור ותפיק בעצמה את השידורים. מה הלאה: לוח 2027 יפורסם בקרוב.",
+      "source": {
+        "name": "Padel Magazine (הודעה לעיתונות)",
+        "url": "https://padelmagazine.fr/premier-padel-une-saison-2026-record-et-de-grands-changements-pour-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-libertaddigital-triay-injury-freezes-2027-pairs-2026-12-11",
+      "publishedAt": "2026-12-11T10:33:58Z",
+      "category": "opinion",
+      "title": "💬 Libertad Digital: הפציעה של טריאי עוצרת את חילופי הזוגות",
+      "summary": "העיתונאי סרחיו ולנטין כותב: הפציעה של ברעה כבר התחילה תנועה של זוגות חדשים ל-2027, אצל טריאי, חוסמריה, גונסלס, אוסטרו וסאנצ'ס. עכשיו גם טריאי בחוץ לזמן ארוך. לדעתו יש כמה אפשרויות: הזוגות יישארו כמו שהם, או שגונסלס ואוסטרו ישחקו יחד, או שסאנצ'ס תעבור לחוסמריה. המסקנה שלו: כרגע הכול עומד, עד שהשחקניות יודיעו רשמית.",
+      "source": {
+        "name": "Libertad Digital – סרחיו ולנטין",
+        "url": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-11/gemma-triay-se-rompe-el-tendon-de-aquiles-en-el-adios-mas-cruel-de-ale-salazar-que-va-a-pasar-con-las-nuevas-parejas-7504363/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padeladdict-salazar-retires-62-titles-2026-12-11",
+      "publishedAt": "2026-12-11T09:33:16Z",
+      "category": "world",
+      "title": "👑 עלה סלאזר פורשת: 62 תארים ו-7 אליפויות עולם",
+      "summary": "עלחנדרה סלאזר, בת 40, סיימה את הקריירה המקצוענית שלה. המשחק האחרון שלה היה ברבע גמר גמר העונה בברצלונה, עם ג'מה טריאי. טריאי נפצעה אחרי 5 משחקונים, והן פרשו. ההתאחדות הספרדית סופרת לסלאזר 62 תארים, ו-FIP ו-Premier Padel סופרים 59. היא זכתה 7 פעמים באליפות העולם עם ספרד והייתה מקום 1 בעולם ב-4 עונות.",
+      "profile": {
+        "icon": "👑",
+        "flag": "🇪🇸",
+        "name": "עלחנדרה סלאזר",
+        "line": "פורשת אחרי יותר מ-20 שנה",
+        "stat": "62 תארים · 7 אליפויות עולם"
+      },
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/trayectoria-alejandra-salazar-titulos/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-biggest-ranking-drops-2026-2026-12-11",
       "publishedAt": "2026-12-11T08:21:00Z",
@@ -318,18 +373,6 @@
         "name": "Padel Magazine – מאסאו זרהאט",
         "url": "https://www.padel-magazine.co.uk/Martina-Calvo-and-Claudia-Fernandez%3A-Continuity-as-a-strength-in-a-women%27s-circuit-undergoing-a-revolution/",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-women-pairs-2027-domino-2026-12-09",
-      "publishedAt": "2026-12-09T11:33:34Z",
-      "category": "opinion",
-      "title": "💬 Padel Addict: אפקט דומינו אצל הנשים ב-2027",
-      "summary": "לפי ניתוח של Padel Addict, שלושה מארבעת הזוגות הטובים בעולם אצל הנשים עלולים להתפרק. הסיבה היא לא תוצאות רעות – אלא הפציעה של ברעה, שצריכה ניתוח בגיד אכילס וצפויה להיעדר כ-4 חודשים. לפי הדיווחים טריאי תשחק עם חוסמריה, וגונסלס עם אוסטרו. רק פרננדס/קאלבו נשארות יחד. לדעת האתר, השאלה הגדולה היא עם מי תשחק סאנצ'ס – וזה יכול לשנות עוד זוגות. מה הלאה: אין עדיין הודעה רשמית מהשחקניות; גמר העונה בברצלונה הוא הטורניר האחרון של חלק מהזוגות.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/parejas-femeninas-premier-padel-2027/",
-        "lang": "ספרדית"
       }
     },
     {
