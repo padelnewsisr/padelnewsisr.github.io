@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:32:44Z",
+  "updatedAt": "2026-12-11T20:33:35Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
@@ -46,6 +46,18 @@
         "name": "Padel Magazine",
         "url": "https://padel-magazine.co.uk/galan-chingotto-expeditifs-a-barcelone-face-a-libaak-alfonso-place-au-choc-lebron-augsburger/",
         "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "opinion-padelspain-calvo-fernandez-best-in-world-2026-12-11",
+      "publishedAt": "2026-12-11T20:14:00Z",
+      "category": "opinion",
+      "title": "💬 פרננדס וקאלבו: \"אנחנו יכולות להיות הטובות בעולם\"",
+      "summary": "קלאודיה פרננדס ומרטינה קאלבו אמרו אחרי הניצחון 6-1, 6-0 ברבע הגמר שהן מאמינות שהן יכולות להיות \"הטובות בעולם\". לפי Padel Spain, הן גם אישרו שימשיכו לשחק יחד ב-2027. האתר רואה בזה הודעה ברורה לשאר הזוגות. Padel Magazine כותב שהן משחקות יחד רק כשלושה חודשים, אבל כבר מתואמות מאוד, ולדעתו הן יכולות לשנות את הצמרת בעונה הבאה.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836692/icardo-y-jensen-tumban-a-las-numeros-dos-y-calvo-y-fernandez-arrollan-para-estar-en-semifinales/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -236,31 +248,6 @@
       }
     },
     {
-      "id": "results-finals-qf-tapia-coello-navarro-dinenno-2026-12-10",
-      "publishedAt": "2026-12-10T20:01:00Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 🔥 טאפיה/קואייו מחצו: 6-1, 6-2 בתוך שעה",
-      "summary": "מספר 1 בעולם פתחו את גמר העונה בברצלונה בניצחון קל מאוד. ארטורו קואייו ואגוסטין טאפיה ניצחו את נבארו/די נינו 6-1, 6-2. המשחק נמשך קצת יותר משעה. לפי EFE, היתרון שלהם היה ברור מההתחלה ועד הסוף. מה הלאה: בחצי הגמר בשבת (12.12) הם יפגשו את סטופאצ'וק/סאנס.",
-      "matches": [
-        {
-          "winner": "טאפיה/קואייו",
-          "loser": "נבארו/די נינו",
-          "score": "6-1, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Infobae (EFE)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/10/coello-y-tapia-arrasan-en-su-estreno-y-lanzan-un-aviso-en-las-finales/",
-        "lang": "ספרדית"
-      },
-      "video": {
-        "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-ortega-araujo-triay-injury-reaction-2026-12-10",
       "publishedAt": "2026-12-10T18:48:54Z",
       "category": "opinion",
@@ -273,31 +260,6 @@
       }
     },
     {
-      "id": "results-finals-qf-ortega-araujo-triay-salazar-injury-2026-12-10",
-      "publishedAt": "2026-12-10T18:07:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 😢 טריאי נפצעה – אורטגה/אראוז'ו בחצי הגמר",
-      "summary": "ג'מה טריאי נפצעה ברגל ימין ברבע הגמר של גמר העונה בברצלונה. היא ניסתה להמשיך, נפלה ויצאה מהמגרש על הידיים. טריאי/סלאזר פרשו מהמשחק, ואורטגה/אראוז'ו עלו לחצי הגמר. לפי Padel Addict (בשם veintediezpadel), אולטרסאונד ו-MRI הראו קרע בגיד אכילס, וטריאי תעבור ניתוח בימים הקרובים. עדיין אין הודעה רפואית רשמית. למה זה חשוב: זה היה המשחק האחרון של אלחנדרה סלאזר, ותחילת 2027 של טריאי בסימן שאלה.",
-      "matches": [
-        {
-          "winner": "אורטגה/אראוז'ו",
-          "loser": "טריאי/סלאזר",
-          "score": "ניצחון בפרישה (פציעה במערכה הראשונה)"
-        }
-      ],
-      "source": {
-        "name": "Menorca.info",
-        "url": "https://www.menorca.info/deportes/polideportivo/2026/12/10/2767569/maxima-preocupacion-por-gemma-triay-tras-sufrir-lesion-tendon-aquiles.html",
-        "lang": "ספרדית"
-      },
-      "video": {
-        "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-stupaczuk-sanz-2027-together-2026-12-10",
       "publishedAt": "2026-12-10T17:44:02Z",
       "category": "opinion",
@@ -307,31 +269,6 @@
         "name": "Padel Magazine (Maceo Zerhat)",
         "url": "https://padelmagazine.fr/premier-padel-finals-stupaczuk-et-sanz-deroulent-face-a-guerrero-yanguas-et-se-projettent-deja-sur-2027/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-finals-qf-stupaczuk-sanz-guerrero-yanguas-2026-12-10",
-      "publishedAt": "2026-12-10T16:40:00Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 סטופאצ'וק/סאנס בחצי הגמר בברצלונה",
-      "summary": "פרנקו סטופאצ'וק וג'ון סאנס ניצחו את גררו/ינגואס 6-2, 6-4 ועלו לחצי הגמר של גמר העונה. הם ניצחו בשתי מערכות, בלי לאבד מערכה. זה היה רבע הגמר הראשון של הגברים בפאלאו סנט ג'ורדי. מה הלאה: בחצי הגמר בשבת, 12.12, הם יפגשו את טאפיה/קואייו, שניצחו הערב 6-1, 6-2 · 📺 Red Bull TV.",
-      "matches": [
-        {
-          "winner": "סטופאצ'וק/סאנס",
-          "loser": "גררו/ינגואס",
-          "score": "6-2, 6-4"
-        }
-      ],
-      "source": {
-        "name": "StudyPadel – תוצאות גמר העונה בברצלונה",
-        "url": "https://www.studypadel.com/tournaments/2026/barcelona-finals-2026",
-        "lang": "אנגלית"
-      },
-      "video": {
-        "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:1b07906f-fa6c-40b5-a6ee-baf3faadf9d9/premier-padel-finals-2026-barcelona-cuartos-dia1",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
       }
     },
     {
