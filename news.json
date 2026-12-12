@@ -1,36 +1,60 @@
 {
-  "updatedAt": "2026-12-12T18:32:45Z",
+  "updatedAt": "2026-12-12T20:32:34Z",
   "live": {
-    "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
-    "date": "2026-12-12",
-    "note": "📺 איפה לראות: Red Bull TV – בחינם בהרבה מדינות; במזרח התיכון גם beIN SPORTS ו-TOD. המשחקים בפאלאו סנט ג'ורדי. הסבב הראשון מתחיל ב-12:00 (שעון ישראל), הסבב השני לא לפני 17:00. ביום ראשון (13.12) הגמרים.",
+    "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
+    "date": "2026-12-13",
+    "note": "📺 איפה לראות: Red Bull TV – בחינם בהרבה מדינות; במזרח התיכון גם beIN SPORTS ו-TOD. המשחקים בפאלאו סנט ג'ורדי. חצאי הגמר (12.12): ז'וזמריה/גונסלס ניצחו 7-5, 6-1; פרננדס/קאלבו ניצחו 6-3, 6-3; טאפיה/קואייו ניצחו 7-5, 3-6, 7-5; לברון/אוגסבורגר ניצחו את גלאן/צ'ינגוטו.",
     "matches": [
       {
         "time": "12:00",
-        "what": "👩 ז'וזמריה/גונסלס נגד אורטגה/אראוז'ו",
-        "result": "ז'וזמריה/גונסלס ניצחו 7-5, 6-1",
-        "live": false
-      },
-      {
-        "time": "",
-        "what": "👨 טאפיה/קואייו נגד סטופאצ'וק/סאנס (אחרי המשחק הקודם)",
-        "result": "טאפיה/קואייו ניצחו 7-5, 3-6, 7-5",
-        "live": false
+        "what": "👩 המשחק על המקום השלישי: אורטגה/אראוז'ו נגד איקרדו/ינסן",
+        "result": ""
       },
       {
         "time": "17:00",
-        "what": "👩 פרננדס/קאלבו נגד איקרדו/ינסן (לא לפני 17:00)",
-        "result": "פרננדס/קאלבו ניצחו 6-3, 6-3",
-        "live": false
+        "what": "👩 גמר: ז'וזמריה/גונסלס נגד פרננדס/קאלבו (לא לפני 17:00) · 📺 Red Bull TV",
+        "result": ""
       },
       {
         "time": "",
-        "what": "👨 גלאן/צ'ינגוטו נגד לברון/אוגסבורגר (אחרי המשחק הקודם)",
+        "what": "👨 גמר: טאפיה/קואייו נגד לברון/אוגסבורגר (אחרי גמר הנשים) · 📺 Red Bull TV",
         "result": ""
       }
     ]
   },
   "items": [
+    {
+      "id": "results-finals-sf-lebron-augsburger-galan-chingotto-2026-12-12",
+      "publishedAt": "2026-12-12T20:11:00Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 🔥 לברון/אוגסבורגר הדיחו את גלאן/צ'ינגוטו ועלו לגמר",
+      "summary": "לברון ואוגסבורגר ניצחו את גלאן וצ'ינגוטו בחצי הגמר של גמר העונה בברצלונה. התוצאה המלאה עוד לא פורסמה. במערכה השנייה היה ויכוח על הגשה: לברון אמר לשופט שההגשה הייתה גבוהה, וגלאן ביקש לא לזלזל בו. אחרי זה היו כמה כדורים חזקים לכיוון הגוף. לברון וגלאן שיחקו יחד בין 2020 ל-2024. מה הלאה: ביום ראשון (13.12) הגמר מול טאפיה/קואייו, אחרי גמר הנשים שמתחיל לא לפני 17:00 (שעון ישראל), ב-Red Bull TV.",
+      "matches": [
+        {
+          "winner": "לברון/אוגסבורגר",
+          "loser": "גלאן/צ'ינגוטו",
+          "score": "התוצאה המלאה עוד לא פורסמה"
+        }
+      ],
+      "source": {
+        "name": "OKDIARIO",
+        "url": "https://okdiario.com/deportes/lio-dos-estrellas-del-padel-espanol-galan-lebron-pelotazo-limpio-torneo-barcelona-21389715",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "calendar-finals-sunday-two-finals-2026-12-13",
+      "publishedAt": "2026-12-12T19:00:00Z",
+      "category": "calendar",
+      "title": "👀 מחר בברצלונה: שני הגמרים של העונה",
+      "summary": "ביום ראשון (13.12) נקבע מי האלופים של גמר העונה. גמר הנשים: ז'וזמריה/גונסלס נגד פרננדס/קאלבו, לא לפני 17:00 (שעון ישראל). זו הפעם השלישית ברצף שהן נפגשות בטורניר, והמאזן ביניהן 1-1. מרטינה קאלבו יכולה להיות השחקנית הצעירה ביותר שזוכה בגמר העונה. אחרי גמר הנשים: גמר הגברים, טאפיה/קואייו נגד לברון/אוגסבורגר. המשחק על המקום השלישי מתחיל ב-12:00 (שעון ישראל).",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836722/claudia-y-martina-se-citan-de-nuevo-con-bea-y-paula-en-la-final-de-las-finals/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-finals-sf-fernandez-calvo-icardo-jensen-2026-12-12",
       "publishedAt": "2026-12-12T17:46:00Z",
@@ -212,26 +236,6 @@
       }
     },
     {
-      "id": "results-finals-qf-galan-chingotto-alfonso-libaak-2026-12-11",
-      "publishedAt": "2026-12-11T20:22:34Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 🔥 גלאן חזר בגדול: 6-0, 6-2 ועלייה לחצי הגמר",
-      "summary": "גלאן/צ'ינגוטו ניצחו את אלפונסו/ליבאק 6-0, 6-2 ברבע הגמר של גמר העונה בברצלונה. זה היה המשחק הרשמי הראשון של גלאן מאז 17 באוקטובר, אחרי פציעה ביד. המשחק נמשך שעה ודקה אחת. הם ניצלו את כל הזדמנויות השבירה שלהם, והיריבים לא שברו אותם אף פעם. מה הלאה: מחר (12.12) בחצי הגמר מול לברון/אוגסבורגר, בסבב אחר הצהריים, אחרי חצי גמר הנשים.",
-      "matches": [
-        {
-          "winner": "גלאן/צ'ינגוטו",
-          "loser": "אלפונסו/ליבאק",
-          "score": "6-0, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padel-magazine.co.uk/galan-chingotto-expeditifs-a-barcelone-face-a-libaak-alfonso-place-au-choc-lebron-augsburger/",
-        "lang": "אנגלית"
-      }
-    },
-    {
       "id": "opinion-padelspain-calvo-fernandez-best-in-world-2026-12-11",
       "publishedAt": "2026-12-11T20:14:00Z",
       "category": "opinion",
@@ -240,26 +244,6 @@
       "source": {
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836692/icardo-y-jensen-tumban-a-las-numeros-dos-y-calvo-y-fernandez-arrollan-para-estar-en-semifinales/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-finals-qf-fernandez-calvo-osoro-virseda-2026-12-11",
-      "publishedAt": "2026-12-11T18:45:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 🔥 פרננדס/קאלבו מחצו: 6-1, 6-0 בברצלונה",
-      "summary": "קלאודיה פרננדס ומרטינה קאלבו עלו לחצי הגמר של גמר העונה בברצלונה. הן ניצחו את אוסורו/וירסדה 6-1, 6-0. במערכה הראשונה הן הובילו 3-0 ואיבדו רק משחקון אחד. המערכה השנייה הסתיימה 6-0. המשחק נמשך שעה ושמונה דקות. מה הלאה: בחצי הגמר מחר (12.12) הן יפגשו את איקרדו/ינסן.",
-      "matches": [
-        {
-          "winner": "פרננדס/קאלבו",
-          "loser": "אוסורו/וירסדה",
-          "score": "6-1, 6-0"
-        }
-      ],
-      "source": {
-        "name": "Infobae (EFE)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/11/fernandez-y-calvo-arrollan-a-virseda-osoro-y-se-enfrentaran-a-icardo-jensen-en-semifinales/",
         "lang": "ספרדית"
       }
     },
@@ -312,18 +296,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-ortega-araujo-triay-injury-reaction-2026-12-10",
-      "publishedAt": "2026-12-10T18:48:54Z",
-      "category": "opinion",
-      "title": "💬 אורטגה ואראוז'ו: \"לא רוצים לנצח ככה\"",
-      "summary": "מרטה אורטגה וסופיה אראוז'ו עלו לחצי הגמר אחרי שטריאי נפצעה. ב-Padel Magazine הן אמרו שהיו מעדיפות לנצח על המגרש. אראוז'ו אמרה שסלאזר לא הייתה צריכה לסיים את הקריירה כך, ואיחלה לטריאי החלמה מהירה. אורטגה, שהיא גם רופאה, רצה לעזור לטריאי, אבל לא נתנה אבחנה. לדבריה, הקביים מראים שהפציעה כנראה קשה.",
-      "source": {
-        "name": "Padel Magazine (Maceo Zerhat)",
-        "url": "https://padelmagazine.fr/ortega-et-araujo-apres-la-blessure-de-triay-ale-ne-meritait-pas-de-terminer-sa-carriere-de-cette-facon/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -341,16 +313,12 @@
   ],
   "upcoming": [
     {
-      "when": "12.12 · 12:00",
-      "what": "👩👨 גמר העונה בברצלונה: חצאי הגמר (השניים האחרונים לא לפני 17:00) · 📺 Red Bull TV"
-    },
-    {
       "when": "13.12 · 12:00",
       "what": "👩👨 גמר העונה: משחקי המקום השלישי – נשים 12:00, גברים לא לפני 14:00 · 📺 Red Bull TV"
     },
     {
       "when": "13.12 · 17:00",
-      "what": "👩👨 גמר העונה בברצלונה: גמר הנשים (לא לפני 17:00) ואחריו גמר הגברים · 📺 Red Bull TV, בחינם"
+      "what": "👩👨 גמר העונה בברצלונה: גמר הנשים ז'וזמריה/גונסלס נגד פרננדס/קאלבו (לא לפני 17:00), ואחריו גמר הגברים טאפיה/קואייו נגד לברון/אוגסבורגר · 📺 Red Bull TV, בחינם"
     },
     {
       "when": "13.2.2027",
@@ -365,14 +333,7 @@
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
     }
   ],
-  "watch": [
-    {
-      "label": "חצאי הגמר בברצלונה – הסבב השני",
-      "url": "https://www.redbull.com/es-es/events/premier-padel-barcelona-finals",
-      "live": false,
-      "note": "Red Bull TV · הסבב השני 17:00"
-    }
-  ],
+  "watch": [],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
