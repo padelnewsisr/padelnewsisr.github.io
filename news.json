@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:05:00Z",
+  "updatedAt": "2026-12-12T18:31:19Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
@@ -20,7 +20,8 @@
       {
         "time": "17:00",
         "what": "👩 פרננדס/קאלבו נגד איקרדו/ינסן (לא לפני 17:00)",
-        "result": ""
+        "result": "פרננדס/קאלבו ניצחו 6-3, 6-3",
+        "live": false
       },
       {
         "time": "",
@@ -30,6 +31,26 @@
     ]
   },
   "items": [
+    {
+      "id": "results-finals-sf-fernandez-calvo-icardo-jensen-2026-12-12",
+      "publishedAt": "2026-12-12T17:46:00Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩 💪 פרננדס/קאלבו בגמר העונה: 6-3, 6-3",
+      "summary": "קלאודיה פרננדס ופאולה קאלבו עלו לגמר של גמר העונה בברצלונה. הן ניצחו את איקרדו/ינסן 6-3, 6-3 בשעה ו-40 דקות. המשחק נפתח בארבע שבירות שירות, ואז הן מצאו את הקצב. במערכה השנייה הן הובילו 4-1, היריבות צמקו ל-4-3, אבל פרננדס/קאלבו לקחו את שני המשחקונים האחרונים. מה הלאה: בגמר, ביום ראשון (13.12) לא לפני 17:00 שעון ישראל, מול ז'וזמריה/גונסלס.",
+      "matches": [
+        {
+          "winner": "פרננדס/קאלבו",
+          "loser": "איקרדו/ינסן",
+          "score": "6-3, 6-3"
+        }
+      ],
+      "source": {
+        "name": "Infobae (EFE)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/12/calvo-fernandez-confirman-los-pronosticos-y-se-mediran-a-josemaria-gonzalez-en-la-final/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelspain-sanchez-ustero-split-2027-2026-12-12",
       "publishedAt": "2026-12-12T16:23:00Z",
@@ -243,26 +264,6 @@
       }
     },
     {
-      "id": "results-finals-qf-lebron-augsburger-arce-tello-2026-12-11",
-      "publishedAt": "2026-12-11T17:15:00Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 💪 לברון/אוגסבורגר חזרו מ-0-3 ועלו לחצי הגמר",
-      "summary": "לברון/אוגסבורגר ניצחו את ארסה/טייו 6-4, 7-6 (3) ברבע הגמר של גמר העונה בברצלונה. במערכה הראשונה הם שברו את ההגשה במשחקון האחרון. במערכה השנייה ארסה/טייו הובילו 0-3, אבל לברון/אוגסבורגר חזרו, השוו ל-4-4 וניצחו בטייברייק. המשחק נמשך שעה ו-39 דקות. מה הלאה: בחצי הגמר מחר (12.12) הם יפגשו את גלאן/צ'ינגוטו, שניצחו 6-0, 6-2.",
-      "matches": [
-        {
-          "winner": "לברון/אוגסבורגר",
-          "loser": "ארסה/טייו",
-          "score": "6-4, 7-6 (3)"
-        }
-      ],
-      "source": {
-        "name": "Infobae (EFE)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/11/lebron-augsburger-a-semifinales-tras-vencer-a-tello-arce-en-barcelona/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-redbull-bein-france-2027-2026-12-11",
       "publishedAt": "2026-12-11T14:01:50Z",
       "category": "opinion",
@@ -319,18 +320,6 @@
       "source": {
         "name": "Padel Magazine (Maceo Zerhat)",
         "url": "https://padelmagazine.fr/ortega-et-araujo-apres-la-blessure-de-triay-ale-ne-meritait-pas-de-terminer-sa-carriere-de-cette-facon/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-stupaczuk-sanz-2027-together-2026-12-10",
-      "publishedAt": "2026-12-10T17:44:02Z",
-      "category": "opinion",
-      "title": "💬 סטופאצ'וק וסאנס: \"נמשיך יחד גם ב-2027\"",
-      "summary": "אחרי הניצחון 6-2, 6-4 על גררו/ינגואס, סטופאצ'וק וסאנס אמרו ל-Padel Magazine שהם מתחילים את 2027 יחד. סאנס אמר שיש לזוג \"פוטנציאל טוב מאוד\" ושהעיקר הוא לתמוך בבן הזוג. סטופאצ'וק אמר שהם יכולים לתת עוד הרבה, אבל צריך להראות את זה במגרש ולא רק לדבר. לפי הכתבה, הכושר הגופני שלהם עזר להם במגרש האיטי בברצלונה. מה הלאה: בחצי הגמר בשבת הם פוגשים את טאפיה/קואייו.",
-      "source": {
-        "name": "Padel Magazine (Maceo Zerhat)",
-        "url": "https://padelmagazine.fr/premier-padel-finals-stupaczuk-et-sanz-deroulent-face-a-guerrero-yanguas-et-se-projettent-deja-sur-2027/",
         "lang": "צרפתית"
       }
     },
