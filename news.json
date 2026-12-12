@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:32:34Z",
+  "updatedAt": "2026-12-12T20:33:55Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
     "date": "2026-12-13",
@@ -40,6 +40,18 @@
       "source": {
         "name": "OKDIARIO",
         "url": "https://okdiario.com/deportes/lio-dos-estrellas-del-padel-espanol-galan-lebron-pelotazo-limpio-torneo-barcelona-21389715",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-elneverazo-attendance-record-finals-sf-2026-12-12",
+      "publishedAt": "2026-12-12T19:26:39Z",
+      "category": "world",
+      "title": "🎯 17,448 צופים: שיא עולמי בפאדל בברצלונה",
+      "summary": "חצאי הגמר של גמר העונה בברצלונה שברו שיא. 17,448 צופים הגיעו לאולם פאלאו סנט ג'ורדי. זה הקהל הגדול ביותר שנרשם אי פעם במשחק פאדל. השיא הקודם: 16,920 צופים בטורניר P1 בבואנוס איירס, במאי 2026. מה הלאה: ביום ראשון (13.12) שני הגמרים באותו אולם.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/record-de-asistencia-17-448-espectadores-semifinales-premier-padel-finals-2026/",
         "lang": "ספרדית"
       }
     },
