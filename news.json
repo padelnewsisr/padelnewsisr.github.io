@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:31:52Z",
+  "updatedAt": "2026-12-12T22:33:24Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
     "date": "2026-12-13",
@@ -41,6 +41,11 @@
         "name": "Padel Addict",
         "url": "https://www.padeladdict.com/resultados-semifinales-premier-padel-finals-2026/",
         "lang": "ספרדית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:804265b1-dde6-4f64-acba-83f74f8974c6/premier-padel-2026-barcelona-semi-finals",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
@@ -85,6 +90,11 @@
         "name": "Infobae (EFE)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/12/calvo-fernandez-confirman-los-pronosticos-y-se-mediran-a-josemaria-gonzalez-en-la-final/",
         "lang": "ספרדית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:804265b1-dde6-4f64-acba-83f74f8974c6/premier-padel-2026-barcelona-semi-finals",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
@@ -117,6 +127,11 @@
         "name": "Infobae (EFE)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/12/tapia-y-coello-salvan-tres-bolas-de-partido-y-buscaran-su-segundo-titulo-de-las-finales/",
         "lang": "ספרדית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:804265b1-dde6-4f64-acba-83f74f8974c6/premier-padel-2026-barcelona-semi-finals",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
@@ -137,6 +152,11 @@
         "name": "Padel Magazine",
         "url": "https://padel-magazine.co.uk/First-padel-finals%3A-Josemaria-Gonzalez-gains-momentum-and-outclasses-Ortega-Araujo-to-advance-to-the-final/",
         "lang": "אנגלית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:804265b1-dde6-4f64-acba-83f74f8974c6/premier-padel-2026-barcelona-semi-finals",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
