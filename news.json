@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:50:00Z",
+  "updatedAt": "2026-12-12T17:05:00Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
@@ -259,26 +259,6 @@
       "source": {
         "name": "Infobae (EFE)",
         "url": "https://www.infobae.com/espana/agencias/2026/12/11/lebron-augsburger-a-semifinales-tras-vencer-a-tello-arce-en-barcelona/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-finals-qf-icardo-jensen-sanchez-ustero-2026-12-11",
-      "publishedAt": "2026-12-11T15:31:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 😱 הפתעה בברצלונה: איקרדו/ינסן הדיחו את סאנצ'ס/אוסטרו",
-      "summary": "איקרדו/ינסן ניצחו את הזוג המדורג שני בעולם, 6-4, 3-6, 6-4, ברבע גמר גמר העונה. המשחק נמשך שעתיים ו-27 דקות. ינסן שלטה ברשת, והן הובילו 5-1 במערכה השלישית. סאנצ'ס/אוסטרו שברו פעמיים וחזרו ל-5-4, אבל הפסידו שוב את ההגשה. לפני היום איקרדו/ינסן הפסידו להן בשלושת המפגשים הקודמים. מה הלאה: בחצי הגמר מחר (12.12) הן יפגשו את פרננדס/קאלבו, שניצחו 6-1, 6-0.",
-      "matches": [
-        {
-          "winner": "איקרדו/ינסן",
-          "loser": "סאנצ'ס/אוסטרו",
-          "score": "6-4, 3-6, 6-4"
-        }
-      ],
-      "source": {
-        "name": "Infobae (EFE)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/11/icardo-jensen-dan-la-sorpresa-y-eliminan-a-la-pareja-local-sanchez-ustero-en-cuartos/",
         "lang": "ספרדית"
       }
     },
