@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:33:13Z",
+  "updatedAt": "2026-12-12T09:32:26Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
@@ -28,6 +28,42 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-binisti-canalplus-mistake-leaving-2026-12-12",
+      "publishedAt": "2026-12-12T09:18:00Z",
+      "category": "opinion",
+      "title": "💬 פרשן Padel Magazine: הטעות של Canal+ היא לעזוב עכשיו",
+      "summary": "פרנק ביניסטי כתב טור דעה ב-Padel Magazine. ערוץ Canal+ הודה שההימור על הפאדל נכשל, אבל לדעתו זו אבחנה לא נכונה. לדבריו, לוח שידורים מפוצל ופלטפורמה קטנה הקשו על הצופים להתרגל, למרות שמייג'ור פריז הראה שיש קהל. הוא מוסיף שלצרפת אין עדיין כוכב עולמי, ויש בה הרבה שחקנים אבל מעט אוהדים. לדעתו, השידור החינמי של Red Bull TV מ-2027 הוא הזדמנות לבנות פופולריות.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/canal-et-le-padel-maxime-saada-avait-reconnu-un-echec-mais-est-ce-le-bon-constat-si-la-veritable-erreur-etait-de-partir-maintenant/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-galan-smile-chingotto-imperial-2026-12-12",
+      "publishedAt": "2026-12-12T08:53:44Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: צ'ינגוטו שלט, גלאן חזר לחייך",
+      "summary": "לדעת אנטואן טריקולה מ-Padel Magazine, צ'ינגוטו שיחק ברבע הגמר ברמה גבוהה מאוד, עם מעט טעויות והחלטות נכונות. גלאן נראה טוב ונהנה לחזור אחרי כחודשיים של פציעה ביד. לפי הכתב, לפעמים גלאן חסך מאמץ, אבל המשחק היה קצר מדי כדי לשפוט את הכושר שלו. לפני הטורניר גלאן אמר שהוא עוד לא ב-100%. מה הלאה: היום בערב חצי גמר מול לברון/אוגסבורגר – מבחן קשה יותר.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/premier-padel-finals-galan-retrouve-le-sourire-chingotto-se-montre-imperial/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-lebron-self-critic-silingo-2026-12-12",
+      "publishedAt": "2026-12-12T08:27:37Z",
+      "category": "opinion",
+      "title": "💬 לברון ביקר את עצמו באמצע המשחק מול טייו/ארסה",
+      "summary": "לפי Padel Magazine, לברון אמר על הספסל במערכה השנייה שהכדורים שלו לא היו ממושמעים. לדעתו הוא החליף כיוון יותר מדי ואיבד יציבות. המאמן גומס סילינגו ביקש מהזוג החלטות טובות יותר במשחק האווירי, במיוחד כשהם מגישים. בסוף לברון/אוגסבורגר ניצחו ברגעים החשובים. מה הלאה: חצי הגמר מול גלאן/צ'ינגוטו היום בערב.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/premier-padel-finals-lebron-et-augsburger-font-la-difference-dans-les-moments-cles-face-a-tello-et-arce/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padeladdict-triay-brea-number-one-on-crutches-2026-12-12",
       "publishedAt": "2026-12-11T23:46:29Z",
@@ -224,18 +260,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-biggest-ranking-drops-2026-2026-12-11",
-      "publishedAt": "2026-12-11T08:21:00Z",
-      "category": "world",
-      "title": "📉 המספר של היום: 44 מקומות ירידה לחאבי רואיס",
-      "summary": "Padel Magazine בדק מי ירד הכי הרבה בדירוג העולמי של FIP ב-2026 (מפברואר עד דצמבר). אצל הגברים: חאבי רואיס ירד 44 מקומות (מ-38 ל-82), אלווארו ספרו ירד 40 מקומות (מ-50 ל-90). אצל הנשים: אנה קטרינה נוגיירה ירדה 41 מקומות (מ-40 ל-81), רבקה לופס ירדה 32 מקומות (מ-74 ל-106).",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-les-plus-grosses-chutes-au-classement-mondial-en-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-galan-return-qf-day2-preview-2026-12-11",
       "publishedAt": "2026-12-11T07:46:00Z",
       "category": "opinion",
@@ -284,54 +308,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-triay-salazar-reunion-day1-preview-2026-12-10",
-      "publishedAt": "2026-12-10T08:54:23Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: טריאי וסלאזר – הלב של היום הראשון",
-      "summary": "לדעת Padel Magazine, המשחק הגדול של היום הוא טריאי/סלאזר נגד אורטגה/אראוז'ו. שתיים שהיו מספר 1 בעולם חוזרות לשחק יחד, וזה הטורניר האחרון של סלאזר. לפי הכתבה, חוסמריה/גונסלס פייבוריטיות במשחק הפתיחה, והמשחק שלהן חשוב במרוץ על המקום השני בעולם. טאפיה/קואייו פייבוריטים ברורים נגד נבארו/די נינו. מה הלאה: המשחק של טריאי/סלאזר לא לפני 18:00 (שעון ישראל), ב-Red Bull TV.",
-      "source": {
-        "name": "Padel Magazine (Maceo Zerhat)",
-        "url": "https://padelmagazine.fr/premier-padel-finals-les-retrouvailles-de-triay-salazar-au-coeur-de-la-premiere-journee-a-barcelone/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-women-media-day-2027-pairs-2026-12-10",
-      "publishedAt": "2026-12-10T08:18:14Z",
-      "category": "opinion",
-      "title": "💬 יום התקשורת בברצלונה: השחקניות לא מגלות עם מי ישחקו",
-      "summary": "לפי Padel Magazine, עיתונאים שאלו את השחקניות המובילות על הזוגות של 2027. ארי סאנצ'ס לא ענתה. טריאי אמרה שתחליט בשבועות הקרובים. אוסטרו אמרה ש\"שום דבר עוד לא ברור\". בה גונסלס אמרה שהיא מרוכזת רק בתואר. קלאודיה פרננדס אמרה שהחלפת שותפות היא חלק מהעבודה, והיא לא לוקחת את זה אישית.",
-      "source": {
-        "name": "Padel Magazine (Maceo Zerhat)",
-        "url": "https://padelmagazine.fr/nouvelles-paires-feminines-le-mystere-sepaissit-a-barcelone/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-triay-salazar-60-titles-2026-12-10",
-      "publishedAt": "2026-12-10T08:18:00Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: טריאי וסלאזר במרחק 3 ניצחונות מהיסטוריה",
-      "summary": "הכתב פרנק ביניסטי ב-Padel Magazine כותב: לטריאי ולסלאזר יש 59 תארים בקריירה לכל אחת. אם יזכו בגמר העונה, יגיעו ל-60 ויעקפו את ארי סאנצ'ס (58). היום הן משחקות ברבע הגמר נגד אורטגה/אראוז'ו. לדעתו בחצי הגמר מחכות כנראה חוסמריה/גונסלס. זו ההזדמנות האחרונה של סלאזר, שתהיה בת 41 בסוף החודש.",
-      "source": {
-        "name": "Padel Magazine (Franck Binisti)",
-        "url": "https://padelmagazine.fr/triay-salazar-trois-matchs-pour-entrer-encore-un-peu-plus-dans-lhistoire/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-spectator-culture-2026-12-10",
-      "publishedAt": "2026-12-10T07:34:00Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: האם יהיו לפאדל אוהדים כמו בכדורגל?",
-      "summary": "אנטואן טריקולה ב-Padel Magazine שואל אם אנשים יתחילו לצפות בפאדל באופן קבוע, בבר או במועדון. לדעתו יש קהל גדול בגמרים, אבל עוד אין הרגל לעקוב כל העונה. הוא כותב שקשה להראות פאדל בטלוויזיה, ושצריך יותר הילוך איטי, סטטיסטיקות והסברים. לדעתו מועדונים יכולים לארגן צפייה משותפת ולבנות קהילה.",
-      "source": {
-        "name": "Padel Magazine (Antoine Tricolet)",
-        "url": "https://padelmagazine.fr/bars-retransmissions-et-supporters-le-padel-peut-il-creer-sa-culture-de-spectateurs/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -373,7 +349,14 @@
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "label": "חצאי הגמר בברצלונה – גמר העונה",
+      "url": "https://www.redbull.com/es-es/events/premier-padel-barcelona-finals",
+      "live": false,
+      "note": "Red Bull TV · 12:00"
+    }
+  ],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
