@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T22:33:21Z",
+  "updatedAt": "2026-12-12T03:32:44Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
-    "note": "📺 איפה לראות: Red Bull TV בעולם; יוטיוב של Premier Padel במדינות בלי ערוץ. המשחקים בפאלאו סנט ג'ורדי. הסבב הראשון מתחיל ב-12:00 (שעון ישראל), הסבב השני לא לפני 17:00. ביום ראשון (13.12) הגמרים.",
+    "note": "📺 איפה לראות: Red Bull TV – בחינם בהרבה מדינות; במזרח התיכון גם beIN SPORTS ו-TOD. המשחקים בפאלאו סנט ג'ורדי. הסבב הראשון מתחיל ב-12:00 (שעון ישראל), הסבב השני לא לפני 17:00. ביום ראשון (13.12) הגמרים.",
     "matches": [
       {
         "time": "12:00",
@@ -28,6 +28,30 @@
     ]
   },
   "items": [
+    {
+      "id": "opinion-padeladdict-triay-brea-number-one-on-crutches-2026-12-12",
+      "publishedAt": "2026-12-11T23:46:29Z",
+      "category": "opinion",
+      "title": "💬 Padel Addict: האלופות קיבלו את הפרס על קביים",
+      "summary": "טריאי וברעה קיבלו בברצלונה את הפרס של מקום 1 בעולם ל-2026. שתיהן הגיעו על קביים. לדעת Padel Addict, קשה להסביר את העונה הזאת רק לפי התוצאות: 7 תארים ו-15 גמרים, אבל שתיהן פצועות. ברעה עברה ניתוח בקרסול, וטריאי קרעה את גיד אכילס. לפי הכתבה, התוכניות לזוגות של 2027 (למשל טריאי עם ז'וזמריה) עכשיו לא בטוחות.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/gemma-triay-delfi-brea-numero-uno-lesionadas/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "calendar-padeladdict-where-to-watch-finals-semis-2026-12-12",
+      "publishedAt": "2026-12-11T22:58:47Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות היום את חצאי הגמר בברצלונה",
+      "summary": "היום 4 חצאי גמר בגמר העונה. המשחק הראשון ב-12:00 (שעון ישראל): ז'וזמריה/גונסלס נגד אורטגה/אראוז'ו. אחריו טאפיה/קואייו נגד סטופאצ'וק/סאנס. לא לפני 17:00: פרננדס/קאלבו נגד איקרדו/ינסן, ואחריו לברון/אוגסבורגר נגד גלאן/צ'ינגוטו. בספרד ובהרבה מדינות: Red Bull TV בחינם. במזרח התיכון: beIN SPORTS ו-TOD. הכתבה לא מזכירה את ישראל.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/horarios-partidos-donde-ver-semifinales-premier-padel-finals-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-finals-qf-galan-chingotto-alfonso-libaak-2026-12-11",
       "publishedAt": "2026-12-11T20:22:34Z",
@@ -328,18 +352,6 @@
       "source": {
         "name": "Padel Magazine – פרנק ביניסטי",
         "url": "https://padelmagazine.fr/lebron-et-galan-vers-une-ultime-confrontation-aux-finals-de-barcelone-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-navarro-dinenno-vs-coello-tapia-h2h-2026-12-10",
-      "publishedAt": "2026-12-09T23:01:44Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: 0 מערכות מול טאפיה/קואייו – יש סיכוי לנבארו/די נינו?",
-      "summary": "הכתב פרנק ביניסטי ב-Padel Magazine בודק את רבע הגמר של היום בברצלונה. השנה נבארו/די נינו הפסידו 3 פעמים לטאפיה/קואייו (בורדו, מלאגה, לונדון) ולא לקחו אפילו מערכה אחת: 6-0 במערכות, 36-17 במשחקונים. לדעתו, כדי לנצח הם צריכים לובים טובים יותר, פחות טעויות במעברים ויותר זמן ליד הרשת. הוא מזכיר שב-2024 קוקי נייטו וג'ון סאנס ניצחו את טאפיה/קואייו בגמר של אותו טורניר. מה הלאה: המשחק הוא האחרון היום, אחרי משחק הנשים של 18:00.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/trois-defaites-aucun-set-gagne-navarro-et-di-nenno-peuvent-ils-enfin-renverser-coello-et-tapia/",
         "lang": "צרפתית"
       }
     },
