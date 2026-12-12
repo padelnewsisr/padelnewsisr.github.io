@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:40:00Z",
+  "updatedAt": "2026-12-12T16:50:00Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
@@ -30,6 +30,18 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelspain-sanchez-ustero-split-2027-2026-12-12",
+      "publishedAt": "2026-12-12T16:23:00Z",
+      "category": "world",
+      "title": "💔 ארי סאנצ'ס ואנדראה אוסטרו נפרדות",
+      "summary": "ארי סאנצ'ס ואנדראה אוסטרו לא ישחקו יחד ב-2027. סאנצ'ס הודיעה על זה בסטורי באינסטגרם. בעונה הראשונה שלהן יחד הן זכו ב-5 תארים, כולל המייג'ור בפריז, וכמעט הגיעו למקום הראשון בעולם. עוד לא ידוע עם מי כל אחת תשחק בעונה הבאה.",
+      "source": {
+        "name": "Padel Spain (על סטורי של ארי סאנצ'ס באינסטגרם)",
+        "url": "https://www.padelspain.net/padel-profesional/836717/ari-sanchez-y-andrea-ustero-separan-sus-caminos-tras-una-temporada-en-la-que-rozaron-el-numero-uno/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-finals-sf-tapia-coello-stupaczuk-sanz-2026-12-12",
       "publishedAt": "2026-12-12T15:30:00Z",
