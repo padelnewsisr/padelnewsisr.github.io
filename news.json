@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:32:44Z",
+  "updatedAt": "2026-12-12T07:33:13Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
@@ -248,18 +248,6 @@
       }
     },
     {
-      "id": "world-padelspain-triay-achilles-rupture-2026-12-11",
-      "publishedAt": "2026-12-11T07:05:00Z",
-      "category": "world",
-      "title": "🏥 מכה קשה: טריאי קרעה את גיד אכילס",
-      "summary": "הבדיקות אישרו: לגמה טריאי יש קרע בגיד אכילס ברגל ימין. היא נפצעה אתמול ברבע הגמר בברצלונה, במשחק הפרידה של אלחנדרה סלאזר. היא תעבור ניתוח בימים הקרובים. אין עדיין זמן רשמי לחזרה. לפי Padel Spain, כנראה שתפספס את כל עונת 2027. למה זה חשוב: התוכנית של טריאי לשחק עם פאולה חוסמריה ב-2027 כבר לא בטוחה.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836659/lesion-de-larga-gravedad-de-gemma-adios-mas-que-probable-a-toda-la-temporada-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-ortega-araujo-triay-injury-reaction-2026-12-10",
       "publishedAt": "2026-12-10T18:48:54Z",
       "category": "opinion",
@@ -340,18 +328,6 @@
       "source": {
         "name": "Padel Magazine (Antoine Tricolet)",
         "url": "https://padelmagazine.fr/bars-retransmissions-et-supporters-le-padel-peut-il-creer-sa-culture-de-spectateurs/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-lebron-galan-semi-clash-finals-2026-12-10",
-      "publishedAt": "2026-12-10T07:01:00Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: לברון נגד גלאן – קרב אחרון בברצלונה?",
-      "summary": "פרנק ביניסטי ב-Padel Magazine כותב שלברון/אוגסבורגר וגלאן/צ'ינגוטו נמצאים באותו חצי של ההגרלה, ואולי ייפגשו בחצי הגמר. לדבריו, לגלאן/צ'ינגוטו עונה חזקה יותר: 7 תארים ו-84% ניצחונות. אבל לברון/אוגסבורגר ניצחו 3 מתוך 7 משחקים ביניהם. השאלה הגדולה לדעתו היא הכושר של גלאן, שחוזר אחרי פציעה ישר לרבע הגמר. מה הלאה: ביום שישי (11.12) לברון/אוגסבורגר נגד ארסה/טייו, וגלאן/צ'ינגוטו נגד אלפונסו/ליבאק.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/lebron-et-galan-vers-une-ultime-confrontation-aux-finals-de-barcelone-2026/",
         "lang": "צרפתית"
       }
     },
@@ -462,7 +438,7 @@
   ],
   "rankings": {
     "date": "07.12.2026",
-    "checkedAt": "2026-12-11T09:35:00Z",
+    "checkedAt": "2026-12-12T07:33:13Z",
     "men": [
       {
         "rank": 1,
