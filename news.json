@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:32:50Z",
+  "updatedAt": "2026-12-12T14:40:00Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
@@ -8,7 +8,8 @@
       {
         "time": "12:00",
         "what": "👩 ז'וזמריה/גונסלס נגד אורטגה/אראוז'ו",
-        "result": ""
+        "result": "ז'וזמריה/גונסלס ניצחו 7-5, 6-1",
+        "live": false
       },
       {
         "time": "",
@@ -28,6 +29,26 @@
     ]
   },
   "items": [
+    {
+      "id": "results-finals-sf-josemaria-gonzalez-ortega-araujo-2026-12-12",
+      "publishedAt": "2026-12-12T12:17:56Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩 🔥 ז'וזמריה/גונסלס בגמר העונה: חזרו מ-1-4",
+      "summary": "ז'וזמריה/גונסלס הן הזוג הראשון שעלה לגמר העונה בברצלונה. הן ניצחו את אורטגה/אראוז'ו 7-5, 6-1 בשעה ו-38 דקות. במערכה הראשונה אורטגה/אראוז'ו הובילו 4-1, אבל ז'וזמריה/גונסלס עלו לרשת, השוו ל-4-4 וניצחו 7-5. במערכה השנייה הן ברחו ל-4-0 ושלטו עד הסוף. מה הלאה: ביום ראשון (13.12) בגמר מול המנצחות של פרננדס/קאלבו נגד איקרדו/ינסן.",
+      "matches": [
+        {
+          "winner": "ז'וזמריה/גונסלס",
+          "loser": "אורטגה/אראוז'ו",
+          "score": "7-5, 6-1"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padel-magazine.co.uk/First-padel-finals%3A-Josemaria-Gonzalez-gains-momentum-and-outclasses-Ortega-Araujo-to-advance-to-the-final/",
+        "lang": "אנגלית"
+      }
+    },
     {
       "id": "world-padelspain-angel-gonzalez-leaves-ari-sanchez-2026-12-12",
       "publishedAt": "2026-12-12T10:56:00Z",
