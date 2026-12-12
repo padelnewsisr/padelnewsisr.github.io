@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:33:13Z",
+  "updatedAt": "2026-12-12T12:32:50Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – חצאי הגמר",
     "date": "2026-12-12",
@@ -28,6 +28,18 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelspain-angel-gonzalez-leaves-ari-sanchez-2026-12-12",
+      "publishedAt": "2026-12-12T10:56:00Z",
+      "category": "world",
+      "title": "👋 המאמן של ארי סאנצ'ס עוזב אחרי 4 שנים",
+      "summary": "אנחל גונסלס, המאמן של ארי סאנצ'ס, הודיע שהוא עוזב את הצוות שלה. הוא כתב ברשתות החברתיות שאלה היו ארבע השנים הכי יפות שלו בספורט. יחד הם הגיעו גם למקום הראשון בעולם. עוד לא ידוע מי יאמן את סאנצ'ס בעונה הבאה.",
+      "source": {
+        "name": "Padel Spain (על פוסט של אנחל גונסלס באינסטגרם)",
+        "url": "https://www.padelspain.net/padel-profesional/836713/angel-gonzalez-se-despide-del-proyecto-de-ari-sanchez-tras-cuatro-anos-juntos/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-binisti-canalplus-mistake-leaving-2026-12-12",
       "publishedAt": "2026-12-12T09:18:00Z",
@@ -62,6 +74,18 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/premier-padel-finals-galan-retrouve-le-sourire-chingotto-se-montre-imperial/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-calvo-fernandez-together-2027-2026-12-12",
+      "publishedAt": "2026-12-12T08:41:40Z",
+      "category": "opinion",
+      "title": "💬 קאלבו ופרננדס: \"נמשיך יחד גם ב-2027\"",
+      "summary": "במסיבת עיתונאים בברצלונה אמרו מרטינה קאלבו וקלאודיה פרננדס שהן ימשיכו לשחק יחד בשנה הבאה. לדבריהן הכוח שלהן הוא דיבור פתוח – הן אומרות זו לזו בכנות על הטעויות. הן שיבחו את עלה סלאזר הפורשת וקראו לה \"לוחמת\". על הפציעה של טריאי אמרו שזה היה יום קשה. מה הלאה: היום, לא לפני 17:00, חצי הגמר מול איקרדו/ינסן.",
+      "source": {
+        "name": "Padel Magazine – בנז'מן דופוי",
+        "url": "https://padel-magazine.co.uk/First-padel-finals--Calvo-Fernandez--ambitious-for-the-title-and-already-looking-ahead-to-2027--yes-we-will-continue-together-next-year--there-is-nothing-to-hide/",
+        "lang": "אנגלית"
       }
     },
     {
@@ -217,30 +241,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-canalplus-out-redbull-france-2027-2026-12-11",
-      "publishedAt": "2026-12-11T12:20:31Z",
-      "category": "world",
-      "title": "📺 Canal+ יוצא: Red Bull TV ישדר בצרפת מ-2027",
-      "summary": "לפי Padel Magazine, Canal+ לא יחדש את חוזה השידור של Premier Padel אחרי 2026. Red Bull TV יתחיל לשדר ב-2027 בצרפת, בלגיה, הולנד ופולין. במדינות אחרות, לפי הכתבה: הסיבובים הראשונים ביוטיוב, ומרבע הגמר ב-Red Bull TV. עוד לא ברור מה יהיה בחינם בצרפת.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/premier-padel-canal-tourne-la-page-red-bull-tv-prend-le-relais-en-france-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-premier-padel-record-2026-changes-2027-2026-12-11",
-      "publishedAt": "2026-12-11T12:08:33Z",
-      "category": "world",
-      "title": "📊 Premier Padel: עונת שיא – ושינויים גדולים ב-2027",
-      "summary": "Premier Padel ו-FIP הציגו בברצלונה את המספרים של 2026: 25 טורנירים ב-17 מדינות, 788 שחקנים מ-50 מדינות ויותר מ-2,300 משחקים. מ-1.1.2027 רק 21 התוצאות הטובות ייספרו בדירוג (במקום 22). בסיבובים הראשונים של Major, P1 ו-P2 יקבלו יותר נקודות. Premier Padel תנהל לבד את זכויות השידור ותפיק בעצמה את השידורים. מה הלאה: לוח 2027 יפורסם בקרוב.",
-      "source": {
-        "name": "Padel Magazine (הודעה לעיתונות)",
-        "url": "https://padelmagazine.fr/premier-padel-une-saison-2026-record-et-de-grands-changements-pour-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-libertaddigital-triay-injury-freezes-2027-pairs-2026-12-11",
       "publishedAt": "2026-12-11T10:33:58Z",
       "category": "opinion",
@@ -249,25 +249,6 @@
       "source": {
         "name": "Libertad Digital – סרחיו ולנטין",
         "url": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-11/gemma-triay-se-rompe-el-tendon-de-aquiles-en-el-adios-mas-cruel-de-ale-salazar-que-va-a-pasar-con-las-nuevas-parejas-7504363/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padeladdict-salazar-retires-62-titles-2026-12-11",
-      "publishedAt": "2026-12-11T09:33:16Z",
-      "category": "world",
-      "title": "👑 עלה סלאזר פורשת: 62 תארים ו-7 אליפויות עולם",
-      "summary": "עלחנדרה סלאזר, בת 40, סיימה את הקריירה המקצוענית שלה. המשחק האחרון שלה היה ברבע גמר גמר העונה בברצלונה, עם ג'מה טריאי. טריאי נפצעה אחרי 5 משחקונים, והן פרשו. ההתאחדות הספרדית סופרת לסלאזר 62 תארים, ו-FIP ו-Premier Padel סופרים 59. היא זכתה 7 פעמים באליפות העולם עם ספרד והייתה מקום 1 בעולם ב-4 עונות.",
-      "profile": {
-        "icon": "👑",
-        "flag": "🇪🇸",
-        "name": "עלחנדרה סלאזר",
-        "line": "פורשת אחרי יותר מ-20 שנה",
-        "stat": "62 תארים · 7 אליפויות עולם"
-      },
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/trayectoria-alejandra-salazar-titulos/",
         "lang": "ספרדית"
       }
     },
@@ -305,18 +286,6 @@
         "name": "Padel Magazine (Maceo Zerhat)",
         "url": "https://padelmagazine.fr/premier-padel-finals-stupaczuk-et-sanz-deroulent-face-a-guerrero-yanguas-et-se-projettent-deja-sur-2027/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-arce-alfonso-a1-rivalry-2026-12-10",
-      "publishedAt": "2026-12-10T12:28:00Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: ארסה נגד אלפונסו – היריבות חוזרת?",
-      "summary": "לפי פרנק ביניסטי ב-Padel Magazine, ארסה ואלפונסו היו היריבים הגדולים של סבב A1 Padel. ב-2023 ארסה ודל ביאנקו שלטו, וב-2024 אלפונסו ואגירה לקחו מהם את המקום הראשון. מחר (11.12) ארסה/טייו נגד לברון/אוגסבורגר, ואלפונסו/ליבאק נגד גלאן/צ'ינגוטו. לדעת הכותב, אם שני הזוגות ינצחו – יהיה חצי גמר ארגנטינאי בשבת.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padel-magazine.es/Arce-y-Alfonso%3A-La-gran-rivalidad-del-p%C3%A1del-DA1-podr%C3%ADa-renacer-en-Barcelona./",
-        "lang": "ספרדית"
       }
     },
     {
