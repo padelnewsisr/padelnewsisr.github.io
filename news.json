@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:32:45Z",
+  "updatedAt": "2026-12-13T14:45:00Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
     "date": "2026-12-13",
@@ -8,7 +8,8 @@
       {
         "time": "12:00",
         "what": "👩 המשחק על המקום השלישי: אורטגה/אראוז'ו נגד איקרדו/ינסן",
-        "result": ""
+        "result": "איקרדו/ינסן ניצחו (6-3 במערכה הראשונה, 2-0 במערכות)",
+        "live": false
       },
       {
         "time": "14:00",
@@ -28,6 +29,26 @@
     ]
   },
   "items": [
+    {
+      "id": "results-finals-3rd-women-icardo-jensen-2026-12-13",
+      "publishedAt": "2026-12-13T12:54:00Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩 🥉 איקרדו/ינסן במקום השלישי בגמר העונה",
+      "summary": "איקרדו/ינסן ניצחו את אורטגה/אראוז'ו במשחק על המקום השלישי בברצלונה. במערכה הראשונה הן שברו מוקדם ושמרו על היתרון עד 6-3. המערכה השנייה הייתה חד-צדדית יותר: הן העלו קצב, והיריבות עשו הרבה טעויות. Padel Spain כותב שלא ברור אם הן ימשיכו לשחק יחד ב-2027. מה הלאה: גמר הנשים מתחיל לא לפני 17:15 (שעון ישראל), ב-Red Bull TV.",
+      "matches": [
+        {
+          "winner": "איקרדו/ינסן",
+          "loser": "אורטגה/אראוז'ו",
+          "score": "ניצחון 2-0 במערכות (6-3 בראשונה)"
+        }
+      ],
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836754/icardo-y-jensen-conquistan-el-tercer-puesto-en-barcelona-y-dejan-en-el-aire-su-futuro-como-pareja/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-galan-lebron-tension-sf-2026-12-13",
       "publishedAt": "2026-12-13T08:35:28Z",
@@ -320,10 +341,6 @@
   ],
   "upcoming": [
     {
-      "when": "13.12 · 12:00",
-      "what": "👩👨 גמר העונה: משחקי המקום השלישי – נשים 12:00, גברים לא לפני 14:00 · 📺 Red Bull TV"
-    },
-    {
       "when": "13.12 · 17:15",
       "what": "👩👨 גמר העונה בברצלונה: גמר הנשים ז'וזמריה/גונסלס נגד פרננדס/קאלבו (לא לפני 17:15), ואחריו גמר הגברים טאפיה/קואייו נגד לברון/אוגסבורגר · 📺 Red Bull TV, בחינם"
     },
@@ -340,7 +357,14 @@
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "label": "גמרי העונה בברצלונה – נשים וגברים",
+      "url": "https://www.redbull.com/es-es/events/premier-padel-barcelona-finals",
+      "live": false,
+      "note": "Red Bull TV · 17:15"
+    }
+  ],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
