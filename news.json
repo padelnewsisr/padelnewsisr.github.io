@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:33:47Z",
+  "updatedAt": "2026-12-13T19:15:47Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
     "date": "2026-12-13",
@@ -24,10 +24,9 @@
         "live": false
       },
       {
-        "time": "",
+        "time": "19:54",
         "what": "👨 גמר: טאפיה/קואייו נגד לברון/אוגסבורגר (אחרי גמר הנשים) · 📺 Red Bull TV",
-        "result": "",
-        "live": true
+        "result": ""
       }
     ]
   },
@@ -325,8 +324,8 @@
     {
       "label": "גמר הגברים בברצלונה – טאפיה/קואייו נגד לברון/אוגסבורגר",
       "url": "https://www.redbull.com/es-es/events/premier-padel-barcelona-finals",
-      "live": true,
-      "note": "Red Bull TV · עכשיו גמר הגברים"
+      "live": false,
+      "note": "Red Bull TV · התחיל ב-19:54"
     }
   ],
   "israeliPlayers": [
