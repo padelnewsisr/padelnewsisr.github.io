@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:50:00Z",
+  "updatedAt": "2026-12-13T18:31:47Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
     "date": "2026-12-13",
@@ -20,17 +20,38 @@
       {
         "time": "17:15",
         "what": "👩 גמר: ז'וזמריה/גונסלס נגד פרננדס/קאלבו (לא לפני 17:15) · 📺 Red Bull TV",
-        "result": "",
-        "live": true
+        "result": "ז'וזמריה/גונסלס ניצחו 6-4, 6-2",
+        "live": false
       },
       {
         "time": "",
         "what": "👨 גמר: טאפיה/קואייו נגד לברון/אוגסבורגר (אחרי גמר הנשים) · 📺 Red Bull TV",
-        "result": ""
+        "result": "",
+        "live": true
       }
     ]
   },
   "items": [
+    {
+      "id": "results-finals-final-women-josemaria-gonzalez-2026-12-13",
+      "publishedAt": "2026-12-13T17:49:00Z",
+      "category": "results",
+      "gender": "women",
+      "title": "👩 🏆 ז'וזמריה/גונסלס אלופות גמר העונה בברצלונה!",
+      "summary": "פאולה ז'וזמריה ובאה גונסלס זכו בגמר העונה של Premier Padel. הן ניצחו את קלאודיה פרננדס/מרטינה קאלבו 6-4, 6-2. במערכה הראשונה היו שבירות לשני הצדדים, ובמשחקון השביעי הן שברו שוב ועלו ל-5-3. במערכה השנייה הן שברו מוקדם וסגרו 6-2. זה התואר השמיני שלהן ב-2026 – הזוג המצליח ביותר בעונה. באה גונסלס ניצחה בכל שלושת הגמרים של העונה ששיחקה בהם (2023, 2025, 2026).",
+      "matches": [
+        {
+          "winner": "ז'וזמריה/גונסלס",
+          "loser": "פרננדס/קאלבו",
+          "score": "6-4, 6-2"
+        }
+      ],
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836774/bea-gonzalez-y-paula-josemaria-conquistan-barcelona-y-cierran-su-etapa-como-maestras/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-finals-3rd-men-galan-chingotto-2026-12-13",
       "publishedAt": "2026-12-13T16:16:00Z",
@@ -164,43 +185,6 @@
       }
     },
     {
-      "id": "calendar-finals-sunday-two-finals-2026-12-13",
-      "publishedAt": "2026-12-12T19:00:00Z",
-      "category": "calendar",
-      "title": "👀 מחר בברצלונה: שני הגמרים של העונה",
-      "summary": "ביום ראשון (13.12) נקבע מי האלופים של גמר העונה. גמר הנשים: ז'וזמריה/גונסלס נגד פרננדס/קאלבו, לא לפני 17:15 (שעון ישראל). זו הפעם השלישית ברצף שהן נפגשות בטורניר, והמאזן ביניהן 1-1. מרטינה קאלבו יכולה להיות השחקנית הצעירה ביותר שזוכה בגמר העונה. אחרי גמר הנשים: גמר הגברים, טאפיה/קואייו נגד לברון/אוגסבורגר. המשחק על המקום השלישי מתחיל ב-12:00 (שעון ישראל).",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836722/claudia-y-martina-se-citan-de-nuevo-con-bea-y-paula-en-la-final-de-las-finals/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-finals-sf-fernandez-calvo-icardo-jensen-2026-12-12",
-      "publishedAt": "2026-12-12T17:46:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 💪 פרננדס/קאלבו בגמר העונה: 6-3, 6-3",
-      "summary": "קלאודיה פרננדס ומרטינה קאלבו עלו לגמר של גמר העונה בברצלונה. הן ניצחו את איקרדו/ינסן 6-3, 6-3 בשעה ו-40 דקות. במערכה השנייה הן הובילו 4-1, היריבות צמקו ל-4-3, אבל פרננדס/קאלבו סגרו. זה הגמר השביעי שלהן ב-11 טורנירים יחד. מה הלאה: גמר ביום ראשון (13.12), לא לפני 17:00 שעון ישראל, מול ז'וזמריה/גונסלס – חזרה על גמר המייג'ור במקסיקו.",
-      "matches": [
-        {
-          "winner": "פרננדס/קאלבו",
-          "loser": "איקרדו/ינסן",
-          "score": "6-3, 6-3"
-        }
-      ],
-      "source": {
-        "name": "Infobae (EFE)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/12/calvo-fernandez-confirman-los-pronosticos-y-se-mediran-a-josemaria-gonzalez-en-la-final/",
-        "lang": "ספרדית"
-      },
-      "video": {
-        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:804265b1-dde6-4f64-acba-83f74f8974c6/premier-padel-2026-barcelona-semi-finals",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-binisti-canalplus-mistake-leaving-2026-12-12",
       "publishedAt": "2026-12-12T09:18:00Z",
       "category": "opinion",
@@ -302,10 +286,6 @@
   ],
   "upcoming": [
     {
-      "when": "13.12 · 17:15",
-      "what": "👩👨 גמר העונה בברצלונה: גמר הנשים ז'וזמריה/גונסלס נגד פרננדס/קאלבו (לא לפני 17:15), ואחריו גמר הגברים טאפיה/קואייו נגד לברון/אוגסבורגר · 📺 Red Bull TV, בחינם"
-    },
-    {
       "when": "13.2.2027",
       "what": "Red Bull Padel Cross במדריד – לברון, גלאן, נבארו, סטופאצ'וק, ינגואס ואוגסבורגר, אחד על אחד · 📺 Red Bull TV"
     },
@@ -320,10 +300,10 @@
   ],
   "watch": [
     {
-      "label": "גמרי העונה בברצלונה – נשים וגברים",
+      "label": "גמר הגברים בברצלונה – טאפיה/קואייו נגד לברון/אוגסבורגר",
       "url": "https://www.redbull.com/es-es/events/premier-padel-barcelona-finals",
       "live": true,
-      "note": "Red Bull TV · עכשיו גמר הנשים"
+      "note": "Red Bull TV · עכשיו גמר הגברים"
     }
   ],
   "israeliPlayers": [
