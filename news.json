@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:32:15Z",
+  "updatedAt": "2026-12-13T03:32:27Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
     "date": "2026-12-13",
@@ -28,6 +28,18 @@
     ]
   },
   "items": [
+    {
+      "id": "calendar-padeladdict-where-to-watch-finals-2026-12-13",
+      "publishedAt": "2026-12-12T22:34:36Z",
+      "category": "calendar",
+      "title": "📺 איפה לראות היום את הגמרים בברצלונה",
+      "summary": "היום יום הגמרים של העונה. 12:00 (שעון ישראל): המקום השלישי בנשים. לא לפני 14:00: המקום השלישי בגברים, סטופאצ'וק/סאנס נגד גלאן/צ'ינגוטו. 17:00: טקס לטאפיה וקואייו, מספר 1 בעולם. לא לפני 17:15: גמר הנשים, ואחריו גמר הגברים. בהרבה מדינות: Red Bull TV בחינם. במזרח התיכון: beIN SPORTS. הכתבה לא מזכירה את ישראל.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/horarios-partidos-donde-ver-finales-premier-padel-finals-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-finals-sf-lebron-augsburger-galan-chingotto-2026-12-12",
       "publishedAt": "2026-12-12T20:11:00Z",
@@ -257,18 +269,6 @@
       "source": {
         "name": "Padel Addict",
         "url": "https://www.padeladdict.com/gemma-triay-delfi-brea-numero-uno-lesionadas/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "calendar-padeladdict-where-to-watch-finals-semis-2026-12-12",
-      "publishedAt": "2026-12-11T22:58:47Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות היום את הגמרים בברצלונה",
-      "summary": "היום יום הגמרים של העונה. 12:00 (שעון ישראל): המקום השלישי בנשים. לא לפני 14:00: המקום השלישי בגברים, סטופאצ'וק/סאנס נגד גלאן/צ'ינגוטו. 17:00: טקס לטאפיה וקואייו, מספר 1 בעולם. לא לפני 17:15: גמר הנשים, ואחריו גמר הגברים. בהרבה מדינות: Red Bull TV בחינם. במזרח התיכון: beIN SPORTS. הכתבה לא מזכירה את ישראל.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/horarios-partidos-donde-ver-finales-premier-padel-finals-2026/",
         "lang": "ספרדית"
       }
     },
