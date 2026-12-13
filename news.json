@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:32:32Z",
+  "updatedAt": "2026-12-13T12:32:45Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
     "date": "2026-12-13",
@@ -195,43 +195,6 @@
       }
     },
     {
-      "id": "results-finals-sf-josemaria-gonzalez-ortega-araujo-2026-12-12",
-      "publishedAt": "2026-12-12T12:17:56Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 🔥 ז'וזמריה/גונסלס בגמר העונה: חזרו מ-1-4",
-      "summary": "ז'וזמריה/גונסלס הן הזוג הראשון שעלה לגמר העונה בברצלונה. הן ניצחו את אורטגה/אראוז'ו 7-5, 6-1 בשעה ו-38 דקות. במערכה הראשונה אורטגה/אראוז'ו הובילו 4-1, אבל ז'וזמריה/גונסלס עלו לרשת, השוו ל-4-4 וניצחו 7-5. במערכה השנייה הן ברחו ל-4-0 ושלטו עד הסוף. מה הלאה: ביום ראשון (13.12) בגמר מול המנצחות של פרננדס/קאלבו נגד איקרדו/ינסן.",
-      "matches": [
-        {
-          "winner": "ז'וזמריה/גונסלס",
-          "loser": "אורטגה/אראוז'ו",
-          "score": "7-5, 6-1"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padel-magazine.co.uk/First-padel-finals%3A-Josemaria-Gonzalez-gains-momentum-and-outclasses-Ortega-Araujo-to-advance-to-the-final/",
-        "lang": "אנגלית"
-      },
-      "video": {
-        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:804265b1-dde6-4f64-acba-83f74f8974c6/premier-padel-2026-barcelona-semi-finals",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
-      }
-    },
-    {
-      "id": "world-padelspain-angel-gonzalez-leaves-ari-sanchez-2026-12-12",
-      "publishedAt": "2026-12-12T10:56:00Z",
-      "category": "world",
-      "title": "👋 המאמן של ארי סאנצ'ס עוזב אחרי 4 שנים",
-      "summary": "אנחל גונסלס, המאמן של ארי סאנצ'ס, הודיע שהוא עוזב את הצוות שלה. הוא כתב ברשתות החברתיות שאלה היו ארבע השנים הכי יפות שלו בספורט. יחד הם הגיעו גם למקום הראשון בעולם. עוד לא ידוע מי יאמן את סאנצ'ס בעונה הבאה.",
-      "source": {
-        "name": "Padel Spain (על פוסט של אנחל גונסלס באינסטגרם)",
-        "url": "https://www.padelspain.net/padel-profesional/836713/angel-gonzalez-se-despide-del-proyecto-de-ari-sanchez-tras-cuatro-anos-juntos/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-binisti-canalplus-mistake-leaving-2026-12-12",
       "publishedAt": "2026-12-12T09:18:00Z",
       "category": "opinion",
@@ -337,18 +300,6 @@
         "name": "Padel Magazine – מאסאו זרהאט (על פוסט של סלאזר ברשתות)",
         "url": "https://padelmagazine.fr/alejandra-salazar-devastee-apres-ses-adieux-forces-jai-encore-lame-glacee/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-libertaddigital-triay-injury-freezes-2027-pairs-2026-12-11",
-      "publishedAt": "2026-12-11T10:33:58Z",
-      "category": "opinion",
-      "title": "💬 Libertad Digital: הפציעה של טריאי עוצרת את חילופי הזוגות",
-      "summary": "העיתונאי סרחיו ולנטין כותב: הפציעה של ברעה כבר התחילה תנועה של זוגות חדשים ל-2027, אצל טריאי, חוסמריה, גונסלס, אוסטרו וסאנצ'ס. עכשיו גם טריאי בחוץ לזמן ארוך. לדעתו יש כמה אפשרויות: הזוגות יישארו כמו שהם, או שגונסלס ואוסטרו ישחקו יחד, או שסאנצ'ס תעבור לחוסמריה. המסקנה שלו: כרגע הכול עומד, עד שהשחקניות יודיעו רשמית.",
-      "source": {
-        "name": "Libertad Digital – סרחיו ולנטין",
-        "url": "https://www.libertaddigital.com/deportes/mas-deporte/2026-12-11/gemma-triay-se-rompe-el-tendon-de-aquiles-en-el-adios-mas-cruel-de-ale-salazar-que-va-a-pasar-con-las-nuevas-parejas-7504363/",
-        "lang": "ספרדית"
       }
     },
     {
