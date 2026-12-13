@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T20:33:26Z",
+  "updatedAt": "2026-12-13T22:31:28Z",
   "live": {
-    "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
+    "title": "🏆 גמר העונה בברצלונה – הסתיים",
     "date": "2026-12-13",
     "note": "📺 איפה לראות: Red Bull TV – בחינם בהרבה מדינות, מ-12:00 (שעון ישראל); בספרד גם Movistar Plus+; במזרח התיכון גם beIN SPORTS ו-TOD. המשחקים בפאלאו סנט ג'ורדי. חצאי הגמר (12.12): ז'וזמריה/גונסלס ניצחו 7-5, 6-1; פרננדס/קאלבו ניצחו 6-3, 6-3; טאפיה/קואייו ניצחו 7-5, 3-6, 7-5; לברון/אוגסבורגר ניצחו את גלאן/צ'ינגוטו 4-6, 6-4, 6-2. לפני גמר הנשים (17:00) יש טקס לכבוד טאפיה וקואייו, הזוג מספר 1 בעולם ב-2026.",
     "matches": [
@@ -26,11 +26,32 @@
       {
         "time": "19:54",
         "what": "👨 גמר: טאפיה/קואייו נגד לברון/אוגסבורגר (אחרי גמר הנשים) · 📺 Red Bull TV",
-        "result": ""
+        "result": "לברון/אוגסבורגר ניצחו 7-5, 6-7, 7-6",
+        "live": false
       }
     ]
   },
   "items": [
+    {
+      "id": "results-finals-final-men-lebron-augsburger-2026-12-13",
+      "publishedAt": "2026-12-13T20:46:00Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 😱 לברון/אוגסבורגר הפילו את מספר 1 בגמר העונה!",
+      "summary": "לברון/אוגסבורגר זכו בגמר העונה בברצלונה. הם ניצחו את טאפיה/קואייו, מספר 1 בעולם והאלופים של השנה שעברה, 7-5, 6-7, 7-6. במערכה הראשונה לברון/אוגסבורגר פתחו בהתקפה וניצחו 7-5. טאפיה/קואייו לקחו את המערכה השנייה בטייברייק, והמערכה השלישית הוכרעה גם היא בטייברייק. המשחק נמשך יותר מ-2 שעות ו-46 דקות. למה זה חשוב: זה התואר השלישי של לברון/אוגסבורגר העונה.",
+      "source": {
+        "name": "ElNacional.cat",
+        "url": "https://www.elnacional.cat/es/deportes/barcelona-corona-lebron-augsburger-tumban-numeros-premier-padel-finals_1739613_102.html",
+        "lang": "ספרדית"
+      },
+      "matches": [
+        {
+          "winner": "לברון/אוגסבורגר",
+          "loser": "טאפיה/קואייו",
+          "score": "7-5, 6-7, 7-6"
+        }
+      ]
+    },
     {
       "id": "results-finals-final-women-josemaria-gonzalez-2026-12-13",
       "publishedAt": "2026-12-13T17:49:00Z",
@@ -272,14 +293,7 @@
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
     }
   ],
-  "watch": [
-    {
-      "label": "גמר הגברים בברצלונה – טאפיה/קואייו נגד לברון/אוגסבורגר",
-      "url": "https://www.redbull.tv/es_INT/page/rrn:content:live-videos:08fb52fc-9cca-4cd6-a629-8dfb944a8cb5/finales-del-premier-padel-2026-barcelona",
-      "live": true,
-      "note": "Red Bull TV · שידור חי (באנגלית)"
-    }
-  ],
+  "watch": [],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
