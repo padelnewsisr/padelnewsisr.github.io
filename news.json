@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:31:47Z",
+  "updatedAt": "2026-12-13T18:33:05Z",
   "live": {
     "title": "🏆 גמר העונה בברצלונה – יום הגמרים",
     "date": "2026-12-13",
@@ -38,7 +38,7 @@
       "category": "results",
       "gender": "women",
       "title": "👩 🏆 ז'וזמריה/גונסלס אלופות גמר העונה בברצלונה!",
-      "summary": "פאולה ז'וזמריה ובאה גונסלס זכו בגמר העונה של Premier Padel. הן ניצחו את קלאודיה פרננדס/מרטינה קאלבו 6-4, 6-2. במערכה הראשונה היו שבירות לשני הצדדים, ובמשחקון השביעי הן שברו שוב ועלו ל-5-3. במערכה השנייה הן שברו מוקדם וסגרו 6-2. זה התואר השמיני שלהן ב-2026 – הזוג המצליח ביותר בעונה. באה גונסלס ניצחה בכל שלושת הגמרים של העונה ששיחקה בהם (2023, 2025, 2026).",
+      "summary": "פאולה ז'וזמריה ובאה גונסלס זכו בגמר העונה של Premier Padel. הן ניצחו את קלאודיה פרננדס/מרטינה קאלבו 6-4, 6-2. במערכה הראשונה היו שבירות לשני הצדדים, ובמשחקון השביעי הן שברו שוב ועלו ל-5-3. במערכה השנייה הן שברו מוקדם וסגרו 6-2. המשחק נמשך שעה ו-37 דקות. זה התואר השמיני שלהן ב-2026 – הזוג המצליח ביותר בעונה. באה גונסלס ניצחה בכל שלושת הגמרים של העונה ששיחקה בהם (2023, 2025, 2026).",
       "matches": [
         {
           "winner": "ז'וזמריה/גונסלס",
@@ -49,6 +49,18 @@
       "source": {
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836774/bea-gonzalez-y-paula-josemaria-conquistan-barcelona-y-cierran-su-etapa-como-maestras/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padeladdict-ari-paula-reunion-2027-2026-12-13",
+      "publishedAt": "2026-12-13T17:29:35Z",
+      "category": "world",
+      "title": "🔄 ארי סאנצ'ס ופאולה ז'וזמריה יחזרו לשחק יחד?",
+      "summary": "לפי Padel Addict, ארי סאנצ'ס ופאולה ז'וזמריה צפויות לשחק שוב יחד ב-2027. האתר מסתמך על דיווח בעיתון MARCA. זה עדיין לא רשמי: שתיהן לא הודיעו על כך. באה גונסלס, הפרטנרית של ז'וזמריה ב-2026, צפויה לשחק עם אנדראה אוסטרו – גם זה עוד לא רשמי.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/ari-sanchez-paula-josemaria-2027/",
         "lang": "ספרדית"
       }
     },
@@ -89,6 +101,18 @@
       "source": {
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836754/icardo-y-jensen-conquistan-el-tercer-puesto-en-barcelona-y-dejan-en-el-aire-su-futuro-como-pareja/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-ari-paula-reunion-analysis-2026-12-13",
+      "publishedAt": "2026-12-13T12:29:54Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: החזרה של ארי ופאולה תיתן להן יתרון",
+      "summary": "בנחמין דופוי כתב ב-Padel Magazine שהחזרה של ארי סאנצ'ס ופאולה ז'וזמריה ב-2027 נראית קרובה, לפי MARCA ו-SPORT. לדעתו, הפציעה של ג'מה טריאי והפרידה של סאנצ'ס מאנדראה אוסטרו האיצו את השיחות. הוא כותב שיש להן 44 תארים ושתי עונות במקום 1 בעולם, ולכן הן יחזרו מהר לצמרת. זה עדיין לא רשמי.",
+      "source": {
+        "name": "Padel Magazine – בנחמין דופוי",
+        "url": "https://padel-magazine.es/Ari-S%C3%A1nchez-y-Paula-Josemaria%3A-el-regreso-del-hist%C3%B3rico-d%C3%BAo-est%C3%A1-previsto-para-2027.",
         "lang": "ספרדית"
       }
     },
