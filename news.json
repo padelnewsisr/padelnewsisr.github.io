@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:33:54Z",
+  "updatedAt": "2026-12-14T22:45:00Z",
   "live": {},
   "items": [
     {
@@ -239,18 +239,6 @@
       }
     },
     {
-      "id": "world-cope-jorge-martinez-retires-coaching-2026-12-13",
-      "publishedAt": "2026-12-13T21:44:00Z",
-      "category": "world",
-      "title": "👋 ז'ורז' מרטינס עוזב את הספסל אחרי 25 שנה",
-      "summary": "המאמן ז'ורז' מרטינס (Jorge Martínez) מסיים את הקריירה שלו כמאמן בסבב המקצועני. הוא הודיע על כך בסוף גמר העונה בברצלונה, שם גלאן/צ'ינגוטו שלו לקחו את המקום השלישי. לפי COPE, השחקנים שאימן הגיעו 16 פעמים למקום 1 בעולם וזכו ביותר מ-250 תארים. עם גלאן/צ'ינגוטו הוא זכה ב-19 תארים של Premier Padel בשלוש עונות. גלאן מתאמן אצלו מגיל 15. מה הלאה: הוא ימשיך לעבוד באקדמיה שלו, M3 Padel Academy, עם שחקנים צעירים ומאמנים חדשים.",
-      "source": {
-        "name": "COPE",
-        "url": "https://cope.es/deportes/padel/noticias/jorge-martinez-despide-banquillos-25-anos-cambiando-historia-padel-20261213_3493007.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-lebron-augsburger-message-2027-2026-12-13",
       "publishedAt": "2026-12-13T21:08:09Z",
       "category": "opinion",
@@ -260,31 +248,6 @@
         "name": "Padel Magazine – בנז'מן דופואי",
         "url": "https://padelmagazine.fr/premier-padel-finals-lebron-augsburger-soffrent-le-titre-a-barcelone-au-bout-dune-finale-epique-face-a-tapia-coello-et-envoient-un-message-fort-pour-2027/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-finals-final-men-lebron-augsburger-2026-12-13",
-      "publishedAt": "2026-12-13T20:46:00Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 😱 לברון/אוגסבורגר הפילו את מספר 1 בגמר העונה!",
-      "summary": "לברון/אוגסבורגר זכו בגמר העונה בברצלונה! הם ניצחו את טאפיה/קואייו, מספר 1 בעולם, 7-5, 6-7, 7-6. במערכה הראשונה לא היו שבירות עד 5-5, ואז לברון/אוגסבורגר שברו וסגרו 7-5. במערכה השנייה טאפיה/קואייו הצילו נקודת משחק בטייברייק וניצחו. במערכה השלישית קואייו קיבל טיפול רפואי, והמשחק הוכרע בטייברייק – לברון/אוגסבורגר ניצחו. המשחק נמשך 2 שעות ו-45 דקות. למה זה חשוב: זה התואר השלישי שלהם העונה.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836780/lebron-y-augsburger-se-visten-de-gigantes-para-levantar-el-finals/",
-        "lang": "ספרדית"
-      },
-      "matches": [
-        {
-          "winner": "לברון/אוגסבורגר",
-          "loser": "טאפיה/קואייו",
-          "score": "7-5, 6-7, 7-6"
-        }
-      ],
-      "video": {
-        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:08fb52fc-9cca-4cd6-a629-8dfb944a8cb5/premier-padel-2026-barcelona-final",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
       }
     },
     {
