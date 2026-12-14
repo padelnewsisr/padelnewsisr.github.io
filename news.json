@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:33:06Z",
+  "updatedAt": "2026-12-14T16:32:33Z",
   "live": {},
   "items": [
     {
@@ -12,6 +12,18 @@
         "name": "Padel Magazine (Benjamin Dupouy)",
         "url": "https://padelmagazine.fr/premier-padel-2027-yanguas-goni-nieto-guerrero-momo-alonso-leal-arce-tello-campagnolo-le-mercato-masculin-se-dessine/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-sitioandino-tapia-coello-streak-30-ends-2026-12-14",
+      "publishedAt": "2026-12-14T12:22:00Z",
+      "category": "world",
+      "title": "🔚 נגמר הרצף: 30 ניצחונות של טאפיה/קואייו נעצרו",
+      "summary": "ההפסד בגמר העונה בברצלונה עצר רצף של 30 ניצחונות ו-6 תארים ברצף של טאפיה/קואייו. הם רצו לתואר ה-15 שלהם השנה, שיא חדש, אבל נשארו עם 14 תארים – כולל כל ארבעת ה-Major. השנה הם ניצחו את לברון/אוגסבורגר 9 פעמים מתוך 10, ודווקא בגמר האחרון הפסידו 7-5, 6-7, 7-6, אחרי 2 שעות ו-45 דקות. למה זה חשוב: אוגסבורגר, בן 22, הוא הזוכה הצעיר ביותר בגמר העונה, ולברון זכה בו בפעם הראשונה. טאפיה/קואייו מסיימים את 2026 במקום 1 בעולם.",
+      "source": {
+        "name": "Sitio Andino",
+        "url": "https://www.sitioandino.com.ar/andino-sports/padel-tapia-y-coello-perdieron-las-finals-barcelona-y-se-corto-una-racha-30-victorias-n5735531",
+        "lang": "ספרדית"
       }
     },
     {
@@ -262,26 +274,6 @@
         "url": "https://www.padeladdict.com/ari-sanchez-paula-josemaria-2027/",
         "lang": "ספרדית"
       }
-    },
-    {
-      "id": "results-finals-3rd-men-galan-chingotto-2026-12-13",
-      "publishedAt": "2026-12-13T16:16:00Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 🥉 גלאן/צ'ינגוטו לקחו את הארד, למרות הכאב של גלאן",
-      "summary": "גלאן/צ'ינגוטו ניצחו את סטופאצ'וק/סאנס 7-5, 6-4 במשחק על המקום השלישי בברצלונה. המשחק נמשך שעה ו-31 דקות. גלאן חזר מפציעה אחרי שלושה טורנירים בלי צ'ינגוטו. לפי Padel Magazine הוא נראה חלש בגוף והתקשה בכמה סמאשים. מה הלאה: אחרי גמר הנשים – גמר הגברים טאפיה/קואייו נגד לברון/אוגסבורגר, ב-Red Bull TV.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padel-magazine.co.uk/First-padel-finals%3A-Galan-Chingotto-finish-with-a-victory-despite-a-weakened-Galan%3B-Icardo-Jensen-take-third-place/",
-        "lang": "אנגלית"
-      },
-      "matches": [
-        {
-          "winner": "גלאן/צ'ינגוטו",
-          "loser": "סטופאצ'וק/סאנס",
-          "score": "7-5, 6-4"
-        }
-      ]
     },
     {
       "id": "opinion-padelmagazine-ari-paula-reunion-analysis-2026-12-13",
