@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T03:32:07Z",
+  "updatedAt": "2026-12-14T03:33:24Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-examedia-augsburger-finals-above-world-cup-2026-12-14",
+      "publishedAt": "2026-12-14T02:45:00Z",
+      "category": "opinion",
+      "title": "💬 אוגסבורגר: \"התואר הזה מעל המונדיאל\"",
+      "summary": "לאו אוגסבורגר דיבר עם העיתונאים אחרי הזכייה בגמר העונה בברצלונה. לדבריו, התואר הזה \"מדרגה אחת מעל\" הזכייה שלו במונדיאל עם ארגנטינה ב-2024. הוא אמר שגביע העולם תמיד יהיה חשוב לו, אבל הזכייה הזאת במקום הראשון. הוא הודה לבן הזוג שלו: \"חואן הבטיח לי, ונתן לי\". לפי הכתבה, אוגסבורגר קבע שיא של 50 ווינרים בגמר העונה – יותר מ-48 של גלאן ב-2025.",
+      "source": {
+        "name": "Examedia (לפי El Territorio)",
+        "url": "https://www.examedia.com.ar/portada/post/88419194",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-cope-jorge-martinez-retires-coaching-2026-12-13",
       "publishedAt": "2026-12-13T21:44:00Z",
@@ -44,7 +56,12 @@
           "loser": "טאפיה/קואייו",
           "score": "7-5, 6-7, 7-6"
         }
-      ]
+      ],
+      "video": {
+        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:08fb52fc-9cca-4cd6-a629-8dfb944a8cb5/premier-padel-2026-barcelona-final",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
+      }
     },
     {
       "id": "results-finals-final-women-josemaria-gonzalez-2026-12-13",
@@ -64,6 +81,11 @@
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-profesional/836774/bea-gonzalez-y-paula-josemaria-conquistan-barcelona-y-cierran-su-etapa-como-maestras/",
         "lang": "ספרדית"
+      },
+      "video": {
+        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:08fb52fc-9cca-4cd6-a629-8dfb944a8cb5/premier-padel-2026-barcelona-final",
+        "name": "Red Bull TV · שידור חוזר מלא",
+        "type": "replay"
       }
     },
     {
