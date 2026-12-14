@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-13T22:33:19Z",
+  "updatedAt": "2026-12-14T03:32:07Z",
   "live": {},
   "items": [
+    {
+      "id": "world-cope-jorge-martinez-retires-coaching-2026-12-13",
+      "publishedAt": "2026-12-13T21:44:00Z",
+      "category": "world",
+      "title": "👋 ז'ורז' מרטינס עוזב את הספסל אחרי 25 שנה",
+      "summary": "המאמן ז'ורז' מרטינס (Jorge Martínez) מסיים את הקריירה שלו כמאמן בסבב המקצועני. הוא הודיע על כך בסוף גמר העונה בברצלונה, שם גלאן/צ'ינגוטו שלו לקחו את המקום השלישי. לפי COPE, השחקנים שאימן הגיעו 16 פעמים למקום 1 בעולם וזכו ביותר מ-250 תארים. עם גלאן/צ'ינגוטו הוא זכה ב-19 תארים של Premier Padel בשלוש עונות. גלאן מתאמן אצלו מגיל 15. מה הלאה: הוא ימשיך לעבוד באקדמיה שלו, M3 Padel Academy, עם שחקנים צעירים ומאמנים חדשים.",
+      "source": {
+        "name": "COPE",
+        "url": "https://cope.es/deportes/padel/noticias/jorge-martinez-despide-banquillos-25-anos-cambiando-historia-padel-20261213_3493007.html",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-lebron-augsburger-message-2027-2026-12-13",
       "publishedAt": "2026-12-13T21:08:09Z",
@@ -162,18 +174,6 @@
       }
     },
     {
-      "id": "calendar-padeladdict-where-to-watch-finals-2026-12-13",
-      "publishedAt": "2026-12-12T22:34:36Z",
-      "category": "calendar",
-      "title": "📺 איפה לראות היום את הגמרים בברצלונה",
-      "summary": "היום יום הגמרים של העונה. 12:00 (שעון ישראל): המקום השלישי בנשים. לא לפני 14:00: המקום השלישי בגברים, סטופאצ'וק/סאנס נגד גלאן/צ'ינגוטו. 17:00: טקס לטאפיה וקואייו, מספר 1 בעולם. לא לפני 17:15: גמר הנשים, ואחריו גמר הגברים. בהרבה מדינות: Red Bull TV בחינם. במזרח התיכון: beIN SPORTS. הכתבה לא מזכירה את ישראל.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/horarios-partidos-donde-ver-finales-premier-padel-finals-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-binisti-canalplus-mistake-leaving-2026-12-12",
       "publishedAt": "2026-12-12T09:18:00Z",
       "category": "opinion",
@@ -231,18 +231,6 @@
         "name": "Padel Magazine",
         "url": "https://padel-magazine.co.uk/Triay-and-Brea-celebrate-their-number-1-spot-in-tears-of-sadness.-This-number-1-is-perhaps-one-of-the-most-difficult-we-have-achieved./",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-triay-brea-number-one-on-crutches-2026-12-12",
-      "publishedAt": "2026-12-11T23:46:29Z",
-      "category": "opinion",
-      "title": "💬 Padel Addict: האלופות קיבלו את הפרס על קביים",
-      "summary": "טריאי וברעה קיבלו בברצלונה את הפרס של מקום 1 בעולם ל-2026. שתיהן הגיעו על קביים. לדעת Padel Addict, קשה להסביר את העונה הזאת רק לפי התוצאות: 7 תארים ו-15 גמרים, אבל שתיהן פצועות. ברעה עברה ניתוח בקרסול, וטריאי קרעה את גיד אכילס. לפי הכתבה, התוכניות לזוגות של 2027 (למשל טריאי עם ז'וזמריה) עכשיו לא בטוחות.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/gemma-triay-delfi-brea-numero-uno-lesionadas/",
-        "lang": "ספרדית"
       }
     },
     {
