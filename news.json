@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T12:33:29Z",
+  "updatedAt": "2026-12-14T14:31:55Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-men-mercato-2027-2026-12-14",
+      "publishedAt": "2026-12-14T13:41:56Z",
+      "category": "world",
+      "title": "🔄 שוק ההעברות 2027: מי ישחק עם מי אצל הגברים?",
+      "summary": "הזוגות הגדולים נשארים: טאפיה/קואייו, גלאן/צ'ינגוטו, לברון/אוגסבורגר וסטופאצ'וק/סאנס ימשיכו יחד. לפי הכתבה, צפויים גם זוגות חדשים: ינגואס/גוני, קוקי נייטו/פראן גררו (לפי Marca), מומו גונסלס/אדו אלונסו, ארסה/ליאל וטייו/קמפניולו. רוב הזוגות החדשים עוד לא אושרו רשמית. מה הלאה: העונה החדשה מתחילה בפברואר 2027.",
+      "source": {
+        "name": "Padel Magazine (Benjamin Dupouy)",
+        "url": "https://padelmagazine.fr/premier-padel-2027-yanguas-goni-nieto-guerrero-momo-alonso-leal-arce-tello-campagnolo-le-mercato-masculin-se-dessine/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-bea-gonzalez-strong-finish-2026-12-14",
       "publishedAt": "2026-12-14T11:50:00Z",
@@ -12,6 +24,18 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/deux-finals-deux-partenaires-pourquoi-bea-gonzalez-termine-t-elle-si-fort/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padeladdict-women-pairs-2027-2026-12-14",
+      "publishedAt": "2026-12-14T11:30:34Z",
+      "category": "world",
+      "title": "👩 ככה ייראו הזוגות הגדולים של הנשים ב-2027",
+      "summary": "Padel Addict מסכם את השינויים אצל הנשים לעונה הבאה. ארי סאנצ'ס ופאולה ז'וזמריה צפויות לחזור לשחק יחד, וביאה גונסלס צפויה לשחק עם אנדראה אוסטרו. קלאודיה פרננדס ומרטינה קאלבו מתכננות להמשיך יחד. אף אחד מהזוגות האלה עוד לא אושר רשמית. ג'מה טריאי (גיד אכילס) ודלפי ברעה (ניתוח בקרסול) פצועות, ועוד לא ידוע עם מי ישחקו.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/parejas-femeninas-premier-padel-2027/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -103,6 +127,18 @@
         "name": "Padel Magazine – בנז'מן דופואי",
         "url": "https://padelmagazine.fr/premier-padel-finals-augsburger-mvp-a-barcelone-avec-un-record-historique-de-50-points-gagnants-en-finale/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padeladdict-attendance-records-2026-12-14",
+      "publishedAt": "2026-12-14T08:00:20Z",
+      "category": "world",
+      "title": "🎯 17,448 צופים: ברצלונה בראש טבלת שיאי הקהל",
+      "summary": "Padel Addict דירג את טורנירי הפאדל עם הכי הרבה קהל ביום אחד. במקום הראשון: גמר העונה 2026 בברצלונה, עם 17,448 צופים ביום חצי הגמר. במקום השני: בואנוס איירס 2026 עם 16,920 צופים, ובמקום השלישי בואנוס איירס 2025 עם 16,156. למה זה חשוב: הקהל בפאדל ממשיך לגדול משנה לשנה.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/los-torneos-de-padel-con-mas-espectadores/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -234,26 +270,6 @@
           "score": "7-5, 6-4"
         }
       ]
-    },
-    {
-      "id": "results-finals-3rd-women-icardo-jensen-2026-12-13",
-      "publishedAt": "2026-12-13T12:54:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 🥉 איקרדו/ינסן במקום השלישי בגמר העונה",
-      "summary": "איקרדו/ינסן ניצחו את אורטגה/אראוז'ו 6-3, 6-1 במשחק על המקום השלישי בברצלונה. במערכה הראשונה הן שברו מוקדם ושמרו על היתרון עד 6-3. המערכה השנייה הייתה חד-צדדית יותר: הן העלו קצב, והיריבות עשו הרבה טעויות. Padel Spain כותב שלא ברור אם הן ימשיכו לשחק יחד ב-2027. מה הלאה: גמר הנשים מתחיל לא לפני 17:15 (שעון ישראל), ב-Red Bull TV.",
-      "matches": [
-        {
-          "winner": "איקרדו/ינסן",
-          "loser": "אורטגה/אראוז'ו",
-          "score": "6-3, 6-1"
-        }
-      ],
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836754/icardo-y-jensen-conquistan-el-tercer-puesto-en-barcelona-y-dejan-en-el-aire-su-futuro-como-pareja/",
-        "lang": "ספרדית"
-      }
     },
     {
       "id": "opinion-padelmagazine-ari-paula-reunion-analysis-2026-12-13",
