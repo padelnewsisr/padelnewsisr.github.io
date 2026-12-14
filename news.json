@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T03:33:24Z",
+  "updatedAt": "2026-12-14T07:33:24Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-ari-paula-44-titles-2026-12-14",
+      "publishedAt": "2026-12-14T05:48:00Z",
+      "category": "world",
+      "title": "🎯 44 תארים יחד: ארי ופאולה חוזרות ב-2027?",
+      "summary": "לפי Padel Spain, ארי סאנצ'ס ופאולה ז'וזמריה ישחקו שוב יחד ב-2027. בתקופה הקודמת שלהן יחד הן זכו ב-44 תארים, הגיעו ל-74 גמרים וניצחו ב-334 משחקים. האתר כותב שהחזרה קרתה בגלל הפציעות של דלפי ברעה וג'מה טריאי, שפירקו זוגות שכבר תוכננו. הידיעה הגיעה קודם מעיתון Marca. השחקניות עוד לא הודיעו על כך רשמית. מה הלאה: לא ברור עדיין עם מי ישחקו איקרדו, ינסן, אראוז'ו ואורטגה.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836783/2027-disfrutara-con-la-vuelta-de-ari-sanchez-y-paula-josemaria/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-examedia-augsburger-finals-above-world-cup-2026-12-14",
       "publishedAt": "2026-12-14T02:45:00Z",
@@ -174,25 +186,6 @@
         "name": "Padel Magazine (בנז'מן דופואי)",
         "url": "https://padelmagazine.fr/premier-padel-finals-paula-josemaria-ouvre-la-porte-a-un-retour-avec-ari-sanchez-en-2027-on-ne-sait-jamais-je-laisse-cette-possibilite-ouverte/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-fracran-augsburger-first-finals-final-2026-12-13",
-      "publishedAt": "2026-12-13T05:40:00Z",
-      "category": "world",
-      "title": "⭐ אוגסבורגר, בן 22, בגמר העונה הראשון שלו",
-      "summary": "ליאו אוגסבורגר מארגנטינה ישחק היום בגמר העונה בפעם הראשונה בחייו. הוא בן 22, נולד בעיר פוסאדס, ומשחק עם הספרדי חואן לברון. בחצי הגמר הם חזרו מפיגור במערכה וניצחו את גלאן/צ'ינגוטו 4-6, 6-4, 6-2 אחרי שעתיים ו-18 דקות. ב-2026 אוגסבורגר זכה בשני תארים (בריסל ודובאי) והגיע לגמרים בקנקון, במלאגה ובמילאנו. מה הלאה: היום הגמר מול טאפיה/קואייו, אחרי גמר הנשים (לא לפני 17:15 שעון ישראל) · 📺 Red Bull TV.",
-      "profile": {
-        "icon": "⭐",
-        "flag": "🇦🇷",
-        "name": "ליאו אוגסבורגר",
-        "line": "בן 22, עם לברון בגמר העונה בברצלונה",
-        "stat": "מקום 5 בעולם"
-      },
-      "source": {
-        "name": "Fracran (מרטין מדניק)",
-        "url": "https://www.fracran.com.ar/noticias/2026-12-13-augsburger-final-barcelona",
-        "lang": "ספרדית"
       }
     },
     {
