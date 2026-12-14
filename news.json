@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-14T09:33:21Z",
+  "updatedAt": "2026-12-14T12:32:09Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-bea-gonzalez-strong-finish-2026-12-14",
+      "publishedAt": "2026-12-14T11:50:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: למה ביאה גונסלס חזקה בסוף העונה?",
+      "summary": "אנטואן טריקולה ב-Padel Magazine: ביאה גונסלס זכתה בגמר העונה פעמיים ברצף, ועם שתי שותפות שונות. ב-2025 עם קלאודיה פרננדס, וב-2026 עם פאולה חוסמריה. השנה היו לה יותר מחמישה חודשים בלי תואר, ואז היא זכתה במייג'ור מקסיקו ובגמר העונה. לדעתו, הכוח שלה הוא לחזור אחרי עייפות וספק, ולהראות רגש בלי שזה יעצור אותה. הוא גם כותב ששתי עונות הן עדיין מעט מדי כדי לקבוע כלל.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/deux-finals-deux-partenaires-pourquoi-bea-gonzalez-termine-t-elle-si-fort/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-sugden-olympics-certainty-2026-12-14",
+      "publishedAt": "2026-12-14T10:02:22Z",
+      "category": "opinion",
+      "title": "💬 מנכ\"ל Premier Padel: האולימפיאדה \"ודאות, לא חלום\"",
+      "summary": "דייוויד סאגדן, מנכ\"ל Premier Padel, דיבר במסיבת העיתונאים בסיום גמר העונה בברצלונה. לדבריו, המשחקים האולימפיים הם לפאדל \"ודאות, לא חלום\". הוא גם הבטיח שינויים ב-2027 בשידורים ובצד הספורטיבי, בלי פרטים. Padel Magazine מזכיר: הוועד האולימפי עוד לא אישר את הפאדל ולא קבע מועד.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/premier-padel-annonce-de-nouvelles-evolutions-pour-2027-et-considere-les-jeux-olympiques-comme-une-certitude/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-premier-padel-calendar-2027-2026-12-14",
       "publishedAt": "2026-12-14T09:06:56Z",
@@ -36,6 +60,18 @@
         "name": "Padel Magazine – בנז'מן דופואי",
         "url": "https://padelmagazine.fr/faut-il-supprimer-les-poteaux-du-filet-et-les-grilles-au-dessus-des-portes-pour-favoriser-la-securite-et-le-spectacle-le-debat-refait-surface-apres-la-finale-des-premier-padel-finals/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padeladdict-lebron-43-titles-passes-sanyo-2026-12-14",
+      "publishedAt": "2026-12-14T08:30:04Z",
+      "category": "world",
+      "title": "🎯 המספר של היום: 43 תארים ללברון",
+      "summary": "הניצחון בגמר העונה בברצלונה נתן לחואן לברון תואר מספר 43 בקריירה. כך הוא עקף את סאניו גוטיירס, שיש לו 42 תארים. ברשימת השחקנים הפעילים מובילים טאפיה (66), גלאן (60) וקואייו (59). Padel Addict ספר תארים ב-Premier Padel, World Padel Tour ו-Padel Pro Tour.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/cuales-son-los-jugadores-en-activo-que-han-ganado-mas-titulos-en-el-padel-profesional/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -349,110 +385,110 @@
     }
   ],
   "rankings": {
-    "date": "07.12.2026",
-    "checkedAt": "2026-12-12T07:33:13Z",
+    "date": "14.12.2026",
+    "checkedAt": "2026-12-14T12:40:00Z",
     "men": [
       {
         "rank": 1,
         "name": "ארטורו קואייו",
         "country": "ESP",
-        "points": 18820
+        "points": 19720
       },
       {
         "rank": 1,
         "name": "אגוסטין טאפיה",
         "country": "ARG",
-        "points": 18820
+        "points": 19720
       },
       {
         "rank": 3,
         "name": "אלחנדרו גלאן",
         "country": "ESP",
-        "points": 11980
+        "points": 12580
       },
       {
         "rank": 3,
         "name": "פדריקו צ'ינגוטו",
         "country": "ARG",
-        "points": 11980
+        "points": 12580
       },
       {
         "rank": 5,
         "name": "חואן לברון",
         "country": "ESP",
-        "points": 8020
+        "points": 9430
       },
       {
         "rank": 5,
         "name": "לאנדרו אוגסבורגר",
         "country": "ARG",
-        "points": 8020
+        "points": 9430
       },
       {
         "rank": 7,
         "name": "פרנקו סטופצ'וק",
         "country": "ARG",
-        "points": 5490
+        "points": 5800
       },
       {
         "rank": 8,
         "name": "מיגל יאנגואס",
         "country": "ESP",
-        "points": 4680
+        "points": 4860
       },
       {
         "rank": 9,
-        "name": "פקיטו נבארו",
+        "name": "ז'ון סאנס",
         "country": "ESP",
-        "points": 4522
+        "points": 4780
       },
       {
         "rank": 10,
-        "name": "ז'ון סאנס",
+        "name": "פקיטו נבארו",
         "country": "ESP",
-        "points": 4425
+        "points": 4770
       },
       {
         "rank": 11,
         "name": "מרטין די נֶנו",
         "country": "ARG",
-        "points": 4295
+        "points": 4520
       },
       {
         "rank": 12,
         "name": "פראן גררו",
         "country": "ESP",
-        "points": 4205
+        "points": 4430
       },
       {
         "rank": 13,
         "name": "גונסלו אלפונסו",
         "country": "ARG",
-        "points": 4000
+        "points": 4225
       },
       {
         "rank": 14,
         "name": "טינו ליבאק",
         "country": "ARG",
-        "points": 3910
+        "points": 4135
       },
       {
         "rank": 15,
         "name": "חואן טייו",
         "country": "ARG",
-        "points": 3760
+        "points": 3980
       },
       {
         "rank": 16,
-        "name": "לוקאס ברגמיני",
-        "country": "BRA",
-        "points": 3615
+        "name": "מקסי ארסה",
+        "country": "ARG",
+        "points": 3820
       },
       {
         "rank": 17,
-        "name": "מקסי ארסה",
-        "country": "ARG",
-        "points": 3600
+        "name": "לוקאס ברגמיני",
+        "country": "BRA",
+        "points": 3615
       },
       {
         "rank": 18,
@@ -478,10 +514,10 @@
         "rank": 1,
         "name": "ג'מה טריאי",
         "country": "ESP",
-        "points": 14740
+        "points": 14830
       },
       {
-        "rank": 1,
+        "rank": 2,
         "name": "דלפי ברעה",
         "country": "ARG",
         "points": 14740
@@ -490,103 +526,103 @@
         "rank": 3,
         "name": "ביאה גונסלס",
         "country": "ESP",
-        "points": 12760
+        "points": 14080
       },
       {
         "rank": 3,
         "name": "פאולה חוסמריה",
         "country": "ESP",
-        "points": 12760
+        "points": 14080
       },
       {
         "rank": 5,
         "name": "אנדראה אוסטרו",
         "country": "ESP",
-        "points": 12320
+        "points": 12590
       },
       {
         "rank": 5,
         "name": "אריאנה סאנצ'ס",
         "country": "ESP",
-        "points": 12320
+        "points": 12590
       },
       {
         "rank": 7,
         "name": "קלאודיה פרננדס",
         "country": "ESP",
-        "points": 10160
+        "points": 10970
       },
       {
         "rank": 8,
         "name": "מרטינה קלבו",
         "country": "ESP",
-        "points": 9515
+        "points": 10370
       },
       {
         "rank": 9,
         "name": "סופיה אראוז'ו",
         "country": "POR",
-        "points": 5370
+        "points": 5680
       },
       {
         "rank": 10,
         "name": "קלאודיה ינסן",
         "country": "ARG",
-        "points": 4950
+        "points": 5460
       },
       {
         "rank": 11,
-        "name": "מרתה אורטגה",
+        "name": "תמרה איקרדו",
         "country": "ESP",
-        "points": 4725
+        "points": 5115
       },
       {
         "rank": 12,
-        "name": "תמרה איקרדו",
+        "name": "מרתה אורטגה",
         "country": "ESP",
-        "points": 4515
+        "points": 5080
       },
       {
         "rank": 13,
         "name": "מרינה גינרט",
         "country": "ESP",
-        "points": 3800
+        "points": 4020
       },
       {
         "rank": 14,
         "name": "אלחנדרה אלונסו",
         "country": "ESP",
-        "points": 3470
+        "points": 3690
       },
       {
         "rank": 15,
         "name": "אלחנדרה סלסר",
         "country": "ESP",
-        "points": 3110
+        "points": 3330
       },
       {
         "rank": 16,
+        "name": "ארנצאסו אוסורו",
+        "country": "ARG",
+        "points": 3180
+      },
+      {
+        "rank": 16,
+        "name": "ורוניקה וירסדה",
+        "country": "ESP",
+        "points": 3180
+      },
+      {
+        "rank": 18,
         "name": "ביאטריס קלדרה",
         "country": "ESP",
         "points": 2995
       },
       {
-        "rank": 17,
-        "name": "ורוניקה וירסדה",
-        "country": "ESP",
-        "points": 2990
-      },
-      {
-        "rank": 18,
+        "rank": 19,
         "name": "ראקל אאוחניו",
         "country": "ESP",
         "points": 2960
-      },
-      {
-        "rank": 19,
-        "name": "ארנצאסו אוסורו",
-        "country": "ARG",
-        "points": 2955
       },
       {
         "rank": 20,
