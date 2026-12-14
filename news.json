@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-14T07:33:24Z",
+  "updatedAt": "2026-12-14T09:32:22Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-premier-padel-calendar-2027-2026-12-14",
+      "publishedAt": "2026-12-14T09:06:56Z",
+      "category": "calendar",
+      "title": "📅 לוח Premier Padel 2027: חמשת התאריכים הסגורים",
+      "summary": "Padel Magazine פרסם את לוח Premier Padel של 2027. חמישה טורנירים כבר עם תאריכים: חיחון P2 (1–7.3), מיאמי P1 (22–28.3), בריסל P2 (18–25.4), מייג'ור רומא (30.5–6.6) ובורדו P2 (14–20.6). מינכן P2 בשבוע 18–25.7, ובמדריד P1 ידועים רק חצי הגמר והגמר (4–5.9). מייג'ור פריז ברולאן גארוס צפוי ב-5–12.9, אבל זה עוד לא רשמי. שאר הטורנירים (ריאד, דובאי, גמר העונה ועוד) הם רק הערכות לפי שנים קודמות.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/calendrier-premier-padel-2027-les-dates-confirmees-les-nouvelles-destinations-et-les-premieres-projections/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-net-posts-door-grilles-debate-2026-12-14",
+      "publishedAt": "2026-12-14T08:47:11Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: להקטין את עמודי הרשת?",
+      "summary": "הכתב בנז'מן דופואי ב-Padel Magazine פותח ויכוח אחרי גמר העונה. בגמר קואייו נפל פעמיים על עמוד הרשת כשרץ להחזיר סמאש, ואוגסבורגר נפל פעם אחת. לדעתו העמודים והריפוד שלהם עבים מדי ובולטים לתוך המגרש. הוא מציע עמודים דקים יותר, וכותב שכמה שחקנים רוצים גם להוריד את הסורגים מעל הדלתות. לדבריו אי אפשר לבטל את העמודים, כי הם מחזיקים את הרשת, וכל שינוי צריך בדיקה של FIP.",
+      "source": {
+        "name": "Padel Magazine – בנז'מן דופואי",
+        "url": "https://padelmagazine.fr/faut-il-supprimer-les-poteaux-du-filet-et-les-grilles-au-dessus-des-portes-pour-favoriser-la-securite-et-le-spectacle-le-debat-refait-surface-apres-la-finale-des-premier-padel-finals/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-augsburger-mvp-50-winners-2026-12-14",
+      "publishedAt": "2026-12-14T08:24:59Z",
+      "category": "world",
+      "title": "⭐ אוגסבורגר: MVP של גמר העונה, עם שיא של 50 ווינרים",
+      "summary": "לאו אוגסבורגר נבחר לשחקן המצטיין (MVP) של גמר העונה בברצלונה. בגמר מול טאפיה/קואייו הוא עשה 50 ווינרים – שיא של Premier Padel, לפי נתונים בעיתונות הספרדית. השיא הקודם: 48 של גלאן בגמר 2025, אבל אז גלאן הפסיד. גם בחצי הגמר מול גלאן/צ'ינגוטו (4-6, 6-4, 6-2) הוא היה מרכזי. למה זה חשוב: לפני שנה, באותו טורניר, הוא התקשה לסגור נקודות בלחץ.",
+      "profile": {
+        "icon": "⭐",
+        "flag": "🇦🇷",
+        "name": "לאו אוגסבורגר",
+        "line": "MVP של גמר העונה בברצלונה",
+        "stat": "50 ווינרים בגמר – שיא"
+      },
+      "source": {
+        "name": "Padel Magazine – בנז'מן דופואי",
+        "url": "https://padelmagazine.fr/premier-padel-finals-augsburger-mvp-a-barcelone-avec-un-record-historique-de-50-points-gagnants-en-finale/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-ari-paula-44-titles-2026-12-14",
       "publishedAt": "2026-12-14T05:48:00Z",
@@ -186,66 +229,6 @@
         "name": "Padel Magazine (בנז'מן דופואי)",
         "url": "https://padelmagazine.fr/premier-padel-finals-paula-josemaria-ouvre-la-porte-a-un-retour-avec-ari-sanchez-en-2027-on-ne-sait-jamais-je-laisse-cette-possibilite-ouverte/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-binisti-canalplus-mistake-leaving-2026-12-12",
-      "publishedAt": "2026-12-12T09:18:00Z",
-      "category": "opinion",
-      "title": "💬 פרשן Padel Magazine: הטעות של Canal+ היא לעזוב עכשיו",
-      "summary": "פרנק ביניסטי כתב טור דעה ב-Padel Magazine. ערוץ Canal+ הודה שההימור על הפאדל נכשל, אבל לדעתו זו אבחנה לא נכונה. לדבריו, לוח שידורים מפוצל ופלטפורמה קטנה הקשו על הצופים להתרגל, למרות שמייג'ור פריז הראה שיש קהל. הוא מוסיף שלצרפת אין עדיין כוכב עולמי, ויש בה הרבה שחקנים אבל מעט אוהדים. לדעתו, השידור החינמי של Red Bull TV מ-2027 הוא הזדמנות לבנות פופולריות.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/canal-et-le-padel-maxime-saada-avait-reconnu-un-echec-mais-est-ce-le-bon-constat-si-la-veritable-erreur-etait-de-partir-maintenant/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-galan-smile-chingotto-imperial-2026-12-12",
-      "publishedAt": "2026-12-12T08:53:44Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: צ'ינגוטו שלט, גלאן חזר לחייך",
-      "summary": "לדעת אנטואן טריקולה מ-Padel Magazine, צ'ינגוטו שיחק ברבע הגמר ברמה גבוהה מאוד, עם מעט טעויות והחלטות נכונות. גלאן נראה טוב ונהנה לחזור אחרי כחודשיים של פציעה ביד. לפי הכתב, לפעמים גלאן חסך מאמץ, אבל המשחק היה קצר מדי כדי לשפוט את הכושר שלו. לפני הטורניר גלאן אמר שהוא עוד לא ב-100%. מה הלאה: היום בערב חצי גמר מול לברון/אוגסבורגר – מבחן קשה יותר.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/premier-padel-finals-galan-retrouve-le-sourire-chingotto-se-montre-imperial/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-calvo-fernandez-together-2027-2026-12-12",
-      "publishedAt": "2026-12-12T08:41:40Z",
-      "category": "opinion",
-      "title": "💬 קאלבו ופרננדס: \"נמשיך יחד גם ב-2027\"",
-      "summary": "במסיבת עיתונאים בברצלונה אמרו מרטינה קאלבו וקלאודיה פרננדס שהן ימשיכו לשחק יחד בשנה הבאה. לדבריהן הכוח שלהן הוא דיבור פתוח – הן אומרות זו לזו בכנות על הטעויות. הן שיבחו את עלה סלאזר הפורשת וקראו לה \"לוחמת\". על הפציעה של טריאי אמרו שזה היה יום קשה. מה הלאה: היום, לא לפני 17:00, חצי הגמר מול איקרדו/ינסן.",
-      "source": {
-        "name": "Padel Magazine – בנז'מן דופוי",
-        "url": "https://padel-magazine.co.uk/First-padel-finals--Calvo-Fernandez--ambitious-for-the-title-and-already-looking-ahead-to-2027--yes-we-will-continue-together-next-year--there-is-nothing-to-hide/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-lebron-self-critic-silingo-2026-12-12",
-      "publishedAt": "2026-12-12T08:27:37Z",
-      "category": "opinion",
-      "title": "💬 לברון ביקר את עצמו באמצע המשחק מול טייו/ארסה",
-      "summary": "לפי Padel Magazine, לברון אמר על הספסל במערכה השנייה שהכדורים שלו לא היו ממושמעים. לדעתו הוא החליף כיוון יותר מדי ואיבד יציבות. המאמן גומס סילינגו ביקש מהזוג החלטות טובות יותר במשחק האווירי, במיוחד כשהם מגישים. בסוף לברון/אוגסבורגר ניצחו ברגעים החשובים. מה הלאה: חצי הגמר מול גלאן/צ'ינגוטו היום בערב.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/premier-padel-finals-lebron-et-augsburger-font-la-difference-dans-les-moments-cles-face-a-tello-et-arce/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-triay-brea-speeches-number-one-2026-12-12",
-      "publishedAt": "2026-12-12T08:25:51Z",
-      "category": "opinion",
-      "title": "💬 טריאי: \"אני אחזור\". ברעה: \"לוחמת כמו מעטות\"",
-      "summary": "ב-Padel Magazine: טריאי וברעה דיברו בטקס של מקום 1 בעולם, ושתיהן בכו. ברעה אמרה שלא חשבה שיקבלו את הגביע על קביים, וקראה לטריאי \"לוחמת כמו מעטות\". טריאי אמרה שהעונה של ברעה הייתה מיוחדת, ושהפרידה מסלאזר הייתה עצובה וקשה. טריאי קרעה את גיד אכילס ותעבור ניתוח ביום רביעי. לאוהדים היא אמרה: \"אני אחזור\".",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padel-magazine.co.uk/Triay-and-Brea-celebrate-their-number-1-spot-in-tears-of-sadness.-This-number-1-is-perhaps-one-of-the-most-difficult-we-have-achieved./",
-        "lang": "אנגלית"
       }
     },
     {
