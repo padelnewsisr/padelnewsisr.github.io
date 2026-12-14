@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T16:32:33Z",
+  "updatedAt": "2026-12-14T18:33:20Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padeladdict-lamperti-legend-pack-farewell-2026-12-14",
+      "publishedAt": "2026-12-14T14:00:10Z",
+      "category": "world",
+      "title": "👋 למפרטי עוזב את Premier Padel – ונוקס נפרדת ממנו",
+      "summary": "מיגל למפרטי, אגדה ארגנטינאית, עוזב את סבב Premier Padel. החברה נוקס (NOX), שמלווה אותו מ-2008, הוציאה לכבודו מהדורה מיוחדת של 3,000 ערכות עם שתי מחבטים היסטוריים שלו. למפרטי לא פורש לגמרי: הוא ימשיך לשחק בטורנירי FIP. הוא גם מתכנן ללמוד להיות מאמן.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/legend-pack-miguel-lamperti-nox/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-men-mercato-2027-2026-12-14",
       "publishedAt": "2026-12-14T13:41:56Z",
@@ -236,43 +248,6 @@
         "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:08fb52fc-9cca-4cd6-a629-8dfb944a8cb5/premier-padel-2026-barcelona-final",
         "name": "Red Bull TV · שידור חוזר מלא",
         "type": "replay"
-      }
-    },
-    {
-      "id": "results-finals-final-women-josemaria-gonzalez-2026-12-13",
-      "publishedAt": "2026-12-13T17:49:00Z",
-      "category": "results",
-      "gender": "women",
-      "title": "👩 🏆 ז'וזמריה/גונסלס אלופות גמר העונה בברצלונה!",
-      "summary": "פאולה ז'וזמריה ובאה גונסלס זכו בגמר העונה של Premier Padel. הן ניצחו את קלאודיה פרננדס/מרטינה קאלבו 6-4, 6-2. במערכה הראשונה היו שבירות לשני הצדדים, ובמשחקון השביעי הן שברו שוב ועלו ל-5-3. במערכה השנייה הן שברו מוקדם וסגרו 6-2. המשחק נמשך שעה ו-37 דקות. זה התואר השמיני שלהן ב-2026 – הזוג המצליח ביותר בעונה. באה גונסלס ניצחה בכל שלושת הגמרים של העונה ששיחקה בהם (2023, 2025, 2026).",
-      "matches": [
-        {
-          "winner": "ז'וזמריה/גונסלס",
-          "loser": "פרננדס/קאלבו",
-          "score": "6-4, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836774/bea-gonzalez-y-paula-josemaria-conquistan-barcelona-y-cierran-su-etapa-como-maestras/",
-        "lang": "ספרדית"
-      },
-      "video": {
-        "url": "https://www.redbull.tv/en/page/page:rrn:content:live-videos:08fb52fc-9cca-4cd6-a629-8dfb944a8cb5/premier-padel-2026-barcelona-final",
-        "name": "Red Bull TV · שידור חוזר מלא",
-        "type": "replay"
-      }
-    },
-    {
-      "id": "world-padeladdict-ari-paula-reunion-2027-2026-12-13",
-      "publishedAt": "2026-12-13T17:29:35Z",
-      "category": "world",
-      "title": "🔄 ארי סאנצ'ס ופאולה ז'וזמריה יחזרו לשחק יחד?",
-      "summary": "לפי Padel Addict, ארי סאנצ'ס ופאולה ז'וזמריה צפויות לשחק שוב יחד ב-2027. האתר מסתמך על דיווח בעיתון MARCA. זה עדיין לא רשמי: שתיהן לא הודיעו על כך. באה גונסלס, הפרטנרית של ז'וזמריה ב-2026, צפויה לשחק עם אנדראה אוסטרו – גם זה עוד לא רשמי.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/ari-sanchez-paula-josemaria-2027/",
-        "lang": "ספרדית"
       }
     },
     {
