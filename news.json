@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-15T07:33:26Z",
+  "updatedAt": "2026-12-15T09:32:33Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padeladdict-titles-split-premier-padel-2026-12-15",
+      "publishedAt": "2026-12-15T09:00:04Z",
+      "category": "world",
+      "title": "🎯 המספר של היום: 14 תארים לטאפיה/קואייו ב-2026",
+      "summary": "ב-24 טורני Premier Padel של הגברים רק 3 זוגות זכו. טאפיה/קואייו זכו ב-14 תארים, כולל כל 4 טורני המייג'ור. גלאן/צ'ינגוטו זכו ב-7, ולברון/אוגסבורגר ב-3. אצל הנשים היו 5 זוגות אלופות: גונסלס/חוסמריה עם 8 תארים, טריאי/ברעה 7, סאנצ'ס/אוסטרו 5, פרננדס/קאלבו 3 וינסן/איקרדו 1. למה זה חשוב: אצל הגברים יש שליטה, אצל הנשים התחרות פתוחה הרבה יותר.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/reparto-titulos-premier-padel-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-women-prize-money-2026-12-15",
+      "publishedAt": "2026-12-15T08:28:49Z",
+      "category": "world",
+      "title": "💰 מי הרוויחה הכי הרבה ב-2026? ביאה ופאולה בראש",
+      "summary": "ביאה גונסלס ופאולה חוסמריה הרוויחו הכי הרבה כסף פרסים ב-2026: כ-291,652 אירו כל אחת. ג'מה טריאי שלישית (כ-290,344 אירו) ודלפי ברעה רביעית (כ-282,656 אירו). אחריהן ארי סאנצ'ס ואנדראה אוסטרו (כ-238,783 אירו כל אחת). אלה הערכות של Padeltics, בלי חוזי חסות.",
+      "source": {
+        "name": "Padel Magazine (לפי Padeltics)",
+        "url": "https://padelmagazine.fr/premier-padel-qui-sont-les-dix-joueuses-ayant-gagne-le-plus-dargent-en-2026-josemaria-gonzalez-devant-les-numeros-1-mondiales-triay-brea/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-final-fip-ranking-2026-12-15",
+      "publishedAt": "2026-12-15T08:14:51Z",
+      "category": "world",
+      "title": "👑 דירוג FIP האחרון של 2026: טריאי לבד במקום 1",
+      "summary": "ג'מה טריאי מסיימת את 2026 לבד במקום הראשון בעולם, עם 14,830 נקודות. דלפי ברעה שנייה, רק 90 נקודות מאחור – היא לא שיחקה בגמר העונה. אצל הגברים קואייו וטאפיה נשארים יחד במקום 1, עם 19,720 נקודות. מקסי ארסה עלה למקום 16 בעולם, וארנצאזו אוסורו עלתה 3 מקומות למקום 16 אצל הנשים.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/le-tout-dernier-classement-fip-de-lannee-2026-triay-termine-seule-numero-1-mondiale-osoro-gagne-trois-places-et-arce-entre-dans-le-top-16/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-leal-guerrero-split-2026-12-15",
+      "publishedAt": "2026-12-15T08:01:28Z",
+      "category": "world",
+      "title": "💔 עוד פרידה: חאבי לאל ופראן גררו נפרדים",
+      "summary": "חאבי לאל ופראן גררו הודיעו ברשתות החברתיות שלא ישחקו יחד ב-2027. הם אמרו שזו החלטה משותפת, ושהחברות שלהם מהילדות נשארת. הם כתבו שזה \"כנראה לא הפרק האחרון\" שלהם יחד. ב-7 חודשים יחד הם הגיעו לגמר בפרטוריה וזכו בשני טורני FIP Platinum (מרסיי וליון). מה הלאה: לפי הדיווחים גררו ישחק עם קוקי נייטו, ולאל עם מקסי ארסה – עוד לא רשמי.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/leal-guerrero-officialisent-leur-separation-ce-nest-surement-pas-le-dernier-chapitre-de-notre-histoire/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "results-actupadel-japan-championship-2026-12-14",
       "publishedAt": "2026-12-14T15:08:31Z",
@@ -112,30 +160,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-premier-padel-calendar-2027-2026-12-14",
-      "publishedAt": "2026-12-14T09:06:56Z",
-      "category": "calendar",
-      "title": "📅 לוח Premier Padel 2027: חמשת התאריכים הסגורים",
-      "summary": "Padel Magazine פרסם את לוח Premier Padel של 2027. חמישה טורנירים כבר עם תאריכים: חיחון P2 (1–7.3), מיאמי P1 (22–28.3), בריסל P2 (18–25.4), מייג'ור רומא (30.5–6.6) ובורדו P2 (14–20.6). מינכן P2 בשבוע 18–25.7, ובמדריד P1 ידועים רק חצי הגמר והגמר (4–5.9). מייג'ור פריז ברולאן גארוס צפוי ב-5–12.9, אבל זה עוד לא רשמי. שאר הטורנירים (ריאד, דובאי, גמר העונה ועוד) הם רק הערכות לפי שנים קודמות.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/calendrier-premier-padel-2027-les-dates-confirmees-les-nouvelles-destinations-et-les-premieres-projections/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-premier-padel-2027-changes-ranking-21-2026-12-14",
-      "publishedAt": "2026-12-14T09:00:01Z",
-      "category": "world",
-      "title": "📈 שינויים ב-2027: פחות טורנירים נספרים בדירוג",
-      "summary": "Premier Padel ו-FIP נפגשו בברצלונה וסיכמו את 2026: 25 טורנירים, יותר מ-2,300 משחקים, 788 שחקנים מ-50 מדינות. מ-1 בינואר 2027 ייספרו בדירוג FIP רק 21 טורנירים, ולא 22 כמו היום. בסבבים הראשונים של מייג'ור, P1 ו-P2 יהיו יותר נקודות. FIP תקים קבוצת עבודה עם השחקנים והשחקניות על פרסים כספיים ולוח הטורנירים. FIP גם אמרה שהפאדל כבר עומד בכל הדרישות כדי להיכנס לאולימפיאדה.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/portada/actualidad/836695/ano-de-record-en-el-padel-con-cambios-a-la-vista-2027-anuncia-mejoras-audiovisuales-deportivas-y-organizativas/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-net-posts-door-grilles-debate-2026-12-14",
       "publishedAt": "2026-12-14T08:47:11Z",
       "category": "opinion",
@@ -145,61 +169,6 @@
         "name": "Padel Magazine – בנז'מן דופואי",
         "url": "https://padelmagazine.fr/faut-il-supprimer-les-poteaux-du-filet-et-les-grilles-au-dessus-des-portes-pour-favoriser-la-securite-et-le-spectacle-le-debat-refait-surface-apres-la-finale-des-premier-padel-finals/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padeladdict-lebron-43-titles-passes-sanyo-2026-12-14",
-      "publishedAt": "2026-12-14T08:30:04Z",
-      "category": "world",
-      "title": "🎯 המספר של היום: 43 תארים ללברון",
-      "summary": "הניצחון בגמר העונה בברצלונה נתן לחואן לברון תואר מספר 43 בקריירה. כך הוא עקף את סאניו גוטיירס, שיש לו 42 תארים. ברשימת השחקנים הפעילים מובילים טאפיה (66), גלאן (60) וקואייו (59). Padel Addict ספר תארים ב-Premier Padel, World Padel Tour ו-Padel Pro Tour.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/cuales-son-los-jugadores-en-activo-que-han-ganado-mas-titulos-en-el-padel-profesional/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-eugenio-velasco-split-2026-12-14",
-      "publishedAt": "2026-12-14T08:30:00Z",
-      "category": "world",
-      "title": "💔 עוד פרידה: ראקל אוחניו וחימנה ולסקו נפרדות",
-      "summary": "ראקל אוחניו (Raquel Eugenio) וחימנה ולסקו לא ימשיכו לשחק יחד ב-2027. ולסקו הודיעה על כך באינסטגרם, לפי Padel Spain. הן התחילו לשחק יחד באוגוסט, וזכו ב-FIP Gold בברזיל ובמלייה. ההישג הגדול שלהן היה התואר ב-CUPRA FIP Finals בטרגונה, לפני שבוע. מה הלאה: עוד לא ידוע עם מי תשחק כל אחת.",
-      "source": {
-        "name": "Padel Spain (על פוסט של חימנה ולסקו באינסטגרם)",
-        "url": "https://www.padelspain.net/padel-profesional/836701/raquel-eugenio-y-jimena-velasco-otra-pareja-que-se-despide-en-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-augsburger-mvp-50-winners-2026-12-14",
-      "publishedAt": "2026-12-14T08:24:59Z",
-      "category": "world",
-      "title": "⭐ אוגסבורגר: MVP של גמר העונה, עם שיא של 50 ווינרים",
-      "summary": "לאו אוגסבורגר נבחר לשחקן המצטיין (MVP) של גמר העונה בברצלונה. בגמר מול טאפיה/קואייו הוא עשה 50 ווינרים – שיא של Premier Padel, לפי נתונים בעיתונות הספרדית. השיא הקודם: 48 של גלאן בגמר 2025, אבל אז גלאן הפסיד. גם בחצי הגמר מול גלאן/צ'ינגוטו (4-6, 6-4, 6-2) הוא היה מרכזי. למה זה חשוב: לפני שנה, באותו טורניר, הוא התקשה לסגור נקודות בלחץ.",
-      "profile": {
-        "icon": "⭐",
-        "flag": "🇦🇷",
-        "name": "לאו אוגסבורגר",
-        "line": "MVP של גמר העונה בברצלונה",
-        "stat": "50 ווינרים בגמר – שיא"
-      },
-      "source": {
-        "name": "Padel Magazine – בנז'מן דופואי",
-        "url": "https://padelmagazine.fr/premier-padel-finals-augsburger-mvp-a-barcelone-avec-un-record-historique-de-50-points-gagnants-en-finale/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padeladdict-attendance-records-2026-12-14",
-      "publishedAt": "2026-12-14T08:00:20Z",
-      "category": "world",
-      "title": "🎯 17,448 צופים: ברצלונה בראש טבלת שיאי הקהל",
-      "summary": "Padel Addict דירג את טורנירי הפאדל עם הכי הרבה קהל ביום אחד. במקום הראשון: גמר העונה 2026 בברצלונה, עם 17,448 צופים ביום חצי הגמר. במקום השני: בואנוס איירס 2026 עם 16,920 צופים, ובמקום השלישי בואנוס איירס 2025 עם 16,156. למה זה חשוב: הקהל בפאדל ממשיך לגדול משנה לשנה.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/los-torneos-de-padel-con-mas-espectadores/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -248,30 +217,6 @@
         "name": "Padel Magazine – בנחמין דופוי",
         "url": "https://padel-magazine.es/Ari-S%C3%A1nchez-y-Paula-Josemaria%3A-el-regreso-del-hist%C3%B3rico-d%C3%BAo-est%C3%A1-previsto-para-2027.",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-galan-lebron-tension-sf-2026-12-13",
-      "publishedAt": "2026-12-13T08:35:28Z",
-      "category": "opinion",
-      "title": "💬 גלאן ללברון: \"אני לא מדבר איתך\"",
-      "summary": "Padel Magazine מתאר חצי גמר מתוח מאוד בין גלאן לבין לברון, השותף הקודם שלו. בתחילת המערכה השנייה לברון ואוגסבורגר ביקשו מהשופט לבדוק אם גלאן מגיש גבוה מדי. גלאן ביקש מהשופט כבוד ואמר ליריבים שהוא מדבר רק עם השופט. אחרי סמאש של גלאן שפגע בלברון, חלק מהקהל שרק לגלאן. לפי הכתבה, גלאן אמר לאחרונה שאין לו קשר עם לברון.",
-      "source": {
-        "name": "Padel Magazine (בנז'מן דופואי)",
-        "url": "https://padelmagazine.fr/galan-et-lebron-reglent-leurs-comptes-dans-une-demi-finale-sous-haute-tension-je-ne-parle-pas-avec-toi/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-josemaria-door-open-ari-sanchez-2027-2026-12-13",
-      "publishedAt": "2026-12-13T08:24:44Z",
-      "category": "opinion",
-      "title": "💬 ז'וזמריה על חזרה לארי סאנצ'ס: \"אף פעם לא יודעים\"",
-      "summary": "במסיבת העיתונאים אחרי העלייה לגמר, פאולה ז'וזמריה שיבחה את ארי סאנצ'ס, השותפה הקודמת שלה. היא אמרה שהן מכירות זו את זו כל כך טוב שהן משחקות \"בעיניים עצומות\", והשאירה פתח לחזרה ב-2027. מנגד, היא אמרה שהיא ובאה גונסלס נמצאות ברגע הכי טוב שלהן יחד. ז'וזמריה וסאנצ'ס זכו יחד ב-44 תארים. אין עדיין זוג חדש רשמי.",
-      "source": {
-        "name": "Padel Magazine (בנז'מן דופואי)",
-        "url": "https://padelmagazine.fr/premier-padel-finals-paula-josemaria-ouvre-la-porte-a-un-retour-avec-ari-sanchez-en-2027-on-ne-sait-jamais-je-laisse-cette-possibilite-ouverte/",
-        "lang": "צרפתית"
       }
     },
     {
