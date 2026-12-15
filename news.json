@@ -1,7 +1,38 @@
 {
-  "updatedAt": "2026-12-15T12:31:47Z",
+  "updatedAt": "2026-12-15T14:32:23Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-ginobili-p1-argentina-2027-2026-12-15",
+      "publishedAt": "2026-12-15T13:24:25Z",
+      "category": "world",
+      "title": "🏀 מנו ג'ינובילי ינהל את טורניר P1 בארגנטינה?",
+      "summary": "כוכב ה-NBA לשעבר מנו ג'ינובילי עשוי לקחת את הארגון של טורניר P1 בארגנטינה מעונת 2027. זה עוד לא רשמי: הידיעה מגיעה מכלי תקשורת בארגנטינה. איתו בקבוצה, לפי הדיווח: חואן סבסטיאן ורון, פיקו מונקו, מריאנו סבאלטה ופפה סאנצ'ס. הטורניר מתוכנן למאי 2027, אבל העיר עוד לא נבחרה. למה זה חשוב: בבואנוס איירס היו 16,920 צופים בחצי הגמר ב-2026.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/manu-ginobili-legende-de-la-nba-aux-commandes-du-p1-dargentine-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-lebron-43-titles-passes-sanyo-2026-12-15",
+      "publishedAt": "2026-12-15T12:42:25Z",
+      "category": "world",
+      "title": "🏆 לברון עם 43 תארים – עקף את סאניו",
+      "summary": "הניצחון בגמר העונה בברצלונה נתן לחואן לברון את התואר ה-43 שלו בקריירה. כך הוא עקף את סאניו גוטיירס (42) ועלה למקום הרביעי בין השחקנים הפעילים. בראש: טאפיה 66, גלאן 60, קואייו 59. אצל הנשים: טריאי וסלאסר עם 59 כל אחת, ואריאנה סאנצ'ס עם 58. מה הלאה: ב-2027 סאנצ'ס יכולה לשבור את השיא של הנשים. השיא הכללי נשאר של בלסטגיין: 162 תארים.",
+      "profile": {
+        "icon": "🏆",
+        "flag": "🇪🇸",
+        "name": "חואן לברון",
+        "line": "עקף את סאניו גוטיירס בטבלת התארים",
+        "stat": "43 תארים בקריירה"
+      },
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/avec-43-titres-juan-lebron-depasse-sanyo-et-grimpe-au-classement-des-joueurs-les-plus-titres-de-lhistoire-du-padel/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-momo-alonso-tarragona-2026-12-15",
       "publishedAt": "2026-12-15T12:17:37Z",
@@ -87,6 +118,18 @@
       }
     },
     {
+      "id": "world-padelmagazine-women-mercato-2027-2026-12-15",
+      "publishedAt": "2026-12-15T07:54:07Z",
+      "category": "world",
+      "title": "🔄 שוק ההעברות של הנשים: סאנצ'ס/חוסמריה חוזרות?",
+      "summary": "הפציעה של ג'מה טריאי (קרע בגיד אכילס ברבע הגמר בברצלונה) שינתה את שוק הזוגות של הנשים ל-2027. לפי Padel Magazine, אריאנה סאנצ'ס ופאולה חוסמריה צפויות לחזור לשחק יחד, וביאה גונסלס צפויה לשחק עם אנדריאה אוסטרו. זה עוד לא רשמי. רשמי: קאלבו/פרננדס ממשיכות יחד. דלפי ברעה מחלימה מניתוח בקרסול ואין תאריך חזרה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/premier-padel-2027-sanchez-josemaria-gonzalez-ustero-le-mercato-feminin-completement-relance-apres-la-blessure-de-triay-voici-les-tendances-actuelles/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "results-actupadel-japan-championship-2026-12-14",
       "publishedAt": "2026-12-14T15:08:31Z",
       "category": "results",
@@ -109,42 +152,6 @@
         "name": "Actu-Padel",
         "url": "https://actu-padel.com/es/campeonato-japon-padel-2026-resultados/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-actupadel-jon-sanz-passes-navarro-ranking-2026-12-14",
-      "publishedAt": "2026-12-14T14:20:45Z",
-      "category": "world",
-      "title": "📈 ז'ון סאנס עקף את פקיטו נבארו – ב-10 נקודות בלבד",
-      "summary": "בדירוג FIP החדש (14.12) ז'ון סאנס עלה למקום 9 בעולם עם 4,780 נקודות. פקיטו נבארו ירד למקום 10 עם 4,770 נקודות. סאנס הגיע לחצי הגמר בגמר העונה בברצלונה עם סטופאצ'וק, ונבארו הודח ברבע הגמר עם די נינו. מקומות 8 עד 12 (ינגואס, סאנס, נבארו, די נינו, גררו) צפופים מאוד: רק 430 נקודות ביניהם. למה זה חשוב: מ-1.1.2027 הדירוג יספור 21 תוצאות במקום 22.",
-      "source": {
-        "name": "Actu-Padel",
-        "url": "https://actu-padel.com/es/jon-sanz-ranking-fip-paquito-navarro/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padeladdict-lamperti-legend-pack-farewell-2026-12-14",
-      "publishedAt": "2026-12-14T14:00:10Z",
-      "category": "world",
-      "title": "👋 למפרטי עוזב את Premier Padel – ונוקס נפרדת ממנו",
-      "summary": "מיגל למפרטי, אגדה ארגנטינאית, עוזב את סבב Premier Padel. החברה נוקס (NOX), שמלווה אותו מ-2008, הוציאה לכבודו מהדורה מיוחדת של 3,000 ערכות עם שתי מחבטים היסטוריים שלו. למפרטי לא פורש לגמרי: הוא ימשיך לשחק בטורנירי FIP. הוא גם מתכנן ללמוד להיות מאמן.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/legend-pack-miguel-lamperti-nox/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-men-mercato-2027-2026-12-14",
-      "publishedAt": "2026-12-14T13:41:56Z",
-      "category": "world",
-      "title": "🔄 שוק ההעברות 2027: מי ישחק עם מי אצל הגברים?",
-      "summary": "הזוגות הגדולים נשארים: טאפיה/קואייו, גלאן/צ'ינגוטו, לברון/אוגסבורגר וסטופאצ'וק/סאנס ימשיכו יחד. לפי הכתבה, צפויים גם זוגות חדשים: ינגואס/גוני, קוקי נייטו/פראן גררו (לפי Marca), מומו גונסלס/אדו אלונסו, ארסה/ליאל וטייו/קמפניולו. רוב הזוגות החדשים עוד לא אושרו רשמית. מה הלאה: העונה החדשה מתחילה בפברואר 2027.",
-      "source": {
-        "name": "Padel Magazine (Benjamin Dupouy)",
-        "url": "https://padelmagazine.fr/premier-padel-2027-yanguas-goni-nieto-guerrero-momo-alonso-leal-arce-tello-campagnolo-le-mercato-masculin-se-dessine/",
-        "lang": "צרפתית"
       }
     },
     {
