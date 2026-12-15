@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-15T14:32:23Z",
+  "updatedAt": "2026-12-15T16:32:06Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-prize-money-men-coello-tapia-2026-12-15",
+      "publishedAt": "2026-12-15T15:10:58Z",
+      "category": "world",
+      "title": "💶 קואייו וטאפיה: כמעט מיליון יורו בפרסים ב-2026",
+      "summary": "טאפיה וקואייו הרוויחו ביחד 980,738 יורו מכספי הפרסים של Premier Padel ב-2026. כל אחד מהם קיבל 490,369 יורו. אחריהם: גלאן וצ'ינגוטו עם 304,281 יורו לכל אחד, ולברון ואוגסבורגר עם 238,173 יורו לכל אחד. החישוב הוא הערכה של Padel Magazine, בלי כסף מספונסרים ובלי משחקי ראווה. למה זה חשוב: 14 תארים העונה, כולל כל 4 טורניר ה-Major, שווים הרבה כסף.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/prize-money-premier-padel-2026-coello-et-tapia-frolent-le-million-deuros-a-eux-deux/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-ginobili-p1-argentina-2027-2026-12-15",
       "publishedAt": "2026-12-15T13:24:25Z",
@@ -127,31 +139,6 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/premier-padel-2027-sanchez-josemaria-gonzalez-ustero-le-mercato-feminin-completement-relance-apres-la-blessure-de-triay-voici-les-tendances-actuelles/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-actupadel-japan-championship-2026-12-14",
-      "publishedAt": "2026-12-14T15:08:31Z",
-      "category": "results",
-      "gender": "both",
-      "title": "👨👩 🇯🇵 אליפות יפן: טוקומוטו/צוקאמוטו שוב אלופות",
-      "summary": "אליפות יפן בפאדל ה-10 נגמרה ביום ראשון (13.12) באמגסאקי. אצל הנשים, קאה טוקומוטו וסאקי צוקאמוטו שמרו על התואר: הן ניצחו את קושימה/קוצונה 6-1, 3-6, 6-2. אצל הגברים, שונגו קוסאקבה ואסייר גאגו זכו בלי להפסיד מערכה, עם 6-2, 6-2 בגמר על נקאיאשיקי/אנדו. בשני הגמרים שיחקו שני הזוגות המדורגים הראשונים.",
-      "matches": [
-        {
-          "winner": "טוקומוטו/צוקאמוטו",
-          "loser": "קושימה/קוצונה",
-          "score": "6-1, 3-6, 6-2"
-        },
-        {
-          "winner": "קוסאקבה/גאגו",
-          "loser": "נקאיאשיקי/אנדו",
-          "score": "6-2, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Actu-Padel",
-        "url": "https://actu-padel.com/es/campeonato-japon-padel-2026-resultados/",
-        "lang": "ספרדית"
       }
     },
     {
