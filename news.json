@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-15T09:33:24Z",
+  "updatedAt": "2026-12-15T12:31:47Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-momo-alonso-tarragona-2026-12-15",
+      "publishedAt": "2026-12-15T12:17:37Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: מומו/אלונסו – הכול התחיל בטרגונה?",
+      "summary": "פרנק ביניסטי ב-Padel Magazine שואל אם מומו גונסלס ואדו אלונסו כבר התחילו את 2027 בגמר העונה של CUPRA FIP בטרגונה (3–6.12). שם הם הגיעו לחצי הגמר והפסידו 6-4, 2-6, 4-6. לפי Padel Addict הם יחזרו לשחק יחד ב-Premier Padel ב-2027, אבל זה עוד לא רשמי. לדעתו הם משלימים זה את זה: מומו טוב בהגנה, ואלונסו מהיר וחזק ליד הרשת. השאלה הגדולה: האם יצליחו לסגור נקודות מול הזוגות הבכירים.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/momo-gonzalez-edu-alonso-et-si-tout-avait-deja-commence-a-tarragone/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-stupaczuk-sanz-second-challenge-2026-12-15",
+      "publishedAt": "2026-12-15T11:53:33Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: היריבים כבר פיצחו את סטופאצ'וק/סאנס?",
+      "summary": "אנטואן טריקולה ב-Padel Magazine כותב: אחרי הצלחה בהתחלה, עכשיו היריבים חוקרים את סטופאצ'וק/סאנס. הזוג התחיל בקיץ 2026, זכה ב-FIP Gold בבלגרד וסיים בין 4 הזוגות הטובים. אבל הם הפסידו 4 פעמים לטאפיה/קואייו – בחצי הגמר בברצלונה 7-5, 3-6, 7-5, אחרי 3 נקודות משחק שלהם. לדעתו הם צריכים לשנות קצב, להחליט מי לוקח כדורים באמצע ולשלוט בלחץ. בעיה נוספת: סטופאצ'וק גר במדריד וסאנס בדובאי, ולכן קשה להם להתאמן יחד.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/quand-le-circuit-a-compris-votre-paire-le-deuxieme-defi-de-stupaczuk-sanz/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padeladdict-titles-split-premier-padel-2026-12-15",
       "publishedAt": "2026-12-15T09:00:04Z",
@@ -124,18 +148,6 @@
       }
     },
     {
-      "id": "world-sitioandino-tapia-coello-streak-30-ends-2026-12-14",
-      "publishedAt": "2026-12-14T12:22:00Z",
-      "category": "world",
-      "title": "🔚 נגמר הרצף: 30 ניצחונות של טאפיה/קואייו נעצרו",
-      "summary": "ההפסד בגמר העונה בברצלונה עצר רצף של 30 ניצחונות ו-6 תארים ברצף של טאפיה/קואייו. הם רצו לתואר ה-15 שלהם השנה, שיא חדש, אבל נשארו עם 14 תארים – כולל כל ארבעת ה-Major. השנה הם ניצחו את לברון/אוגסבורגר 9 פעמים מתוך 10, ודווקא בגמר האחרון הפסידו 7-5, 6-7, 7-6, אחרי 2 שעות ו-45 דקות. למה זה חשוב: אוגסבורגר, בן 22, הוא הזוכה הצעיר ביותר בגמר העונה, ולברון זכה בו בפעם הראשונה. טאפיה/קואייו מסיימים את 2026 במקום 1 בעולם.",
-      "source": {
-        "name": "Sitio Andino",
-        "url": "https://www.sitioandino.com.ar/andino-sports/padel-tapia-y-coello-perdieron-las-finals-barcelona-y-se-corto-una-racha-30-victorias-n5735531",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-bea-gonzalez-strong-finish-2026-12-14",
       "publishedAt": "2026-12-14T11:50:00Z",
       "category": "opinion",
@@ -145,18 +157,6 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/deux-finals-deux-partenaires-pourquoi-bea-gonzalez-termine-t-elle-si-fort/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padeladdict-women-pairs-2027-2026-12-14",
-      "publishedAt": "2026-12-14T11:30:34Z",
-      "category": "world",
-      "title": "👩 ככה ייראו הזוגות הגדולים של הנשים ב-2027",
-      "summary": "Padel Addict מסכם את השינויים אצל הנשים לעונה הבאה. ארי סאנצ'ס ופאולה ז'וזמריה צפויות לחזור לשחק יחד, וביאה גונסלס צפויה לשחק עם אנדראה אוסטרו. קלאודיה פרננדס ומרטינה קאלבו מתכננות להמשיך יחד. אף אחד מהזוגות האלה עוד לא אושר רשמית. ג'מה טריאי (גיד אכילס) ודלפי ברעה (ניתוח בקרסול) פצועות, ועוד לא ידוע עם מי ישחקו.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/parejas-femeninas-premier-padel-2027/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -217,18 +217,6 @@
         "name": "Padel Magazine – בנז'מן דופואי",
         "url": "https://padelmagazine.fr/premier-padel-finals-lebron-augsburger-soffrent-le-titre-a-barcelone-au-bout-dune-finale-epique-face-a-tapia-coello-et-envoient-un-message-fort-pour-2027/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-ari-paula-reunion-analysis-2026-12-13",
-      "publishedAt": "2026-12-13T12:29:54Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: החזרה של ארי ופאולה תיתן להן יתרון",
-      "summary": "בנחמין דופוי כתב ב-Padel Magazine שהחזרה של ארי סאנצ'ס ופאולה ז'וזמריה ב-2027 נראית קרובה, לפי MARCA ו-SPORT. לדעתו, הפציעה של ג'מה טריאי והפרידה של סאנצ'ס מאנדראה אוסטרו האיצו את השיחות. הוא כותב שיש להן 44 תארים ושתי עונות במקום 1 בעולם, ולכן הן יחזרו מהר לצמרת. זה עדיין לא רשמי.",
-      "source": {
-        "name": "Padel Magazine – בנחמין דופוי",
-        "url": "https://padel-magazine.es/Ari-S%C3%A1nchez-y-Paula-Josemaria%3A-el-regreso-del-hist%C3%B3rico-d%C3%BAo-est%C3%A1-previsto-para-2027.",
-        "lang": "ספרדית"
       }
     },
     {
