@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-16T18:33:01Z",
+  "updatedAt": "2026-12-16T20:45:00Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-lucia-perez-parra-japan-2026-12-16",
+      "publishedAt": "2026-12-16T19:42:07Z",
+      "category": "world",
+      "title": "😳 סערה ביפן: שחקנית מטופ 100 העליבה אוכל במקדש",
+      "summary": "לוסיה פרס פארה מספרד, מקום 85 בעולם, העלתה סרטון מטיול ביפן. היא ישנה במקדש בודהיסטי בהר קויה ועשתה פרצופים על האוכל הצמחוני של הנזירים. ביפן ראו בזה זלזול בדת ובתרבות, והסרטון הופץ ברשת X. היא מחקה את הסרטונים, ובהודעה ביפנית ב-14.12 ביקשה סליחה והבטיחה להיות צנועה יותר בטיולים.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/jai-envie-de-vomir-lucia-perez-parra-joueuse-du-top-100-mondial-de-padel-provoque-un-tolle-au-japon/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-elneverazo-bullpadel-dc-promises-2027-2026-12-16",
+      "publishedAt": "2026-12-16T17:09:28Z",
+      "category": "world",
+      "title": "🦸 באטמן וסופרמן מגיעים לסבב הנוער של FIP",
+      "summary": "Bullpadel קיבלה רישיון בלעדי מ-DC להוציא מחבטים ואביזרים עם גיבורי על: באטמן, סופרמן ו-וונדר וומן. הקולקציה תופיע בסבב FIP Promises 2027 – הסבב הבינלאומי לנוער עד גיל 12 עד 18. יש שלושה דגמי מחבטים, וגם מגיני זיעה ליד. השחקנים הצעירים יוכלו לנסות אותם בטורנירים של 2027.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/bullpadel-dc-fip-promises-tour-2027/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-elneverazo-kru-augsburger-libaak-hexagon-2027-2026-12-16",
       "publishedAt": "2026-12-16T14:48:38Z",
@@ -119,18 +143,6 @@
       "source": {
         "name": "Padel Addict – אנחל גונסלס",
         "url": "https://www.padeladdict.com/resumen-premier-padel-finals-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-elneverazo-playtomic-team-hexagon-2026-12-15",
-      "publishedAt": "2026-12-15T17:36:44Z",
-      "category": "world",
-      "title": "🆕 קבוצה חדשה: Playtomic Team עם פאקיטו נבארו",
-      "summary": "Playtomic ו-Hexagon השיקו קבוצה חדשה בשם Playtomic Team. היא מחליפה את Hexagon Team, \"הקבוצה של האוהדים\". בסגל המעורב: פאקיטו נבארו (עונה רביעית ברצף), כרמן גואנגה, וחדשים – ז'ון סאנס ומרינה גינארט. השותף בבעלות הוא סיטו פונס, אלוף עולם פעמיים באופנועים. המאמנת: אלה סלסאר, בפעם הראשונה כמאמנת (לפי PadelSpain). מה הלאה: הופעת בכורה בגביע Hexagon במדריד, 21–24.1.2027.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/playtomic-hexagon-lanzan-playtomic-team/",
         "lang": "ספרדית"
       }
     },
