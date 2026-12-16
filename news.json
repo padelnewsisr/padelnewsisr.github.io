@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-16T07:45:00Z",
+  "updatedAt": "2026-12-16T09:33:09Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-bela-diaz-record-tapia-coello-2026-12-16",
+      "publishedAt": "2026-12-16T08:45:00Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: השיא של בלה/דיאס – רחוק מטאפיה/קואייו?",
+      "summary": "מאסאו זרהאט ב-Padel Magazine משווה עונות שיא (לפי רשימה של el4Set). בלסטגין/דיאס זכו ב-18 מתוך 21 טורנירים ב-2007, ופעם עברו 627 ימים בלי הפסד. טאפיה/קואייו זכו ב-56 תארים מ-89 טורנירים מאז 2023 – יותר מ-62%. לדעתו, להגיע ל-18 תארים היום כמעט בלתי אפשרי: הסבב חזק יותר, ויש את צ'ינגוטו/גלאן. אבל הוא כותב שעם היציבות של טאפיה/קואייו, שום דבר לא בלתי אפשרי.",
+      "source": {
+        "name": "Padel Magazine (מאסאו זרהאט)",
+        "url": "https://padelmagazine.fr/les-paires-les-plus-titrees-sur-une-saison-belasteguin-diaz-un-record-inaccessible-pour-tapia-coello/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fernandez-lancha-season-cost-2026-12-16",
+      "publishedAt": "2026-12-16T08:34:00Z",
+      "category": "world",
+      "title": "💸 50,245 יורו: כמה עולה עונה לשחקן פאדל מקצועי",
+      "summary": "השחקן הספרדי אנדרס פרננדס לאנצ'ה פרסם ברשתות כמה הוציא בעונת 2026: 50,245 יורו. הכי הרבה הלך לאימונים (17,380 יורו) ולטיסות (17,320 יורו – 78 טיסות). עוד 9,300 יורו למאמנים, דמי הרשמה ונסיעות, 3,970 יורו למלונות ו-2,275 יורו לאוכל. בטורנירים נמוכים של FIP השחקנים משלמים בעצמם על מלון. למה זה חשוב: בלי ספונסרים, קשה מאוד לשחקנים בדירוג נמוך להתקדם בסבב.",
+      "source": {
+        "name": "Padel Magazine (על פוסט של אנדרס פרננדס לאנצ'ה)",
+        "url": "https://padelmagazine.fr/plus-de-50-000-e-pour-une-saison-andres-fernandez-lancha-devoile-le-cout-du-padel-professionnel/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-yanguas-goni-2027-2026-12-16",
+      "publishedAt": "2026-12-16T05:35:47Z",
+      "category": "world",
+      "title": "🤝 רשמי: ינגואס וגוני – זוג חדש ל-2027",
+      "summary": "מייק ינגואס ואימאר גוני הודיעו ברשתות החברתיות: הם ישחקו יחד ב-Premier Padel ב-2027. ינגואס נפרד מקוקי נייטו, וגוני נפרד מאדו אלונסו. גוני בן 20. העונה הוא הגיע פעמיים לחצי גמר ב-Premier Padel וזכה במונדיאל עם ספרד. השניים כבר שיחקו יחד בנבחרת ספרד במונדיאל, אבל זה הזוג הקבוע הראשון שלהם בסבב. למה זה חשוב: לפי Padel Magazine, עם הנקודות שלהם הם יהיו בערך הזוג ה-7 ב-2027.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/836857/mike-yanguas-y-aimar-goni-unen-sus-caminos-para-formar-pareja-en-2027/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-vozpopuli-padel-out-brisbane-2032-2026-12-16",
       "publishedAt": "2026-12-16T03:45:00Z",
@@ -31,7 +67,7 @@
       "publishedAt": "2026-12-15T17:36:44Z",
       "category": "world",
       "title": "🆕 קבוצה חדשה: Playtomic Team עם פאקיטו נבארו",
-      "summary": "Playtomic ו-Hexagon השיקו קבוצה חדשה בשם Playtomic Team. היא מחליפה את Hexagon Team, \"הקבוצה של האוהדים\". בסגל המעורב: פאקיטו נבארו (עונה רביעית ברצף), כרמן גואנגה, וחדשים – ז'ון סאנס ומרינה גינארט. השותף בבעלות הוא סיטו פונס, אלוף עולם פעמיים באופנועים. מה הלאה: הופעת בכורה בגביע Hexagon במדריד, 21–24.1.2027.",
+      "summary": "Playtomic ו-Hexagon השיקו קבוצה חדשה בשם Playtomic Team. היא מחליפה את Hexagon Team, \"הקבוצה של האוהדים\". בסגל המעורב: פאקיטו נבארו (עונה רביעית ברצף), כרמן גואנגה, וחדשים – ז'ון סאנס ומרינה גינארט. השותף בבעלות הוא סיטו פונס, אלוף עולם פעמיים באופנועים. המאמנת: אלה סלסאר, בפעם הראשונה כמאמנת (לפי PadelSpain). מה הלאה: הופעת בכורה בגביע Hexagon במדריד, 21–24.1.2027.",
       "source": {
         "name": "El Neverazo",
         "url": "https://www.elneverazo.com/playtomic-hexagon-lanzan-playtomic-team/",
@@ -106,78 +142,6 @@
       }
     },
     {
-      "id": "world-padeladdict-titles-split-premier-padel-2026-12-15",
-      "publishedAt": "2026-12-15T09:00:04Z",
-      "category": "world",
-      "title": "🎯 המספר של היום: 14 תארים לטאפיה/קואייו ב-2026",
-      "summary": "ב-24 טורני Premier Padel של הגברים רק 3 זוגות זכו. טאפיה/קואייו זכו ב-14 תארים, כולל כל 4 טורני המייג'ור. גלאן/צ'ינגוטו זכו ב-7, ולברון/אוגסבורגר ב-3. אצל הנשים היו 5 זוגות אלופות: גונסלס/חוסמריה עם 8 תארים, טריאי/ברעה 7, סאנצ'ס/אוסטרו 5, פרננדס/קאלבו 3 וינסן/איקרדו 1. למה זה חשוב: אצל הגברים יש שליטה, אצל הנשים התחרות פתוחה הרבה יותר.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/reparto-titulos-premier-padel-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padeladdict-confirmed-pairs-2027-2026-12-15",
-      "publishedAt": "2026-12-15T08:35:13Z",
-      "category": "world",
-      "title": "✅ 6 הזוגות הבכירים אצל הגברים נשארים יחד ב-2027",
-      "summary": "Padel Addict מסכם את הזוגות ל-2027. טאפיה/קואייו, גלאן/צ'ינגוטו, לברון/אוגסבורגר, סטופאצ'וק/סאנס, נבארו/די נינו ואלפונסו/ליבאק ממשיכים יחד. זוגות חדשים: ינגואס עם איימר גוני, וקוקי נייטו עם פראן גררו. אצל הנשים רק קלאודיה פרננדס ומרטינה קאלבו אישרו שהן ממשיכות; שאר השינויים עוד לא רשמיים.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/parejas-confirmadas-2027-premier-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-women-prize-money-2026-12-15",
-      "publishedAt": "2026-12-15T08:28:49Z",
-      "category": "world",
-      "title": "💰 מי הרוויחה הכי הרבה ב-2026? ביאה ופאולה בראש",
-      "summary": "ביאה גונסלס ופאולה חוסמריה הרוויחו הכי הרבה כסף פרסים ב-2026: כ-291,652 אירו כל אחת. ג'מה טריאי שלישית (כ-290,344 אירו) ודלפי ברעה רביעית (כ-282,656 אירו). אחריהן ארי סאנצ'ס ואנדראה אוסטרו (כ-238,783 אירו כל אחת). אלה הערכות של Padeltics, בלי חוזי חסות.",
-      "source": {
-        "name": "Padel Magazine (לפי Padeltics)",
-        "url": "https://padelmagazine.fr/premier-padel-qui-sont-les-dix-joueuses-ayant-gagne-le-plus-dargent-en-2026-josemaria-gonzalez-devant-les-numeros-1-mondiales-triay-brea/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-final-fip-ranking-2026-12-15",
-      "publishedAt": "2026-12-15T08:14:51Z",
-      "category": "world",
-      "title": "👑 דירוג FIP האחרון של 2026: טריאי לבד במקום 1",
-      "summary": "ג'מה טריאי מסיימת את 2026 לבד במקום הראשון בעולם, עם 14,830 נקודות. דלפי ברעה שנייה, רק 90 נקודות מאחור – היא לא שיחקה בגמר העונה. אצל הגברים קואייו וטאפיה נשארים יחד במקום 1, עם 19,720 נקודות. מקסי ארסה עלה למקום 16 בעולם, וארנצאזו אוסורו עלתה 3 מקומות למקום 16 אצל הנשים.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/le-tout-dernier-classement-fip-de-lannee-2026-triay-termine-seule-numero-1-mondiale-osoro-gagne-trois-places-et-arce-entre-dans-le-top-16/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-leal-guerrero-split-2026-12-15",
-      "publishedAt": "2026-12-15T08:01:28Z",
-      "category": "world",
-      "title": "💔 עוד פרידה: חאבי לאל ופראן גררו נפרדים",
-      "summary": "חאבי לאל ופראן גררו הודיעו ברשתות החברתיות שלא ישחקו יחד ב-2027. הם אמרו שזו החלטה משותפת, ושהחברות שלהם מהילדות נשארת. הם כתבו שזה \"כנראה לא הפרק האחרון\" שלהם יחד. ב-7 חודשים יחד הם הגיעו לגמר בפרטוריה וזכו בשני טורני FIP Platinum (מרסיי וליון). מה הלאה: לפי הדיווחים גררו ישחק עם קוקי נייטו, ולאל עם מקסי ארסה – עוד לא רשמי.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/leal-guerrero-officialisent-leur-separation-ce-nest-surement-pas-le-dernier-chapitre-de-notre-histoire/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-women-mercato-2027-2026-12-15",
-      "publishedAt": "2026-12-15T07:54:07Z",
-      "category": "world",
-      "title": "🔄 שוק ההעברות של הנשים: סאנצ'ס/חוסמריה חוזרות?",
-      "summary": "הפציעה של ג'מה טריאי (קרע בגיד אכילס ברבע הגמר בברצלונה) שינתה את שוק הזוגות של הנשים ל-2027. לפי Padel Magazine, אריאנה סאנצ'ס ופאולה חוסמריה צפויות לחזור לשחק יחד, וביאה גונסלס צפויה לשחק עם אנדריאה אוסטרו. זה עוד לא רשמי. רשמי: קאלבו/פרננדס ממשיכות יחד. דלפי ברעה מחלימה מניתוח בקרסול ואין תאריך חזרה.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/premier-padel-2027-sanchez-josemaria-gonzalez-ustero-le-mercato-feminin-completement-relance-apres-la-blessure-de-triay-voici-les-tendances-actuelles/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-bea-gonzalez-strong-finish-2026-12-14",
       "publishedAt": "2026-12-14T11:50:00Z",
       "category": "opinion",
@@ -198,18 +162,6 @@
       "source": {
         "name": "Padel Magazine – פרנק ביניסטי",
         "url": "https://padelmagazine.fr/premier-padel-annonce-de-nouvelles-evolutions-pour-2027-et-considere-les-jeux-olympiques-comme-une-certitude/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-net-posts-door-grilles-debate-2026-12-14",
-      "publishedAt": "2026-12-14T08:47:11Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: להקטין את עמודי הרשת?",
-      "summary": "הכתב בנז'מן דופואי ב-Padel Magazine פותח ויכוח אחרי גמר העונה. בגמר קואייו נפל פעמיים על עמוד הרשת כשרץ להחזיר סמאש, ואוגסבורגר נפל פעם אחת. לדעתו העמודים והריפוד שלהם עבים מדי ובולטים לתוך המגרש. הוא מציע עמודים דקים יותר, וכותב שכמה שחקנים רוצים גם להוריד את הסורגים מעל הדלתות. לדבריו אי אפשר לבטל את העמודים, כי הם מחזיקים את הרשת, וכל שינוי צריך בדיקה של FIP.",
-      "source": {
-        "name": "Padel Magazine – בנז'מן דופואי",
-        "url": "https://padelmagazine.fr/faut-il-supprimer-les-poteaux-du-filet-et-les-grilles-au-dessus-des-portes-pour-favoriser-la-securite-et-le-spectacle-le-debat-refait-surface-apres-la-finale-des-premier-padel-finals/",
         "lang": "צרפתית"
       }
     },
