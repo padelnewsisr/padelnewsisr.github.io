@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-15T22:33:16Z",
+  "updatedAt": "2026-12-16T03:31:51Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padeladdict-finals-2026-farewell-2026-12-15",
+      "publishedAt": "2026-12-15T22:11:31Z",
+      "category": "opinion",
+      "title": "💬 Padel Addict: \"הזאב שוב עם להקה\" – סיכום ה-Finals",
+      "summary": "העיתונאי אנחל גונסלס מ-Padel Addict כתב טור סיכום על ה-Finals בברצלונה. לדעתו, הניצחון של לברון/אוגסבורגר על טאפיה/קואייו בטייברייק של המערכה השלישית מראה שלברון שוב חזק, עם שותף שמתאים לו. הוא מזכיר גם את פרידת אלחנדרו סלסר אחרי 26 עונות, ואת הפציעה של ג'מה טריאי בגיד אכילס. ברחבי השבוע הגיעו יותר מ-56,000 צופים, ושיא עולמי של 17,448 צופים בחצי הגמר.",
+      "source": {
+        "name": "Padel Addict – אנחל גונסלס",
+        "url": "https://www.padeladdict.com/resumen-premier-padel-finals-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-elneverazo-playtomic-team-hexagon-2026-12-15",
       "publishedAt": "2026-12-15T17:36:44Z",
@@ -199,30 +211,6 @@
         "name": "Padel Star",
         "url": "https://padelstar.es/noticias-padel/lebron-augsburger-campeones-premier-padel-finals-2026/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-examedia-augsburger-finals-above-world-cup-2026-12-14",
-      "publishedAt": "2026-12-14T02:45:00Z",
-      "category": "opinion",
-      "title": "💬 אוגסבורגר: \"התואר הזה מעל המונדיאל\"",
-      "summary": "לאו אוגסבורגר דיבר עם העיתונאים אחרי הזכייה בגמר העונה בברצלונה. לדבריו, התואר הזה \"מדרגה אחת מעל\" הזכייה שלו במונדיאל עם ארגנטינה ב-2024. הוא אמר שגביע העולם תמיד יהיה חשוב לו, אבל הזכייה הזאת במקום הראשון. הוא הודה לבן הזוג שלו: \"חואן הבטיח לי, ונתן לי\". לפי הכתבה, אוגסבורגר קבע שיא של 50 ווינרים בגמר העונה – יותר מ-48 של גלאן ב-2025.",
-      "source": {
-        "name": "Examedia (לפי El Territorio)",
-        "url": "https://www.examedia.com.ar/portada/post/88419194",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-lebron-augsburger-message-2027-2026-12-13",
-      "publishedAt": "2026-12-13T21:08:09Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: \"צריך לספור על לברון/אוגסבורגר ב-2027\"",
-      "summary": "הכתב בנז'מן דופואי ב-Padel Magazine מסביר למה לברון/אוגסבורגר ניצחו בגמר. לדעתו, אוגסבורגר נשאר רגוע גם אחרי שפספס נקודת משחק במערכה השנייה, והיה חזק בסמאש. לברון עצר את קואייו באלכסון ועודד את בן הזוג שלו כל המשחק. לפני הגמר טאפיה/קואייו הובילו 9-1 במפגשים ביניהם. המסקנה שלו: הזוג הזה כבר לא אנדרדוג, ויהיה חזק ב-2027.",
-      "source": {
-        "name": "Padel Magazine – בנז'מן דופואי",
-        "url": "https://padelmagazine.fr/premier-padel-finals-lebron-augsburger-soffrent-le-titre-a-barcelone-au-bout-dune-finale-epique-face-a-tapia-coello-et-envoient-un-message-fort-pour-2027/",
-        "lang": "צרפתית"
       }
     },
     {
