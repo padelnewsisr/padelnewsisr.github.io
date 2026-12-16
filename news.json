@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-16T09:33:09Z",
+  "updatedAt": "2026-12-16T12:32:16Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-libaak-retro-2026-12-16",
+      "publishedAt": "2026-12-16T11:52:18Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: טינו ליבאק עלה 30 מקומות ב-2026",
+      "summary": "אנטואן טריקולה ב-Padel Magazine מסכם את העונה של טינו ליבאק: הוא התחיל את השנה במקום 44 וסיים במקום 14 בדירוג FIP. לדעתו, הזוג עם גונסה אלפונסו הוא מה שהעלה אותו מדרגה. יחד הם הגיעו לחצי גמר במדריד ובמייג'ור כווית, ולגמר הראשון שלו בדובאי (הפסד 6-7, 7-5, 3-6 ללברון/אוגסבורגר). מאזן הניצחונות שלו ב-Premier Padel עלה ל-33 מול 23. מה הלאה: ליבאק ואלפונסו ממשיכים יחד ב-2027, והתואר הראשון עוד מחכה.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n14-tino-libaak-le-cap-franchi-avec-gonza-alfonso/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-bela-diaz-record-tapia-coello-2026-12-16",
       "publishedAt": "2026-12-16T08:45:00Z",
@@ -35,6 +47,18 @@
       "source": {
         "name": "PadelSpain",
         "url": "https://www.padelspain.net/padel-profesional/836857/mike-yanguas-y-aimar-goni-unen-sus-caminos-para-formar-pareja-en-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-alba-galan-joma-2026-12-16",
+      "publishedAt": "2026-12-16T05:30:23Z",
+      "category": "world",
+      "title": "👋 אלבה גלאן נפרדת מ-Joma: \"2027 תביא שינויים\"",
+      "summary": "אלבה גלאן הודיעה ברשתות החברתיות שהחוזה שלה עם חברת Joma נגמר. היא כתבה שהיא עצובה, אבל גם אסירת תודה על השנים יחד. Joma החתימה אותה בינואר 2022, והיא הייתה השחקנית המקצוענית הראשונה עם מחבטים של המותג. מה הלאה: גלאן רמזה על סוד, וכתבה ש-2027 תביא הרבה שינויים.",
+      "source": {
+        "name": "Padel Spain (על פוסט של אלבה גלאן)",
+        "url": "https://www.padelspain.net/padel-profesional/836848/alba-galan-pone-fin-a-su-etapa-como-jugadora-de-joma-tras-una-carrera-juntos/",
         "lang": "ספרדית"
       }
     },
@@ -138,30 +162,6 @@
       "source": {
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/quand-le-circuit-a-compris-votre-paire-le-deuxieme-defi-de-stupaczuk-sanz/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-bea-gonzalez-strong-finish-2026-12-14",
-      "publishedAt": "2026-12-14T11:50:00Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: למה ביאה גונסלס חזקה בסוף העונה?",
-      "summary": "אנטואן טריקולה ב-Padel Magazine: ביאה גונסלס זכתה בגמר העונה פעמיים ברצף, ועם שתי שותפות שונות. ב-2025 עם קלאודיה פרננדס, וב-2026 עם פאולה חוסמריה. השנה היו לה יותר מחמישה חודשים בלי תואר, ואז היא זכתה במייג'ור מקסיקו ובגמר העונה. לדעתו, הכוח שלה הוא לחזור אחרי עייפות וספק, ולהראות רגש בלי שזה יעצור אותה. הוא גם כותב ששתי עונות הן עדיין מעט מדי כדי לקבוע כלל.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/deux-finals-deux-partenaires-pourquoi-bea-gonzalez-termine-t-elle-si-fort/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-sugden-olympics-certainty-2026-12-14",
-      "publishedAt": "2026-12-14T10:02:22Z",
-      "category": "opinion",
-      "title": "💬 מנכ\"ל Premier Padel: האולימפיאדה \"ודאות, לא חלום\"",
-      "summary": "דייוויד סאגדן, מנכ\"ל Premier Padel, דיבר במסיבת העיתונאים בסיום גמר העונה בברצלונה. לדבריו, המשחקים האולימפיים הם לפאדל \"ודאות, לא חלום\". הוא גם הבטיח שינויים ב-2027 בשידורים ובצד הספורטיבי, בלי פרטים. Padel Magazine מזכיר: הוועד האולימפי עוד לא אישר את הפאדל ולא קבע מועד.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/premier-padel-annonce-de-nouvelles-evolutions-pour-2027-et-considere-les-jeux-olympiques-comme-une-certitude/",
         "lang": "צרפתית"
       }
     },
