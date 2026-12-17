@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T16:32:41Z",
+  "updatedAt": "2026-12-17T18:31:40Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padeladdict-triay-achilles-surgery-2026-12-17",
+      "publishedAt": "2026-12-17T16:37:03Z",
+      "category": "world",
+      "title": "🏥 גמה טריאי עברה ניתוח: \"הניתוח עבר נהדר\"",
+      "summary": "גמה טריאי עברה ניתוח בגיד אכילס ברגל ימין. הגיד נקרע ברבע הגמר של ה-Finals בברצלונה, כששיחקה עם אלה סלסר נגד מרתה אורטגה וסופיה אראוז'ו. באינסטגרם היא כתבה שהניתוח \"עבר נהדר\" והודתה לצוות הרפואי. עוד אין תאריך חזרה. מה הלאה: לפי Padel Addict ההחלמה תיקח כמה חודשים, והיא תפספס את פתיחת עונת 2027.",
+      "source": {
+        "name": "Padel Addict (על פוסט של גמה טריאי באינסטגרם)",
+        "url": "https://www.padeladdict.com/gemma-triay-operacion-tendon-aquiles/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-elneverazo-fip-promises-continental-finals-europe-oeiras-2026-12-17",
       "publishedAt": "2026-12-17T15:39:10Z",
@@ -187,18 +199,6 @@
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/jai-envie-de-vomir-lucia-perez-parra-joueuse-du-top-100-mondial-de-padel-provoque-un-tolle-au-japon/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-elneverazo-bullpadel-dc-promises-2027-2026-12-16",
-      "publishedAt": "2026-12-16T17:09:28Z",
-      "category": "world",
-      "title": "🦸 באטמן וסופרמן מגיעים לסבב הנוער של FIP",
-      "summary": "Bullpadel קיבלה רישיון בלעדי מ-DC להוציא מחבטים ואביזרים עם גיבורי על: באטמן, סופרמן ו-וונדר וומן. הקולקציה תופיע בסבב FIP Promises 2027 – הסבב הבינלאומי לנוער עד גיל 12 עד 18. יש שלושה דגמי מחבטים, וגם מגיני זיעה ליד. השחקנים הצעירים יוכלו לנסות אותם בטורנירים של 2027.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/bullpadel-dc-fip-promises-tour-2027/",
-        "lang": "ספרדית"
       }
     },
     {
