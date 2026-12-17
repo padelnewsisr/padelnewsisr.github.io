@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-17T07:45:00Z",
+  "updatedAt": "2026-12-17T09:32:26Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-lebron-el-lobo-profile-2026-12-17",
+      "publishedAt": "2026-12-17T09:08:00Z",
+      "category": "opinion",
+      "title": "🐺 Padel Magazine: איך חואן הקטן הפך ל\"זאב\" לברון",
+      "summary": "Padel Magazine מספר את הסיפור של חואן לברון: הוא נולד ב-1995 באל פוארטו דה סנטה מריה ורצה בהתחלה להיות כדורגלן. בגיל 14 הוא בחר בפאדל, ובגיל 24, ב-2019, הוא היה לספרדי הראשון שהגיע למקום 1 בעולם. עם גלאן הוא זכה ב-33 תארים, והם היו מספר 1 שלוש עונות ברצף. את הכינוי \"הזאב\" נתן לו פרשן, כי תנועת הסמאש שלו דומה לזאב שמיילל. ב-2026 הוא זכה עם אוגסבורגר בגמר העונה בברצלונה, ויש לו 43 תארים בסבבים הגדולים.",
+      "profile": {
+        "icon": "🐺",
+        "flag": "🇪🇸",
+        "name": "חואן לברון",
+        "line": "אלוף גמר העונה 2026 עם אוגסבורגר",
+        "stat": "43 תארים בסבבים הגדולים"
+      },
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/juan-lebron-comment-le-petit-juanito-est-devenu-el-lobo/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-caldera-goenaga-split-2026-12-17",
+      "publishedAt": "2026-12-17T08:59:00Z",
+      "category": "world",
+      "title": "💔 עוד פרידה: בה קלדרה וכרמן גואנגה נפרדות",
+      "summary": "הספרדיות בה קלדרה וכרמן גואנגה מפסיקות לשחק יחד אחרי שתי עונות. הן הודיעו על כך יחד באינסטגרם, וכתבו שזו החלטה משותפת ושהן נשארות חברות טובות. ב-2026 הן הגיעו לגמר הראשון שלהן בפרמייר פאדל, בבורדו, וזכו בטורניר FIP Platinum בליון בלי להפסיד מערכה. מה הלאה: לפי Padel Magazine, גואנגה תשחק עם מרינה גינרט בקבוצה Playtomic Team בהקסגון 2027. עוד לא ידוע עם מי תשחק קלדרה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/bea-caldera-et-carmen-goenaga-la-fin-de-deux-annees-daventure-commune/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-alex-prevert-fip-amateur-2026-12-17",
+      "publishedAt": "2026-12-17T08:35:00Z",
+      "category": "opinion",
+      "title": "💬 המאמן אלכס פרבר: \"הסבב של FIP חובבני מאוד\"",
+      "summary": "אלכס פרבר הוא מאמן צרפתי שעובד ליד ברצלונה ומאמן שחקניות בסבבי FIP ופרמייר פאדל. בראיון ל-Padel Magazine הוא אמר שהסבב של FIP בנוי בצורה חובבנית מאוד. לדעתו הבטיחות של השחקנים צריכה להיות במקום הראשון, כי יש מגרשים לא בטוחים וטורנירים שלא היו מוכנים בזמן. הוא אמר ש-FIP צריכה לשפר את האיכות ולא רק להוסיף טורנירים. לדעתו קשה לשחק ברמה טובה בפחות מכ-2,000 יורו בחודש.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/alex-prevert-le-circuit-fip-est-tres-amateur-dans-sa-construction/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-hexagon-2027-teams-2026-12-17",
+      "publishedAt": "2026-12-17T08:14:00Z",
+      "category": "world",
+      "title": "🏟️ הקסגון 2027: חמש קבוצות כבר מוכנות",
+      "summary": "לפי Padel Magazine, 5 מתוך 8 הקבוצות של Hexagon World Series 2027 כבר הודיעו על השחקנים שלהן. בקבוצה Team Dalma משחקים טאפיה וקואייו, מספר 1 בעולם. ב-KRÜ משחקים אוגסבורגר וליבאק, ובקבוצה של אקדמיית רפאל נדאל משחקים קוקי נייטו וינגואס. ב-AD/vantage משחקים די נינו וטייו, וב-Playtomic Team משחקים ג'ון סאנס ופאקיטו נבארו. מה הלאה: התחנה הראשונה תהיה במדריד, 21–24.1.2027, והגמר יהיה באבו דאבי, 21–24.10.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/hexagon-world-series-2027-le-point-sur-les-equipes-deja-annoncees/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-pwpa-advisory-committee-2026-12-17",
       "publishedAt": "2026-12-17T06:38:00Z",
@@ -99,6 +154,18 @@
       }
     },
     {
+      "id": "opinion-padelmagazine-padel-not-olympic-brisbane-2032-2026-12-16",
+      "publishedAt": "2026-12-16T12:16:05Z",
+      "category": "opinion",
+      "title": "💬 Padel Magazine: הפאדל כנראה לא יהיה באולימפיאדת 2032",
+      "summary": "לפי Padel Magazine, הפאדל לא נמצא ברשימת הענפים של אולימפיאדת בריסביין 2032. הוועד האולימפי אישר 38 ענפים, ו-18 ענפים נוספים מתחרים על 9 המקומות האחרונים. הפאדל לא נמצא גם בין ה-18 האלה. ההחלטה הסופית תתקבל באפריל 2027. לדעת הכותב, מקסים זרהט, היעד הבא הסביר של הפאדל הוא אולימפיאדת 2036.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/le-padel-ne-devrait-pas-etre-olympique-a-brisbane-en-2032/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-libaak-retro-2026-12-16",
       "publishedAt": "2026-12-16T11:52:18Z",
       "category": "opinion",
@@ -131,18 +198,6 @@
       "source": {
         "name": "Padel Magazine (מאסאו זרהאט)",
         "url": "https://padelmagazine.fr/les-paires-les-plus-titrees-sur-une-saison-belasteguin-diaz-un-record-inaccessible-pour-tapia-coello/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fernandez-lancha-season-cost-2026-12-16",
-      "publishedAt": "2026-12-16T08:34:00Z",
-      "category": "world",
-      "title": "💸 50,245 יורו: כמה עולה עונה לשחקן פאדל מקצועי",
-      "summary": "השחקן הספרדי אנדרס פרננדס לאנצ'ה פרסם ברשתות כמה הוציא בעונת 2026: 50,245 יורו. הכי הרבה הלך לאימונים (17,380 יורו) ולטיסות (17,320 יורו – 78 טיסות). עוד 9,300 יורו למאמנים, דמי הרשמה ונסיעות, 3,970 יורו למלונות ו-2,275 יורו לאוכל. בטורנירים נמוכים של FIP השחקנים משלמים בעצמם על מלון. למה זה חשוב: בלי ספונסרים, קשה מאוד לשחקנים בדירוג נמוך להתקדם בסבב.",
-      "source": {
-        "name": "Padel Magazine (על פוסט של אנדרס פרננדס לאנצ'ה)",
-        "url": "https://padelmagazine.fr/plus-de-50-000-e-pour-une-saison-andres-fernandez-lancha-devoile-le-cout-du-padel-professionnel/",
         "lang": "צרפתית"
       }
     },
