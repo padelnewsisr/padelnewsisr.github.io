@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T14:32:00Z",
+  "updatedAt": "2026-12-17T16:32:41Z",
   "live": {},
   "items": [
+    {
+      "id": "world-elneverazo-fip-promises-continental-finals-europe-oeiras-2026-12-17",
+      "publishedAt": "2026-12-17T15:39:10Z",
+      "category": "world",
+      "title": "🌟 מחר: גמר אירופה של כוכבי העתיד בפורטוגל",
+      "summary": "הטורניר האחרון של FIP ב-2026 מתחיל מחר: גמר אירופה לנוער FIP Promises. הוא נערך ב-18–20.12 באוֹאֵירָש, פורטוגל. משחקים בו 8 הזוגות הכי טובים בכל קטגוריה: בנים ובנות עד גיל 12, 14, 16 ו-18. יש שני בתים, והמנצחים בכל בית עולים לחצי הגמר. מה הלאה: ביום שישי 32 משחקים מ-17:30 (שעון ישראל), ומשחקים ממגרש מרכזי וממגרש 3 משודרים בשידור חי ביוטיוב של FIP.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/fip-promises-continental-finals-europe-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-gasquet-seven-p500-titles-2026-12-17",
       "publishedAt": "2026-12-17T12:53:06Z",
@@ -118,6 +130,18 @@
       }
     },
     {
+      "id": "opinion-padelmagazine-bea-paula-split-analysis-2026-12-17",
+      "publishedAt": "2026-12-17T08:08:00Z",
+      "category": "opinion",
+      "title": "🤯 Padel Magazine: 8 תארים – ובכל זאת בה ופאולה נפרדות",
+      "summary": "הכותב מאסו זרהאט ב-Padel Magazine מופתע מהפרידה של בה גונסלס ופאולה חוסמריה. לדבריו, קשה למצוא סיבה ספורטיבית: ב-2026 הן הגיעו ל-14 גמרים וזכו ב-8 תארים, כולל גמר העונה בברצלונה. לדעתו, להמשיך יחד ב-2027 היה הצעד ההגיוני. הוא כותב שתוצאות טובות כבר לא מבטיחות שזוג יישאר ביחד. לפי שמועות שלא אושרו, פאולה עשויה לחזור לשחק עם ארי סאנצ'ס, ובה עם אנדראה אוסטרו.",
+      "source": {
+        "name": "Padel Magazine (מאסו זרהאט)",
+        "url": "https://padelmagazine.fr/bea-gonzalez-et-paula-josemaria-se-separent-huit-titres-et-pourtant-cest-deja-fini/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "world-padelspain-pwpa-advisory-committee-2026-12-17",
       "publishedAt": "2026-12-17T06:38:00Z",
       "category": "world",
@@ -186,18 +210,6 @@
       "source": {
         "name": "Flashscore (על פוסט של בה גונסלס באינסטגרם)",
         "url": "https://www.flashscore.es/noticias/padel-finals-bea-paula-campeonas-rompen-pareja/YFNwAXm4/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-elneverazo-kru-augsburger-libaak-hexagon-2027-2026-12-16",
-      "publishedAt": "2026-12-16T14:48:38Z",
-      "category": "world",
-      "title": "⚡ KRÜ של אגוארו בוחרת באוגסבורגר וליבאק להקסגון 2027",
-      "summary": "הקבוצה KRÜ Padel של כוכב הכדורגל סרחיו \"קון\" אגוארו הציגה את השחקנים שלה ל-Hexagon World Series 2027. אצל הגברים: ליאו אוגסבורגר וטינו ליבאק. אצל הנשים: קלאודיה ינסן (עונה שלישית בקבוצה) וראקל אאוחניו בת ה-18. KRÜ זכתה בגביע ההקסגון ב-2025 והגיעה לגמר ב-2026. מה הלאה: התחנה הראשונה היא Generali Hexagon Cup במדריד, 21–24.1.2027.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/kru-padel-equipo-hexagon-world-series-2027/",
         "lang": "ספרדית"
       }
     },
@@ -296,7 +308,7 @@
     },
     {
       "when": "18–20.12",
-      "what": "FIP Promises Continental Finals Europe באואיראש, פורטוגל – גמר אירופה לנוער: בנים ובנות עד גיל 12, 14, 16 ו-18"
+      "what": "FIP Promises Continental Finals Europe באואיראש, פורטוגל – גמר אירופה לנוער: בנים ובנות עד גיל 12, 14, 16 ו-18 · 📺 יוטיוב של FIP (מגרש מרכזי ומגרש 3)"
     },
     {
       "when": "17–20.12",
