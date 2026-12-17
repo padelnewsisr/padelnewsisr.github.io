@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-17T18:31:40Z",
+  "updatedAt": "2026-12-17T20:31:53Z",
   "live": {},
   "items": [
+    {
+      "id": "world-elneverazo-miami-p1-2027-tickets-2026-12-17",
+      "publishedAt": "2026-12-17T20:06:34Z",
+      "category": "world",
+      "title": "🇺🇸 מיאמי 2027: הכרטיסים כבר במכירה",
+      "summary": "המכירה של הכרטיסים ל-Miami Premier Padel P1 2027 נפתחה. הטורניר יתקיים ב-22–28 במרץ 2027 במרכז הכנסים של מיאמי ביץ'. זו השנה השלישית ברציפות, והוא הטורניר היחיד של Premier Padel בארה\"ב. יש כרטיסים ליום אחד, כרטיס ל-4 ימים ותאי VIP. ילדים שנולדו מ-2021 נכנסים בחינם, בלי מושב שמור.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/miami-premier-padel-p1-2027-comienza-la-venta-de-entradas-para-la-tercera-edicion/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-elneverazo-america-padel-cup-final-2026-12-17",
+      "publishedAt": "2026-12-17T20:02:06Z",
+      "category": "world",
+      "title": "🌎 ארגנטינה נגד ברזיל: גמר אמריקה פאדל קאפ התחיל",
+      "summary": "ארגנטינה וברזיל משחקות בגמר של אמריקה פאדל קאפ – גמר בין נבחרות. הגמר נמשך שלושה ימים, 17–19.12, באולם Premium APA Center בבואנוס איירס. בכל יום יש שלושה משחקים, החל מ-17:00 בשעון ארגנטינה (22:00 בישראל): נוער עד גיל 18, מבוגרים, נשים וגברים, וגם זוג מעורב. בנבחרת הגברים של ארגנטינה: ראמה ולנסואלה, טאו גמונדי ופאקו לופס. מה הלאה: אפשר לצפות בשידור חי ביוטיוב של Padel America.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/brasil-y-argentina-se-enfrentan-en-la-final-de-la-america-padel-cup/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-tactics-move-same-player-2026-12-17",
+      "publishedAt": "2026-12-17T19:05:01Z",
+      "category": "opinion",
+      "title": "🧠 Padel Magazine: איך להזיז את אותו שחקן ליד הרשת",
+      "summary": "בכתבה טקטית ב-Padel Magazine, המאמן תומא מיטז'אנה מסביר איך להתקיף שחקן אחד ולהשאיר את השותף שלו בצד. לדעתו, אם המגן תקוע בפינה – כדאי לשחק למרכז כדי להוציא אותו. אם הוא רץ למרכז – כדאי לחזור לפינה שהוא עזב. עוד רעיון: ויבורה לפינה, ואז ווליי למרכז, כדי לגרום לו לזוז הרבה.",
+      "source": {
+        "name": "Padel Magazine (פרנק בינסטי)",
+        "url": "https://padelmagazine.fr/padel-tactique-au-filet-comment-deplacer-le-meme-joueur-sans-solliciter-son-partenaire/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padeladdict-triay-achilles-surgery-2026-12-17",
       "publishedAt": "2026-12-17T16:37:03Z",
@@ -190,18 +226,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-lucia-perez-parra-japan-2026-12-16",
-      "publishedAt": "2026-12-16T19:42:07Z",
-      "category": "world",
-      "title": "😳 סערה ביפן: שחקנית מטופ 100 העליבה אוכל במקדש",
-      "summary": "לוסיה פרס פארה מספרד, מקום 85 בעולם, העלתה סרטון מטיול ביפן. היא ישנה במקדש בודהיסטי בהר קויה ועשתה פרצופים על האוכל הצמחוני של הנזירים. ביפן ראו בזה זלזול בדת ובתרבות, והסרטון הופץ ברשת X. היא מחקה את הסרטונים, ובהודעה ביפנית ב-14.12 ביקשה סליחה והבטיחה להיות צנועה יותר בטיולים.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/jai-envie-de-vomir-lucia-perez-parra-joueuse-du-top-100-mondial-de-padel-provoque-un-tolle-au-japon/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-flashscore-bea-gonzalez-instagram-farewell-2026-12-16",
       "publishedAt": "2026-12-16T15:55:55Z",
       "category": "opinion",
@@ -305,6 +329,10 @@
     {
       "when": "13.2.2027",
       "what": "Red Bull Padel Cross במדריד – לברון, גלאן, נבארו, סטופאצ'וק, ינגואס ואוגסבורגר, אחד על אחד · 📺 Red Bull TV"
+    },
+    {
+      "when": "17–19.12",
+      "what": "גמר אמריקה פאדל קאפ בבואנוס איירס: ארגנטינה נגד ברזיל · כל יום מ-22:00 · 📺 יוטיוב של Padel America"
     },
     {
       "when": "18–20.12",
