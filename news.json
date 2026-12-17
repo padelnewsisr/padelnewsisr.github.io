@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-17T09:32:26Z",
+  "updatedAt": "2026-12-17T12:32:13Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-top10-pairs-2027-2026-12-17",
+      "publishedAt": "2026-12-17T12:13:24Z",
+      "category": "opinion",
+      "title": "🔮 Padel Magazine: כך ייראה הטופ 10 של הגברים ב-2027",
+      "summary": "לדעת Padel Magazine (מאסאו זרהט), הצמרת לא תשתנה הרבה בתחילת 2027. ששת הזוגות הראשונים נשארים יחד: טאפיה/קואייו, גלאן/צ'ינגוטו, לברון/אוגסבורגר, סטופאצ'וק/סאנס, נבארו/די נינו ואלפונסו/ליבאק. אחריהם הזוגות החדשים ינגואס/גוני וארסה/ליאל. לדעתם, ינגואס/גוני עלולים לפגוש זוג מהצמרת כבר ברבע הגמר.",
+      "source": {
+        "name": "Padel Magazine – מאסאו זרהט",
+        "url": "https://padelmagazine.fr/premier-padel-2027-a-quoi-pourrait-ressembler-le-top-10-des-paires-masculines/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padeladdict-jorge-martinez-retires-2026-12-17",
+      "publishedAt": "2026-12-17T09:32:15Z",
+      "category": "world",
+      "title": "👋 המאמן הגדול פורש: חורחה מרטינס עוזב את הספסל",
+      "summary": "חורחה מרטינס, \"אל פרופה\", מפסיק לאמן אחרי יותר מ-25 שנה. הוא הוביל שחקנים ל-16 מקומות ראשונים בעולם ויותר מ-250 תארים, בגברים ובנשים. בין השחקנים שלו: גלאן, לברון, צ'ינגוטו, ברעה והתאומות סאנצ'ס אלאייטו. הטורניר האחרון שלו היה ה-Finals בברצלונה, עם גלאן/צ'ינגוטו. מה הלאה: הוא נשאר מנהל האקדמיה M3 ולא עוזב את הפאדל.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/retirada-jorge-martinez-entrenador-padel/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padeladdict-most-winners-match-2026-12-17",
+      "publishedAt": "2026-12-17T09:28:42Z",
+      "category": "opinion",
+      "title": "🎯 Padel Addict: גלאן ארבע פעמים בטופ 10 של הווינרים",
+      "summary": "Padel Addict (אדריאנה דיאס פרס) בדקו מי עשה הכי הרבה ווינרים במשחק אחד, לפי נתוני Padel Intelligence. במקום הראשון מיגל בניטס עם 51. אחריו טאפיה, ליאל וגלאן עם 48. גלאן מופיע ארבע פעמים ברשימה. לדעתם, גם אוגסבורגר עם המשחק המצוין שלו ב-Finals לא נכנס לטופ 10 – עד כדי כך הרף גבוה.",
+      "source": {
+        "name": "Padel Addict – אדריאנה דיאס פרס",
+        "url": "https://www.padeladdict.com/mas-winners-partido-padel-intelligence/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-lebron-el-lobo-profile-2026-12-17",
       "publishedAt": "2026-12-17T09:08:00Z",
@@ -226,30 +262,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-momo-alonso-tarragona-2026-12-15",
-      "publishedAt": "2026-12-15T12:17:37Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: מומו/אלונסו – הכול התחיל בטרגונה?",
-      "summary": "פרנק ביניסטי ב-Padel Magazine שואל אם מומו גונסלס ואדו אלונסו כבר התחילו את 2027 בגמר העונה של CUPRA FIP בטרגונה (3–6.12). שם הם הגיעו לחצי הגמר והפסידו 6-4, 2-6, 4-6. לפי Padel Addict הם יחזרו לשחק יחד ב-Premier Padel ב-2027, אבל זה עוד לא רשמי. לדעתו הם משלימים זה את זה: מומו טוב בהגנה, ואלונסו מהיר וחזק ליד הרשת. השאלה הגדולה: האם יצליחו לסגור נקודות מול הזוגות הבכירים.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/momo-gonzalez-edu-alonso-et-si-tout-avait-deja-commence-a-tarragone/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-stupaczuk-sanz-second-challenge-2026-12-15",
-      "publishedAt": "2026-12-15T11:53:33Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: היריבים כבר פיצחו את סטופאצ'וק/סאנס?",
-      "summary": "אנטואן טריקולה ב-Padel Magazine כותב: אחרי הצלחה בהתחלה, עכשיו היריבים חוקרים את סטופאצ'וק/סאנס. הזוג התחיל בקיץ 2026, זכה ב-FIP Gold בבלגרד וסיים בין 4 הזוגות הטובים. אבל הם הפסידו 4 פעמים לטאפיה/קואייו – בחצי הגמר בברצלונה 7-5, 3-6, 7-5, אחרי 3 נקודות משחק שלהם. לדעתו הם צריכים לשנות קצב, להחליט מי לוקח כדורים באמצע ולשלוט בלחץ. בעיה נוספת: סטופאצ'וק גר במדריד וסאנס בדובאי, ולכן קשה להם להתאמן יחד.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/quand-le-circuit-a-compris-votre-paire-le-deuxieme-defi-de-stupaczuk-sanz/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -348,7 +360,7 @@
   ],
   "rankings": {
     "date": "14.12.2026",
-    "checkedAt": "2026-12-14T12:40:00Z",
+    "checkedAt": "2026-12-17T12:32:13Z",
     "men": [
       {
         "rank": 1,
