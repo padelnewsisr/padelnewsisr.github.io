@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-17T12:32:13Z",
+  "updatedAt": "2026-12-17T14:32:00Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-gasquet-seven-p500-titles-2026-12-17",
+      "publishedAt": "2026-12-17T12:53:06Z",
+      "category": "world",
+      "title": "🎾 כוכב הטניס גאסקה: כבר 7 תארים בפאדל",
+      "summary": "רישאר גאסקה, לשעבר מטופ 10 בטניס, זוכה שוב ושוב בטורנירי P500 בצרפת. הוא שיחק ב-10 טורנירים מאז אפריל 2026: 7 תארים, 2 גמרים ומקום שלישי אחד. הוא ניצח ב-4 טורנירים ברצף. גאסקה בן 40, והוא אומר שהוא משחק פאדל בעיקר בשביל הכיף, בלי תוכניות להיות מקצוען.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/richard-gasquet-enchaine-les-victoires-au-padel-deja-sept-titres-en-p500/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-augsburger-galan-vs-tapia-2026-12-17",
+      "publishedAt": "2026-12-17T12:33:48Z",
+      "category": "opinion",
+      "title": "🤔 אוגסבורגר: מעדיף לשחק נגד גלאן, לא נגד טאפיה",
+      "summary": "לאו אוגסבורגר אמר בראיון ל-el4Set שקל לו יותר לקרוא את המשחק של גלאן. לדבריו, טאפיה מסתיר את הכוונות שלו ויש לו הרבה סוגי מכות. Padel Magazine בדק את המספרים: נגד גלאן אוגסבורגר ניצח 6 מתוך 19 משחקים, ונגד טאפיה רק 4 מתוך 18. עם לברון הוא ניצח 3 מ-4 המשחקים האחרונים מול צ'ינגוטו/גלאן, כולם אחרי הפסד במערכה הראשונה. למה זה חשוב: לפי הכתבה, טאפיה עדיין המכשול הגדול לקראת 2027.",
+      "source": {
+        "name": "Padel Magazine – מאסאו זרהאט (על ראיון של אוגסבורגר ב-el4Set)",
+        "url": "https://padelmagazine.fr/leo-augsburger-prefere-affronter-galan-plutot-que-tapia-les-chiffres-lui-donnent-ils-raison/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-top10-pairs-2027-2026-12-17",
       "publishedAt": "2026-12-17T12:13:24Z",
@@ -174,18 +198,6 @@
       "source": {
         "name": "El Neverazo",
         "url": "https://www.elneverazo.com/kru-padel-equipo-hexagon-world-series-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padeladdict-bea-paula-split-2027-2026-12-16",
-      "publishedAt": "2026-12-16T12:47:11Z",
-      "category": "world",
-      "title": "💔 אחרי 8 תארים: בה גונסלס ופאולה חוסמריה נפרדות",
-      "summary": "הזוג עם הכי הרבה תארים אצל הנשים ב-2026 לא ימשיך. בה גונסלס ופאולה חוסמריה שיחקו עונה אחת יחד: 14 גמרים ו-8 תארים, כולל ה-Finals בברצלונה. בה כתבה באינסטגרם שהיא רצתה להמשיך יחד, אבל היא מכבדת את ההחלטה של פאולה ללכת בדרך אחרת. מה הלאה: לפי Padel Addict, בה צפויה לשחק עם אנדריאה אוסטרו, ופאולה צפויה לחזור לארי סאנצ'ס. עוד אין הודעה רשמית על הזוגות החדשים.",
-      "source": {
-        "name": "Padel Addict (על פוסט של בה גונסלס באינסטגרם)",
-        "url": "https://www.padeladdict.com/bea-gonzalez-paula-josemaria-separacion-2027/",
         "lang": "ספרדית"
       }
     },
