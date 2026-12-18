@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-18T07:31:59Z",
+  "updatedAt": "2026-12-18T09:32:42Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-iloe-wallart-usa-team-2026-12-18",
+      "publishedAt": "2026-12-18T09:19:56Z",
+      "category": "opinion",
+      "title": "🇺🇸 ראיון: אילואה וולאר רוצה לשחק בנבחרת ארה\"ב",
+      "summary": "בראיון ל-Padel Magazine, השחקנית אילואה וולאר (25) מספרת שהיא התחילה לשחק פאדל רק לפני כ-3 שנים, במיורקה. היא נולדה בארה\"ב להורים צרפתים. בעוד חודשיים-שלושה היא עוברת למיאמי. המטרות שלה ל-2027: להיכנס לנבחרת ארה\"ב, ולהגיע למקום 250–300 בדירוג העולמי של FIP.",
+      "source": {
+        "name": "Padel Magazine (מאסאו זרהאט)",
+        "url": "https://padelmagazine.fr/iloe-wallart-mon-objectif-cest-de-faire-partie-de-lequipe-americaine/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-10-moments-season-2026-2026-12-18",
+      "publishedAt": "2026-12-18T08:34:30Z",
+      "category": "world",
+      "title": "🔟 10 הרגעים הגדולים של עונת 2026 בפאדל",
+      "summary": "Padel Magazine בחר את 10 הרגעים של 2026. ביניהם: טאפיה וקואייו זכו בכל 4 טורנירי המייג'ור בעונה אחת – פעם ראשונה בהיסטוריה. מרטינה קאלבו זכתה בתואר בגיל 18 – הצעירה ביותר אי פעם. ספרד זכתה בשני התארים במונדיאל בדוחא. 17,448 צופים בחצי הגמר בברצלונה – שיא עולם. ובסוף: לברון ואוגסבורגר ניצחו את טאפיה/קואייו בגמר הפיינלס אחרי 2 שעות ו-45 דקות.",
+      "source": {
+        "name": "Padel Magazine (לפי Medio Punto Padel)",
+        "url": "https://padelmagazine.fr/les-10-moments-qui-ont-marque-la-saison-2026/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-ari-paula-favorites-2027-2026-12-18",
+      "publishedAt": "2026-12-18T07:54:39Z",
+      "category": "opinion",
+      "title": "👑 Padel Magazine: ארי ופאולה – הפייבוריטיות לפסגה ב-2027",
+      "summary": "לפי הכתב מאסאו זרהאט ב-Padel Magazine, לארי סאנצ'ס ופאולה חוסמריה יש הסיכוי הכי טוב לחזור למקום הראשון בעולם ב-2027. הסיבה: ברעה וטריאי פצועות ויחמיצו את כל העונה. הוא כותב שארי ופאולה מכירות טוב זו את זו וכבר שלטו בסבב בעבר. היריבות הכי מסוכנות לדעתו: קלאודיה פרננדס ומרטינה קאלבו, ואחריהן בה גונסלס ואנדראה אוסטרו.",
+      "source": {
+        "name": "Padel Magazine (מאסאו זרהאט)",
+        "url": "https://padelmagazine.fr/padel-feminin-un-boulevard-pour-ari-sanchez-et-paula-josemaria-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-copy-coello-tapia-amateurs-2026-12-18",
       "publishedAt": "2026-12-18T07:09:00Z",
@@ -189,18 +225,6 @@
       }
     },
     {
-      "id": "world-padeladdict-jorge-martinez-retires-2026-12-17",
-      "publishedAt": "2026-12-17T09:32:15Z",
-      "category": "world",
-      "title": "👋 המאמן הגדול פורש: חורחה מרטינס עוזב את הספסל",
-      "summary": "חורחה מרטינס, \"אל פרופה\", מפסיק לאמן אחרי יותר מ-25 שנה. הוא הוביל שחקנים ל-16 מקומות ראשונים בעולם ויותר מ-250 תארים, בגברים ובנשים. בין השחקנים שלו: גלאן, לברון, צ'ינגוטו, ברעה והתאומות סאנצ'ס אלאייטו. הטורניר האחרון שלו היה ה-Finals בברצלונה, עם גלאן/צ'ינגוטו. מה הלאה: הוא נשאר מנהל האקדמיה M3 ולא עוזב את הפאדל.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/retirada-jorge-martinez-entrenador-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padeladdict-most-winners-match-2026-12-17",
       "publishedAt": "2026-12-17T09:28:42Z",
       "category": "opinion",
@@ -232,18 +256,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-caldera-goenaga-split-2026-12-17",
-      "publishedAt": "2026-12-17T08:59:00Z",
-      "category": "world",
-      "title": "💔 עוד פרידה: בה קלדרה וכרמן גואנגה נפרדות",
-      "summary": "הספרדיות בה קלדרה וכרמן גואנגה מפסיקות לשחק יחד אחרי שתי עונות. הן הודיעו על כך יחד באינסטגרם, וכתבו שזו החלטה משותפת ושהן נשארות חברות טובות. ב-2026 הן הגיעו לגמר הראשון שלהן בפרמייר פאדל, בבורדו, וזכו בטורניר FIP Platinum בליון בלי להפסיד מערכה. מה הלאה: לפי Padel Magazine, גואנגה תשחק עם מרינה גינרט בקבוצה Playtomic Team בהקסגון 2027. עוד לא ידוע עם מי תשחק קלדרה.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/bea-caldera-et-carmen-goenaga-la-fin-de-deux-annees-daventure-commune/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-alex-prevert-fip-amateur-2026-12-17",
       "publishedAt": "2026-12-17T08:35:00Z",
       "category": "opinion",
@@ -252,18 +264,6 @@
       "source": {
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/alex-prevert-le-circuit-fip-est-tres-amateur-dans-sa-construction/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-hexagon-2027-teams-2026-12-17",
-      "publishedAt": "2026-12-17T08:14:00Z",
-      "category": "world",
-      "title": "🏟️ הקסגון 2027: חמש קבוצות כבר מוכנות",
-      "summary": "לפי Padel Magazine, 5 מתוך 8 הקבוצות של Hexagon World Series 2027 כבר הודיעו על השחקנים שלהן. בקבוצה Team Dalma משחקים טאפיה וקואייו, מספר 1 בעולם. ב-KRÜ משחקים אוגסבורגר וליבאק, ובקבוצה של אקדמיית רפאל נדאל משחקים קוקי נייטו וינגואס. ב-AD/vantage משחקים די נינו וטייו, וב-Playtomic Team משחקים ג'ון סאנס ופאקיטו נבארו. מה הלאה: התחנה הראשונה תהיה במדריד, 21–24.1.2027, והגמר יהיה באבו דאבי, 21–24.10.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/hexagon-world-series-2027-le-point-sur-les-equipes-deja-annoncees/",
         "lang": "צרפתית"
       }
     },
@@ -325,18 +325,6 @@
         "name": "Analistas Pádel – מרתה פסקואל",
         "url": "https://www.analistaspadel.com/padel-como-deporte-de-masas/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-bela-diaz-record-tapia-coello-2026-12-16",
-      "publishedAt": "2026-12-16T08:45:00Z",
-      "category": "opinion",
-      "title": "💬 Padel Magazine: השיא של בלה/דיאס – רחוק מטאפיה/קואייו?",
-      "summary": "מאסאו זרהאט ב-Padel Magazine משווה עונות שיא (לפי רשימה של el4Set). בלסטגין/דיאס זכו ב-18 מתוך 21 טורנירים ב-2007, ופעם עברו 627 ימים בלי הפסד. טאפיה/קואייו זכו ב-56 תארים מ-89 טורנירים מאז 2023 – יותר מ-62%. לדעתו, להגיע ל-18 תארים היום כמעט בלתי אפשרי: הסבב חזק יותר, ויש את צ'ינגוטו/גלאן. אבל הוא כותב שעם היציבות של טאפיה/קואייו, שום דבר לא בלתי אפשרי.",
-      "source": {
-        "name": "Padel Magazine (מאסאו זרהאט)",
-        "url": "https://padelmagazine.fr/les-paires-les-plus-titrees-sur-une-saison-belasteguin-diaz-un-record-inaccessible-pour-tapia-coello/",
-        "lang": "צרפתית"
       }
     },
     {
