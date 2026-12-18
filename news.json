@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-18T03:33:05Z",
+  "updatedAt": "2026-12-18T07:31:59Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-copy-coello-tapia-amateurs-2026-12-18",
+      "publishedAt": "2026-12-18T07:09:00Z",
+      "category": "opinion",
+      "title": "🧠 Padel Magazine: אל תעתיקו את קואייו וטאפיה בעיניים עצומות",
+      "summary": "אנטואן טריקולה ב-Padel Magazine כותב: שחקנים חובבים לא צריכים להעתיק כל מכה של המקצוענים. סמאש חזק שנוחת עמוק מדי יכול לתת ליריבים להתקיף. לדעתו, התנועה והמיקום אחרי המכה חשובים כמו המכה עצמה, ולוב עמוק או כדור נמוך לרגליים עובדים טוב יותר מכדור מהיר. הוא ממליץ ללמוד מגמה טריאי ומדלפי ברעה – למה הן בוחרות מכה, ומתי הן לא תוקפות.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/copier-coello-et-tapia-jusquou-les-amateurs-doivent-ils-sinspirer-des-meilleurs/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-pwpa-best-tournament-nominees-2026-12-18",
+      "publishedAt": "2026-12-18T06:39:00Z",
+      "category": "world",
+      "title": "🏆 5 טורנירים מתחרים על התואר: הטורניר הטוב של 2026",
+      "summary": "מי היה הטורניר הכי טוב השנה? פרסי הפאדל העולמיים של PadelSpain בחרו 5 מועמדים. המועמדים: המייג'ור בכווית, המייג'ור באיטליה (רומא), מונדיאל הפאדל בדוחא, P1 מדריד ו-P2 בריסל. ההצבעה פתוחה לכולם באתר הפרסים עד 15.1.2027. מה הלאה: הזוכה יוכרז בטקס בינואר 2027, בזמן ה-Hexagon Cup.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/world-padel-awards/836925/cinco-grandes-escenarios-para-reinar-como-mejor-torneo-profesional/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-doble-latido-documentary-2026-12-18",
+      "publishedAt": "2026-12-18T05:30:00Z",
+      "category": "world",
+      "title": "🎬 היום ביוטיוב: סרט על הזכייה הכפולה של ספרד",
+      "summary": "התאחדות הפאדל של ספרד מוציאה סרט תיעודי בשם \"Doble latido\". הסרט מראה מבפנים איך ספרד זכתה במונדיאל הפאדל בדוחא ב-7.11 – גם בגברים וגם בנשים. יש בו צילומים שלא פורסמו, שיחות של השחקנים והמאמנים, וההחלטה על ההרכב בגמר מול ארגנטינה. מה הלאה: הסרט עולה היום (18.12) ב-13:00 שעון ישראל, בחינם ביוטיוב של התאחדות הפאדל הספרדית.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/836903/doble-latido-el-documental-que-muestra-desde-dentro-el-historico-doblete-mundial-del-padel-espanol/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-jana-montes-leaves-babolat-2026-12-18",
+      "publishedAt": "2026-12-18T05:00:00Z",
+      "category": "world",
+      "title": "👋 ג'נה מונטס עוזבת את Babolat אחרי 9 שנים",
+      "summary": "ג'נה מונטס, בת 18 ומקום 33 בעולם, נפרדת מחברת Babolat. הקשר ביניהם התחיל כשהייתה עוד ילדה, ונמשך 9 שנים. היא הודתה לחברה על התמיכה מההתחלה. מה הלאה: היא עוד לא אמרה איזה מותג ילווה אותה ב-2027.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/836911/jana-montes-pone-fin-a-nueve-anos-de-union-con-babolat/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "results-america-padel-cup-final-day1-arg-bra-2026-12-18",
       "publishedAt": "2026-12-18T02:06:00Z",
@@ -229,42 +277,6 @@
         "name": "Padel Magazine (מאסו זרהאט)",
         "url": "https://padelmagazine.fr/bea-gonzalez-et-paula-josemaria-se-separent-huit-titres-et-pourtant-cest-deja-fini/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-pwpa-advisory-committee-2026-12-17",
-      "publishedAt": "2026-12-17T06:38:00Z",
-      "category": "world",
-      "title": "🏆 פרסי הפאדל העולמיים: מי בוחר את המועמדים?",
-      "summary": "PadelSpain פרסם מי בוועדה שבוחרת את המועמדים לפרסי World Padel Awards 2026. בוועדה יש אגדות ושחקנים לשעבר כמו קרולינה נבארו, מטיאס דיאס וניטו ברעה, וגם עיתונאים רבים. יש 16 קטגוריות, למשל השחקן הטוב, השחקנית הטובה והמאמן הטוב. הוועדה בוחרת את המועמדים, והקהל מצביע מי זוכה. מה הלאה: ההצבעה פתוחה עד 15.1.2027, והזוכים יוכרזו בינואר בזמן גביע ההקסגון.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/world-padel-awards/836896/quienes-deciden-a-los-nominados-en-los-pwpa-conoce-a-los-miembros-del-comite-asesor/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-madrid-federation-awards-salazar-2026-12-17",
-      "publishedAt": "2026-12-17T05:30:00Z",
-      "category": "world",
-      "title": "⭐ פרס מיוחד לאלה סלסר מהפדרציה של מדריד",
-      "summary": "הפדרציה לפאדל של מדריד חילקה את הפרסים שלה לשנת 2026. אלחנדרה (אלה) סלסר קיבלה את הפרס המיוחד של הפדרציה. במעגל הבוגרים זכו אסייר מרטינס וכריסטינה קרסקוסה. נבחרת ספרד של הגברים קיבלה ציון לשבח, ומועדון הטניס צ'מרטין נבחר למועדון התחרותי הטוב של הגברים ושל הנשים.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/836885/la-federacion-madrilena-de-padel-entrega-sus-premios-de-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-manu-castano-leaves-m3-2026-12-17",
-      "publishedAt": "2026-12-17T05:00:00Z",
-      "category": "world",
-      "title": "👋 מנו קסטניו עוזב את האקדמיה M3 אחרי 3 שנים",
-      "summary": "השחקן ממדריד מנו קסטניו הודיע ברשתות החברתיות שהוא מסיים 3 שנים באקדמיה M3 Padel Academy. הוא הודה למאמנים ולצוות, ואמר שהייתה שם אווירה משפחתית. הוא עוד לא סיפר איפה יתאמן בעונה הבאה.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/836862/manu-castano-pone-fin-a-sus-tres-anos-en-m3-padel-academy/",
-        "lang": "ספרדית"
       }
     },
     {
