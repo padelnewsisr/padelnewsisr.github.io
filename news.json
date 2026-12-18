@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:31:44Z",
+  "updatedAt": "2026-12-18T03:33:05Z",
   "live": {},
   "items": [
     {
@@ -66,6 +66,18 @@
         "name": "Padel Magazine (פרנק בינסטי)",
         "url": "https://padelmagazine.fr/padel-tactique-au-filet-comment-deplacer-le-meme-joueur-sans-solliciter-son-partenaire/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-analistaspadel-new-pairs-2027-2026-12-17",
+      "publishedAt": "2026-12-17T18:04:52Z",
+      "category": "opinion",
+      "title": "🔮 Analistas Pádel: אלה הזוגות החדשים של 2027",
+      "summary": "לפי הכתב חורדי מרטינס ב-Analistas Pádel, ינגואס/גוני יכולים לעשות קפיצה גדולה ב-2027: לינגואס יש ניסיון, וגוני משתפר. לדעתו, ארסה נותן יציבות ולאל נותן כוח, אבל הם עוד צריכים להתחבר. אצל הנשים הוא כותב שבה גונסלס ואנדראה אוסטרו \"כמעט סגורות\", וגם החזרה של ארי סאנצ'ס ופאולה חוסמריה עוד לא רשמית. הוא כותב שהעתיד של טריאי וברעה לא ברור, כי שתיהן עברו ניתוח.",
+      "source": {
+        "name": "Analistas Pádel – חורדי מרטינס",
+        "url": "https://www.analistaspadel.com/nuevas-parejas-premier-padel-2027/",
+        "lang": "ספרדית"
       }
     },
     {
