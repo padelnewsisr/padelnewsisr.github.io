@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-18T18:32:32Z",
+  "updatedAt": "2026-12-18T20:31:54Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fip-brisbane-2032-olympics-2026-12-18",
+      "publishedAt": "2026-12-18T19:55:53Z",
+      "category": "world",
+      "title": "🏅 אולימפיאדת בריסביין 2032: FIP אומרת שהפאדל עדיין במשחק",
+      "summary": "ב-15.12 ועדת ה-IOC פרסמה רשימה של ענפים לאולימפיאדת בריסביין 2032. הפאדל לא היה ברשימה. היום FIP הגיבה בהודעה: לדבריה ההחלטה הזאת לא פוגעת בדרך של הפאדל, כי היא נוגעת רק לענפים שכבר היו באולימפיאדה. עכשיו הכול תלוי בוועדה המארגנת באוסטרליה, שיכולה להציע עוד 4 ענפים. מה הלאה: ההחלטה הסופית של ה-IOC צפויה באפריל 2027.",
+      "source": {
+        "name": "Padel Magazine (על הודעה של FIP)",
+        "url": "https://padelmagazine.fr/jo-de-brisbane-2032-le-padel-ecarte-la-fip-repond-et-tente-de-rassurer/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-retro-momo-gonzalez-2026-12-18",
       "publishedAt": "2026-12-18T16:21:00Z",
