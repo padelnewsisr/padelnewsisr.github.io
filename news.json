@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:32:50Z",
+  "updatedAt": "2026-12-18T14:31:42Z",
   "live": {},
   "items": [
     {
@@ -31,6 +31,18 @@
       "source": {
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/maxi-sanchez-blasco-de-sa-reconstruction-apres-larret-du-a1-padel-au-double-historique-aux-fip-finals/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-ai-why-you-lose-2026-12-18",
+      "publishedAt": "2026-12-18T09:29:00Z",
+      "category": "opinion",
+      "title": "🤖 Padel Magazine: הבינה המלאכותית לא תגיד לכם למה הפסדתם",
+      "summary": "הכתב אנטואן טריקולה ב-Padel Magazine בודק אפליקציות בינה מלאכותית שמנתחות משחקי פאדל בווידאו (AIball, Padmi, Padelapu). לדבריו, הן נותנות מספרים על מכות, תנועה וטעויות, אבל לא מסבירות למה הטעות קרתה. מחקר אחד מצא פער של 15% בספירת המכות של Padmi מול ספירה ידנית. המסקנה שלו: הבינה המלאכותית עוזרת, אבל לא מחליפה מאמן. הטיפ שלו: לצלם משחק, למצוא דבר אחד לשפר ולבדוק התקדמות.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/et-si-lintelligence-artificielle-vous-expliquait-pourquoi-vous-perdez-au-padel/",
         "lang": "צרפתית"
       }
     },
