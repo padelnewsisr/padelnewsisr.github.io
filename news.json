@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:33:37Z",
+  "updatedAt": "2026-12-19T20:40:00Z",
   "live": {
     "title": "🏆 גמר אמריקה פאדל קאפ: ארגנטינה–ברזיל (3-3)",
     "date": "2026-12-19",
@@ -13,6 +13,18 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelmagazine-opct-world-finals-munich-2026-12-19",
+      "publishedAt": "2026-12-19T18:30:38Z",
+      "category": "world",
+      "title": "⚡ נקודה אחת בכל משחק: 100,000 יורו הלילה במינכן",
+      "summary": "הערב (19.12) בשעה 20:00 בישראל מתחיל במינכן גמר העולם של One Point Challenge Tour. כל משחק נגמר אחרי נקודה אחת בלבד. 32 זוגות משחקים, ומי שזוכה צריך לנצח 5 פעמים ברצף. בין המשתתפים: לוסיה סאינס, ז'רמי סקאטנה, מישה זברב והכדורגלן יהושע קימיך. מה הלאה: שידור חי ב-Twitch של OPCT, פרס כולל של 100,000 יורו.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://www.padel-magazine.co.uk/100-000-e-at-stake-and-only-one-point-per-match-scatena-ferrandez-sinama-pongolle-saitz-zverev-reunited-in-munich/",
+        "lang": "אנגלית"
+      }
+    },
     {
       "id": "opinion-padelstar-olympics-brisbane-2032-analysis-2026-12-18",
       "publishedAt": "2026-12-18T21:09:20Z",
@@ -201,18 +213,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-fip-brisbane-2032-olympics-2026-12-18",
-      "publishedAt": "2026-12-18T19:55:53Z",
-      "category": "world",
-      "title": "🏅 אולימפיאדת בריסביין 2032: FIP אומרת שהפאדל עדיין במשחק",
-      "summary": "ב-15.12 ועדת ה-IOC פרסמה רשימה של ענפים לאולימפיאדת בריסביין 2032. הפאדל לא היה ברשימה. היום FIP הגיבה בהודעה: לדבריה ההחלטה הזאת לא פוגעת בדרך של הפאדל, כי היא נוגעת רק לענפים שכבר היו באולימפיאדה. עכשיו הכול תלוי בוועדה המארגנת באוסטרליה, שיכולה להציע עוד 4 ענפים. מה הלאה: ההחלטה הסופית של ה-IOC צפויה באפריל 2027.",
-      "source": {
-        "name": "Padel Magazine (על הודעה של FIP)",
-        "url": "https://padelmagazine.fr/jo-de-brisbane-2032-le-padel-ecarte-la-fip-repond-et-tente-de-rassurer/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-retro-momo-gonzalez-2026-12-18",
       "publishedAt": "2026-12-18T16:21:00Z",
       "category": "opinion",
@@ -289,18 +289,6 @@
       "source": {
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/copier-coello-et-tapia-jusquou-les-amateurs-doivent-ils-sinspirer-des-meilleurs/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-tactics-move-same-player-2026-12-17",
-      "publishedAt": "2026-12-17T19:05:01Z",
-      "category": "opinion",
-      "title": "🧠 Padel Magazine: איך להזיז את אותו שחקן ליד הרשת",
-      "summary": "בכתבה טקטית ב-Padel Magazine, המאמן תומא מיטז'אנה מסביר איך להתקיף שחקן אחד ולהשאיר את השותף שלו בצד. לדעתו, אם המגן תקוע בפינה – כדאי לשחק למרכז כדי להוציא אותו. אם הוא רץ למרכז – כדאי לחזור לפינה שהוא עזב. עוד רעיון: ויבורה לפינה, ואז ווליי למרכז, כדי לגרום לו לזוז הרבה.",
-      "source": {
-        "name": "Padel Magazine (פרנק בינסטי)",
-        "url": "https://padelmagazine.fr/padel-tactique-au-filet-comment-deplacer-le-meme-joueur-sans-solliciter-son-partenaire/",
         "lang": "צרפתית"
       }
     },
