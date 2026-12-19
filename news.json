@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-19T12:32:14Z",
+  "updatedAt": "2026-12-19T12:33:13Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-hexagon-one-point-slam-2027-2026-12-19",
+      "publishedAt": "2026-12-19T10:00:53Z",
+      "category": "world",
+      "title": "🎾 נקודה אחת = 6,000 יורו: טורניר חדש לחובבים במדריד",
+      "summary": "Hexagon World Series ו-Mahou פותחים שוב את \"One Point Slam\" לשחקני פאדל חובבים. כל משחק נגמר אחרי נקודה אחת בלבד, ואין הגשה שנייה. יהיו 8 טורנירי מוקדמות במדריד, בין 26.12 ל-17.1, עם עד 800 זוגות מעורבים (גבר ואישה, מגיל 18). מה הלאה: 8 הזוגות המנצחים ישחקו ב-24.1 במגרש המרכזי בקאחה מאחיקה, ביום הגמר של Hexagon Cup, על פרס של 6,000 יורו.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-amateur/836945/gana-6-000-euros-con-el-torneo-hexagon-one-point-slam-by-mahou/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-doble-latido-tapia-lineup-2026-12-19",
       "publishedAt": "2026-12-19T12:04:00Z",
