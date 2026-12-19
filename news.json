@@ -1,7 +1,30 @@
 {
-  "updatedAt": "2026-12-19T12:33:13Z",
-  "live": {},
+  "updatedAt": "2026-12-19T14:32:47Z",
+  "live": {
+    "title": "🏆 גמר אמריקה פאדל קאפ: ארגנטינה–ברזיל (3-3)",
+    "date": "2026-12-19",
+    "note": "📺 איפה לראות: יוטיוב של התאחדות הפאדל הארגנטינאית. מי שמגיעה ראשונה ל-5 נקודות זוכה בגביע.",
+    "matches": [
+      {
+        "time": "22:00",
+        "what": "👨👩 ארגנטינה–ברזיל: 3 המשחקים האחרונים – בנים עד 18, נשים בוגרות, גברים בוגרים (טורטוגיטאס)",
+        "result": ""
+      }
+    ]
+  },
   "items": [
+    {
+      "id": "opinion-padelmagazine-guinart-sanchez-ustero-split-2026-12-19",
+      "publishedAt": "2026-12-19T12:50:00Z",
+      "category": "opinion",
+      "title": "😮 מרינה גינארט: \"לא ציפיתי\" לפרידה של סאנצ'ס/אוסטרו",
+      "summary": "מרינה גינארט אמרה בראיון לעיתון SPORT שהיא הופתעה מהפרידה של ארי סאנצ'ס ואנדראה אוסטרו. לדבריה, הן היו זוג שעבד טוב מאוד, כמעט הגיעו למקום הראשון בעולם וזכו ב-5 תארים יחד. היא גם אישרה שהיא עוזבת את אלחנדרה אלונסו, ונתנה לעצמה \"ציון טוב\" על העונה. מה הלאה: היא עוד לא חשפה מי תהיה השותפה שלה ב-2027, והפרטים יתפרסמו בשבועות הקרובים.",
+      "source": {
+        "name": "Padel Magazine (על ראיון של מרינה גינארט ל-SPORT)",
+        "url": "https://padelmagazine.fr/marina-guinart-surprise-par-la-separation-sanchez-ustero-je-ne-my-attendais-pas/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-hexagon-one-point-slam-2027-2026-12-19",
       "publishedAt": "2026-12-19T10:00:53Z",
@@ -279,18 +302,6 @@
         "name": "Analistas Pádel – חורדי מרטינס",
         "url": "https://www.analistaspadel.com/nuevas-parejas-premier-padel-2027/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-augsburger-galan-vs-tapia-2026-12-17",
-      "publishedAt": "2026-12-17T12:33:48Z",
-      "category": "opinion",
-      "title": "🤔 אוגסבורגר: מעדיף לשחק נגד גלאן, לא נגד טאפיה",
-      "summary": "לאו אוגסבורגר אמר בראיון ל-el4Set שקל לו יותר לקרוא את המשחק של גלאן. לדבריו, טאפיה מסתיר את הכוונות שלו ויש לו הרבה סוגי מכות. Padel Magazine בדק את המספרים: נגד גלאן אוגסבורגר ניצח 6 מתוך 19 משחקים, ונגד טאפיה רק 4 מתוך 18. עם לברון הוא ניצח 3 מ-4 המשחקים האחרונים מול צ'ינגוטו/גלאן, כולם אחרי הפסד במערכה הראשונה. למה זה חשוב: לפי הכתבה, טאפיה עדיין המכשול הגדול לקראת 2027.",
-      "source": {
-        "name": "Padel Magazine – מאסאו זרהאט (על ראיון של אוגסבורגר ב-el4Set)",
-        "url": "https://padelmagazine.fr/leo-augsburger-prefere-affronter-galan-plutot-que-tapia-les-chiffres-lui-donnent-ils-raison/",
-        "lang": "צרפתית"
       }
     },
     {
