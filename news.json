@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-19T03:32:51Z",
+  "updatedAt": "2026-12-19T07:33:37Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-after-padel-sireix-fip-economics-2026-12-19",
+      "publishedAt": "2026-12-19T07:12:00Z",
+      "category": "opinion",
+      "title": "💸 קמי סירקס: \"אם לא זוכים – מפסידים כסף\" בסבב FIP",
+      "summary": "השחקנית הצרפתייה קמי סירקס אומרת שבסבב של FIP היא תמיד מוציאה יותר ממה שהיא מרוויחה – אלא אם היא זוכה בטורניר. היא תדבר על הכסף בסבב FIP בתוכנית \"L'After Padel\" של Padel Magazine. בתוכנית גם: העונה של קואייו וטאפיה (14 תארים, 20 גמרים, 4 מייג'ורים), הזוגות של 2027, והאורח ז'רמי סקטנה. מה הלאה: שידור חי ביוטיוב של Padel Mag TV, ביום ראשון 20.12.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/lafter-padel-revient-ce-dimanche-avec-jeremy-scatena-camille-sireix-et-les-coulisses-du-circuit-fip/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "results-america-padel-cup-final-day2-arg-bra-2026-12-19",
       "publishedAt": "2026-12-19T01:26:36Z",
@@ -178,42 +190,6 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/copier-coello-et-tapia-jusquou-les-amateurs-doivent-ils-sinspirer-des-meilleurs/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-pwpa-best-tournament-nominees-2026-12-18",
-      "publishedAt": "2026-12-18T06:39:00Z",
-      "category": "world",
-      "title": "🏆 5 טורנירים מתחרים על התואר: הטורניר הטוב של 2026",
-      "summary": "מי היה הטורניר הכי טוב השנה? פרסי הפאדל העולמיים של PadelSpain בחרו 5 מועמדים. המועמדים: המייג'ור בכווית, המייג'ור באיטליה (רומא), מונדיאל הפאדל בדוחא, P1 מדריד ו-P2 בריסל. ההצבעה פתוחה לכולם באתר הפרסים עד 15.1.2027. מה הלאה: הזוכה יוכרז בטקס בינואר 2027, בזמן ה-Hexagon Cup.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/world-padel-awards/836925/cinco-grandes-escenarios-para-reinar-como-mejor-torneo-profesional/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-doble-latido-documentary-2026-12-18",
-      "publishedAt": "2026-12-18T05:30:00Z",
-      "category": "world",
-      "title": "🎬 היום ביוטיוב: סרט על הזכייה הכפולה של ספרד",
-      "summary": "התאחדות הפאדל של ספרד מוציאה סרט תיעודי בשם \"Doble latido\". הסרט מראה מבפנים איך ספרד זכתה במונדיאל הפאדל בדוחא ב-7.11 – גם בגברים וגם בנשים. יש בו צילומים שלא פורסמו, שיחות של השחקנים והמאמנים, וההחלטה על ההרכב בגמר מול ארגנטינה. מה הלאה: הסרט עולה היום (18.12) ב-13:00 שעון ישראל, בחינם ביוטיוב של התאחדות הפאדל הספרדית.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/836903/doble-latido-el-documental-que-muestra-desde-dentro-el-historico-doblete-mundial-del-padel-espanol/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-jana-montes-leaves-babolat-2026-12-18",
-      "publishedAt": "2026-12-18T05:00:00Z",
-      "category": "world",
-      "title": "👋 ג'נה מונטס עוזבת את Babolat אחרי 9 שנים",
-      "summary": "ג'נה מונטס, בת 18 ומקום 33 בעולם, נפרדת מחברת Babolat. הקשר ביניהם התחיל כשהייתה עוד ילדה, ונמשך 9 שנים. היא הודתה לחברה על התמיכה מההתחלה. מה הלאה: היא עוד לא אמרה איזה מותג ילווה אותה ב-2027.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/836911/jana-montes-pone-fin-a-nueve-anos-de-union-con-babolat/",
-        "lang": "ספרדית"
       }
     },
     {
