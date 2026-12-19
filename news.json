@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-19T09:32:01Z",
+  "updatedAt": "2026-12-19T12:32:14Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-doble-latido-tapia-lineup-2026-12-19",
+      "publishedAt": "2026-12-19T12:04:00Z",
+      "category": "opinion",
+      "title": "🎬 מאחורי הקלעים: ספרד הימרה שטאפיה לא ישחק ראשון",
+      "summary": "Padel Magazine (בנז'מן דופואי) מספר מה רואים בסרט \"דובלה לטידו\" על נבחרת ספרד לפני גמר המונדיאל מול ארגנטינה. במחנה הספרדי האמינו שהארגנטינאי טאפיה לא ישחק במשחק הראשון. המאמן חואנחו גוטיירס, לברון וגוני דיברו על הזוגות, ובחרו בלברון/גוני ראשונים, גם כי חשבו שהמגרש יהיה מהיר. לברון/גוני ניצחו במשחק הראשון, וקואייו/נייטו ניצחו במשחק השלישי שהכריע.",
+      "source": {
+        "name": "Padel Magazine – בנז'מן דופואי",
+        "url": "https://padelmagazine.fr/je-suis-convaincu-que-tapia-ne-jouera-pas-le-premier-match-les-coulisses-du-choix-tactique-de-lespagne-avant-la-finale-du-mondial/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-jana-montes-leaves-babolat-2026-12-19",
+      "publishedAt": "2026-12-19T11:42:00Z",
+      "category": "world",
+      "title": "👋 ג'אנה מונטס עוזבת את בבולט אחרי 9 שנים",
+      "summary": "הספרדייה ג'אנה מונטס, בת 18, מודיעה שהיא מסיימת את החוזה עם חברת הציוד בבולט. היא כתבה ברשתות החברתיות תודה לחברה, שליוותה אותה מאז שהייתה ילדה. היא מדורגת 33 בעולם בדירוג FIP. מה הלאה: עוד אין הודעה רשמית על החברה החדשה שלה לעונת 2027. המטרה שלה: להיכנס ל-20 הראשונות בעולם.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/jana-montes-quitte-babolat-apres-neuf-ans-de-collaboration-une-nouvelle-etape-pour-la-jeune-espagnole/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-retro-juanlu-esbri-2026-12-19",
+      "publishedAt": "2026-12-19T11:38:00Z",
+      "category": "opinion",
+      "title": "📈 Padel Magazine: חואנלו אסברי נכנס לטופ 20 בשנה סוערת",
+      "summary": "אנטואן טריקולה ב-Padel Magazine מסכם את העונה של חואנלו אסברי. הוא סיים את 2026 במקום 19 בעולם, אחרי מקום 27 בינואר. הוא החליף שלושה שותפים: אלכס רואיס, סאניו גוטיירס ואיניגו חופרה. עם חופרה הוא זכה ב-FIP Gold בפרוג'ה והגיע לגמר הראשון שלו בפרמייר פאדל, במייג'ור מקסיקו – שם הפסידו לקואייו/טאפיה. לדעת הכותב, הוא צריך עכשיו להפוך יותר שמינית גמר לרבע גמר.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/retro-2026-n19-juanlu-esbri-le-cap-du-top-20-apres-une-saison-mouvementee/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padeladdict-head-to-head-elite-2026-12-19",
+      "publishedAt": "2026-12-19T09:00:47Z",
+      "category": "world",
+      "title": "🎯 המספר של היום: 32-12 לטאפיה מול צ'ינגוטו",
+      "summary": "Padel Addict בדק את המאזן ביניהם של השחקנים הכי טובים בעולם. קואייו וטאפיה מובילים מול כל שחקני הטופ 4: טאפיה 32-12 מול צ'ינגוטו ו-25-5 מול לברון. קואייו מוביל מול גלאן 29-18. אצל הנשים, בה גונסלס מובילה מול שתי המדורגות ראשונות: 17-9 מול טריאי ו-13-5 מול ברעה. גם קלאודיה פרננדס מובילה מול טריאי (11-8) ומול ברעה (17-10).",
+      "source": {
+        "name": "Padel Addict – אדריאנה דיאס פרס",
+        "url": "https://www.padeladdict.com/cara-a-cara-elite-padel-head-to-head/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-navarro-di-nenno-2027-2026-12-19",
       "publishedAt": "2026-12-19T08:45:00Z",
@@ -72,31 +120,36 @@
     },
     {
       "id": "results-fip-promises-finals-europe-oeiras-day1-2026-12-18",
-      "publishedAt": "2026-12-18T21:34:59Z",
+      "publishedAt": "2026-12-19T12:10:55Z",
       "category": "results",
       "gender": "men",
-      "title": "👨 גמר אירופה לנוער בפורטוגל: הפתעה כבר ביום הראשון",
-      "summary": "טורניר הגמר הראשון של FIP Promises באירופה התחיל היום באואיראש, פורטוגל. בכל קטגוריה משחקים 8 הזוגות הכי טובים בסבב, מגיל 12 עד גיל 18. בעד גיל 14, הצרפתים פוטייה/סאלחי (מדורגים 4) ניצחו את האיטלקים מיריאלו/מרגאני (מדורגים 2): 6-3, 3-6, 10-4 בשובר שוויון. בעד גיל 12, רולנדי פורסל/בויטרון אולסינה (מדורגים 1) ניצחו 6-3, 6-1. מה הלאה: מחר ממשיכים שלב הבתים, ביום ראשון (20.12) חצי הגמר והגמר. 📺 יוטיוב של FIP.",
+      "title": "👨 גמר אירופה לנוער: שני זוגות עם 2 ניצחונות לחצי הגמר",
+      "summary": "בטורניר הגמר של FIP Promises באואיראש, פורטוגל, שני זוגות כבר בטוחים בחצי הגמר אחרי שני ניצחונות. בעד גיל 14, פוטייה/סאלחי מואדה ניצחו היום (שבת) את טמפריני/פילטי 7-5, 6-3, אחרי ניצחון אתמול על המדורגים 2 מאיטליה. בעד גיל 12, רולנדי פורסל/בויטרון אולסינה (מדורגים 1) ניצחו שוב 6-3, 6-1. לעומת זאת, ת. רולנדי פורסל/בפטיסטה הפסידו פעמיים, והסיכוי שלהם כמעט נגמר. מה הלאה: ביום ראשון (20.12) חצי הגמר בבוקר והגמרים אחר הצהריים. 📺 יוטיוב של FIP.",
       "matches": [
         {
-          "winner": "פוטייה/סאלחי (צרפת)",
-          "loser": "מיריאלו/מרגאני (איטליה)",
-          "score": "6-3, 3-6, 10-4"
+          "winner": "פוטייה/סאלחי מואדה",
+          "loser": "טמפריני/פילטי",
+          "score": "7-5, 6-3"
         },
         {
           "winner": "רולנדי פורסל/בויטרון אולסינה",
-          "loser": "קונדנסו/סיירה ארצ'יה",
+          "loser": "גרסיה דה לוס ריייס/סילבה בלורין",
           "score": "6-3, 6-1"
         },
         {
-          "winner": "דה לוס סנטוס צ'מורו/סדזה אלדה (ספרד)",
+          "winner": "יאנגואס קסארס/מרסייה פרס",
           "loser": "ת. רולנדי פורסל/בפטיסטה",
-          "score": "6-0, 6-1"
+          "score": "6-2, 6-4"
+        },
+        {
+          "winner": "פוטייה/סאלחי מואדה",
+          "loser": "מיריאלו/מרגאני (איטליה)",
+          "score": "6-3, 3-6, 10-4"
         }
       ],
       "source": {
         "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-promises-finals-2026-tyrone-pottier-adadm-salhi-frappent-fort-dentree-a-oeiras/",
+        "url": "https://padelmagazine.fr/fip-promises-finals-carton-plein-pour-pottier-et-rolandi-porcel-direction-les-demi-finales/",
         "lang": "צרפתית"
       }
     },
@@ -122,30 +175,6 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/retro-2026-n20-momo-gonzalez-meilleur-contre-di-nenno-quavec-lui/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-efe-finals-barcelona-attendance-record-2026-12-18",
-      "publishedAt": "2026-12-18T10:16:12Z",
-      "category": "world",
-      "title": "🏟️ שיא עולם: 17,448 צופים בגמר העונה בברצלונה",
-      "summary": "גמר העונה של Premier Padel בברצלונה שבר שיא עולם של קהל. ביום חצאי הגמר היו באולם פאלאו סנט ג'ורדי 17,448 צופים. בארבעת הימים הגיעו יותר מ-56 אלף אוהדים, וההכנסות מכרטיסים עלו בכ-15%. נשיא Premier Padel בספרד, ז'ואן קוסקו, אישר שהגמר יחזור לברצלונה בשנה הבאה.",
-      "source": {
-        "name": "EFE (דרך Infobae)",
-        "url": "https://www.infobae.com/espana/agencias/2026/12/18/la-fiebre-del-padel-desborda-el-sant-jordi/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padeladdict-prize-money-2026-2026-12-18",
-      "publishedAt": "2026-12-18T09:44:00Z",
-      "category": "world",
-      "title": "💰 המספר של היום: 490 אלף יורו לקואייו ולטאפיה",
-      "summary": "קואייו וטאפיה הרוויחו הכי הרבה כסף מפרסים ב-2026: 490,369 יורו לכל אחד. אחריהם גלאן וצ'ינגוטו (307,700 יורו לכל אחד) ולברון ואוגסבורגר (238,173 יורו). ההפתעה אצל הנשים: בה גונסלס ופאולה חוסמריה הרוויחו 291,652 יורו לכל אחת – יותר מהמדורגות ראשונות, טריאי (290,344) וברעה (282,656). למה זה חשוב: הזכיות במייג'ור מקסיקו ובגמר העונה בברצלונה שוות הכי הרבה כסף. הסכומים הם רק פרסים בטורנירי Premier Padel, בלי חסויות.",
-      "source": {
-        "name": "Padel Addict – אדריאנה דיאס פרס",
-        "url": "https://www.padeladdict.com/dinero-premios-premier-padel-2026/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -249,18 +278,6 @@
       "source": {
         "name": "Padel Magazine – מאסאו זרהאט (על ראיון של אוגסבורגר ב-el4Set)",
         "url": "https://padelmagazine.fr/leo-augsburger-prefere-affronter-galan-plutot-que-tapia-les-chiffres-lui-donnent-ils-raison/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-top10-pairs-2027-2026-12-17",
-      "publishedAt": "2026-12-17T12:13:24Z",
-      "category": "opinion",
-      "title": "🔮 Padel Magazine: כך ייראה הטופ 10 של הגברים ב-2027",
-      "summary": "לדעת Padel Magazine (מאסאו זרהט), הצמרת לא תשתנה הרבה בתחילת 2027. ששת הזוגות הראשונים נשארים יחד: טאפיה/קואייו, גלאן/צ'ינגוטו, לברון/אוגסבורגר, סטופאצ'וק/סאנס, נבארו/די נינו ואלפונסו/ליבאק. אחריהם הזוגות החדשים ינגואס/גוני וארסה/ליאל. לדעתם, ינגואס/גוני עלולים לפגוש זוג מהצמרת כבר ברבע הגמר.",
-      "source": {
-        "name": "Padel Magazine – מאסאו זרהט",
-        "url": "https://padelmagazine.fr/premier-padel-2027-a-quoi-pourrait-ressembler-le-top-10-des-paires-masculines/",
         "lang": "צרפתית"
       }
     },
