@@ -1,7 +1,94 @@
 {
-  "updatedAt": "2026-12-20T07:33:58Z",
-  "live": {},
+  "updatedAt": "2026-12-20T09:32:34Z",
+  "live": {
+    "title": "גמר אירופה לנוער – FIP Promises, אואיראש",
+    "date": "2026-12-20",
+    "note": "📺 איפה לראות: יוטיוב של FIP (לפי FIP). חצי הגמר בבוקר, הגמרים לא לפני 16:00.",
+    "matches": [
+      {
+        "time": "11:30",
+        "what": "👨 עד גיל 12, חצי גמר: רולנדי פורסל/בויטרון אולסינה נגד יאנגואס קסארס/מרסייה פרס",
+        "result": ""
+      },
+      {
+        "time": "11:30",
+        "what": "👨 עד גיל 14, חצי גמר: פוטייה/סאלחי מואדה נגד ריאסגו מנדס/ראנרה פדררו",
+        "result": ""
+      }
+    ]
+  },
   "items": [
+    {
+      "id": "opinion-padelmagazine-araujo-jensen-icardo-ortega-2027-2026-12-20",
+      "publishedAt": "2026-12-20T08:30:21Z",
+      "category": "opinion",
+      "title": "🔄 Padel Magazine: שני זוגות נשים חדשים ל-2027? עדיין שמועה",
+      "summary": "לפי Padel Magazine, ייתכן שיהיו ב-2027 שני זוגות חדשים: סופיה אראוז'ו עם קלאודיה ינסן, וטמרה איקרדו שחוזרת למרתה אורטגה. המידע מגיע מפוסטים של חשבון האינסטגרם HERE WE GO, ואף אחת מארבע השחקניות עוד לא אישרה. אראוז'ו וינסן כבר שיחקו יחד ב-Hexagon Cup 2026. איקרדו ואורטגה הגיעו יחד לגמר מייג'ור פריז ב-2025. בעונה הזאת איקרדו/ינסן זכו ב-P2 בורדו וסיימו שלישיות בגמר העונה.",
+      "source": {
+        "name": "Padel Magazine (בנז'מן דופוי)",
+        "url": "https://padelmagazine.fr/premier-padel-2027-araujo-jensen-et-icardo-ortega-deux-nouvelles-paires-qui-se-dessinent/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-neymar-padel-tournament-2026-12-20",
+      "publishedAt": "2026-12-20T08:13:15Z",
+      "category": "world",
+      "title": "⚽ ניימאר בחופשה – ומשחק בטורניר פאדל",
+      "summary": "כוכב הכדורגל ניימאר פרסם באינסטגרם תמונות מיום של פאדל ופוטוולי, עם מחבט ביד. לפי Padel Magazine, נראה שהוא שיחק בטורניר בברזיל, אבל שם הטורניר לא פורסם. איבן ראקיטיץ', חבר לשעבר בברצלונה, הזמין אותו למשחק. גם ויניסיוס ג'וניור הגיב לפוסט.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/neymar-profite-de-ses-vacances-pour-faire-un-tournoi-de-padel-et-fait-reagir-plusieurs-stars-du-football/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-stupaczuk-regrets-yanguas-2026-12-20",
+      "publishedAt": "2026-12-20T08:02:54Z",
+      "category": "opinion",
+      "title": "😬 סטופאצ'וק מודה: \"טעיתי\" כשחזרתי לשחק עם ינגואס",
+      "summary": "פרנקו סטופאצ'וק אמר במסיבת עיתונאים בגמר העונה בברצלונה שטעה כשחזר לשחק עם מייק ינגואס. לדבריו, היה עדיף להישאר עם מרטין די נינו, שאיתו הגיע למקום השלישי בגמר העונה. הוא הסביר שעם ינגואס היו תוצאות טובות, אבל לא אותה תשוקה כמו ב-2024. הוא הוסיף שיש לו הרבה חיבה לינגואס. מה הלאה: ב-2027 הוא ממשיך עם ג'ון סאנס, ואמר שהוא \"מאוד שמח\" איתו.",
+      "source": {
+        "name": "Padel Magazine (בנז'מן דופוי)",
+        "url": "https://padelmagazine.fr/stupaczuk-regrette-sa-separation-avec-di-nenno-je-me-suis-trompe-en-retournant-avec-yanguas/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "results-fip-promises-finals-europe-oeiras-day1-2026-12-18",
+      "publishedAt": "2026-12-20T07:51:36Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 גמר אירופה לנוער: רולנדי פורסל עם 3 מ-3, היום חצי הגמר",
+      "summary": "שלב הבתים בטורניר הגמר של FIP Promises באואיראש, פורטוגל, הסתיים. בעד גיל 12, פול רולנדי פורסל/בויטרון אולסינה (מדורגים 1) ניצחו את כל 3 המשחקים, ובאחרון 6-0, 6-3 על שטרקס/דה קרבליו לאל. בעד גיל 14, פוטייה/סאלחי מואדה עלו עם 2 ניצחונות, אבל הפסידו לפרס חוליה/אחנחו אורבנחה. מה הלאה: היום (ראשון) מ-11:30 שעון ישראל חצי הגמר – רולנדי פורסל/בויטרון אולסינה נגד יאנגואס קסארס/מרסייה פרס, ופוטייה/סאלחי מואדה נגד ריאסגו מנדס/ראנרה פדררו. הגמרים לא לפני 16:00 שעון ישראל. 📺 יוטיוב של FIP.",
+      "matches": [
+        {
+          "winner": "רולנדי פורסל/בויטרון אולסינה",
+          "loser": "שטרקס/דה קרבליו לאל",
+          "score": "6-0, 6-3"
+        },
+        {
+          "winner": "רולנדי פורסל/בויטרון אולסינה",
+          "loser": "קונדנסו/סיירה ארצ'יה",
+          "score": "6-3, 6-1"
+        },
+        {
+          "winner": "פוטייה/סאלחי מואדה",
+          "loser": "טמפריני/פילטי",
+          "score": "7-5, 6-3"
+        },
+        {
+          "winner": "פוטייה/סאלחי מואדה",
+          "loser": "מיריאלו/מרגאני (איטליה)",
+          "score": "6-3, 3-6, 10-4"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-promises-finals-paul-rolandi-porcel-survole-les-poules-tyrone-pottier-face-aux-grands-favoris-en-demi-finale/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-opct-world-finals-munich-2026-12-19",
       "publishedAt": "2026-12-19T20:14:30Z",
@@ -57,41 +144,6 @@
       }
     },
     {
-      "id": "results-fip-promises-finals-europe-oeiras-day1-2026-12-18",
-      "publishedAt": "2026-12-19T12:10:55Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 גמר אירופה לנוער: שני זוגות עם 2 ניצחונות לחצי הגמר",
-      "summary": "בטורניר הגמר של FIP Promises באואיראש, פורטוגל, שני זוגות כבר בטוחים בחצי הגמר אחרי שני ניצחונות. בעד גיל 14, פוטייה/סאלחי מואדה ניצחו היום (שבת) את טמפריני/פילטי 7-5, 6-3, אחרי ניצחון אתמול על המדורגים 2 מאיטליה. בעד גיל 12, רולנדי פורסל/בויטרון אולסינה (מדורגים 1) ניצחו שוב 6-3, 6-1. לעומת זאת, ת. רולנדי פורסל/בפטיסטה הפסידו פעמיים, והסיכוי שלהם כמעט נגמר. מה הלאה: ביום ראשון (20.12) חצי הגמר בבוקר והגמרים אחר הצהריים. 📺 יוטיוב של FIP.",
-      "matches": [
-        {
-          "winner": "פוטייה/סאלחי מואדה",
-          "loser": "טמפריני/פילטי",
-          "score": "7-5, 6-3"
-        },
-        {
-          "winner": "רולנדי פורסל/בויטרון אולסינה",
-          "loser": "גרסיה דה לוס ריייס/סילבה בלורין",
-          "score": "6-3, 6-1"
-        },
-        {
-          "winner": "יאנגואס קסארס/מרסייה פרס",
-          "loser": "ת. רולנדי פורסל/בפטיסטה",
-          "score": "6-2, 6-4"
-        },
-        {
-          "winner": "פוטייה/סאלחי מואדה",
-          "loser": "מיריאלו/מרגאני (איטליה)",
-          "score": "6-3, 3-6, 10-4"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-promises-finals-carton-plein-pour-pottier-et-rolandi-porcel-direction-les-demi-finales/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-doble-latido-tapia-lineup-2026-12-19",
       "publishedAt": "2026-12-19T12:04:00Z",
       "category": "opinion",
@@ -140,18 +192,6 @@
       }
     },
     {
-      "id": "world-padeladdict-head-to-head-elite-2026-12-19",
-      "publishedAt": "2026-12-19T09:00:47Z",
-      "category": "world",
-      "title": "🎯 המספר של היום: 32-12 לטאפיה מול צ'ינגוטו",
-      "summary": "Padel Addict בדק את המאזן ביניהם של השחקנים הכי טובים בעולם. קואייו וטאפיה מובילים מול כל שחקני הטופ 4: טאפיה 32-12 מול צ'ינגוטו ו-25-5 מול לברון. קואייו מוביל מול גלאן 29-18. אצל הנשים, בה גונסלס מובילה מול שתי המדורגות ראשונות: 17-9 מול טריאי ו-13-5 מול ברעה. גם קלאודיה פרננדס מובילה מול טריאי (11-8) ומול ברעה (17-10).",
-      "source": {
-        "name": "Padel Addict – אדריאנה דיאס פרס",
-        "url": "https://www.padeladdict.com/cara-a-cara-elite-padel-head-to-head/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-navarro-di-nenno-2027-2026-12-19",
       "publishedAt": "2026-12-19T08:45:00Z",
       "category": "opinion",
@@ -160,18 +200,6 @@
       "source": {
         "name": "Padel Magazine (בנז'מן דופואי, על ראיון ב-Mundo Deportivo)",
         "url": "https://padelmagazine.fr/paquito-navarro-confirme-quil-continuera-avec-martin-di-nenno-en-2027-nous-voulons-tous-les-deux-poursuivre-ensemble/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-doble-latido-spain-documentary-2026-12-19",
-      "publishedAt": "2026-12-19T08:20:00Z",
-      "category": "world",
-      "title": "🎬 \"דובלה לטידו\": סרט על הדאבל של ספרד במונדיאל",
-      "summary": "התאחדות הפאדל של ספרד פרסמה סרט תיעודי בשם \"Doble Latido\". הסרט מראה מאחורי הקלעים איך נבחרות הגברים והנשים של ספרד זכו במונדיאל בדוחא בנובמבר. רואים בו את המאמן חואנחו גוטיירס מתלבט לפני הגמר נגד ארגנטינה, ואת קרולינה נבארו עם נבחרת הנשים. איפה לראות: בחינם, ביוטיוב של התאחדות הפאדל של ספרד.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/doble-latido-lespagne-devoile-un-documentaire-sur-les-coulisses-de-son-double-historique-aux-championnats-du-monde-de-padel-2026/",
         "lang": "צרפתית"
       }
     },
@@ -268,42 +296,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-ai-why-you-lose-2026-12-18",
-      "publishedAt": "2026-12-18T09:29:00Z",
-      "category": "opinion",
-      "title": "🤖 Padel Magazine: הבינה המלאכותית לא תגיד לכם למה הפסדתם",
-      "summary": "הכתב אנטואן טריקולה ב-Padel Magazine בודק אפליקציות בינה מלאכותית שמנתחות משחקי פאדל בווידאו (AIball, Padmi, Padelapu). לדבריו, הן נותנות מספרים על מכות, תנועה וטעויות, אבל לא מסבירות למה הטעות קרתה. מחקר אחד מצא פער של 15% בספירת המכות של Padmi מול ספירה ידנית. המסקנה שלו: הבינה המלאכותית עוזרת, אבל לא מחליפה מאמן. הטיפ שלו: לצלם משחק, למצוא דבר אחד לשפר ולבדוק התקדמות.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/et-si-lintelligence-artificielle-vous-expliquait-pourquoi-vous-perdez-au-padel/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-iloe-wallart-usa-team-2026-12-18",
-      "publishedAt": "2026-12-18T09:19:56Z",
-      "category": "opinion",
-      "title": "🇺🇸 ראיון: אילואה וולאר רוצה לשחק בנבחרת ארה\"ב",
-      "summary": "בראיון ל-Padel Magazine, השחקנית אילואה וולאר (25) מספרת שהיא התחילה לשחק פאדל רק לפני כ-3 שנים, במיורקה. היא נולדה בארה\"ב להורים צרפתים. בעוד חודשיים-שלושה היא עוברת למיאמי. המטרות שלה ל-2027: להיכנס לנבחרת ארה\"ב, ולהגיע למקום 250–300 בדירוג העולמי של FIP.",
-      "source": {
-        "name": "Padel Magazine (מאסאו זרהאט)",
-        "url": "https://padelmagazine.fr/iloe-wallart-mon-objectif-cest-de-faire-partie-de-lequipe-americaine/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-ari-paula-favorites-2027-2026-12-18",
-      "publishedAt": "2026-12-18T07:54:39Z",
-      "category": "opinion",
-      "title": "👑 Padel Magazine: ארי ופאולה – הפייבוריטיות לפסגה ב-2027",
-      "summary": "לפי הכתב מאסאו זרהאט ב-Padel Magazine, לארי סאנצ'ס ופאולה חוסמריה יש הסיכוי הכי טוב לחזור למקום הראשון בעולם ב-2027. הסיבה: ברעה וטריאי פצועות ויחמיצו את כל העונה. הוא כותב שארי ופאולה מכירות טוב זו את זו וכבר שלטו בסבב בעבר. היריבות הכי מסוכנות לדעתו: קלאודיה פרננדס ומרטינה קאלבו, ואחריהן בה גונסלס ואנדראה אוסטרו.",
-      "source": {
-        "name": "Padel Magazine (מאסאו זרהאט)",
-        "url": "https://padelmagazine.fr/padel-feminin-un-boulevard-pour-ari-sanchez-et-paula-josemaria-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -329,15 +321,18 @@
       "what": "FIP Promises Continental Finals Europe באואיראש, פורטוגל – גמר אירופה לנוער: בנים ובנות עד גיל 12, 14, 16 ו-18 · 📺 יוטיוב של FIP (מגרש מרכזי ומגרש 3)"
     },
     {
-      "when": "17–20.12",
-      "what": "Hexagon World Series III (FIP) – בלוח של FIP, בלי מקום. לא בטוח שיתקיים: FIP הודיעה שהסדרה מתחילה ב-2027"
-    },
-    {
       "when": "21–24.1.2027",
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "label": "גמר אירופה לנוער – אואיראש",
+      "url": "https://www.youtube.com/@padelfip/live",
+      "live": false,
+      "note": "יוטיוב של FIP · חצי גמר 11:30, גמרים מ-16:00"
+    }
+  ],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
