@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:34:10Z",
+  "updatedAt": "2026-12-20T14:33:18Z",
   "live": {
     "title": "גמר אירופה לנוער – FIP Promises, אואיראש",
     "date": "2026-12-20",
@@ -25,6 +25,31 @@
     ]
   },
   "items": [
+    {
+      "id": "results-p1000-france-langon-pcommepadel-finals-2026-12-20",
+      "publishedAt": "2026-12-20T14:15:04Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 צרפת: המדורגים 1 זכו בשני טורנירי P1000 בלי להפסיד מערכה",
+      "summary": "שני זוגות שהיו מדורגים ראשונים זכו היום בתואר בטורנירי P1000 בצרפת. בלנגון, תומא ונבוס/לוקה פיון ניצחו בגמר את בנז'מן גרואה/דמיאן לוסאנו 6-3, 6-4. בכל הטורניר הם לא הפסידו מערכה. בטורניר P comme Padel, אליוט דקנויט/פול פורישון ניצחו את אטיין ברואיאר/אילאן מרן 6-4, 6-3, ב-46 דקות. זה התואר הרביעי שלהם יחד ב-2026 ברמת P1000. מה הלאה: ונבוס/פיון אמרו שימשיכו לשחק יחד ב-2027.",
+      "matches": [
+        {
+          "winner": "ונבוס/פיון",
+          "loser": "גרואה/לוסאנו",
+          "score": "6-3, 6-4"
+        },
+        {
+          "winner": "דקנויט/פורישון",
+          "loser": "ברואיאר/מרן",
+          "score": "6-4, 6-3"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/p1000-my-padel-langon-vanbauce-pillon-confirment-leur-statut-de-favoris-et-soffrent-le-titre-face-a-grue-lozano/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-retro-javi-leal-2026-12-20",
       "publishedAt": "2026-12-20T11:31:00Z",
