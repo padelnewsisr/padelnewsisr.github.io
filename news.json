@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:33:51Z",
+  "updatedAt": "2026-12-20T18:32:34Z",
   "live": {
     "title": "גמר אירופה לנוער – FIP Promises, אואיראש",
     "date": "2026-12-20",
@@ -25,6 +25,18 @@
     ]
   },
   "items": [
+    {
+      "id": "world-padelmagazine-opct-world-finals-munich-2026-12-19",
+      "publishedAt": "2026-12-20T17:13:32Z",
+      "category": "world",
+      "title": "⚡ 5 נקודות, 0 הפסדים: בנקס/אנטולין זכו ב-100,000 יורו",
+      "summary": "חוסה בנקס ודויד אנטולין זכו בגמר העולם של One Point Challenge Tour במינכן, עם פרס של 100,000 יורו. בטורניר הזה כל משחק נגמר אחרי נקודה אחת בלבד. 32 זוגות שיחקו בשיטת הדחה. בנקס/אנטולין ניצחו 5 נקודות ולא הפסידו אף אחת. בחצי הגמר הם ניצחו את מישה זברב/אגוס רקה. הכדורגלן יהושע קימיך הודח בסיבוב הראשון. ז׳רמי סקאטנה ולוסיה סאינס הודחו בשמינית הגמר.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/cinq-points-pour-remporter-un-tournoi-a-100-000-e-banquez-antolin-remportent-le-one-point-challenge/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "results-p1000-france-langon-pcommepadel-finals-2026-12-20",
       "publishedAt": "2026-12-20T15:24:36Z",
@@ -163,18 +175,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-opct-world-finals-munich-2026-12-19",
-      "publishedAt": "2026-12-19T20:14:30Z",
-      "category": "world",
-      "title": "⚡ נקודה אחת למשחק: קימיך הודח, לוסיה סאינס ממשיכה",
-      "summary": "במינכן נערך הערב גמר העולם של One Point Challenge Tour, עם פרס כולל של 100,000 יורו. כל משחק נגמר אחרי נקודה אחת בלבד, ו-32 זוגות פתחו את הטורניר. הכדורגלן יהושע קימיך ומרטה אורטגה הודחו כבר בסיבוב הראשון, וגם סינמה-פונגול/פראנדס. ז'רמי סקאטנה ולוסיה סאינס ניצחו ועלו לשמינית הגמר – 4 נקודות מהתואר. מה הלאה: שידור חי ב-Twitch של OPCT.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/one-point-challenge-scatena-sainz-poursuivent-laventure-ortega-et-kimmich-deja-elimines/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "results-america-padel-cup-final-argentina-champion-2026-12-19",
       "publishedAt": "2026-12-19T20:00:00Z",
       "category": "results",
@@ -301,18 +301,6 @@
       }
     },
     {
-      "id": "opinion-actupadel-top5-spectacular-premier-padel-venues-2026-12-18",
-      "publishedAt": "2026-12-18T18:02:03Z",
-      "category": "opinion",
-      "title": "🏟️ Actu Padel: חמשת הטורנירים הכי יפים בסבב",
-      "summary": "מערכת Actu Padel בחרה את חמשת הטורנירים הכי מרשימים ב-Premier Padel. לדעתם מקום 1 הוא ויאדוליד: המגרש עומד בכיכר המרכזית של העיר, מול בניין העירייה. אחריו בריסל (תחנת רכבת ישנה עם גג זכוכית), רומא (פורו איטליקו), פריז (האצטדיון של רולאן גארוס) ובואנוס איירס. בבואנוס איירס הם משבחים את הקהל – 16,920 צופים בחצי הגמר במאי.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/es/torneos-mas-espectaculares-premier-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -342,14 +330,7 @@
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
     }
   ],
-  "watch": [
-    {
-      "label": "גמרי אירופה לנוער – אואיראש",
-      "url": "https://www.youtube.com/@padelfip/live",
-      "live": false,
-      "note": "יוטיוב של FIP · גמרים מ-16:00"
-    }
-  ],
+  "watch": [],
   "israeliPlayers": [
     {
       "he": "אהרון כהן",
