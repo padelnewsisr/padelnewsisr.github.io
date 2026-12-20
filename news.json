@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:32:35Z",
+  "updatedAt": "2026-12-20T16:33:51Z",
   "live": {
     "title": "גמר אירופה לנוער – FIP Promises, אואיראש",
     "date": "2026-12-20",
@@ -238,6 +238,18 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/retro-2026-n19-juanlu-esbri-le-cap-du-top-20-apres-une-saison-mouvementee/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padeladdict-head-to-head-elite-2026-12-19",
+      "publishedAt": "2026-12-19T09:00:47Z",
+      "category": "opinion",
+      "title": "📊 Padel Addict: בה גונסלס מנצחת את המדורגות 1",
+      "summary": "אדריאנה דיאס פרס ב-Padel Addict בדקה את המאזן בין השחקנים הכי טובים. אצל הגברים, קואייו וטאפיה מנצחים את כולם: טאפיה מוביל 25-5 על לברון ו-32-12 על צ'ינגוטו. אצל הנשים זה הפוך: בה גונסלס מובילה 17-9 על ג'מה טריאי ו-13-5 על דלפי ברעה, שסיימו את 2026 במקום הראשון. לדעתה, הדירוג מראה מי מוביל על הנייר, אבל המאזן מראה מי מנצח כשהן נפגשות.",
+      "source": {
+        "name": "Padel Addict – אדריאנה דיאס פרס",
+        "url": "https://www.padeladdict.com/cara-a-cara-elite-padel-head-to-head/",
+        "lang": "ספרדית"
       }
     },
     {
