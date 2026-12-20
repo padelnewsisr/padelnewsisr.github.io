@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-20T03:32:20Z",
-  "live": {
-    "title": "🏆 גמר אמריקה פאדל קאפ: ארגנטינה ניצחה את ברזיל 5-3",
-    "date": "2026-12-19",
-    "note": "ארגנטינה שמרה על התואר. 📺 השידור היה ביוטיוב של התאחדות הפאדל הארגנטינאית.",
-    "matches": [
-      {
-        "time": "22:00",
-        "what": "👨👩 ארגנטינה–ברזיל: בנים עד 18 ונשים בוגרות",
-        "result": "ארגנטינה ניצחה בשניהם – 5-3 בסדרה, ארגנטינה אלופה",
-        "live": false
-      }
-    ]
-  },
+  "updatedAt": "2026-12-20T07:33:58Z",
+  "live": {},
   "items": [
     {
       "id": "world-padelmagazine-opct-world-finals-munich-2026-12-19",
@@ -224,6 +212,18 @@
       }
     },
     {
+      "id": "opinion-actupadel-top5-spectacular-premier-padel-venues-2026-12-18",
+      "publishedAt": "2026-12-18T18:02:03Z",
+      "category": "opinion",
+      "title": "🏟️ Actu Padel: חמשת הטורנירים הכי יפים בסבב",
+      "summary": "מערכת Actu Padel בחרה את חמשת הטורנירים הכי מרשימים ב-Premier Padel. לדעתם מקום 1 הוא ויאדוליד: המגרש עומד בכיכר המרכזית של העיר, מול בניין העירייה. אחריו בריסל (תחנת רכבת ישנה עם גג זכוכית), רומא (פורו איטליקו), פריז (האצטדיון של רולאן גארוס) ובואנוס איירס. בבואנוס איירס הם משבחים את הקהל – 16,920 צופים בחצי הגמר במאי.",
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/es/torneos-mas-espectaculares-premier-padel/",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-retro-momo-gonzalez-2026-12-18",
       "publishedAt": "2026-12-18T16:21:00Z",
       "category": "opinion",
@@ -233,6 +233,18 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/retro-2026-n20-momo-gonzalez-meilleur-contre-di-nenno-quavec-lui/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-actupadel-france-padel-balance-2026-12-18",
+      "publishedAt": "2026-12-18T14:56:10Z",
+      "category": "opinion",
+      "title": "📊 Actu Padel: הפאדל בצרפת גדל – אבל יש סכנה",
+      "summary": "Actu Padel סיכמו את שנת 2026 בצרפת: 4,700 מגרשים (39% יותר) ו-346,000 שחקנים רשומים (15% יותר). לדעתם המגרשים גדלים מהר יותר מהשחקנים, ולכן מועדונים עלולים להפסיד כסף. הם מציינים שרק 12.6% מהשחקנים בתחרויות הן נשים. מה הלאה: לדעתם 2027 צריכה להיות שנה של איכות ושמירה על השחקנים, לא של עוד מגרשים.",
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/es/balance-padel-francia-2026/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -288,18 +300,6 @@
       "source": {
         "name": "Padel Magazine (מאסאו זרהאט)",
         "url": "https://padelmagazine.fr/padel-feminin-un-boulevard-pour-ari-sanchez-et-paula-josemaria-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-copy-coello-tapia-amateurs-2026-12-18",
-      "publishedAt": "2026-12-18T07:09:00Z",
-      "category": "opinion",
-      "title": "🧠 Padel Magazine: אל תעתיקו את קואייו וטאפיה בעיניים עצומות",
-      "summary": "אנטואן טריקולה ב-Padel Magazine כותב: שחקנים חובבים לא צריכים להעתיק כל מכה של המקצוענים. סמאש חזק שנוחת עמוק מדי יכול לתת ליריבים להתקיף. לדעתו, התנועה והמיקום אחרי המכה חשובים כמו המכה עצמה, ולוב עמוק או כדור נמוך לרגליים עובדים טוב יותר מכדור מהיר. הוא ממליץ ללמוד מגמה טריאי ומדלפי ברעה – למה הן בוחרות מכה, ומתי הן לא תוקפות.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/copier-coello-et-tapia-jusquou-les-amateurs-doivent-ils-sinspirer-des-meilleurs/",
         "lang": "צרפתית"
       }
     },
