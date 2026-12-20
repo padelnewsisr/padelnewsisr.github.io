@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:33:18Z",
+  "updatedAt": "2026-12-20T16:32:35Z",
   "live": {
     "title": "גמר אירופה לנוער – FIP Promises, אואיראש",
     "date": "2026-12-20",
@@ -27,12 +27,22 @@
   "items": [
     {
       "id": "results-p1000-france-langon-pcommepadel-finals-2026-12-20",
-      "publishedAt": "2026-12-20T14:15:04Z",
+      "publishedAt": "2026-12-20T15:24:36Z",
       "category": "results",
       "gender": "men",
-      "title": "👨 צרפת: המדורגים 1 זכו בשני טורנירי P1000 בלי להפסיד מערכה",
-      "summary": "שני זוגות שהיו מדורגים ראשונים זכו היום בתואר בטורנירי P1000 בצרפת. בלנגון, תומא ונבוס/לוקה פיון ניצחו בגמר את בנז'מן גרואה/דמיאן לוסאנו 6-3, 6-4. בכל הטורניר הם לא הפסידו מערכה. בטורניר P comme Padel, אליוט דקנויט/פול פורישון ניצחו את אטיין ברואיאר/אילאן מרן 6-4, 6-3, ב-46 דקות. זה התואר הרביעי שלהם יחד ב-2026 ברמת P1000. מה הלאה: ונבוס/פיון אמרו שימשיכו לשחק יחד ב-2027.",
+      "title": "👨 צרפת: 4 גמרי P1000 – כל המדורגים 1 זכו בתואר",
+      "summary": "היום נגמרו בצרפת ארבעה טורנירי P1000, ובכולם זכה הזוג המדורג ראשון. במונטריי, גיום לדראפ/טום קוטורייה ניצחו את רומן סישז/פייר פרס לה טייק 7-6, 2-6, 7-5 בגמר של שעתיים ו-9 דקות. במרסיי, אלכסנדר טופן/ניקולא מולינרו ניצחו את האחים פלוריאן ואוון ארמן 6-4, 6-4, ולא הפסידו מערכה בכל הטורניר. בלנגון, תומא ונבוס/לוקה פיון ניצחו את גרואה/לוסאנו 6-3, 6-4. בטורניר P comme Padel, דקנויט/פורישון ניצחו את ברואיאר/מרן 6-4, 6-3 – התואר הרביעי שלהם יחד ב-2026.",
       "matches": [
+        {
+          "winner": "לדראפ/קוטורייה",
+          "loser": "סישז/פרס לה טייק",
+          "score": "7-6, 2-6, 7-5"
+        },
+        {
+          "winner": "טופן/מולינרו",
+          "loser": "פ. ארמן/א. ארמן",
+          "score": "6-4, 6-4"
+        },
         {
           "winner": "ונבוס/פיון",
           "loser": "גרואה/לוסאנו",
@@ -46,7 +56,7 @@
       ],
       "source": {
         "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/p1000-my-padel-langon-vanbauce-pillon-confirment-leur-statut-de-favoris-et-soffrent-le-titre-face-a-grue-lozano/",
+        "url": "https://padelmagazine.fr/ledrap-couturier-remportent-un-enorme-combat-face-a-sichez-perez-le-tiec-pour-soffrir-le-titre-au-p1000-4padel-montreuil/",
         "lang": "צרפתית"
       }
     },
@@ -287,30 +297,6 @@
       "source": {
         "name": "Actu Padel",
         "url": "https://actu-padel.com/es/torneos-mas-espectaculares-premier-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-retro-momo-gonzalez-2026-12-18",
-      "publishedAt": "2026-12-18T16:21:00Z",
-      "category": "opinion",
-      "title": "📉 Padel Magazine: מומו גונסלס היה טוב יותר נגד די נינו",
-      "summary": "Padel Magazine (אנטואן טריקולה) מסכם את העונה של מומו גונסלס, מקום 20 בעולם עם 3,470 נקודות. עם מרטין די נינו הם הגיעו לרבע הגמר רק ב-2 מתוך 8 טורנירי Premier Padel, ונפרדו. עם לוקאס קמפניולו הם הגיעו לרבע הגמר ב-9 מתוך 15 טורנירים. ברומא הוא ניצח את די נינו והגיע לחצי הגמר הראשון שלו בעונה. מה הלאה: לפי הכתבה, המטרה שלו ל-2027 היא לחזור לטופ 16 בעולם.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/retro-2026-n20-momo-gonzalez-meilleur-contre-di-nenno-quavec-lui/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-france-padel-balance-2026-12-18",
-      "publishedAt": "2026-12-18T14:56:10Z",
-      "category": "opinion",
-      "title": "📊 Actu Padel: הפאדל בצרפת גדל – אבל יש סכנה",
-      "summary": "Actu Padel סיכמו את שנת 2026 בצרפת: 4,700 מגרשים (39% יותר) ו-346,000 שחקנים רשומים (15% יותר). לדעתם המגרשים גדלים מהר יותר מהשחקנים, ולכן מועדונים עלולים להפסיד כסף. הם מציינים שרק 12.6% מהשחקנים בתחרויות הן נשים. מה הלאה: לדעתם 2027 צריכה להיות שנה של איכות ושמירה על השחקנים, לא של עוד מגרשים.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/es/balance-padel-francia-2026/",
         "lang": "ספרדית"
       }
     },
