@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:33:15Z",
+  "updatedAt": "2026-12-20T12:32:33Z",
   "live": {
     "title": "גמר אירופה לנוער – FIP Promises, אואיראש",
     "date": "2026-12-20",
@@ -8,16 +8,77 @@
       {
         "time": "11:30",
         "what": "👨 עד גיל 12, חצי גמר: רולנדי פורסל/בויטרון אולסינה נגד יאנגואס קסארס/מרסייה פרס",
-        "result": ""
+        "result": "רולנדי פורסל/בויטרון אולסינה ניצחו 6-1, 6-1",
+        "live": false
       },
       {
         "time": "11:30",
         "what": "👨 עד גיל 14, חצי גמר: פוטייה/סאלחי מואדה נגד ריאסגו מנדס/ראנרה פדררו",
+        "result": "ריאסגו מנדס/ראנרה פדררו ניצחו 4-6, 6-1, 10-7",
+        "live": false
+      },
+      {
+        "time": "16:00",
+        "what": "👨 גמר עד גיל 12: רולנדי פורסל/בויטרון אולסינה נגד קולארי/לבקיה (לא לפני 16:00)",
         "result": ""
       }
     ]
   },
   "items": [
+    {
+      "id": "opinion-padelmagazine-retro-javi-leal-2026-12-20",
+      "publishedAt": "2026-12-20T11:31:00Z",
+      "category": "opinion",
+      "title": "📊 Padel Magazine: חאבי לאל – מאפס ניצחונות לנקודת אליפות",
+      "summary": "אנטואן טריקולה ב-Padel Magazine מסכם את העונה של חאבי לאל (מקום 18 בעולם, 3,575 נקודות). לדבריו, עד יוני לאל לא ניצח אף משחק בפרימייר פאדל. באוגוסט, בפרטוריה, הוא ופראן גרה ניצחו את לברון/אוגסבורגר ואת טאפיה/קואייו, והפסידו בגמר לגלאן/צ'ינגוטו אחרי שהחזיקו נקודת אליפות. בסבב Cupra FIP הוא ניצח 19 משחקים והפסיד 2, עם 3 תארים. הוא החמיץ את הגמר בברצלונה ב-25 נקודות בלבד. מה הלאה: ב-2027 הוא ישחק עם מקסי ארסה.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/retro-2026-n18-javi-leal-de-zero-victoire-en-juin-a-une-balle-de-titre-en-aout/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "results-fip-promises-finals-europe-oeiras-day1-2026-12-18",
+      "publishedAt": "2026-12-20T11:15:28Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 רולנדי פורסל בגמר אירופה לנוער – 6-1, 6-1 בחצי",
+      "summary": "פול רולנדי פורסל/טיו בויטרון אולסינה (מדורגים 1) עלו לגמר של עד גיל 12 בטורניר FIP Promises באואיראש, פורטוגל. בחצי הגמר הם ניצחו 6-1, 6-1 את דניאל יאנגואס קסארס/ניל מרסייה פרס. בטורניר כולו הם ניצחו 4 משחקים בלי להפסיד מערכה, ונתנו ליריבים רק 13 משחקונים. בחצי הגמר השני של עד גיל 12, קולארי/לבקיה מאיטליה ניצחו את קונדנסו/סיירה ארצ'יה 2-6, 6-3, 11-8. בעד גיל 14, פוטייה/סאלחי מואדה הפסידו בקרב צמוד לריאסגו מנדס/ראנרה פדררו מספרד: 6-4, 1-6 ו-7-10 בשובר השוויון. מה הלאה: גמר עד גיל 12 – רולנדי פורסל/בויטרון אולסינה נגד קולארי/לבקיה, בשידור חי ביוטיוב של FIP.",
+      "matches": [
+        {
+          "winner": "רולנדי פורסל/בויטרון אולסינה",
+          "loser": "יאנגואס קסארס/מרסייה פרס",
+          "score": "6-1, 6-1"
+        },
+        {
+          "winner": "קולארי/לבקיה",
+          "loser": "קונדנסו/סיירה ארצ'יה",
+          "score": "2-6, 6-3, 11-8"
+        },
+        {
+          "winner": "ריאסגו מנדס/ראנרה פדררו",
+          "loser": "פוטייה/סאלחי מואדה",
+          "score": "4-6, 6-1, 10-7"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-promises-finals-paul-rolandi-porcel-deroule-et-file-en-finale-tyrone-pottier-tombe-au-bout-dun-gros-combat/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-miami-p1-2027-tickets-2026-12-20",
+      "publishedAt": "2026-12-20T09:00:00Z",
+      "category": "world",
+      "title": "🎟️ מיאמי P1 2027: הכרטיסים כבר במכירה",
+      "summary": "הכרטיסים לטורניר Miami Premier Padel P1 2027 נמכרים מהיום. הטורניר יתקיים ב-22–28 במרץ 2027 במרכז הכנסים של מיאמי ביץ'. זו הפעם השלישית שלו, והוא העצירה היחידה של הסבב בארצות הברית. יש כרטיס ליום אחד, כרטיס ל-4 ימים (חמישי עד ראשון) ותאי VIP. ילדים שנולדו מ-2021 נכנסים בחינם, בלי מקום שמור.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/836940/miami-premier-padel-p1-2027-abre-la-venta-de-entradas-para-su-tercera-edicion/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-araujo-jensen-icardo-ortega-2027-2026-12-20",
       "publishedAt": "2026-12-20T08:30:21Z",
@@ -64,41 +125,6 @@
         "name": "PadelSpain",
         "url": "https://www.padelspain.net/padel-profesional/836955/la-academia-de-galan-tiene-un-nuevo-integrante-angel-gonzalez-se-suma-al-staff/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-fip-promises-finals-europe-oeiras-day1-2026-12-18",
-      "publishedAt": "2026-12-20T07:51:36Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 גמר אירופה לנוער: רולנדי פורסל עם 3 מ-3, היום חצי הגמר",
-      "summary": "שלב הבתים בטורניר הגמר של FIP Promises באואיראש, פורטוגל, הסתיים. בעד גיל 12, פול רולנדי פורסל/בויטרון אולסינה (מדורגים 1) ניצחו את כל 3 המשחקים, ובאחרון 6-0, 6-3 על שטרקס/דה קרבליו לאל. בעד גיל 14, פוטייה/סאלחי מואדה עלו עם 2 ניצחונות, אבל הפסידו לפרס חוליה/אחנחו אורבנחה. מה הלאה: היום (ראשון) מ-11:30 שעון ישראל חצי הגמר – רולנדי פורסל/בויטרון אולסינה נגד יאנגואס קסארס/מרסייה פרס, ופוטייה/סאלחי מואדה נגד ריאסגו מנדס/ראנרה פדררו. הגמרים לא לפני 16:00 שעון ישראל. 📺 יוטיוב של FIP.",
-      "matches": [
-        {
-          "winner": "רולנדי פורסל/בויטרון אולסינה",
-          "loser": "שטרקס/דה קרבליו לאל",
-          "score": "6-0, 6-3"
-        },
-        {
-          "winner": "רולנדי פורסל/בויטרון אולסינה",
-          "loser": "קונדנסו/סיירה ארצ'יה",
-          "score": "6-3, 6-1"
-        },
-        {
-          "winner": "פוטייה/סאלחי מואדה",
-          "loser": "טמפריני/פילטי",
-          "score": "7-5, 6-3"
-        },
-        {
-          "winner": "פוטייה/סאלחי מואדה",
-          "loser": "מיריאלו/מרגאני (איטליה)",
-          "score": "6-3, 3-6, 10-4"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-promises-finals-paul-rolandi-porcel-survole-les-poules-tyrone-pottier-face-aux-grands-favoris-en-demi-finale/",
-        "lang": "צרפתית"
       }
     },
     {
@@ -168,18 +194,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-jana-montes-leaves-babolat-2026-12-19",
-      "publishedAt": "2026-12-19T11:42:00Z",
-      "category": "world",
-      "title": "👋 ג'אנה מונטס עוזבת את בבולט אחרי 9 שנים",
-      "summary": "הספרדייה ג'אנה מונטס, בת 18, מודיעה שהיא מסיימת את החוזה עם חברת הציוד בבולט. היא כתבה ברשתות החברתיות תודה לחברה, שליוותה אותה מאז שהייתה ילדה. היא מדורגת 33 בעולם בדירוג FIP. מה הלאה: עוד אין הודעה רשמית על החברה החדשה שלה לעונת 2027. המטרה שלה: להיכנס ל-20 הראשונות בעולם.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/jana-montes-quitte-babolat-apres-neuf-ans-de-collaboration-une-nouvelle-etape-pour-la-jeune-espagnole/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-retro-juanlu-esbri-2026-12-19",
       "publishedAt": "2026-12-19T11:38:00Z",
       "category": "opinion",
@@ -189,18 +203,6 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/retro-2026-n19-juanlu-esbri-le-cap-du-top-20-apres-une-saison-mouvementee/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-hexagon-one-point-slam-2027-2026-12-19",
-      "publishedAt": "2026-12-19T10:00:53Z",
-      "category": "world",
-      "title": "🎾 נקודה אחת = 6,000 יורו: טורניר חדש לחובבים במדריד",
-      "summary": "Hexagon World Series ו-Mahou פותחים שוב את \"One Point Slam\" לשחקני פאדל חובבים. כל משחק נגמר אחרי נקודה אחת בלבד, ואין הגשה שנייה. יהיו 8 טורנירי מוקדמות במדריד, בין 26.12 ל-17.1, עם עד 800 זוגות מעורבים (גבר ואישה, מגיל 18). מה הלאה: 8 הזוגות המנצחים ישחקו ב-24.1 במגרש המרכזי בקאחה מאחיקה, ביום הגמר של Hexagon Cup, על פרס של 6,000 יורו.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-amateur/836945/gana-6-000-euros-con-el-torneo-hexagon-one-point-slam-by-mahou/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -288,26 +290,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-maxi-sanchez-blasco-fip-finals-double-2026-12-18",
-      "publishedAt": "2026-12-18T09:43:00Z",
-      "category": "opinion",
-      "title": "💬 מקסי סאנצ'ס בלסקו: \"הכי קשה היה לא לדעת מה לעשות\"",
-      "summary": "Padel Magazine (אנטואן טריקולה) כותב על מקסי סאנצ'ס בלסקו, שזכה פעמיים ברציפות בגמר העונה של סבב CUPRA FIP. ב-2025 זכה עם חוסה חימנס, וב-6.12.2026 בטרגונה זכה עם פדריקו מוריניו, 6-1, 6-2 על אסבר/ברגמיני – בטורניר הראשון שלהם יחד. לדבריו, אחרי שסבב A1 Padel נעצר, הדבר הקשה ביותר היה חוסר הוודאות. הוא החליף ארבעה בני זוג ב-2026, עכשיו משחק עם סאניו גוטיירס ואומר שהוא לומד ממנו. מה הלאה: לפי הכתבה, 2027 היא השנה שבה הוא צריך להצליח באופן קבוע ב-Premier Padel.",
-      "matches": [
-        {
-          "winner": "סאנצ'ס בלסקו/מוריניו",
-          "loser": "אסבר/ברגמיני",
-          "score": "6-1, 6-2"
-        }
-      ],
-      "gender": "men",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/maxi-sanchez-blasco-de-sa-reconstruction-apres-larret-du-a1-padel-au-double-historique-aux-fip-finals/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -339,10 +321,10 @@
   ],
   "watch": [
     {
-      "label": "גמר אירופה לנוער – אואיראש",
+      "label": "גמרי אירופה לנוער – אואיראש",
       "url": "https://www.youtube.com/@padelfip/live",
       "live": false,
-      "note": "יוטיוב של FIP · חצי גמר 11:30, גמרים מ-16:00"
+      "note": "יוטיוב של FIP · גמרים מ-16:00"
     }
   ],
   "israeliPlayers": [
