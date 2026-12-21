@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-21T16:32:25Z",
+  "updatedAt": "2026-12-21T18:32:26Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-playtomic-team-navarro-sanz-hexagon-2026-12-21",
+      "publishedAt": "2026-12-21T16:43:27Z",
+      "category": "world",
+      "title": "🤝 נבארו וג'ון סאנס יחד שוב – בקבוצה של Playtomic",
+      "summary": "פאקיטו נבארו וג'ון סאנס ישחקו יחד בקבוצה החדשה Playtomic Team ב-Hexagon World Series 2027. בקבוצה גם זוג נשים: כרמן גואנגה ומרינה גינארט. אלוף העולם במרוצי אופנועים סיטו פונס נכנס כשותף בבעלות. הסבב יכלול 4 אירועים: מדריד, צפון אמריקה, סקנדינביה וגמר באבו דאבי. מה הלאה: הבכורה של הקבוצה במדריד, 21–24.1.2027.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/hexagon-world-series-paquito-navarro-et-jon-sanz-reunis-sous-les-couleurs-de-playtomic/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-bullpadel-podcast-bea-gonzalez-relief-2026-12-21",
       "publishedAt": "2026-12-21T15:08:28Z",
@@ -163,18 +175,6 @@
         "name": "Padel Spain",
         "url": "https://www.padelspain.net/padel-internacional/836963/espana-manda-en-el-amplio-reparto-de-titulos-continentales-de-oeiras/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-opct-world-finals-munich-2026-12-19",
-      "publishedAt": "2026-12-20T17:13:32Z",
-      "category": "world",
-      "title": "⚡ 5 נקודות, 0 הפסדים: בנקס/אנטולין זכו ב-100,000 יורו",
-      "summary": "חוסה בנקס ודויד אנטולין זכו בגמר העולם של One Point Challenge Tour במינכן, עם פרס של 100,000 יורו. בטורניר הזה כל משחק נגמר אחרי נקודה אחת בלבד. 32 זוגות שיחקו בשיטת הדחה. בנקס/אנטולין ניצחו 5 נקודות ולא הפסידו אף אחת. בחצי הגמר הם ניצחו את מישה זברב/אגוס רקה. הכדורגלן יהושע קימיך הודח בסיבוב הראשון. ז׳רמי סקאטנה ולוסיה סאינס הודחו בשמינית הגמר.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/cinq-points-pour-remporter-un-tournoi-a-100-000-e-banquez-antolin-remportent-le-one-point-challenge/",
-        "lang": "צרפתית"
       }
     },
     {
