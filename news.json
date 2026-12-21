@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-21T09:32:38Z",
+  "updatedAt": "2026-12-21T12:31:57Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-coello-marca-few-more-years-2026-12-21",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "category": "opinion",
+      "title": "😮 קואייו בן 24: \"לא רואה את עצמי משחק עוד הרבה שנים\"",
+      "summary": "ארטורו קואייו אמר בראיון לעיתון MARCA שהוא לא מתכנן קריירה ארוכה מאוד. לדבריו, הוא יפסיק כשירגיש שהוא כבר לא מספיק תחרותי. הוא אמר שעם טאפיה לא היה אף ריב רציני, והודה שגלאן/צ'ינגוטו היו לפעמים טובים מהם ב-2026. המטרה שלו: להיות שחקן הפאדל הספרדי הטוב בהיסטוריה.",
+      "source": {
+        "name": "Padel Magazine – בנז'מן דופוי (על ראיון ב-MARCA)",
+        "url": "https://padel-magazine.co.uk/Arturo-Coello--I-don%27t-see-myself-playing-for-many-more-years./",
+        "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-retro-bergamini-2026-12-21",
+      "publishedAt": "2026-12-21T11:44:00Z",
+      "category": "opinion",
+      "title": "📉 Padel Magazine: ברגמיני התעורר מאוחר מדי ב-2026",
+      "summary": "לפי אנטואן טריקולה ב-Padel Magazine, לוקאס ברגמיני סיים את 2026 במקום 17 בעולם (3,615 נקודות). הוא החליף 4 שותפים במהלך העונה. בפרמייר פאדל: 23 ניצחונות ו-20 הפסדים, בלי תואר. רוב הנקודות שלו (בערך 51%) הגיעו רק מסוף אוקטובר, ולכן הוא החמיץ את הפיינלס ב-75 נקודות בלבד.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padel-magazine.co.uk/Retro-2026-n17-Lucas-Bergamini-The-awakening-has-arrived-too-late/",
+        "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "opinion-padeladdict-balance-premier-padel-2026-2026-12-21",
+      "publishedAt": "2026-12-21T11:02:37Z",
+      "category": "opinion",
+      "title": "📊 Padel Addict: 2026 – עונה בשתי מהירויות",
+      "summary": "בסיכום העונה של Padel Addict, אנחל גונסלס כותב שאצל הגברים הייתה שליטה של זוג אחד. טאפיה/קואייו זכו ב-14 תארים ובכל 4 המייג'ורים, עם 89 ניצחונות ו-8 הפסדים. אצל הנשים 5 זוגות זכו בתארים, והמקום הראשון הוכרע רק באקפולקו. לדעתו הבעיה הגדולה היא לוח שנה עמוס מדי, עם 24 טורנירים.",
+      "source": {
+        "name": "Padel Addict – אנחל גונסלס",
+        "url": "https://www.padeladdict.com/premier-padel-2026-balance-temporada/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-angel-gonzalez-aim-greater-2026-12-21",
+      "publishedAt": "2026-12-21T08:32:16Z",
+      "category": "world",
+      "title": "🔄 המאמן של ארי סאנצ'ס עובר לאקדמיה של גלאן",
+      "summary": "המאמן אנחל גונסלס עוזב את הצוות של ארי סאנצ'ס. הוא מצטרף ל-AIM Greater, האקדמיה החדשה של אלחנדרו גלאן במדריד. ב-2026 סאנצ'ס/אוסטרו זכו איתו ב-5 תארים, כולל המייג'ור בפריז. מה הלאה: האקדמיה נפתחת ב-4 בינואר 2027.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padel-magazine.co.uk/Angel-Gonzalez-leaves-Ari-Sanchez-and-joins-Aim-Greater--the-new-Dale-Galan-Academy/",
+        "lang": "אנגלית"
+      }
+    },
     {
       "id": "world-padelmagazine-belasteguin-zone-cup-cordoba-2026-12-21",
       "publishedAt": "2026-12-21T08:25:21Z",
@@ -161,30 +209,6 @@
       "source": {
         "name": "Padel Magazine (על ראיון של מרינה גינארט ל-SPORT)",
         "url": "https://padelmagazine.fr/marina-guinart-surprise-par-la-separation-sanchez-ustero-je-ne-my-attendais-pas/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-doble-latido-tapia-lineup-2026-12-19",
-      "publishedAt": "2026-12-19T12:04:00Z",
-      "category": "opinion",
-      "title": "🎬 מאחורי הקלעים: ספרד הימרה שטאפיה לא ישחק ראשון",
-      "summary": "Padel Magazine (בנז'מן דופואי) מספר מה רואים בסרט \"דובלה לטידו\" על נבחרת ספרד לפני גמר המונדיאל מול ארגנטינה. במחנה הספרדי האמינו שהארגנטינאי טאפיה לא ישחק במשחק הראשון. המאמן חואנחו גוטיירס, לברון וגוני דיברו על הזוגות, ובחרו בלברון/גוני ראשונים, גם כי חשבו שהמגרש יהיה מהיר. לברון/גוני ניצחו במשחק הראשון, וקואייו/נייטו ניצחו במשחק השלישי שהכריע.",
-      "source": {
-        "name": "Padel Magazine – בנז'מן דופואי",
-        "url": "https://padelmagazine.fr/je-suis-convaincu-que-tapia-ne-jouera-pas-le-premier-match-les-coulisses-du-choix-tactique-de-lespagne-avant-la-finale-du-mondial/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-retro-juanlu-esbri-2026-12-19",
-      "publishedAt": "2026-12-19T11:38:00Z",
-      "category": "opinion",
-      "title": "📈 Padel Magazine: חואנלו אסברי נכנס לטופ 20 בשנה סוערת",
-      "summary": "אנטואן טריקולה ב-Padel Magazine מסכם את העונה של חואנלו אסברי. הוא סיים את 2026 במקום 19 בעולם, אחרי מקום 27 בינואר. הוא החליף שלושה שותפים: אלכס רואיס, סאניו גוטיירס ואיניגו חופרה. עם חופרה הוא זכה ב-FIP Gold בפרוג'ה והגיע לגמר הראשון שלו בפרמייר פאדל, במייג'ור מקסיקו – שם הפסידו לקואייו/טאפיה. לדעת הכותב, הוא צריך עכשיו להפוך יותר שמינית גמר לרבע גמר.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/retro-2026-n19-juanlu-esbri-le-cap-du-top-20-apres-une-saison-mouvementee/",
         "lang": "צרפתית"
       }
     },
