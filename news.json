@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T14:31:50Z",
+  "updatedAt": "2026-12-21T16:32:25Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-bullpadel-podcast-bea-gonzalez-relief-2026-12-21",
+      "publishedAt": "2026-12-21T15:08:28Z",
+      "category": "opinion",
+      "title": "💬 ביאה גונסלס: מקום 1 יהיה בשבילי הקלה, לא שמחה",
+      "summary": "ביאה גונסלס דיברה בפודקאסט של Bullpadel עם העיתונאי נאצ'ו פלנסיה. היא אומרת שמגיל 14 אומרים לה שתהיה מספר 1, וזה הפך לחובה. אם תגיע לפסגה, היא תרגיש בעיקר הקלה. היא רוצה להיות שלמה עם עצמה גם אם זה לא יקרה. בין מקום 1 בלי הנאה לבין קריירה עם הנאה – היא בוחרת בהנאה.",
+      "source": {
+        "name": "Padel Magazine (על פודקאסט Bullpadel)",
+        "url": "https://padelmagazine.fr/bea-gonzalez-si-je-deviens-numero-un-mondiale-ce-sera-un-soulagement/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-bea-ustero-crosetti-coach-2027-2026-12-21",
+      "publishedAt": "2026-12-21T14:46:41Z",
+      "category": "world",
+      "title": "🎾 המאמן של טאפיה הצעיר יאמן את אוסטרו ב-2027",
+      "summary": "לפי Mundo Deportivo, ביאה גונסלס ואנדראה אוסטרו ישחקו יחד ב-2027. המאמן הארגנטינאי פבלו קרוסטי צפוי להיות המאמן הראשי של אוסטרו. קרוסטי ליווה את טאפיה בשנים הראשונות שלו בסבב, ועבד גם עם אוגסבורגר וליבאק. זה עוד דיווח, לא הודעה רשמית.",
+      "source": {
+        "name": "Padel Magazine (לפי Mundo Deportivo)",
+        "url": "https://padelmagazine.fr/bea-gonzalez-andrea-ustero-pablo-crosetti-pour-accompagner-leur-nouveau-projet-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padeladdict-bea-gonzalez-numero-1-2026-12-21",
       "publishedAt": "2026-12-21T14:12:01Z",
@@ -150,41 +174,6 @@
       "source": {
         "name": "Padel Magazine – פרנק ביניסטי",
         "url": "https://padelmagazine.fr/cinq-points-pour-remporter-un-tournoi-a-100-000-e-banquez-antolin-remportent-le-one-point-challenge/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-p1000-france-langon-pcommepadel-finals-2026-12-20",
-      "publishedAt": "2026-12-20T15:24:36Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 צרפת: 4 גמרי P1000 – כל המדורגים 1 זכו בתואר",
-      "summary": "היום נגמרו בצרפת ארבעה טורנירי P1000, ובכולם זכה הזוג המדורג ראשון. במונטריי, גיום לדראפ/טום קוטורייה ניצחו את רומן סישז/פייר פרס לה טייק 7-6, 2-6, 7-5 בגמר של שעתיים ו-9 דקות. במרסיי, אלכסנדר טופן/ניקולא מולינרו ניצחו את האחים פלוריאן ואוון ארמן 6-4, 6-4, ולא הפסידו מערכה בכל הטורניר. בלנגון, תומא ונבוס/לוקה פיון ניצחו את גרואה/לוסאנו 6-3, 6-4. בטורניר P comme Padel, דקנויט/פורישון ניצחו את ברואיאר/מרן 6-4, 6-3 – התואר הרביעי שלהם יחד ב-2026.",
-      "matches": [
-        {
-          "winner": "לדראפ/קוטורייה",
-          "loser": "סישז/פרס לה טייק",
-          "score": "7-6, 2-6, 7-5"
-        },
-        {
-          "winner": "טופן/מולינרו",
-          "loser": "פ. ארמן/א. ארמן",
-          "score": "6-4, 6-4"
-        },
-        {
-          "winner": "ונבוס/פיון",
-          "loser": "גרואה/לוסאנו",
-          "score": "6-3, 6-4"
-        },
-        {
-          "winner": "דקנויט/פורישון",
-          "loser": "ברואיאר/מרן",
-          "score": "6-4, 6-3"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/ledrap-couturier-remportent-un-enorme-combat-face-a-sichez-perez-le-tiec-pour-soffrir-le-titre-au-p1000-4padel-montreuil/",
         "lang": "צרפתית"
       }
     },
