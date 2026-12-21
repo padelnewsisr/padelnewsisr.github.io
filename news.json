@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-21T07:40:00Z",
+  "updatedAt": "2026-12-21T09:32:38Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-belasteguin-zone-cup-cordoba-2026-12-21",
+      "publishedAt": "2026-12-21T08:25:21Z",
+      "category": "world",
+      "title": "🔥 בלה חזר למגרש! בלסטגי ולִיבאק מול אוגסבורגר",
+      "summary": "פרננדו בלסטגי (47) חזר לשחק, שנתיים אחרי הטורניר המקצועני האחרון שלו. הוא שיחק עם טינו ליבאק במשחק ראווה בטורניר הקבוצות Padel Zone Cup בקורדובה, ארגנטינה. מולם: ליאו אוגסבורגר, אלוף Premier Padel Finals, וטוליטו אגירה. בלסטגי/ליבאק לקחו את המערכה הראשונה 6-4, אבל אוגסבורגר/אגירה ניצחו 4-6, 6-4, 6-2. מה הלאה: זו הופעה חד-פעמית – בלסטגי לא חוזר לסבב המקצועני.",
+      "matches": [
+        {
+          "winner": "אוגסבורגר/אגירה",
+          "loser": "בלסטגי/ליבאק",
+          "score": "4-6, 6-4, 6-2"
+        }
+      ],
+      "gender": "men",
+      "source": {
+        "name": "Padel Magazine (בנז'מן דופוי)",
+        "url": "https://www.padel-magazine.co.uk/Belasteguin-returns-to-the-track%3B-the-boss-reunites-with-Libaak-and-challenges-Augsburger-in-Argentina./",
+        "lang": "אנגלית"
+      }
+    },
     {
       "id": "world-padelspain-pwpa-next-gen-nominees-2026-12-21",
       "publishedAt": "2026-12-21T06:39:00Z",
@@ -109,18 +129,6 @@
       }
     },
     {
-      "id": "world-padelspain-miami-p1-2027-tickets-2026-12-20",
-      "publishedAt": "2026-12-20T09:00:00Z",
-      "category": "world",
-      "title": "🎟️ מיאמי P1 2027: הכרטיסים כבר במכירה",
-      "summary": "הכרטיסים לטורניר Miami Premier Padel P1 2027 נמכרים מהיום. הטורניר יתקיים ב-22–28 במרץ 2027 במרכז הכנסים של מיאמי ביץ'. זו הפעם השלישית שלו, והוא העצירה היחידה של הסבב בארצות הברית. יש כרטיס ליום אחד, כרטיס ל-4 ימים (חמישי עד ראשון) ותאי VIP. ילדים שנולדו מ-2021 נכנסים בחינם, בלי מקום שמור.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/836940/miami-premier-padel-p1-2027-abre-la-venta-de-entradas-para-su-tercera-edicion/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-araujo-jensen-icardo-ortega-2027-2026-12-20",
       "publishedAt": "2026-12-20T08:30:21Z",
       "category": "opinion",
@@ -129,18 +137,6 @@
       "source": {
         "name": "Padel Magazine (בנז'מן דופוי)",
         "url": "https://padelmagazine.fr/premier-padel-2027-araujo-jensen-et-icardo-ortega-deux-nouvelles-paires-qui-se-dessinent/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-neymar-padel-tournament-2026-12-20",
-      "publishedAt": "2026-12-20T08:13:15Z",
-      "category": "world",
-      "title": "⚽ ניימאר בחופשה – ומשחק בטורניר פאדל",
-      "summary": "כוכב הכדורגל ניימאר פרסם באינסטגרם תמונות מיום של פאדל ופוטוולי, עם מחבט ביד. לפי Padel Magazine, נראה שהוא שיחק בטורניר בברזיל, אבל שם הטורניר לא פורסם. איבן ראקיטיץ', חבר לשעבר בברצלונה, הזמין אותו למשחק. גם ויניסיוס ג'וניור הגיב לפוסט.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/neymar-profite-de-ses-vacances-pour-faire-un-tournoi-de-padel-et-fait-reagir-plusieurs-stars-du-football/",
         "lang": "צרפתית"
       }
     },
@@ -154,18 +150,6 @@
         "name": "Padel Magazine (בנז'מן דופוי)",
         "url": "https://padelmagazine.fr/stupaczuk-regrette-sa-separation-avec-di-nenno-je-me-suis-trompe-en-retournant-avec-yanguas/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-galan-academy-angel-gonzalez-2026-12-20",
-      "publishedAt": "2026-12-20T08:00:00Z",
-      "category": "world",
-      "title": "🎓 מאמן חדש באקדמיה של גלאן: אנחל גונסלס",
-      "summary": "המאמן אנחל גונסלס מצטרף לצוות של AIM GREATER, האקדמיה של אלחנדרו גלאן במדריד. עד עכשיו הוא אימן באקדמיה Prime BCN בברצלונה. שם הוא אימן שחקנים כמו מארק קילס ואנדרס בריטוס. הוא גם היה המאמן של ארי סאנצ'ס, ולפי PadelSpain הוא לא ימשיך לאמן אותה.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/836955/la-academia-de-galan-tiene-un-nuevo-integrante-angel-gonzalez-se-suma-al-staff/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -201,42 +185,6 @@
       "source": {
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/retro-2026-n19-juanlu-esbri-le-cap-du-top-20-apres-une-saison-mouvementee/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-head-to-head-elite-2026-12-19",
-      "publishedAt": "2026-12-19T09:00:47Z",
-      "category": "opinion",
-      "title": "📊 Padel Addict: בה גונסלס מנצחת את המדורגות 1",
-      "summary": "אדריאנה דיאס פרס ב-Padel Addict בדקה את המאזן בין השחקנים הכי טובים. אצל הגברים, קואייו וטאפיה מנצחים את כולם: טאפיה מוביל 25-5 על לברון ו-32-12 על צ'ינגוטו. אצל הנשים זה הפוך: בה גונסלס מובילה 17-9 על ג'מה טריאי ו-13-5 על דלפי ברעה, שסיימו את 2026 במקום הראשון. לדעתה, הדירוג מראה מי מוביל על הנייר, אבל המאזן מראה מי מנצח כשהן נפגשות.",
-      "source": {
-        "name": "Padel Addict – אדריאנה דיאס פרס",
-        "url": "https://www.padeladdict.com/cara-a-cara-elite-padel-head-to-head/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-navarro-di-nenno-2027-2026-12-19",
-      "publishedAt": "2026-12-19T08:45:00Z",
-      "category": "opinion",
-      "title": "🤝 פאקיטו נבארו: \"ממשיכים יחד\" עם די נינו ב-2027",
-      "summary": "פאקיטו נבארו (37) אמר בראיון ל-Mundo Deportivo שהוא ודי נינו ימשיכו לשחק יחד גם ב-2027. לדבריו הם צריכים עכשיו מנוחה, כדי להחלים מפציעות וכאבים, ויחזרו בפברואר. הוא קורא לעונה שלו \"טובה מאוד, אפילו מצוינת\": הוא שיחק במונדיאל עם ספרד ובגמר העונה – כבר 15 שנים ברצף. הוא סיפר שהמונדיאל בדוחא היה האחרון שלו בנבחרת. אחרי הקריירה הוא חושב להיות מאמן או שגריר, ולעזור לפאדל להגיע לאולימפיאדה.",
-      "source": {
-        "name": "Padel Magazine (בנז'מן דופואי, על ראיון ב-Mundo Deportivo)",
-        "url": "https://padelmagazine.fr/paquito-navarro-confirme-quil-continuera-avec-martin-di-nenno-en-2027-nous-voulons-tous-les-deux-poursuivre-ensemble/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-bea-gonzalez-instagram-split-2026-12-19",
-      "publishedAt": "2026-12-19T08:02:00Z",
-      "category": "opinion",
-      "title": "💔 בה גונסלס באינסטגרם: \"רציתי להמשיך יחד\" עם פאולה",
-      "summary": "בה גונסלס כתבה באינסטגרם מכתב פרידה לפאולה חוסמריה, אחרי שזכו יחד בגמר העונה בברצלונה. היא כתבה שהיא רצתה להמשיך לבנות את הזוג, אבל היא מקבלת את ההחלטה של פאולה ללכת בדרך אחרת. לפי Padel Magazine, פאולה היא שהחליטה, ואולי תחזור לשחק עם ארי סאנצ'ס (לפי MARCA). בה צפויה לשחק עם אנדראה אוסטרו. שני הזוגות החדשים עוד לא רשמיים.",
-      "source": {
-        "name": "Padel Magazine (על פוסט של בה גונסלס באינסטגרם)",
-        "url": "https://padelmagazine.fr/bea-gonzalez-revele-les-dessous-de-sa-separation-avec-paula-josemaria-mon-souhait-etait-de-continuer-ensemble/",
         "lang": "צרפתית"
       }
     },
