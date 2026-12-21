@@ -1,7 +1,54 @@
 {
-  "updatedAt": "2026-12-21T03:32:26Z",
+  "updatedAt": "2026-12-21T07:40:00Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-pwpa-next-gen-nominees-2026-12-21",
+      "publishedAt": "2026-12-21T06:39:00Z",
+      "category": "world",
+      "title": "🌟 5 כוכבים צעירים מועמדים לפרס 'הדור הבא'",
+      "summary": "Padel Spain פרסם את 5 המועמדים לפרס Next Gen (עד גיל 23) של World Padel Awards 2026. המועמדים: דויד גאלה (20, ארבעה תארים בסבב CUPRA FIP), קורו קאבסה (19), איימר גוני, מאנו קסטניו (18) וחואני דה פסקואל. ועדה מקצועית בחרה את המועמדים.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/world-padel-awards/836959/el-talento-que-viene-pegando-fuerte-estos-son-los-nominados-de-la-next-gen-en-los-pwpa-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "results-fip-promises-finals-europe-oeiras-day1-2026-12-18",
+      "publishedAt": "2026-12-21T06:25:00Z",
+      "category": "results",
+      "gender": "both",
+      "title": "👨👩 אליפות אירופה לנוער: ספרד לקחה 6 מתוך 8 תארים",
+      "summary": "ספרד שלטה בגמר אירופה לנוער (FIP Promises) באואירש, פורטוגל: 6 תארים מתוך 8. איטליה זכתה עד גיל 16 בנים. בגיל 12 בנים זכה הזוג הצרפתי-ספרדי רולנדי/בואיטרון, 6-0, 6-3. עד גיל 18: בולומר/ראנרה (בנים) ומסה/פונס (בנות) זכו.",
+      "matches": [
+        {
+          "winner": "בולומר/ראנרה (ספרד)",
+          "loser": "אגירה/דה קוסטה",
+          "score": "6-4, 7-6"
+        },
+        {
+          "winner": "מסה/פונס (ספרד)",
+          "loser": "חיל/ואליינטה",
+          "score": "6-3, 6-2"
+        },
+        {
+          "winner": "מיניגיני/מנוטי (איטליה)",
+          "loser": "גרנתם/קפנס",
+          "score": "6-4, 6-0"
+        },
+        {
+          "winner": "רולנדי/בואיטרון",
+          "loser": "קולארי/לבקיה (איטליה)",
+          "score": "6-0, 6-3"
+        }
+      ],
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-internacional/836963/espana-manda-en-el-amplio-reparto-de-titulos-continentales-de-oeiras/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-opct-world-finals-munich-2026-12-19",
       "publishedAt": "2026-12-20T17:13:32Z",
@@ -58,36 +105,6 @@
       "source": {
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/retro-2026-n18-javi-leal-de-zero-victoire-en-juin-a-une-balle-de-titre-en-aout/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-fip-promises-finals-europe-oeiras-day1-2026-12-18",
-      "publishedAt": "2026-12-20T11:15:28Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 רולנדי פורסל בגמר אירופה לנוער – 6-1, 6-1 בחצי",
-      "summary": "פול רולנדי פורסל/טיו בויטרון אולסינה (מדורגים 1) עלו לגמר של עד גיל 12 בטורניר FIP Promises באואיראש, פורטוגל. בחצי הגמר הם ניצחו 6-1, 6-1 את דניאל יאנגואס קסארס/ניל מרסייה פרס. בטורניר כולו הם ניצחו 4 משחקים בלי להפסיד מערכה, ונתנו ליריבים רק 13 משחקונים. בחצי הגמר השני של עד גיל 12, קולארי/לבקיה מאיטליה ניצחו את קונדנסו/סיירה ארצ'יה 2-6, 6-3, 11-8. בעד גיל 14, פוטייה/סאלחי מואדה הפסידו בקרב צמוד לריאסגו מנדס/ראנרה פדררו מספרד: 6-4, 1-6 ו-7-10 בשובר השוויון. מה הלאה: גמר עד גיל 12 – רולנדי פורסל/בויטרון אולסינה נגד קולארי/לבקיה, בשידור חי ביוטיוב של FIP.",
-      "matches": [
-        {
-          "winner": "רולנדי פורסל/בויטרון אולסינה",
-          "loser": "יאנגואס קסארס/מרסייה פרס",
-          "score": "6-1, 6-1"
-        },
-        {
-          "winner": "קולארי/לבקיה",
-          "loser": "קונדנסו/סיירה ארצ'יה",
-          "score": "2-6, 6-3, 11-8"
-        },
-        {
-          "winner": "ריאסגו מנדס/ראנרה פדררו",
-          "loser": "פוטייה/סאלחי מואדה",
-          "score": "4-6, 6-1, 10-7"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-promises-finals-paul-rolandi-porcel-deroule-et-file-en-finale-tyrone-pottier-tombe-au-bout-dun-gros-combat/",
         "lang": "צרפתית"
       }
     },
@@ -220,18 +237,6 @@
       "source": {
         "name": "Padel Magazine (על פוסט של בה גונסלס באינסטגרם)",
         "url": "https://padelmagazine.fr/bea-gonzalez-revele-les-dessous-de-sa-separation-avec-paula-josemaria-mon-souhait-etait-de-continuer-ensemble/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-after-padel-sireix-fip-economics-2026-12-19",
-      "publishedAt": "2026-12-19T07:12:00Z",
-      "category": "opinion",
-      "title": "💸 קמי סירקס: \"אם לא זוכים – מפסידים כסף\" בסבב FIP",
-      "summary": "השחקנית הצרפתייה קמי סירקס אומרת שבסבב של FIP היא תמיד מוציאה יותר ממה שהיא מרוויחה – אלא אם היא זוכה בטורניר. היא תדבר על הכסף בסבב FIP בתוכנית \"L'After Padel\" של Padel Magazine. בתוכנית גם: העונה של קואייו וטאפיה (14 תארים, 20 גמרים, 4 מייג'ורים), הזוגות של 2027, והאורח ז'רמי סקטנה. מה הלאה: שידור חי ביוטיוב של Padel Mag TV, ביום ראשון 20.12.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/lafter-padel-revient-ce-dimanche-avec-jeremy-scatena-camille-sireix-et-les-coulisses-du-circuit-fip/",
         "lang": "צרפתית"
       }
     },
