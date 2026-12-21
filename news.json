@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T12:31:57Z",
+  "updatedAt": "2026-12-21T14:31:50Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padeladdict-bea-gonzalez-numero-1-2026-12-21",
+      "publishedAt": "2026-12-21T14:12:01Z",
+      "category": "opinion",
+      "title": "👑 Padel Addict: ביאה גונסלס עוד לא הייתה מספר 1 – האם 2027 השנה?",
+      "summary": "ב-Padel Addict (אדריאנה דיאס פרס) כותבים: לביאה גונסלס יש 30 תארים, אבל היא אף פעם לא הייתה מספר 1 בעולם. הדירוג הכי טוב שלה הוא מקום 3. ב-2026 היא זכתה ב-8 תארים עם פאולה חוסמריה – יותר מכל שחקנית אחרת. היא מסיימת את השנה עם 14,080 נקודות, 750 פחות מג'מה טריאי. לדעת הכתבה, 2027 היא הזדמנות: טריאי וברעה חוזרות מפציעות, והרבה זוגות מתחלפים. מה הלאה: לפי הדיווחים, השותפה הבאה שלה תהיה אנדראה אוסטרו, אבל זה עוד לא רשמי.",
+      "source": {
+        "name": "Padel Addict – אדריאנה דיאס פרס",
+        "url": "https://www.padeladdict.com/bea-gonzalez-numero-1/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-bela-el-boss-documentary-2026-12-21",
+      "publishedAt": "2026-12-21T13:22:00Z",
+      "category": "world",
+      "title": "🎬 סרט חדש על בלסטגי: \"Bela, el Boss\"",
+      "summary": "סרט תיעודי חדש מספר את כל הקריירה של פרננדו בלסטגי. הוא עלה ב-16.12 ב-Movistar Plus+, ולפי הכתבה גם ב-Disney Plus. הסרט מראה כ-30 שנים של תחרויות ו-16 שנים במקום הראשון בעולם, וגם את המחיר שהמשפחה שילמה. בסרט מדברים קואייו, טאפיה, פבלו לימה, דייוויד בקהאם, אנדרס אינייסטה ורונאלדו. הסרט נעשה בתמיכת Premier Padel.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/bela-el-boss-le-nouveau-documentaire-inedit-sur-fernando-belasteguin/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-coello-marca-few-more-years-2026-12-21",
       "publishedAt": "2026-12-21T12:00:00Z",
@@ -201,18 +225,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-guinart-sanchez-ustero-split-2026-12-19",
-      "publishedAt": "2026-12-19T12:50:00Z",
-      "category": "opinion",
-      "title": "😮 מרינה גינארט: \"לא ציפיתי\" לפרידה של סאנצ'ס/אוסטרו",
-      "summary": "מרינה גינארט אמרה בראיון לעיתון SPORT שהיא הופתעה מהפרידה של ארי סאנצ'ס ואנדראה אוסטרו. לדבריה, הן היו זוג שעבד טוב מאוד, כמעט הגיעו למקום הראשון בעולם וזכו ב-5 תארים יחד. היא גם אישרה שהיא עוזבת את אלחנדרה אלונסו, ונתנה לעצמה \"ציון טוב\" על העונה. מה הלאה: היא עוד לא חשפה מי תהיה השותפה שלה ב-2027, והפרטים יתפרסמו בשבועות הקרובים.",
-      "source": {
-        "name": "Padel Magazine (על ראיון של מרינה גינארט ל-SPORT)",
-        "url": "https://padelmagazine.fr/marina-guinart-surprise-par-la-separation-sanchez-ustero-je-ne-my-attendais-pas/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -302,8 +314,8 @@
     }
   ],
   "rankings": {
-    "date": "14.12.2026",
-    "checkedAt": "2026-12-20T12:34:10Z",
+    "date": "21.12.2026",
+    "checkedAt": "2026-12-21T14:31:50Z",
     "men": [
       {
         "rank": 1,
