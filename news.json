@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-22T09:32:54Z",
+  "updatedAt": "2026-12-22T12:32:39Z",
   "live": {},
   "items": [
+    {
+      "id": "world-ginobili-buenos-aires-p1-2027-2026-12-22",
+      "publishedAt": "2026-12-22T12:16:34Z",
+      "category": "world",
+      "title": "🏀 אגדת ה-NBA מאנו ג'ינובילי נכנס לפאדל",
+      "summary": "מאנו ג'ינובילי זכה 4 פעמים באליפות ה-NBA עם סן אנטוניו. עכשיו הוא יהיה היזם של טורניר הפאדל בואנוס איירס P1. זה הסכם לכמה שנים, והוא מתחיל ב-2027. גם מרטין חאיטה, לשעבר מספר 10 בעולם בטניס, יעבוד על הפקת הטורניר. מה הלאה: הטורניר יהיה ב-10–16.5.2027, בפארק רוקה.",
+      "source": {
+        "name": "Infobae / EFE (פרטים נוספים: Padel Addict)",
+        "url": "https://www.infobae.com/america/agencias/2026/12/22/premier-padel-abrira-curso-en-abu-dabi-y-ginobili-se-estrenara-de-promotor-en-buenos-aires/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "calendar-premier-padel-2027-official-2026-12-22",
+      "publishedAt": "2026-12-22T11:57:47Z",
+      "category": "calendar",
+      "title": "📅 רשמי: לוח פרמייר פאדל 2027 – 24 טורנירים",
+      "summary": "פרמייר פאדל ו-FIP פרסמו את לוח השנה של 2027. העונה מתחילה באבו דאבי ב-15–21.2, במקום ריאד. גם מינכן ודרבן הן ערים חדשות בסבב. 4 המייג'ורים: קטאר (5–10.4), איטליה (31.5–6.6), פריז (6–12.9) ומקסיקו (22–28.11). הפיינלס יהיו בברצלונה ב-6–12.12, ומונדיאל הזוגות בכווית ב-1–7.11.",
+      "source": {
+        "name": "Padel Addict – אנחל גונסלס",
+        "url": "https://www.padeladdict.com/calendario-premier-padel-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-munich-p2-sap-garden-11000-2026-12-22",
+      "publishedAt": "2026-12-22T11:57:47Z",
+      "category": "world",
+      "title": "🎯 המספר של היום: 11,000 מקומות במינכן",
+      "summary": "הטורניר של פרמייר פאדל בגרמניה עובר מדיסלדורף למינכן. הוא יהיה באולם SAP Garden, עם מקום לכ-11,000 צופים. עד עכשיו היו בטורניר בגרמניה כ-3,000 מקומות. מה הלאה: מינכן P2 יהיה ב-19–25.7.2027.",
+      "source": {
+        "name": "Padel Addict – אנחל גונסלס",
+        "url": "https://www.padeladdict.com/calendario-premier-padel-2027/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padeladdict-women-top-calvo-fernandez-2026-12-22",
       "publishedAt": "2026-12-22T09:25:46Z",
@@ -11,6 +47,26 @@
       "source": {
         "name": "Padel Addict – אדריאנה דיאס פרס",
         "url": "https://www.padeladdict.com/vuelco-circuito-femenino-calvo-fernandez/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "results-fip-promises-finals-oeiras-doha-2026-12-22",
+      "publishedAt": "2026-12-22T07:44:13Z",
+      "category": "results",
+      "gender": "both",
+      "title": "👨👩 כוכבי העתיד: אלה אלופי הנוער של FIP Promises",
+      "summary": "עונת הנוער של FIP הסתיימה בשני גמרים: אירופה באויראס (פורטוגל) ב-20.12, ואסיה בדוחא (קטאר) ב-21.12. באירופה בלטו צעירים מספרד. עד גיל 18 זכו חבייר בולומאר/איסאן ראנרה אצל הבנים, ואריקה מסה/אליה פונס אצל הבנות. בדוחא, עד גיל 18, זכו חסן עאדל ואלי מקטאר ומוחמד אלחמאמי ממצרים. ואלי כבר שיחק בנובמבר במונדיאל הבוגרים עם נבחרת קטאר.",
+      "matches": [
+        {
+          "winner": "ואלי/אלחמאמי",
+          "loser": "קבאזארד/מיוף",
+          "score": "6-2, 6-4"
+        }
+      ],
+      "source": {
+        "name": "PadelStar – ראול ד. מרטין",
+        "url": "https://padelstar.es/noticias-padel/fip-promises-finales-2026-oeiras-doha-resultados/",
         "lang": "ספרדית"
       }
     },
@@ -171,18 +227,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-retro-javi-leal-2026-12-20",
-      "publishedAt": "2026-12-20T11:31:00Z",
-      "category": "opinion",
-      "title": "📊 Padel Magazine: חאבי לאל – מאפס ניצחונות לנקודת אליפות",
-      "summary": "אנטואן טריקולה ב-Padel Magazine מסכם את העונה של חאבי לאל (מקום 18 בעולם, 3,575 נקודות). לדבריו, עד יוני לאל לא ניצח אף משחק בפרימייר פאדל. באוגוסט, בפרטוריה, הוא ופראן גרה ניצחו את לברון/אוגסבורגר ואת טאפיה/קואייו, והפסידו בגמר לגלאן/צ'ינגוטו אחרי שהחזיקו נקודת אליפות. בסבב Cupra FIP הוא ניצח 19 משחקים והפסיד 2, עם 3 תארים. הוא החמיץ את הגמר בברצלונה ב-25 נקודות בלבד. מה הלאה: ב-2027 הוא ישחק עם מקסי ארסה.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/retro-2026-n18-javi-leal-de-zero-victoire-en-juin-a-une-balle-de-titre-en-aout/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "ilpa-ranking-nov-2026-new-leaders",
       "publishedAt": "2026-11-12T14:20:00Z",
       "category": "israel",
@@ -206,6 +250,10 @@
     {
       "when": "13.2.2027",
       "what": "Red Bull Padel Cross במדריד – לברון, גלאן, נבארו, סטופאצ'וק, ינגואס ואוגסבורגר, אחד על אחד · 📺 Red Bull TV"
+    },
+    {
+      "when": "15–21.2.2027",
+      "what": "אבו דאבי P1 – הטורניר הראשון של פרמייר פאדל 2027"
     }
   ],
   "watch": [],
