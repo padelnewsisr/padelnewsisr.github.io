@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T07:31:59Z",
+  "updatedAt": "2026-12-22T09:32:54Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padeladdict-women-top-calvo-fernandez-2026-12-22",
+      "publishedAt": "2026-12-22T09:25:46Z",
+      "category": "opinion",
+      "title": "🔥 Padel Addict: קאלבו ופרננדס שינו את צמרת הנשים",
+      "summary": "העיתונאית אדריאנה דיאס פרס מנתחת את עונת הנשים באתר Padel Addict. מאז שמרטינה קאלבו וקלאודיה פרננדס משחקות יחד, הן זכו ב-3 מתוך 11 תארים: לונדון, גרמניה ודובאי. הן גם הגיעו לעוד 4 גמרים. לדעתה, היום כל אחד מארבעת הזוגות הראשונים יכול לנצח בכל שבוע. היא צופה מאבק חזק על מקום 1 ב-2027.",
+      "source": {
+        "name": "Padel Addict – אדריאנה דיאס פרס",
+        "url": "https://www.padeladdict.com/vuelco-circuito-femenino-calvo-fernandez/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelspain-paquito-navarro-jon-sanz-hexagon-2026-12-22",
       "publishedAt": "2026-12-22T07:00:10Z",
@@ -11,6 +23,18 @@
       "source": {
         "name": "PadelSpain",
         "url": "https://www.padelspain.net/entrevistas/836999/paquito-navarro-jon-es-un-zurdito-que-me-viene-muy-bien-asi-que-daremos-guerra-en-la-hexagon/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-pwpa-2026-innovation-nominees-2026-12-22",
+      "publishedAt": "2026-12-22T06:55:18Z",
+      "category": "world",
+      "title": "💡 כדור ממוחזר ומשחק מחשב: 5 מועמדים לפרס החדשנות",
+      "summary": "אתר PadelSpain הציג חמישה מועמדים בתחום הטכנולוגיה והחדשנות בפרסי הפאדל שלו לשנת 2026. TacticBo הוא לוח דיגיטלי למאמנים, ונבחרת ספרד השתמשה בו במונדיאל. Renewaball הוא כדור שעשוי מכדורים ישנים. Winset Method מנתח סרטונים של משחקים. Padel Manager 27 הוא משחק מחשב על ניהול אקדמיה. המועמד החמישי הוא מערכת של NOX, שמפחיתה רעידות במחבט.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/sin-categoria/837007/evolucion-tecnologia-e-innovacion-las-claves-de-los-cinco-nominados-en-los-pwpa-2026/",
         "lang": "ספרדית"
       }
     },
@@ -35,6 +59,18 @@
       "source": {
         "name": "PadelSpain",
         "url": "https://www.padelspain.net/padel-profesional/836976/eleven-eleven-presenta-su-equipo-para-la-hexagon-world-series-con-claudia-fernandez-y-javi-garrido-al-frente/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-lanacion-belasteguin-colapinto-2026-12-22",
+      "publishedAt": "2026-12-22T03:01:00Z",
+      "category": "world",
+      "title": "🏎️ מפאדל לפורמולה 1: בלסטגי עובד עם קולאפינטו",
+      "summary": "פרננדו בלסטגי היה מספר 1 בעולם בפאדל במשך 16 שנים. היום הוא המנהל הספורטיבי של פרנקו קולאפינטו, נהג פורמולה 1 בקבוצת אלפין. הם עובדים יחד כבר כשנה וחצי. העיתון הארגנטינאי La Nación פרסם כתבה על בלסטגי, שנתיים אחרי שפרש.",
+      "source": {
+        "name": "La Nación – דייגו מוריני",
+        "url": "https://www.lanacion.com.ar/deportes/padel/fernando-belasteguin-con-la-nacion-de-pehuajo-a-la-leyenda-del-padel-el-record-increible-y-su-nid22122026/",
         "lang": "ספרדית"
       }
     },
@@ -135,38 +171,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-angel-gonzalez-aim-greater-2026-12-21",
-      "publishedAt": "2026-12-21T08:32:16Z",
-      "category": "world",
-      "title": "🔄 המאמן של ארי סאנצ'ס עובר לאקדמיה של גלאן",
-      "summary": "המאמן אנחל גונסלס עוזב את הצוות של ארי סאנצ'ס. הוא מצטרף ל-AIM Greater, האקדמיה החדשה של אלחנדרו גלאן במדריד. ב-2026 סאנצ'ס/אוסטרו זכו איתו ב-5 תארים, כולל המייג'ור בפריז. מה הלאה: האקדמיה נפתחת ב-4 בינואר 2027.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padel-magazine.co.uk/Angel-Gonzalez-leaves-Ari-Sanchez-and-joins-Aim-Greater--the-new-Dale-Galan-Academy/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-belasteguin-zone-cup-cordoba-2026-12-21",
-      "publishedAt": "2026-12-21T08:25:21Z",
-      "category": "world",
-      "title": "🔥 בלה חזר למגרש! בלסטגי וליבאק מול אוגסבורגר",
-      "summary": "פרננדו בלסטגי (47) חזר לשחק, שנתיים אחרי הטורניר המקצועני האחרון שלו. הוא שיחק עם טינו ליבאק במשחק ראווה בטורניר הקבוצות Padel Zone Cup בקורדובה, ארגנטינה. מולם: ליאו אוגסבורגר, אלוף Premier Padel Finals, וטוליטו אגירה. בלסטגי/ליבאק לקחו את המערכה הראשונה 6-4, אבל אוגסבורגר/אגירה ניצחו 4-6, 6-4, 6-2. מה הלאה: זו הופעה חד-פעמית – בלסטגי לא חוזר לסבב המקצועני.",
-      "matches": [
-        {
-          "winner": "אוגסבורגר/אגירה",
-          "loser": "בלסטגי/ליבאק",
-          "score": "4-6, 6-4, 6-2"
-        }
-      ],
-      "gender": "men",
-      "source": {
-        "name": "Padel Magazine (בנז'מן דופוי)",
-        "url": "https://www.padel-magazine.co.uk/Belasteguin-returns-to-the-track%3B-the-boss-reunites-with-Libaak-and-challenges-Augsburger-in-Argentina./",
-        "lang": "אנגלית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-retro-javi-leal-2026-12-20",
       "publishedAt": "2026-12-20T11:31:00Z",
       "category": "opinion",
@@ -175,30 +179,6 @@
       "source": {
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/retro-2026-n18-javi-leal-de-zero-victoire-en-juin-a-une-balle-de-titre-en-aout/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-araujo-jensen-icardo-ortega-2027-2026-12-20",
-      "publishedAt": "2026-12-20T08:30:21Z",
-      "category": "opinion",
-      "title": "🔄 Padel Magazine: שני זוגות נשים חדשים ל-2027? עדיין שמועה",
-      "summary": "לפי Padel Magazine, ייתכן שיהיו ב-2027 שני זוגות חדשים: סופיה אראוז'ו עם קלאודיה ינסן, וטמרה איקרדו שחוזרת למרתה אורטגה. המידע מגיע מפוסטים של חשבון האינסטגרם HERE WE GO, ואף אחת מארבע השחקניות עוד לא אישרה. אראוז'ו וינסן כבר שיחקו יחד ב-Hexagon Cup 2026. איקרדו ואורטגה הגיעו יחד לגמר מייג'ור פריז ב-2025. בעונה הזאת איקרדו/ינסן זכו ב-P2 בורדו וסיימו שלישיות בגמר העונה.",
-      "source": {
-        "name": "Padel Magazine (בנז'מן דופוי)",
-        "url": "https://padelmagazine.fr/premier-padel-2027-araujo-jensen-et-icardo-ortega-deux-nouvelles-paires-qui-se-dessinent/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-stupaczuk-regrets-yanguas-2026-12-20",
-      "publishedAt": "2026-12-20T08:02:54Z",
-      "category": "opinion",
-      "title": "😬 סטופאצ'וק מודה: \"טעיתי\" כשחזרתי לשחק עם ינגואס",
-      "summary": "פרנקו סטופאצ'וק אמר במסיבת עיתונאים בגמר העונה בברצלונה שטעה כשחזר לשחק עם מייק ינגואס. לדבריו, היה עדיף להישאר עם מרטין די נינו, שאיתו הגיע למקום השלישי בגמר העונה. הוא הסביר שעם ינגואס היו תוצאות טובות, אבל לא אותה תשוקה כמו ב-2024. הוא הוסיף שיש לו הרבה חיבה לינגואס. מה הלאה: ב-2027 הוא ממשיך עם ג'ון סאנס, ואמר שהוא \"מאוד שמח\" איתו.",
-      "source": {
-        "name": "Padel Magazine (בנז'מן דופוי)",
-        "url": "https://padelmagazine.fr/stupaczuk-regrette-sa-separation-avec-di-nenno-je-me-suis-trompe-en-retournant-avec-yanguas/",
         "lang": "צרפתית"
       }
     },
