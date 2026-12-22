@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-22T18:32:29Z",
+  "updatedAt": "2026-12-22T20:32:57Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelreview-women-winners-top25-2026-12-22",
+      "publishedAt": "2026-12-22T19:44:26Z",
+      "category": "world",
+      "title": "🎯 מקום 19 בעולם, אבל ראשונה בנקודות מנצחות",
+      "summary": "ראקל אאוחניו היא מקום 19 בעולם, אבל היא ראשונה בנקודות מנצחות. ב-2026 היו לה 21.89 נקודות מנצחות בממוצע למשחק בפרמייר פאדל. אחריה: סופיה אראוחו (21.39), אנדראה אוסטרו (20.99) וג'מה טריאי (19.89). טריאי ראשונה במספר הכולל: 1,611 נקודות מנצחות בעונה. הרשימה כוללת 43 שחקניות עם 20 משחקים או יותר.",
+      "source": {
+        "name": "PadelReview (נתונים: Padel Intelligence)",
+        "url": "https://padelreview.es/premier-padel/mas-winners-por-partido-premier-padel-2026-femenino-top-25/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-actupadel-ranking-climbers-2026-12-22",
+      "publishedAt": "2026-12-22T18:32:28Z",
+      "category": "world",
+      "title": "🚀 ממקום 955 למקום 104 בשנה אחת!",
+      "summary": "סנטינו קונטרראס עלה 851 מקומות בדירוג העולמי ב-2026. בינואר היו לו 16 נקודות, ובדצמבר 591. בין 50 הראשונים בעולם, חואני דה פסקואל עלה הכי הרבה: ממקום 102 למקום 35. אחריו חואן סמורה (ממקום 105 ל-45) ומריאנו גונסלס (ממקום 104 ל-49). הנתונים משווים בין 5.1 ל-14.12.2026.",
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/es/ranking-fip-padel-mayores-subidas-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelspain-lebron-augsburger-tactics-finals-2026-12-22",
       "publishedAt": "2026-12-22T15:00:08Z",
