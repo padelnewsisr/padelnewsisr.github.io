@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-22T03:32:40Z",
+  "updatedAt": "2026-12-22T07:31:59Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelspain-paquito-navarro-jon-sanz-hexagon-2026-12-22",
+      "publishedAt": "2026-12-22T07:00:10Z",
+      "category": "opinion",
+      "title": "💬 נבארו על סאנס: \"שמאלי שמתאים לי מאוד\"",
+      "summary": "פאקיטו נבארו דיבר עם אתר PadelSpain על הקבוצה החדשה שלו, Playtomic Team. הוא אומר שג'ון סאנס הוא שחקן שמאלי שמתאים לו מאוד. לדעתו, הם יהיו יריבים קשים ב-Hexagon. המאמנת של הקבוצה היא אלחנדרה סלסר.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/entrevistas/836999/paquito-navarro-jon-es-un-zurdito-que-me-viene-muy-bien-asi-que-daremos-guerra-en-la-hexagon/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-rubini-tolito-aguirre-2027-2026-12-22",
+      "publishedAt": "2026-12-22T06:10:29Z",
+      "category": "world",
+      "title": "🆕 זוג ארגנטינאי חדש ל-2027: רוביני ו'טוליטו' אגירה",
+      "summary": "חואני רוביני ו'טוליטו' אגירה ישחקו יחד ב-2027. רוביני בן 20, שחקן שמאלי, וכבר זכה בטורניר FIP Gold בסן לואיס. אגירה בן 28. ב-2026 הוא זכה בשני טורנירי FIP Silver והגיע לחצי הגמר של Premier Padel בקנקון. מה הלאה: אגירה יחזור לשחק בצד שמאל של המגרש, כדי לפנות את צד ימין לרוביני.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/837003/juani-rubini-y-tolito-aguirre-una-clara-apuesta-por-el-talento-y-el-crecimiento-conjunto/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-eleven-eleven-hexagon-claudia-garrido-2026-12-22",
+      "publishedAt": "2026-12-22T05:00:07Z",
+      "category": "world",
+      "title": "🎬 הקבוצה של אווה לונגוריה מוכנה: קלאודיה פרננדס מצטרפת",
+      "summary": "השחקנית אווה לונגוריה היא הבעלים של קבוצת הפאדל Eleven Eleven. עכשיו ידועים ארבעת השחקנים לעונת Hexagon World Series. הנשים: קלאודיה פרננדס (מקום 7 בעולם) ואלחנדרה אלונסו (מקום 14). הגברים: חאבי גארידו (מקום 27) וחואני דה פסקואל (מקום 35). מה הלאה: הטורניר הראשון במדריד, 21–24.1.2027.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/836976/eleven-eleven-presenta-su-equipo-para-la-hexagon-world-series-con-claudia-fernandez-y-javi-garrido-al-frente/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-playtomic-team-navarro-sanz-hexagon-2026-12-21",
       "publishedAt": "2026-12-21T16:43:27Z",
@@ -128,53 +164,6 @@
         "name": "Padel Magazine (בנז'מן דופוי)",
         "url": "https://www.padel-magazine.co.uk/Belasteguin-returns-to-the-track%3B-the-boss-reunites-with-Libaak-and-challenges-Augsburger-in-Argentina./",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "world-padelspain-pwpa-next-gen-nominees-2026-12-21",
-      "publishedAt": "2026-12-21T06:39:00Z",
-      "category": "world",
-      "title": "🌟 5 כוכבים צעירים מועמדים לפרס 'הדור הבא'",
-      "summary": "Padel Spain פרסם את 5 המועמדים לפרס Next Gen (עד גיל 23) של World Padel Awards 2026. המועמדים: דויד גאלה (20, ארבעה תארים בסבב CUPRA FIP), קורו קאבסה (19), איימר גוני, מאנו קסטניו (18) וחואני דה פסקואל. ועדה מקצועית בחרה את המועמדים.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/world-padel-awards/836959/el-talento-que-viene-pegando-fuerte-estos-son-los-nominados-de-la-next-gen-en-los-pwpa-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "results-fip-promises-finals-europe-oeiras-day1-2026-12-18",
-      "publishedAt": "2026-12-21T06:25:00Z",
-      "category": "results",
-      "gender": "both",
-      "title": "👨👩 אליפות אירופה לנוער: ספרד לקחה 6 מתוך 8 תארים",
-      "summary": "ספרד שלטה בגמר אירופה לנוער (FIP Promises) באואירש, פורטוגל: 6 תארים מתוך 8. איטליה זכתה עד גיל 16 בנים. בגיל 12 בנים זכה הזוג הצרפתי-ספרדי רולנדי/בואיטרון, 6-0, 6-3. עד גיל 18: בולומר/ראנרה (בנים) ומסה/פונס (בנות) זכו.",
-      "matches": [
-        {
-          "winner": "בולומר/ראנרה (ספרד)",
-          "loser": "אגירה/דה קוסטה",
-          "score": "6-4, 7-6"
-        },
-        {
-          "winner": "מסה/פונס (ספרד)",
-          "loser": "חיל/ואליינטה",
-          "score": "6-3, 6-2"
-        },
-        {
-          "winner": "מיניגיני/מנוטי (איטליה)",
-          "loser": "גרנתם/קפנס",
-          "score": "6-4, 6-0"
-        },
-        {
-          "winner": "רולנדי/בואיטרון",
-          "loser": "קולארי/לבקיה (איטליה)",
-          "score": "6-0, 6-3"
-        }
-      ],
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-internacional/836963/espana-manda-en-el-amplio-reparto-de-titulos-continentales-de-oeiras/",
-        "lang": "ספרדית"
       }
     },
     {
