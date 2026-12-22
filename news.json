@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:32:57Z",
+  "updatedAt": "2026-12-22T22:32:08Z",
   "live": {},
   "items": [
     {
@@ -283,6 +283,18 @@
       }
     },
     {
+      "id": "opinion-actupadel-lebron-augsburger-prizes-2026-12-21",
+      "publishedAt": "2026-12-21T23:01:45Z",
+      "category": "opinion",
+      "title": "💰 Actu Padel: 665,000 אירו ללברון ואוגסבורגר ב-8 ימים?",
+      "summary": "האתר Actu Padel חישב כמה הרוויחו לברון ואוגסבורגר בדצמבר. הם זכו בשני טורנירים: בגמר ליגת RCC ברוסיה (5.12) ובפיינלס בברצלונה (13.12). בכסף הם קיבלו יחד כ-255,000 אירו. ברוסיה הם קיבלו גם שתי מכוניות פורשה. לפי הערכת האתר, עם המכוניות הסכום יכול להגיע ל-665,000 אירו. הדגם המדויק של המכוניות לא אושר, ולכן זו רק הערכה.",
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/es/lebron-augsburger-premios-diciembre-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "opinion-bullpadel-podcast-bea-gonzalez-relief-2026-12-21",
       "publishedAt": "2026-12-21T15:08:28Z",
       "category": "opinion",
@@ -303,6 +315,18 @@
       "source": {
         "name": "Padel Addict – אדריאנה דיאס פרס",
         "url": "https://www.padeladdict.com/bea-gonzalez-numero-1/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-mundodeportivo-fip-brisbane-2032-2026-12-21",
+      "publishedAt": "2026-12-21T12:37:12Z",
+      "category": "opinion",
+      "title": "🏅 FIP: החלום האולימפי של הפאדל עדיין חי",
+      "summary": "הפאדל לא נמצא ברשימה הראשונה של הענפים לאולימפיאדת בריסביין 2032. אבל ההתאחדות הבינלאומית (FIP) אומרת: השאיפה שלנו לא השתנתה. לדברי FIP, הרשימה עסקה רק בענפים שכבר היו באולימפיאדות האחרונות. מה הלאה: המארגנים באוסטרליה יציעו 4 ענפים נוספים, ו-FIP מקווה שהפאדל יהיה אחד מהם.",
+      "source": {
+        "name": "Mundo Deportivo (על הודעה של FIP)",
+        "url": "https://www.mundodeportivo.com/padel/20261221/1004265606/sueno-olimpico-padel-sigue-pie-fip-desvela-debe-pasar-brisbane-2032.html",
         "lang": "ספרדית"
       }
     },
