@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:32:06Z",
+  "updatedAt": "2026-12-22T18:32:29Z",
   "live": {},
   "items": [
     {
@@ -100,6 +100,18 @@
       "category": "world",
       "title": "🎯 המספר של היום: 11,000 מקומות במינכן",
       "summary": "הטורניר של פרמייר פאדל בגרמניה עובר מדיסלדורף למינכן. הוא יהיה באולם SAP Garden, עם מקום לכ-11,000 צופים. עד עכשיו היו בטורניר בגרמניה כ-3,000 מקומות. מה הלאה: מינכן P2 יהיה ב-19–25.7.2027.",
+      "source": {
+        "name": "Padel Addict – אנחל גונסלס",
+        "url": "https://www.padeladdict.com/calendario-premier-padel-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-premier-padel-2026-810000-spectators-2026-12-22",
+      "publishedAt": "2026-12-22T11:57:47Z",
+      "category": "world",
+      "title": "🏟️ המספר של היום: 810,000 צופים בפרמייר פאדל",
+      "summary": "כ-810,000 צופים הגיעו לטורנירים של פרמייר פאדל ב-2026. אלה 95,000 צופים יותר מאשר ב-2025. כך כותב אתר Padel Addict בכתבה על לוח השנה החדש. מה הלאה: ב-2027 יהיו בסבב 24 טורנירים, והראשון יהיה באבו דאבי ב-15–21.2.",
       "source": {
         "name": "Padel Addict – אנחל גונסלס",
         "url": "https://www.padeladdict.com/calendario-premier-padel-2027/",
@@ -247,18 +259,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-playtomic-team-navarro-sanz-hexagon-2026-12-21",
-      "publishedAt": "2026-12-21T16:43:27Z",
-      "category": "world",
-      "title": "🤝 נבארו וג'ון סאנס יחד שוב – בקבוצה של Playtomic",
-      "summary": "פאקיטו נבארו וג'ון סאנס ישחקו יחד בקבוצה החדשה Playtomic Team ב-Hexagon World Series 2027. בקבוצה גם זוג נשים: כרמן גואנגה ומרינה גינארט. אלוף העולם במרוצי אופנועים סיטו פונס נכנס כשותף בבעלות. הסבב יכלול 4 אירועים: מדריד, צפון אמריקה, סקנדינביה וגמר באבו דאבי. מה הלאה: הבכורה של הקבוצה במדריד, 21–24.1.2027.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/hexagon-world-series-paquito-navarro-et-jon-sanz-reunis-sous-les-couleurs-de-playtomic/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-bullpadel-podcast-bea-gonzalez-relief-2026-12-21",
       "publishedAt": "2026-12-21T15:08:28Z",
       "category": "opinion",
@@ -315,6 +315,18 @@
       "source": {
         "name": "Padel Addict – אנחל גונסלס",
         "url": "https://www.padeladdict.com/premier-padel-2026-balance-temporada/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelreview-madrid-top-300-2026-12-21",
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "category": "opinion",
+      "title": "📍 PadelReview: 43 שחקנים ב-300 הראשונים באים ממדריד",
+      "summary": "אימנול קאנו מנתח באתר PadelReview נתונים מדוח הפאדל העולמי של FIP. הוא קורא למדריד \"המפעל\" של שחקני הצמרת: 24 גברים ו-19 נשים. אחריה ברצלונה עם 20 ומלאגה עם 17. רומא היא העיר הראשונה מחוץ לספרד, עם 8 שחקנים. עוד נתון: כמעט שליש מ-300 הראשונים הם מתחת לגיל 25.",
+      "source": {
+        "name": "PadelReview – אימנול קאנו",
+        "url": "https://padelreview.es/actualidad/madrid-fabrica-jugadores-top-300-curiosidades-ranking-fip/",
         "lang": "ספרדית"
       }
     },
