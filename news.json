@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-23T12:33:06Z",
+  "updatedAt": "2026-12-23T14:33:08Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-retro-jensen-2026-12-23",
+      "publishedAt": "2026-12-23T13:13:00Z",
+      "category": "opinion",
+      "title": "🔥 Padel Magazine: ינסן ניצחה כל זוג צמרת פעמיים",
+      "summary": "העיתונאי אנטואן טריקולה מסכם את השנה של קלאודיה ינסן מארגנטינה, בת 21, מקום 10 בעולם. ב-2026 היא ניצחה פעמיים כל אחד משלושת הזוגות הטובים בעולם. היא זכתה עם תמרה איקרדו בבורדו P2. אבל היא הפסידה 16 מתוך 21 רבעי גמר. לדעת הכותב, זו הסיבה שהיא עלתה רק מקום אחד בדירוג השנה.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/retro-2026-n10-claudia-jensen-la-n10-mondiale-qui-a-battu-deux-fois-chacune-des-trois-meilleures-paires-du-monde/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-forcin-joris-fip-silver-caen-2026-12-23",
+      "publishedAt": "2026-12-23T12:37:21Z",
+      "category": "world",
+      "title": "🇫🇷 סגני אלופי צרפת חוזרים לשחק יחד בקאן שבנורמנדי",
+      "summary": "מקסים פורסן ומקסים ז'וריס ישחקו יחד בטורניר FIP Silver בעיר קאן (Caen) בצרפת. ב-2026 הם הגיעו לגמר אליפות צרפת והפסידו. המטרה שלהם: להגיע לחצי הגמר. חצאי הגמר והגמר יהיו באולם גדול, והמארגנים מצפים ליותר מ-3,000 צופים. פורסן נולד באזור, ובטורניר הקודם הוא הפסיד ברבע הגמר.",
+      "source": {
+        "name": "Padel Magazine – מאסיאו זרהאט",
+        "url": "https://padelmagazine.fr/fip-silver-caen-maxime-forcin-et-maxime-joris-reunis-apres-leur-superbe-parcours-aux-championnats-de-france/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-analistaspadel-friendship-popularity-2026-12-23",
       "publishedAt": "2026-12-23T12:18:52Z",
@@ -12,6 +36,18 @@
         "name": "AnalistasPadel – מרתה פסקואל",
         "url": "https://www.analistaspadel.com/popularidad-del-padel/",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-retro-tello-2026-12-23",
+      "publishedAt": "2026-12-23T11:17:00Z",
+      "category": "opinion",
+      "title": "⏳ Padel Magazine: טייו חיכה 1,302 ימים לתואר",
+      "summary": "העיתונאי אנטואן טריקולה מסכם את השנה של חואן טייו, מקום 15 בעולם. ביוני הוא זכה עם מקסי ארסה ב-FIP Platinum בפורטוגל. זה היה התואר הראשון שלו מאז נובמבר 2022. באוקטובר הם הגיעו לגמר המייג'ור בכווית והפסידו לקואייו/טאפיה. לדעת הכותב, הבעיה של טייו היא יציבות: שבוע אחד בכווית נתן לו יותר מ-30% מהנקודות.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/retro-2026-n15-juan-tello-1-302-jours-sans-titre-et-quatre-ans-pour-retrouver-une-finale-de-major/",
+        "lang": "צרפתית"
       }
     },
     {
@@ -58,6 +94,18 @@
       }
     },
     {
+      "id": "opinion-padelmagazine-coello-partners-2026-12-23",
+      "publishedAt": "2026-12-23T10:07:00Z",
+      "category": "opinion",
+      "title": "👑 Padel Magazine: בלה עזר לקואייו להגיע לפסגה",
+      "summary": "העיתונאי מאסיאו זרהאט כותב על השותפים של ארטורו קואייו. קואייו התחיל בסבב המקצועי ב-2017, בגיל 15. ב-2022 הוא זכה בארבעה תארים עם פרננדו בלאסטגין (\"בלה\"). מ-2023 הוא משחק עם אגוסטין טאפיה, והם סיימו ארבע עונות ברצף במקום 1. לדעת הכותב, טאפיה הוא השותף הטוב ביותר לפי התוצאות, אבל אולי בלאסטגין השפיע עליו יותר מכולם.",
+      "source": {
+        "name": "Padel Magazine – מאסיאו זרהאט",
+        "url": "https://padelmagazine.fr/dalberto-rea-a-agustin-tapia-avec-qui-arturo-coello-sest-construit-pour-devenir-numero-un-mondial/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "world-padeladdict-goni-winners-per-match-2026-12-23",
       "publishedAt": "2026-12-23T09:01:23Z",
       "category": "world",
@@ -79,6 +127,30 @@
         "name": "Padel Addict – אדריאנה דיאס פרס",
         "url": "https://www.padeladdict.com/estadisticas-premier-padel-2026-premios/",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fonteny-boronad-leave-academy-2026-12-23",
+      "publishedAt": "2026-12-23T08:22:00Z",
+      "category": "world",
+      "title": "👋 שני צעירים מצרפת עוזבים את האקדמיה שלהם",
+      "summary": "טימאו פונטני ויואן בורונאד עוזבים את האקדמיה My Center בפאלאבס שבצרפת. הם התאמנו שם יחד כמעט שנתיים. הם הודיעו על כך ברשתות החברתיות והודו למאמנים. בינואר הם עוד ישחקו עם המועדון בליגה הצרפתית. הם עדיין לא אמרו איפה יתאמנו ב-2027.",
+      "source": {
+        "name": "Padel Magazine – מאסיאו זרהאט",
+        "url": "https://padelmagazine.fr/timeo-fonteny-et-yoan-boronad-quittent-la-my-center-academy-une-page-se-tourne-pour-les-deux-espoirs-francais/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-devaux-fip-silver-caen-2026-12-23",
+      "publishedAt": "2026-12-23T08:08:00Z",
+      "category": "opinion",
+      "title": "💬 מארגן טורניר בצרפת: פאדל לא צריך להיות שקט",
+      "summary": "ז'ימי דבו, ממארגני FIP Silver בעיר קאן (Caen) בצרפת, התראיין ל-Padel Magazine. לדעתו, פאדל לא צריך להיות שקט כמו טניס. הוא רוצה שהטורניר יהיה מהמובילים בצרפת, ואולי באירופה, ברמה הזאת. בשנה שעברה באו כ-2,500 צופים לחצאי הגמר ולגמר. ליד הטורניר יש גם תחרויות לחובבים, עם יותר מ-100 זוגות.",
+      "source": {
+        "name": "Padel Magazine – מאסיאו זרהאט",
+        "url": "https://padelmagazine.fr/fip-silver-de-caen-jimmy-devaux-les-francais-savent-que-cest-un-tournoi-interessant-a-jouer-dans-de-bonnes-conditions/",
+        "lang": "צרפתית"
       }
     },
     {
@@ -180,30 +252,6 @@
       }
     },
     {
-      "id": "world-padelreview-courtois-kru-padel-hexagon-2026-12-22",
-      "publishedAt": "2026-12-22T13:00:57Z",
-      "category": "world",
-      "title": "🧤 השוער טיבו קורטואה נכנס לפאדל עם אגוארו",
-      "summary": "שוער הכדורגל טיבו קורטואה הוא עכשיו שותף בבעלות על קבוצת הפאדל KRÜ. את הקבוצה הקים סרחיו 'קון' אגוארו. KRÜ זכתה ב-Hexagon Cup ב-2025 והפסידה בגמר 2026 לקבוצה של אנדי מארי. ב-2027 ישחקו בה אוגסבורגר וליבאק, וגם קלאודיה ינסן וראקל אאוחניו. מה הלאה: הטורניר הראשון במדריד, 21–24.1.2027.",
-      "source": {
-        "name": "PadelReview",
-        "url": "https://padelreview.es/hexagon-world-series/courtois-kun-aguero-copropietario-kru-padel-hexagon-world-series/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "calendar-padelmagazine-fip-platinum-lyon-2027-2026-12-22",
-      "publishedAt": "2026-12-22T12:52:00Z",
-      "category": "calendar",
-      "title": "🇫🇷 FIP Platinum ליון 2027: כנראה באוקטובר",
-      "summary": "לפי Padel Magazine, הטורניר בליון יהיה כנראה ב-11–17.10.2027. ה-FIP עוד לא אישר את התאריך. ההערכה מבוססת על שבוע פנוי בלוח של פרמייר פאדל, מיד אחרי מילאנו. ב-2026 זכו בליון פראן גררו/חבייר לאל אצל הגברים, וביאטריס קלדרה/כרמן גואנגה אצל הנשים. כ-9,700 צופים הגיעו לטורניר.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-platinum-lyon-2027-la-piste-du-11-au-17-octobre-se-precise-avec-le-calendrier-premier-padel/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-aguirre-rubini-tactics-2026-12-22",
       "publishedAt": "2026-12-22T12:48:00Z",
       "category": "opinion",
@@ -285,30 +333,6 @@
         "name": "Padel Magazine (על פודקאסט Bullpadel)",
         "url": "https://padelmagazine.fr/bea-gonzalez-si-je-deviens-numero-un-mondiale-ce-sera-un-soulagement/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-bea-gonzalez-numero-1-2026-12-21",
-      "publishedAt": "2026-12-21T14:12:01Z",
-      "category": "opinion",
-      "title": "👑 Padel Addict: ביאה גונסלס עוד לא הייתה מספר 1 – האם 2027 השנה?",
-      "summary": "ב-Padel Addict (אדריאנה דיאס פרס) כותבים: לביאה גונסלס יש 30 תארים, אבל היא אף פעם לא הייתה מספר 1 בעולם. הדירוג הכי טוב שלה הוא מקום 3. ב-2026 היא זכתה ב-8 תארים עם פאולה חוסמריה – יותר מכל שחקנית אחרת. היא מסיימת את השנה עם 14,080 נקודות, 750 פחות מג'מה טריאי. לדעת הכתבה, 2027 היא הזדמנות: טריאי וברעה חוזרות מפציעות, והרבה זוגות מתחלפים. מה הלאה: לפי הדיווחים, השותפה הבאה שלה תהיה אנדראה אוסטרו, אבל זה עוד לא רשמי.",
-      "source": {
-        "name": "Padel Addict – אדריאנה דיאס פרס",
-        "url": "https://www.padeladdict.com/bea-gonzalez-numero-1/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-mundodeportivo-fip-brisbane-2032-2026-12-21",
-      "publishedAt": "2026-12-21T12:37:12Z",
-      "category": "opinion",
-      "title": "🏅 FIP: החלום האולימפי של הפאדל עדיין חי",
-      "summary": "הפאדל לא נמצא ברשימה הראשונה של הענפים לאולימפיאדת בריסביין 2032. אבל ההתאחדות הבינלאומית (FIP) אומרת: השאיפה שלנו לא השתנתה. לדברי FIP, הרשימה עסקה רק בענפים שכבר היו באולימפיאדות האחרונות. מה הלאה: המארגנים באוסטרליה יציעו 4 ענפים נוספים, ו-FIP מקווה שהפאדל יהיה אחד מהם.",
-      "source": {
-        "name": "Mundo Deportivo (על הודעה של FIP)",
-        "url": "https://www.mundodeportivo.com/padel/20261221/1004265606/sueno-olimpico-padel-sigue-pie-fip-desvela-debe-pasar-brisbane-2032.html",
-        "lang": "ספרדית"
       }
     },
     {
