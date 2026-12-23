@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-23T09:32:16Z",
+  "updatedAt": "2026-12-23T12:33:06Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-analistaspadel-friendship-popularity-2026-12-23",
+      "publishedAt": "2026-12-23T12:18:52Z",
+      "category": "opinion",
+      "title": "🤝 AnalistasPadel: אנשים משחקים פאדל בגלל החברים",
+      "summary": "מרתה פסקואל כותבת באתר AnalistasPadel: הקשר בין אנשים הוא חלק גדול מההצלחה של הפאדל. במחקר מ-2023, עם 104 שחקנים, החברות הייתה הסיבה הראשונה לשחק. לפי FIP, יש בעולם יותר מ-40 מיליון שחקנים, ופחות מ-3% מהם רשומים באיגוד. לדעתה, מועדונים צריכים להציע גם פעילות חברתית, ולא רק להשכיר מגרשים.",
+      "source": {
+        "name": "AnalistasPadel – מרתה פסקואל",
+        "url": "https://www.analistaspadel.com/popularidad-del-padel/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padeladdict-fip-tour-top-players-barred-2027-2026-12-23",
+      "publishedAt": "2026-12-23T10:46:41Z",
+      "category": "world",
+      "title": "🚫 ב-2027: שחקני הצמרת לא ישחקו בטורנירים קטנים",
+      "summary": "ב-2027 יש כללים חדשים ב-CUPRA FIP Tour. בטורניר FIP Gold אסור למקומות 1–4 בעולם לשחק. מקומות 5–16 יכולים לשחק רק עם כרטיס הזמנה (wildcard). ב-FIP Silver אסור ל-24 הגברים הראשונים ול-20 הנשים הראשונות, וב-FIP Bronze ל-50 הגברים ול-40 הנשים. למה זה חשוב: שחקנים בדירוג נמוך יקבלו יותר הזדמנויות.",
+      "source": {
+        "name": "Padel Addict – אדריאנה דיאס פרס",
+        "url": "https://www.padeladdict.com/nuevas-normas-premier-padel-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padeladdict-ranking-points-rules-2027-2026-12-23",
+      "publishedAt": "2026-12-23T10:46:41Z",
+      "category": "world",
+      "title": "📈 הדירוג משתנה ב-2027: יותר נקודות בסיבובים הראשונים",
+      "summary": "ב-2027 ייספרו לדירוג העולמי 21 טורנירים, ולא 22. מי שמפסיד מוקדם יקבל יותר נקודות. לדוגמה: רבע גמר במייג'ור ייתן 380 נקודות במקום 360, ורבע גמר ב-P1 ייתן 200 במקום 180. האלופים במייג'ור עדיין יקבלו 2,000 נקודות. הכללים אושרו כבר ביוני 2026 ברומא, ומתחילים בעונה החדשה.",
+      "source": {
+        "name": "Padel Addict – אדריאנה דיאס פרס",
+        "url": "https://www.padeladdict.com/nuevas-normas-premier-padel-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-elneverazo-delfi-brea-olimpia-2026-12-23",
+      "publishedAt": "2026-12-23T10:29:04Z",
+      "category": "world",
+      "title": "🏆 דלפי ברעה גברה על טאפיה וזכתה בפרס בארגנטינה",
+      "summary": "דלפי ברעה זכתה בפרס 'אולימפיה דה פלאטה' 2026 בפאדל. זה פרס של עיתונאי הספורט בבואנוס איירס, והיא זוכה בו בפעם הראשונה. גם אגוסטין טאפיה, הזוכה הקודם, ופדה צ'ינגוטו היו מועמדים. ב-2026 ברעה זכתה ב-7 תארים בפרמייר פאדל, וגם במייג'ורים ברומא ובכווית. היא סיימה את השנה במקום 1 בעולם, יחד עם ג'מה טריאי.",
+      "profile": {
+        "icon": "🏆",
+        "flag": "🇦🇷",
+        "name": "דלפי ברעה",
+        "line": "שחקנית הפאדל של השנה בארגנטינה",
+        "stat": "7 תארים ב-2026"
+      },
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/delfi-brea-gana-el-olimpia-de-plata-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padeladdict-goni-winners-per-match-2026-12-23",
       "publishedAt": "2026-12-23T09:01:23Z",
@@ -161,66 +216,6 @@
       }
     },
     {
-      "id": "world-ginobili-buenos-aires-p1-2027-2026-12-22",
-      "publishedAt": "2026-12-22T12:16:34Z",
-      "category": "world",
-      "title": "🏀 אגדת ה-NBA מאנו ג'ינובילי נכנס לפאדל",
-      "summary": "מאנו ג'ינובילי זכה 4 פעמים באליפות ה-NBA עם סן אנטוניו. עכשיו הוא יהיה היזם של טורניר הפאדל בואנוס איירס P1. זה הסכם לכמה שנים, והוא מתחיל ב-2027. גם מרטין חאיטה, לשעבר מספר 10 בעולם בטניס, יעבוד על הפקת הטורניר. מה הלאה: הטורניר יהיה ב-10–16.5.2027, בפארק רוקה.",
-      "source": {
-        "name": "Infobae / EFE (פרטים נוספים: Padel Addict)",
-        "url": "https://www.infobae.com/america/agencias/2026/12/22/premier-padel-abrira-curso-en-abu-dabi-y-ginobili-se-estrenara-de-promotor-en-buenos-aires/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "calendar-premier-padel-2027-official-2026-12-22",
-      "publishedAt": "2026-12-22T11:57:47Z",
-      "category": "calendar",
-      "title": "📅 רשמי: לוח פרמייר פאדל 2027 – 24 טורנירים",
-      "summary": "פרמייר פאדל ו-FIP פרסמו את לוח השנה של 2027. העונה מתחילה באבו דאבי ב-15–21.2, במקום ריאד. גם מינכן ודרבן הן ערים חדשות בסבב. 4 המייג'ורים: קטאר (5–10.4), איטליה (31.5–6.6), פריז (6–12.9) ומקסיקו (22–28.11). הפיינלס יהיו בברצלונה ב-6–12.12, ומונדיאל הזוגות בכווית ב-1–7.11.",
-      "source": {
-        "name": "Padel Addict – אנחל גונסלס",
-        "url": "https://www.padeladdict.com/calendario-premier-padel-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-munich-p2-sap-garden-11000-2026-12-22",
-      "publishedAt": "2026-12-22T11:57:47Z",
-      "category": "world",
-      "title": "🎯 המספר של היום: 11,000 מקומות במינכן",
-      "summary": "הטורניר של פרמייר פאדל בגרמניה עובר מדיסלדורף למינכן. הוא יהיה באולם SAP Garden, עם מקום לכ-11,000 צופים. עד עכשיו היו בטורניר בגרמניה כ-3,000 מקומות. מה הלאה: מינכן P2 יהיה ב-19–25.7.2027.",
-      "source": {
-        "name": "Padel Addict – אנחל גונסלס",
-        "url": "https://www.padeladdict.com/calendario-premier-padel-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-premier-padel-2026-810000-spectators-2026-12-22",
-      "publishedAt": "2026-12-22T11:57:47Z",
-      "category": "world",
-      "title": "🏟️ המספר של היום: 810,000 צופים בפרמייר פאדל",
-      "summary": "כ-810,000 צופים הגיעו לטורנירים של פרמייר פאדל ב-2026. אלה 95,000 צופים יותר מאשר ב-2025. כך כותב אתר Padel Addict בכתבה על לוח השנה החדש. מה הלאה: ב-2027 יהיו בסבב 24 טורנירים, והראשון יהיה באבו דאבי ב-15–21.2.",
-      "source": {
-        "name": "Padel Addict – אנחל גונסלס",
-        "url": "https://www.padeladdict.com/calendario-premier-padel-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-european-games-medals-intercontinental-2027-2026-12-22",
-      "publishedAt": "2026-12-22T11:09:00Z",
-      "category": "world",
-      "title": "🥇 ב-2027 משחקים פאדל גם על מדליות",
-      "summary": "הפאדל יהיה ענף עם מדליות במשחקי אירופה באיסטנבול ובמשחקי אפריקה בקהיר. כך כותב אתר PadelSpain בכתבה על לוח 2027. בשנה הזאת יהיה גם טורניר נבחרות חדש: FIP Intercontinental Cup. הוא יהיה בפורטוגל, בחודש מאי.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/837020/la-temporada-2027-de-premier-padel-ya-esta-aqui-el-calendario-es-oficial-con-grandes-novedades/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-retro-arce-2026-12-22",
       "publishedAt": "2026-12-22T10:00:00Z",
       "category": "opinion",
@@ -313,54 +308,6 @@
       "source": {
         "name": "Mundo Deportivo (על הודעה של FIP)",
         "url": "https://www.mundodeportivo.com/padel/20261221/1004265606/sueno-olimpico-padel-sigue-pie-fip-desvela-debe-pasar-brisbane-2032.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-coello-marca-few-more-years-2026-12-21",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "category": "opinion",
-      "title": "😮 קואייו בן 24: \"לא רואה את עצמי משחק עוד הרבה שנים\"",
-      "summary": "ארטורו קואייו אמר בראיון לעיתון MARCA שהוא לא מתכנן קריירה ארוכה מאוד. לדבריו, הוא יפסיק כשירגיש שהוא כבר לא מספיק תחרותי. הוא אמר שעם טאפיה לא היה אף ריב רציני, והודה שגלאן/צ'ינגוטו היו לפעמים טובים מהם ב-2026. המטרה שלו: להיות שחקן הפאדל הספרדי הטוב בהיסטוריה.",
-      "source": {
-        "name": "Padel Magazine – בנז'מן דופוי (על ראיון ב-MARCA)",
-        "url": "https://padel-magazine.co.uk/Arturo-Coello--I-don%27t-see-myself-playing-for-many-more-years./",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-retro-bergamini-2026-12-21",
-      "publishedAt": "2026-12-21T11:44:00Z",
-      "category": "opinion",
-      "title": "📉 Padel Magazine: ברגמיני התעורר מאוחר מדי ב-2026",
-      "summary": "לפי אנטואן טריקולה ב-Padel Magazine, לוקאס ברגמיני סיים את 2026 במקום 17 בעולם (3,615 נקודות). הוא החליף 4 שותפים במהלך העונה. בפרמייר פאדל: 23 ניצחונות ו-20 הפסדים, בלי תואר. רוב הנקודות שלו (בערך 51%) הגיעו רק מסוף אוקטובר, ולכן הוא החמיץ את הפיינלס ב-75 נקודות בלבד.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padel-magazine.co.uk/Retro-2026-n17-Lucas-Bergamini-The-awakening-has-arrived-too-late/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-balance-premier-padel-2026-2026-12-21",
-      "publishedAt": "2026-12-21T11:02:37Z",
-      "category": "opinion",
-      "title": "📊 Padel Addict: 2026 – עונה בשתי מהירויות",
-      "summary": "בסיכום העונה של Padel Addict, אנחל גונסלס כותב שאצל הגברים הייתה שליטה של זוג אחד. טאפיה/קואייו זכו ב-14 תארים ובכל 4 המייג'ורים, עם 89 ניצחונות ו-8 הפסדים. אצל הנשים 5 זוגות זכו בתארים, והמקום הראשון הוכרע רק באקפולקו. לדעתו הבעיה הגדולה היא לוח שנה עמוס מדי, עם 24 טורנירים.",
-      "source": {
-        "name": "Padel Addict – אנחל גונסלס",
-        "url": "https://www.padeladdict.com/premier-padel-2026-balance-temporada/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelreview-madrid-top-300-2026-12-21",
-      "publishedAt": "2026-12-21T11:00:00Z",
-      "category": "opinion",
-      "title": "📍 PadelReview: 43 שחקנים ב-300 הראשונים באים ממדריד",
-      "summary": "אימנול קאנו מנתח באתר PadelReview נתונים מדוח הפאדל העולמי של FIP. הוא קורא למדריד \"המפעל\" של שחקני הצמרת: 24 גברים ו-19 נשים. אחריה ברצלונה עם 20 ומלאגה עם 17. רומא היא העיר הראשונה מחוץ לספרד, עם 8 שחקנים. עוד נתון: כמעט שליש מ-300 הראשונים הם מתחת לגיל 25.",
-      "source": {
-        "name": "PadelReview – אימנול קאנו",
-        "url": "https://padelreview.es/actualidad/madrid-fabrica-jugadores-top-300-curiosidades-ranking-fip/",
         "lang": "ספרדית"
       }
     },
