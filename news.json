@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-23T14:33:08Z",
+  "updatedAt": "2026-12-23T16:34:06Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-brest-fip-gold-2027-2026-12-23",
+      "publishedAt": "2026-12-23T16:02:43Z",
+      "category": "world",
+      "title": "🎾 מארגני טורניר טניס בצרפת עוברים גם לפאדל",
+      "summary": "העיר ברסט בצרפת תארח טורניר FIP Gold ב-4–9 במאי 2027. זו הפעם הראשונה שטורניר כזה מגיע לחבל ברטאן. המארגנים מנהלים גם טורניר טניס מקצועי בעיר. באוקטובר באו אליו יותר מ-24,000 צופים. למה זה חשוב: FIP Gold הוא הדרגה השנייה בגובהה בסבב FIP, אחרי FIP Platinum.",
+      "source": {
+        "name": "Padel Magazine (הודעה לעיתונות)",
+        "url": "https://padelmagazine.fr/apres-le-tennis-les-organisateurs-de-lopen-de-brest-se-lancent-dans-le-padel-international/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "calendar-padelmagazine-euro-2027-fip-dates-2026-12-23",
+      "publishedAt": "2026-12-23T16:01:42Z",
+      "category": "calendar",
+      "title": "📅 נקבעו התאריכים: אליפות אירופה 2027 בהולנד",
+      "summary": "אליפות אירופה בפאדל 2027 תהיה בהולנד. השלב הראשון: 7–10 במרץ. השלב השני: 11–13 במרץ. הנשים ישחקו בזוולה והגברים בדרונטן. שמונה הנבחרות האחרונות ישחקו ב-7–11 ביולי באמסטרדם, בהאג ובארנהם. עוד תאריכים: אליפות העולם לזוגות בכווית, 1–7 בנובמבר. ב-FIP מתכננים גם שישה טורנירי Platinum, אבל הרשימה עדיין לא סופית.",
+      "source": {
+        "name": "Padel Magazine (הודעה לעיתונות)",
+        "url": "https://padelmagazine.fr/calendrier-fip-2027-les-dates-de-leuro-devoilees-lyon-se-precise-et-six-fip-platinum-envisages/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-retro-jensen-2026-12-23",
       "publishedAt": "2026-12-23T13:13:00Z",
@@ -106,6 +130,18 @@
       }
     },
     {
+      "id": "opinion-padelmagazine-bea-gonzalez-throne-2027-2026-12-23",
+      "publishedAt": "2026-12-23T09:46:00Z",
+      "category": "opinion",
+      "title": "👑 Padel Magazine: ביאה גונסלס קרובה מתמיד למקום 1",
+      "summary": "העיתונאי מאסיאו זרהאט כותב: ב-2027 יש לביאה גונסלס הזדמנות גדולה. היא סיימה את 2026 במקום 3, רק 750 נקודות אחרי ג'מה טריאי. טריאי ודלפי ברעה פצועות, וצפוי שלא ישחקו בתחילת השנה. גונסלס זכתה ב-2026 בשמונה תארים עם פאולה חוסמריה. עכשיו הן נפרדות, וגונסלס צפויה לשחק עם אנדראה אוסטרו. לדעת הכותב, היריבות הקשות ביותר יהיו סאנצ'ס וחוסמריה.",
+      "source": {
+        "name": "Padel Magazine – מאסיאו זרהאט",
+        "url": "https://padelmagazine.fr/bea-gonzalez-plus-proche-que-jamais-du-trone-mondial-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "world-padeladdict-goni-winners-per-match-2026-12-23",
       "publishedAt": "2026-12-23T09:01:23Z",
       "category": "world",
@@ -127,6 +163,18 @@
         "name": "Padel Addict – אדריאנה דיאס פרס",
         "url": "https://www.padeladdict.com/estadisticas-premier-padel-2026-premios/",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-courtois-kru-padel-2026-12-23",
+      "publishedAt": "2026-12-23T08:43:00Z",
+      "category": "world",
+      "title": "🧤 שוער ריאל מדריד קורטואה נכנס לפאדל",
+      "summary": "טיבו קורטואה, השוער של ריאל מדריד, הוא עכשיו שותף בקבוצת הפאדל KRÜ Padel. את הקבוצה הקים הכדורגלן לשעבר סרחיו 'קון' אגוארו. היא זכתה ב-Hexagon Cup ב-2025 והפסידה בגמר ב-2026. ב-2027 ישחקו בה אוגסבורגר, ליבאק, קלאודיה ינסן וראקל אאוחניו. מה הלאה: הטורניר הראשון יהיה במדריד, 21–24 בינואר.",
+      "source": {
+        "name": "Padel Magazine – מאסיאו זרהאט",
+        "url": "https://padelmagazine.fr/thibaut-courtois-rejoint-sergio-aguero-a-la-tete-de-kru-padel/",
+        "lang": "צרפתית"
       }
     },
     {
@@ -321,18 +369,6 @@
         "name": "Actu Padel",
         "url": "https://actu-padel.com/es/lebron-augsburger-premios-diciembre-2026/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-bullpadel-podcast-bea-gonzalez-relief-2026-12-21",
-      "publishedAt": "2026-12-21T15:08:28Z",
-      "category": "opinion",
-      "title": "💬 ביאה גונסלס: מקום 1 יהיה בשבילי הקלה, לא שמחה",
-      "summary": "ביאה גונסלס דיברה בפודקאסט של Bullpadel עם העיתונאי נאצ'ו פלנסיה. היא אומרת שמגיל 14 אומרים לה שתהיה מספר 1, וזה הפך לחובה. אם תגיע לפסגה, היא תרגיש בעיקר הקלה. היא רוצה להיות שלמה עם עצמה גם אם זה לא יקרה. באתר Analistas Pádel מוסיפים: היא לא מתחרטת שהתחילה צעירה, אבל חסרים לה חיי יום-יום עם המשפחה והחברים.",
-      "source": {
-        "name": "Padel Magazine (על פודקאסט Bullpadel)",
-        "url": "https://padelmagazine.fr/bea-gonzalez-si-je-deviens-numero-un-mondiale-ce-sera-un-soulagement/",
-        "lang": "צרפתית"
       }
     },
     {
