@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-23T03:32:40Z",
+  "updatedAt": "2026-12-23T07:32:30Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-rafa-nadal-academy-tour-4000-players-2026-12-23",
+      "publishedAt": "2026-12-23T05:30:37Z",
+      "category": "world",
+      "title": "🎾 4,000 שחקנים חובבים בסבב הפאדל של רפא נדאל",
+      "summary": "סבב הפאדל לחובבים של האקדמיה של רפא נדאל סיים את עונת 2026 במיורקה. השתתפו בו 4,000 שחקנים, ב-28 טורנירים ב-6 מדינות. ארבע מדינות הצטרפו השנה: ארה\"ב, פולין, בריטניה וגרמניה. בסבב משחקים בקבוצות, כמו ב-Hexagon Cup. הוא גם מועמד לפרס 'סבב החובבים הטוב ביותר' ב-World Padel Awards.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-amateur/837034/el-rafa-nadal-academy-padel-tour-cierra-su-temporada-mas-internacional-con-4-000-participantes-en-seis-paises/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "results-fip-promises-finals-asia-doha-2026-12-23",
+      "publishedAt": "2026-12-23T05:15:40Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 מהפך בדוחא: אליאפעי ולג'מי אלופים עד גיל 14",
+      "summary": "נוואף אליאפעי מקטאר ואליאס לג'מי מקנדה הפסידו במערכה הראשונה בגמר, ואז ניצחו 5-7, 6-2, 10-7. זה היה בגמר הנוער של אסיה (FIP Promises) בדוחא. עד גיל 12 זכו אחמד ג'וואד וסייד מוחמד דאוד עלי מפקיסטן, בלי להפסיד אף מערכה בטורניר. עד גיל 18 זכו חסן עאדל ואלי מקטאר ומוחמד אלחמאמי ממצרים. כך הסתיימה עונת הנוער של 2026.",
+      "matches": [
+        {
+          "winner": "ואלי/אלחמאמי (עד גיל 18)",
+          "loser": "קבאזארד/מיוף",
+          "score": "6-2, 6-4"
+        },
+        {
+          "winner": "אליאפעי/לג'מי (עד גיל 14)",
+          "loser": "אלהאשמי/נסאר",
+          "score": "5-7, 6-2, 10-7"
+        },
+        {
+          "winner": "ג'וואד/דאוד עלי (עד גיל 12)",
+          "loser": "ביירמי/אסקיבל",
+          "score": "6-0, 6-1"
+        }
+      ],
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-internacional/837043/doha-corona-a-las-parejas-campeonas-de-las-fip-promises-continental-finals-asia/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelreview-women-winners-top25-2026-12-22",
       "publishedAt": "2026-12-22T19:44:26Z",
@@ -203,26 +245,6 @@
       }
     },
     {
-      "id": "results-fip-promises-finals-oeiras-doha-2026-12-22",
-      "publishedAt": "2026-12-22T07:44:13Z",
-      "category": "results",
-      "gender": "both",
-      "title": "👨👩 כוכבי העתיד: אלה אלופי הנוער של FIP Promises",
-      "summary": "עונת הנוער של FIP הסתיימה בשני גמרים: אירופה באויראס (פורטוגל) ב-20.12, ואסיה בדוחא (קטאר) ב-21.12. באירופה בלטו צעירים מספרד. עד גיל 18 זכו חבייר בולומאר/איסאן ראנרה אצל הבנים, ואריקה מסה/אליה פונס אצל הבנות. בדוחא, עד גיל 18, זכו חסן עאדל ואלי מקטאר ומוחמד אלחמאמי ממצרים. ואלי כבר שיחק בנובמבר במונדיאל הבוגרים עם נבחרת קטאר.",
-      "matches": [
-        {
-          "winner": "ואלי/אלחמאמי",
-          "loser": "קבאזארד/מיוף",
-          "score": "6-2, 6-4"
-        }
-      ],
-      "source": {
-        "name": "PadelStar – ראול ד. מרטין",
-        "url": "https://padelstar.es/noticias-padel/fip-promises-finales-2026-oeiras-doha-resultados/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelspain-paquito-navarro-jon-sanz-hexagon-2026-12-22",
       "publishedAt": "2026-12-22T07:00:10Z",
       "category": "opinion",
@@ -231,42 +253,6 @@
       "source": {
         "name": "PadelSpain",
         "url": "https://www.padelspain.net/entrevistas/836999/paquito-navarro-jon-es-un-zurdito-que-me-viene-muy-bien-asi-que-daremos-guerra-en-la-hexagon/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-pwpa-2026-innovation-nominees-2026-12-22",
-      "publishedAt": "2026-12-22T06:55:18Z",
-      "category": "world",
-      "title": "💡 כדור ממוחזר ומשחק מחשב: 5 מועמדים לפרס החדשנות",
-      "summary": "אתר PadelSpain הציג חמישה מועמדים בתחום הטכנולוגיה והחדשנות בפרסי הפאדל שלו לשנת 2026. TacticBo הוא לוח דיגיטלי למאמנים, ונבחרת ספרד השתמשה בו במונדיאל. Renewaball הוא כדור שעשוי מכדורים ישנים. Winset Method מנתח סרטונים של משחקים. Padel Manager 27 הוא משחק מחשב על ניהול אקדמיה. המועמד החמישי הוא מערכת של NOX, שמפחיתה רעידות במחבט.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/sin-categoria/837007/evolucion-tecnologia-e-innovacion-las-claves-de-los-cinco-nominados-en-los-pwpa-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-rubini-tolito-aguirre-2027-2026-12-22",
-      "publishedAt": "2026-12-22T06:10:29Z",
-      "category": "world",
-      "title": "🆕 זוג ארגנטינאי חדש ל-2027: רוביני ו'טוליטו' אגירה",
-      "summary": "חואני רוביני ו'טוליטו' אגירה ישחקו יחד ב-2027. רוביני בן 20, שחקן שמאלי, וכבר זכה בטורניר FIP Gold בסן לואיס. אגירה בן 28. ב-2026 הוא זכה בשני טורנירי FIP Silver והגיע לחצי הגמר של Premier Padel בקנקון. מה הלאה: אגירה יחזור לשחק בצד שמאל של המגרש, כדי לפנות את צד ימין לרוביני.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/837003/juani-rubini-y-tolito-aguirre-una-clara-apuesta-por-el-talento-y-el-crecimiento-conjunto/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-eleven-eleven-hexagon-claudia-garrido-2026-12-22",
-      "publishedAt": "2026-12-22T05:00:07Z",
-      "category": "world",
-      "title": "🎬 הקבוצה של אווה לונגוריה מוכנה: קלאודיה פרננדס מצטרפת",
-      "summary": "השחקנית אווה לונגוריה היא הבעלים של קבוצת הפאדל Eleven Eleven. עכשיו ידועים ארבעת השחקנים לעונת Hexagon World Series. הנשים: קלאודיה פרננדס (מקום 7 בעולם) ואלחנדרה אלונסו (מקום 14). הגברים: חאבי גארידו (מקום 27) וחואני דה פסקואל (מקום 35). מה הלאה: הטורניר הראשון במדריד, 21–24.1.2027.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/836976/eleven-eleven-presenta-su-equipo-para-la-hexagon-world-series-con-claudia-fernandez-y-javi-garrido-al-frente/",
         "lang": "ספרדית"
       }
     },
@@ -461,7 +447,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-23T03:32:40Z",
+    "checkedAt": "2026-12-23T07:32:30Z",
     "men": [
       {
         "rank": 1,
