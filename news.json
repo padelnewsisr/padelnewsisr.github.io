@@ -1,7 +1,54 @@
 {
-  "updatedAt": "2026-12-24T14:32:12Z",
+  "updatedAt": "2026-12-24T16:33:14Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-araujo-retro-2026-12-24",
+      "publishedAt": "2026-12-24T15:51:00Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 😮 Padel Magazine: אחרי הפרידה, פרננדס ניצחה את אראוז'ו 4 פעמים",
+      "summary": "סופיה אראוז'ו וקלאודיה פרננדס היו זוג עד יולי 2026. אחר כך אראוז'ו שיחקה עם מרתה אורטגה, ופרננדס עם מרטינה קלבו. שני הזוגות נפגשו 4 פעמים ברבע גמר. פרננדס וקלבו ניצחו בכל המשחקים, ואראוז'ו ואורטגה לקחו רק 10 משחקונים בסך הכול. העיתונאי אנטואן טריקולה כותב: אראוז'ו סיימה במקום 9 בעולם, בלי תואר ב-2026. אולי היא תשחק ב-2027 עם קלאודיה ינסן, אבל אין עדיין אישור רשמי.",
+      "matches": [
+        {
+          "winner": "פרננדס/קלבו",
+          "loser": "אראוז'ו/אורטגה (מייג'ור מקסיקו)",
+          "score": "6-2, 6-1"
+        },
+        {
+          "winner": "פרננדס/קלבו",
+          "loser": "אראוז'ו/אורטגה (מייג'ור כווית)",
+          "score": "6-1, 6-0"
+        },
+        {
+          "winner": "פרננדס/קלבו",
+          "loser": "אראוז'ו/אורטגה (מילאנו P1)",
+          "score": "6-1, 6-2"
+        },
+        {
+          "winner": "פרננדס/קלבו",
+          "loser": "אראוז'ו/אורטגה (דיסלדורף P2)",
+          "score": "6-0, 6-3"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n9-sofia-araujo-une-saison-en-deux-temps-entre-claudia-fernandez-et-marta-ortega/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-mansart-dardaine-fip-silver-caen-2027",
+      "publishedAt": "2026-12-24T14:46:00Z",
+      "category": "world",
+      "title": "🇫🇷 מנסאר ודרדן ממשיכות יחד גם ב-2027",
+      "summary": "הצרפתיות קלרה מנסאר ומארי-אמלי דרדן ימשיכו לשחק יחד ב-2027. הן כבר נרשמו לטורניר FIP Silver בעיר קאן (Caen) בצרפת. מנסאר במקום 159 בעולם, ודרדן במקום 161. מה הלאה: הטורניר יהיה ב-18–23.1.2027, והפרסים הם 25,000 אירו.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/fip-silver-caen-une-premiere-paire-francaise-deja-inscrite-en-2017-et-pas-des-moindres-mansart-dardaine/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-fft-p500-2027-2026-12-24",
       "publishedAt": "2026-12-24T11:10:00Z",
@@ -136,30 +183,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-brest-fip-gold-2027-2026-12-23",
-      "publishedAt": "2026-12-23T16:02:43Z",
-      "category": "world",
-      "title": "🎾 מארגני טורניר טניס בצרפת עוברים גם לפאדל",
-      "summary": "העיר ברסט בצרפת תארח טורניר FIP Gold ב-4–9 במאי 2027. זו הפעם הראשונה שטורניר כזה מגיע לחבל ברטאן. המארגנים מנהלים גם טורניר טניס מקצועי בעיר. באוקטובר באו אליו יותר מ-24,000 צופים. למה זה חשוב: FIP Gold הוא הדרגה השנייה בגובהה בסבב FIP, אחרי FIP Platinum.",
-      "source": {
-        "name": "Padel Magazine (הודעה לעיתונות)",
-        "url": "https://padelmagazine.fr/apres-le-tennis-les-organisateurs-de-lopen-de-brest-se-lancent-dans-le-padel-international/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "calendar-padelmagazine-euro-2027-fip-dates-2026-12-23",
-      "publishedAt": "2026-12-23T16:01:42Z",
-      "category": "calendar",
-      "title": "📅 נקבעו התאריכים: אליפות אירופה 2027 בהולנד",
-      "summary": "אליפות אירופה בפאדל 2027 תהיה בהולנד. השלב הראשון: 7–10 במרץ. השלב השני: 11–13 במרץ. הנשים ישחקו בזוולה והגברים בדרונטן. שמונה הנבחרות האחרונות ישחקו ב-7–11 ביולי באמסטרדם, בהאג ובארנהם. עוד תאריכים: אליפות העולם לזוגות בכווית, 1–7 בנובמבר. ב-FIP מתכננים גם שישה טורנירי Platinum, אבל הרשימה עדיין לא סופית.",
-      "source": {
-        "name": "Padel Magazine (הודעה לעיתונות)",
-        "url": "https://padelmagazine.fr/calendrier-fip-2027-les-dates-de-leuro-devoilees-lyon-se-precise-et-six-fip-platinum-envisages/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazineit-bea-gonzalez-pressure-2026-12-23",
       "publishedAt": "2026-12-23T16:00:35Z",
       "category": "opinion",
@@ -172,18 +195,6 @@
       }
     },
     {
-      "id": "world-ultimahora-manacor-player-saved-2026-12-23",
-      "publishedAt": "2026-12-23T15:08:00Z",
-      "category": "world",
-      "title": "❤️ לב של שחקן פאדל הפסיק לפעום – והוא ניצל",
-      "summary": "זה קרה ביום שלישי באקדמיה של רפא נדאל במנאקור שבספרד. שחקן בן 57 קיבל דום לב באמצע משחק פאדל. מנהל המתקן התחיל מיד בעיסויי לב. שוטרים הגיעו עם דפיברילטור (מכשיר שנותן מכת חשמל ללב) ומצבו התייצב. הוא הועבר לבית חולים בפלמה, ואין עדיין מידע נוסף על מצבו. למה זה חשוב: המשטרה המקומית קוראת לכולם ללמוד החייאה.",
-      "source": {
-        "name": "Ultima Hora",
-        "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/23/2776097/salvan-vida-jugador-padel-sufrio-parada-cardiaca-academia-rafa-nadal-manacor.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-retro-jensen-2026-12-23",
       "publishedAt": "2026-12-23T13:13:00Z",
       "category": "opinion",
@@ -193,6 +204,18 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/retro-2026-n10-claudia-jensen-la-n10-mondiale-qui-a-battu-deux-fois-chacune-des-trois-meilleures-paires-du-monde/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-season-stats-goni-2026-12-23",
+      "publishedAt": "2026-12-23T12:48:04Z",
+      "category": "opinion",
+      "title": "💥 Padel Magazine: גוני ראשון בסמאשים – וגם בטעויות",
+      "summary": "איימר גוני עשה בממוצע 12.9 סמאשים מנצחים במשחק ב-2026. זה המספר הגבוה ביותר, לפני אלחנדרו גלאן עם 11.6. אבל גוני גם עשה הכי הרבה טעויות: 15 במשחק. לוקאס ברגמיני עשה הכי מעט טעויות: 6.2 במשחק. העיתונאי מאסאו זרהאט מסביר: קואייו וטאפיה כמעט לא מובילים בטבלאות, אבל זכו ב-14 תארים. לדעתו, הסוד שלהם הוא שהם משלימים זה את זה.",
+      "source": {
+        "name": "Padel Magazine (מאסאו זרהאט, נתוני Padel Intelligence)",
+        "url": "https://padel-magazine.co.uk/Premier-padel-2026%3A-Goni--king-of-the-smash%3B-Bergamini--model-of-consistency%3B-the-season%27s-key-statistics/",
+        "lang": "אנגלית"
       }
     },
     {
@@ -311,26 +334,6 @@
         "name": "Actu Padel",
         "url": "https://actu-padel.com/classement-fip-padel-progressions-2026/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelspain-lebron-augsburger-tactics-finals-2026-12-22",
-      "publishedAt": "2026-12-22T15:00:08Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "🔍 PadelSpain: כך לברון ואוגסבורגר ניצחו את מספר 1",
-      "summary": "לברון טעה פחות, ואוגסבורגר סיים יותר נקודות. כך מסביר המאמן דייגו סלינאס לופס באתר PadelSpain את הניצחון על טאפיה/קואייו בגמר העונה בברצלונה. הוא השווה בין המערכה השנייה לשלישית. הטעויות של לברון ירדו מ-6 ל-2. הנקודות של הזוג בסמאש עלו מ-22 ל-27. טאפיה וקואייו עשו 7 טעויות בכל אחת משתי המערכות, ולכן לדעתו השינוי בא מהמנצחים.",
-      "matches": [
-        {
-          "winner": "לברון/אוגסבורגר",
-          "loser": "טאפיה/קואייו",
-          "score": "7-5, 6-7, 7-6"
-        }
-      ],
-      "source": {
-        "name": "PadelSpain – ניתוח של דייגו סלינאס לופס",
-        "url": "https://www.padelspain.net/padel-profesional/836993/que-cambiaron-lebron-y-augsburger-para-ganar-a-tapia-y-coello-en-el-masters-final-de-barcelona/",
-        "lang": "ספרדית"
       }
     }
   ],
