@@ -1,7 +1,56 @@
 {
-  "updatedAt": "2026-12-24T09:32:03Z",
+  "updatedAt": "2026-12-24T12:32:19Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-fft-p500-2027-2026-12-24",
+      "publishedAt": "2026-12-24T11:10:00Z",
+      "category": "opinion",
+      "title": "🇫🇷 Padel Magazine: האם בצרפת יהיו פחות טורנירי P500?",
+      "summary": "מ-1.2.2027 יש בצרפת כלל חדש לטורנירי P500. כל גבר צריך להיות ב-8,000 הראשונים בדירוג הצרפתי, וכל אישה ב-3,000 הראשונות. גם שותף חזק לא יעזור לשחקן עם דירוג נמוך מדי. העיתונאי פרנק ביניסטי נותן דוגמה: באזור עם מעט שחקנים מתאימים, מספר הטורנירים יכול לרדת בחצי. זו דוגמה שלו, לא תחזית של ההתאחדות. לדעתו, אולי יהיו פחות טורנירים, אבל ברמה גבוהה יותר.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/la-nouvelle-reglementation-fft-pourrait-elle-faire-disparaitre-jusqua-50-des-p500/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-lebron-augsburger-vs-galan-chingotto-2026-12-24",
+      "publishedAt": "2026-12-24T09:58:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🔥 Padel Magazine: לברון ואוגסבורגר מסוכנים גם אחרי הפסד במערכה",
+      "summary": "לברון/אוגסבורגר וגלאן/צ'ינגוטו נפגשו 8 פעמים ב-2026. התוצאה: 4-4. בשלושה מארבעת הניצחונות שלהם, לברון ואוגסבורגר הפסידו קודם את המערכה הראשונה. במילאנו הם הפסידו 0-6 ואז ניצחו. העיתונאי אנטואן טריקולה מסביר: הם נשארים רגועים ומחכים לרגע הנכון להתקפה. לדעתו, הסבלנות יחד עם הכוח של אוגסבורגר יכולים להקשות על היריבים ב-2027.",
+      "matches": [
+        {
+          "winner": "לברון/אוגסבורגר",
+          "loser": "גלאן/צ'ינגוטו",
+          "score": "4-6, 6-4, 6-2"
+        },
+        {
+          "winner": "לברון/אוגסבורגר",
+          "loser": "גלאן/צ'ינגוטו",
+          "score": "0-6, 6-2, 6-2"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/milan-barcelone-quest-ce-que-lebron-augsburger-repetent-contre-galan-chingotto/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelhoy-tapia-coello-vs-galan-lebron-2026-12-24",
+      "publishedAt": "2026-12-24T09:23:32Z",
+      "category": "opinion",
+      "title": "👑 PadelHoy: טאפיה/קואייו עברו את גלאן/לברון במספרים",
+      "summary": "אתר PadelHoy השווה בין שני הזוגות ששלטו בפאדל. טאפיה/קואייו זכו ב-54 תארים וניצחו ב-92% מהמשחקים. גלאן/לברון זכו ב-33 תארים וניצחו ב-84%. רצף הניצחונות הארוך ביותר: 47 לטאפיה/קואייו, 18 לגלאן/לברון. אבל במשחקים ביניהם זה היה צמוד: 5 ניצחונות לטאפיה/קואייו ו-4 לגלאן/לברון. האתר מזכיר שמספרים לא מראים הכול, למשל פציעות.",
+      "source": {
+        "name": "PadelHoy",
+        "url": "https://padelhoy.es/torneos/tapia-coello-superan-galan-lebron-comparativa-dominio-padel-moderno/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-courchevel-padel-week-2026-12-24",
       "publishedAt": "2026-12-24T08:45:45Z",
@@ -205,49 +254,6 @@
       }
     },
     {
-      "id": "world-padeladdict-fip-tour-top-players-barred-2027-2026-12-23",
-      "publishedAt": "2026-12-23T10:46:41Z",
-      "category": "world",
-      "title": "🚫 ב-2027: שחקני הצמרת לא ישחקו בטורנירים קטנים",
-      "summary": "ב-2027 יש כללים חדשים ב-CUPRA FIP Tour. בטורניר FIP Gold אסור למקומות 1–4 בעולם לשחק. מקומות 5–16 יכולים לשחק רק עם כרטיס הזמנה (wildcard). ב-FIP Silver אסור ל-24 הגברים הראשונים ול-20 הנשים הראשונות, וב-FIP Bronze ל-50 הגברים ול-40 הנשים. למה זה חשוב: שחקנים בדירוג נמוך יקבלו יותר הזדמנויות.",
-      "source": {
-        "name": "Padel Addict – אדריאנה דיאס פרס",
-        "url": "https://www.padeladdict.com/nuevas-normas-premier-padel-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padeladdict-ranking-points-rules-2027-2026-12-23",
-      "publishedAt": "2026-12-23T10:46:41Z",
-      "category": "world",
-      "title": "📈 הדירוג משתנה ב-2027: יותר נקודות בסיבובים הראשונים",
-      "summary": "ב-2027 ייספרו לדירוג העולמי 21 טורנירים, ולא 22. מי שמפסיד מוקדם יקבל יותר נקודות. לדוגמה: רבע גמר במייג'ור ייתן 380 נקודות במקום 360, ורבע גמר ב-P1 ייתן 200 במקום 180. האלופים במייג'ור עדיין יקבלו 2,000 נקודות. הכללים אושרו כבר ביוני 2026 ברומא, ומתחילים בעונה החדשה.",
-      "source": {
-        "name": "Padel Addict – אדריאנה דיאס פרס",
-        "url": "https://www.padeladdict.com/nuevas-normas-premier-padel-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-elneverazo-delfi-brea-olimpia-2026-12-23",
-      "publishedAt": "2026-12-23T10:29:04Z",
-      "category": "world",
-      "title": "🏆 דלפי ברעה גברה על טאפיה וזכתה בפרס בארגנטינה",
-      "summary": "דלפי ברעה זכתה בפרס 'אולימפיה דה פלאטה' 2026 בפאדל. זה פרס של עיתונאי הספורט בבואנוס איירס, והיא זוכה בו בפעם הראשונה. גם אגוסטין טאפיה, הזוכה הקודם, ופדה צ'ינגוטו היו מועמדים. ב-2026 ברעה זכתה ב-7 תארים בפרמייר פאדל, כולל המייג'ורים ברומא ובכווית. היא סיימה את השנה במקום 1 בעולם, יחד עם ג'מה טריאי.",
-      "profile": {
-        "icon": "🏆",
-        "flag": "🇦🇷",
-        "name": "דלפי ברעה",
-        "line": "שחקנית הפאדל של השנה בארגנטינה",
-        "stat": "7 תארים ב-2026"
-      },
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/delfi-brea-gana-el-olimpia-de-plata-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-coello-partners-2026-12-23",
       "publishedAt": "2026-12-23T10:07:00Z",
       "category": "opinion",
@@ -349,30 +355,6 @@
         "name": "Padel Magazine – אנטואן טריקולה",
         "url": "https://padelmagazine.fr/tolito-aguirre-de-retour-a-gauche-que-peut-lui-apporter-juani-rubini/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-retro-arce-2026-12-22",
-      "publishedAt": "2026-12-22T10:00:00Z",
-      "category": "opinion",
-      "title": "🚀 Padel Magazine: ארסה קפץ 43 מקומות בשנה אחת",
-      "summary": "אנטואן טריקולה מסכם ב-Padel Magazine את העונה של מקסי ארסה. הוא התחיל את 2026 במקום 59 וסיים במקום 16. באפריל הוא עבר לשחק עם חואן טייו. יחד הם הגיעו לגמר המייג'ור בכווית והפסידו לקואייו/טאפיה. ארסה סיים את השנה עם 52 ניצחונות ו-27 הפסדים. מה הלאה: ב-2027 הוא ישחק עם חבייר לאל.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/retro-2026-n16-maxi-arce-des-qualifications-aux-finals-en-moins-dun-an/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-analistaspadel-coello-not-many-years-2026-12-22",
-      "publishedAt": "2026-12-22T09:55:34Z",
-      "category": "opinion",
-      "title": "😮 קואייו, בן 24: לא אשחק עוד הרבה שנים",
-      "summary": "ארטורו קואייו אמר לעיתון MARCA שהוא לא רואה את עצמו מתחרה עוד שנים רבות. הוא לא הודיע על פרישה ולא נתן תאריך. הוא ימשיך כל עוד הוא מרגיש שהוא יכול להיות בין הטובים ביותר. הוא רוצה לסיים את הקריירה יחד עם אגוסטין טאפיה. המטרה שלו: להיות השחקן הספרדי הטוב בהיסטוריה.",
-      "source": {
-        "name": "AnalistasPadel (על ראיון ב-MARCA)",
-        "url": "https://www.analistaspadel.com/arturo-coello-no-me-veo-jugando-muchos-anos/",
-        "lang": "ספרדית"
       }
     }
   ],
