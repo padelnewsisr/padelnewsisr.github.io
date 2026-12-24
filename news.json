@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-24T16:33:14Z",
+  "updatedAt": "2026-12-24T18:33:05Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazineit-three-pairs-24-titles-2026-12-24",
+      "publishedAt": "2026-12-24T18:00:18Z",
+      "category": "world",
+      "gender": "men",
+      "title": "👨 🎯 המספר של היום: 3 זוגות לקחו את כל 24 הטורנירים",
+      "summary": "רק שלושה זוגות גברים זכו בטורנירים של פרמייר פאדל ב-2026: טאפיה/קואייו, גלאן/צ'ינגוטו ולברון/אוגסבורגר. יחד הם לקחו את כל 24 הטורנירים. כך כותב האתר Padel Magazine Italia. עוד מספר: גלאן עשה הכי הרבה נקודות מנצחות בעונה, 2,058, למרות פציעה ביד בסוף העונה.",
+      "source": {
+        "name": "Padel Magazine Italia (סימונה ברוניולי)",
+        "url": "https://padelmagazine.it/news/premier-padel-i-numeri-del-2026-ecco-chi-ha-fatto-la-differenza/",
+        "lang": "איטלקית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-alfonso-retro-2026-12-24",
+      "publishedAt": "2026-12-24T17:40:46Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🚀 Padel Magazine: אלפונסו עלה ממקום 31 למקום 13",
+      "summary": "גונסלו אלפונסו היה במקום 31 בעולם באפריל 2026. הוא סיים את השנה במקום 13, הדירוג הטוב בקריירה שלו. השינוי הגדול הגיע בסוף יולי, כשהתחיל לשחק עם טינו ליבאק. הם ניצחו את לברון/אוגסבורגר במדריד, והגיעו לגמר בדובאי. העיתונאי אנטואן טריקולה כותב: יש לאלפונסו הזדמנות להתקרב ל-10 הראשונים ב-2027, אבל עדיין חסר לו תואר ראשון בפרמייר פאדל. מה הלאה: אלפונסו וליבאק ממשיכים יחד.",
+      "matches": [
+        {
+          "winner": "לברון/אוגסבורגר (גמר דובאי P1)",
+          "loser": "אלפונסו/ליבאק",
+          "score": "7-6, 5-7, 6-3"
+        },
+        {
+          "winner": "אלפונסו/ליבאק (מדריד P1)",
+          "loser": "לברון/אוגסבורגר",
+          "score": "7-6, 7-5"
+        },
+        {
+          "winner": "גלאן/צ'ינגוטו (הפיינלס בברצלונה)",
+          "loser": "אלפונסו/ליבאק",
+          "score": "6-0, 6-2"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n13-gonza-alfonso-de-trois-projets-successifs-a-une-place-aux-finals/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-araujo-retro-2026-12-24",
       "publishedAt": "2026-12-24T15:51:00Z",
@@ -171,18 +214,6 @@
       }
     },
     {
-      "id": "calendar-elneverazo-fip-platinum-finals-2027-2026-12-23",
-      "publishedAt": "2026-12-23T17:55:50Z",
-      "category": "calendar",
-      "title": "🌍 212 טורנירים בשנה: סבב FIP ממשיך לגדול ב-2027",
-      "summary": "בסבב CUPRA FIP Tour היו 212 טורנירים ב-2026. זה 27.7% יותר מ-2025. ל-2027 פורסמו תאריכים לארבעה טורנירי Platinum, הדרגה הגבוהה בסבב: קזבלנקה (26 באפריל–2 במאי), מיורקה (13–19 בספטמבר), ליון (11–17 באוקטובר) ומקסיקו (15–21 בנובמבר). טורנירים בקהיר ובספרד עוד לא סופיים. מה הלאה: טורניר הסיום של הסבב יהיה ב-29 בנובמבר–5 בדצמבר. המקום עוד לא פורסם.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/calendario-fip-2027-euro-padel-cup-platinum-finals/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazineit-bea-gonzalez-pressure-2026-12-23",
       "publishedAt": "2026-12-23T16:00:35Z",
       "category": "opinion",
@@ -323,18 +354,6 @@
         "url": "https://padelmagazine.fr/fip-silver-de-caen-jimmy-devaux-les-francais-savent-que-cest-un-tournoi-interessant-a-jouer-dans-de-bonnes-conditions/",
         "lang": "צרפתית"
       }
-    },
-    {
-      "id": "opinion-actupadel-biggest-climbers-2026-12-22",
-      "publishedAt": "2026-12-22T18:32:28Z",
-      "category": "opinion",
-      "title": "🚀 Actu Padel: דה פסקואל קפץ 67 מקומות בדירוג",
-      "summary": "מי עלה הכי הרבה ב-2026? האתר Actu Padel בדק את 50 הגברים הראשונים בדירוג העולמי. חואן איגנסיו דה פסקואל מארגנטינה ראשון: ממקום 102 למקום 35. אחריו חואן סמורה מספרד, בן 18: ממקום 105 למקום 45. מריאנו גונסלס מפרגוואי עלה 55 מקומות, והוא השחקן הראשון מארצו ב-100 הראשונים בעולם. מקסי ארסה הוסיף הכי הרבה נקודות מבין החמישה: 2,735.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/classement-fip-padel-progressions-2026/",
-        "lang": "צרפתית"
-      }
     }
   ],
   "upcoming": [
@@ -416,7 +435,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-23T20:32:38Z",
+    "checkedAt": "2026-12-24T18:33:05Z",
     "men": [
       {
         "rank": 1,
