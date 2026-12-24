@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:32:19Z",
+  "updatedAt": "2026-12-24T14:32:12Z",
   "live": {},
   "items": [
     {
@@ -12,6 +12,18 @@
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/la-nouvelle-reglementation-fft-pourrait-elle-faire-disparaitre-jusqua-50-des-p500/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazineit-cremona-interview-2026-12-24",
+      "publishedAt": "2026-12-24T10:54:32Z",
+      "category": "opinion",
+      "title": "🇮🇹 סימונה קרמונה: אפשר לעזור לנצח גם מהספסל",
+      "summary": "סימונה קרמונה מנבחרת איטליה שיחק מעט במונדיאל הפאדל. בריאיון ל-Padel Magazine הוא אמר שגם שחקני הספסל חשובים: הם נותנים ניסיון ותמיכה. הוא עדיין מאוכזב מההפסד לפורטוגל במשחק על מקום 3. לדעתו, שחקנים צריכים להיות חופשיים לבחור שותף, אבל כדאי ללמד צעירים להישאר עם אותו שותף לאורך זמן. הוא גם רוצה תנאים טובים יותר בטורנירי FIP.",
+      "source": {
+        "name": "Padel Magazine איטליה (ריאיון עם סימונה קרמונה)",
+        "url": "https://padelmagazine.it/news/simone-cremona-si-puo-vincere-anche-dalla-panchina-e-bisogna-educare-i-giovani-sui-cambi-di-coppia/",
+        "lang": "איטלקית"
       }
     },
     {
@@ -184,18 +196,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-forcin-joris-fip-silver-caen-2026-12-23",
-      "publishedAt": "2026-12-23T12:37:21Z",
-      "category": "world",
-      "title": "🇫🇷 סגני אלופי צרפת חוזרים לשחק יחד בקאן שבנורמנדי",
-      "summary": "מקסים פורסן ומקסים ז'וריס ישחקו יחד בטורניר FIP Silver בעיר קאן (Caen) בצרפת. ב-2026 הם הגיעו לגמר אליפות צרפת והפסידו. המטרה שלהם: להגיע לחצי הגמר. חצאי הגמר והגמר יהיו באולם גדול, והמארגנים מצפים ליותר מ-3,000 צופים. פורסן נולד באזור, ובטורניר הקודם הוא הפסיד ברבע הגמר.",
-      "source": {
-        "name": "Padel Magazine – מאסיאו זרהאט",
-        "url": "https://padelmagazine.fr/fip-silver-caen-maxime-forcin-et-maxime-joris-reunis-apres-leur-superbe-parcours-aux-championnats-de-france/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-analistaspadel-friendship-popularity-2026-12-23",
       "publishedAt": "2026-12-23T12:18:52Z",
       "category": "opinion",
@@ -331,30 +331,6 @@
         "name": "PadelSpain – ניתוח של דייגו סלינאס לופס",
         "url": "https://www.padelspain.net/padel-profesional/836993/que-cambiaron-lebron-y-augsburger-para-ganar-a-tapia-y-coello-en-el-masters-final-de-barcelona/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-premier-padel-tv-rights-2027-2026-12-22",
-      "publishedAt": "2026-12-22T13:15:00Z",
-      "category": "opinion",
-      "title": "📺 Padel Magazine: האם שידור חינם ירוויח כסף לפרמייר פאדל?",
-      "summary": "מ-2027 פרמייר פאדל תמכור בעצמה את זכויות השידור, ותפיק בעצמה את צילומי הטורנירים. אנטואן טריקולה מנתח את המהלך באתר Padel Magazine. הסבב מדווח על יותר מ-3 מיליארד צפיות ברשתות ב-2026. הכותב מזהיר: צפיות ברשתות הן לא כמו קהל בטלוויזיה. עדיין לא פורסם כמה המהלך יעלה וכמה הוא יכניס.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/premier-padel-reprend-la-main-sur-ses-droits-tv-quel-modele-economique-pour-demain/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-aguirre-rubini-tactics-2026-12-22",
-      "publishedAt": "2026-12-22T12:48:00Z",
-      "category": "opinion",
-      "title": "🧠 Padel Magazine: מה רוביני ייתן ל'טוליטו' אגירה?",
-      "summary": "אנטואן טריקולה מנתח ב-Padel Magazine את הזוג החדש ל-2027. שחקן ימני ושחקן שמאלי יכולים שניהם לתקוף מאמצע המגרש, אבל הם חייבים תיאום טוב. הכותב מראה פער גדול: בסבב FIP אגירה מנצח ב-81.3% מהמשחקים ורוביני ב-71.7%. בפרמייר פאדל רק 40.5% ו-38.5%. לדעתו, המשימה שלהם היא להצליח גם בסבב הגדול.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/tolito-aguirre-de-retour-a-gauche-que-peut-lui-apporter-juani-rubini/",
-        "lang": "צרפתית"
       }
     }
   ],
