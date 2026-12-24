@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:32:14Z",
+  "updatedAt": "2026-12-24T03:32:06Z",
   "live": {},
   "items": [
     {
@@ -314,6 +314,18 @@
       }
     },
     {
+      "id": "opinion-actupadel-biggest-climbers-2026-12-22",
+      "publishedAt": "2026-12-22T18:32:28Z",
+      "category": "opinion",
+      "title": "🚀 Actu Padel: דה פסקואל קפץ 67 מקומות בדירוג",
+      "summary": "מי עלה הכי הרבה ב-2026? האתר Actu Padel בדק את 50 הגברים הראשונים בדירוג העולמי. חואן איגנסיו דה פסקואל מארגנטינה ראשון: ממקום 102 למקום 35. אחריו חואן סמורה מספרד, בן 18: ממקום 105 למקום 45. מריאנו גונסלס מפרגוואי עלה 55 מקומות, והוא השחקן הראשון מארצו ב-100 הראשונים בעולם. מקסי ארסה הוסיף הכי הרבה נקודות מבין החמישה: 2,735.",
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/classement-fip-padel-progressions-2026/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "opinion-padelspain-lebron-augsburger-tactics-finals-2026-12-22",
       "publishedAt": "2026-12-22T15:00:08Z",
       "category": "opinion",
@@ -402,18 +414,6 @@
       "source": {
         "name": "PadelSpain",
         "url": "https://www.padelspain.net/entrevistas/836999/paquito-navarro-jon-es-un-zurdito-que-me-viene-muy-bien-asi-que-daremos-guerra-en-la-hexagon/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-lebron-augsburger-prizes-2026-12-21",
-      "publishedAt": "2026-12-21T23:01:45Z",
-      "category": "opinion",
-      "title": "💰 Actu Padel: 665,000 אירו ללברון ואוגסבורגר ב-8 ימים?",
-      "summary": "האתר Actu Padel חישב כמה הרוויחו לברון ואוגסבורגר בדצמבר. הם זכו בשני טורנירים: בגמר ליגת RCC ברוסיה (5.12) ובפיינלס בברצלונה (13.12). בכסף הם קיבלו יחד כ-255,000 אירו. ברוסיה הם קיבלו גם שתי מכוניות פורשה. לפי הערכת האתר, עם המכוניות הסכום יכול להגיע ל-665,000 אירו. הדגם המדויק של המכוניות לא אושר, ולכן זו רק הערכה.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/es/lebron-augsburger-premios-diciembre-2026/",
         "lang": "ספרדית"
       }
     }
