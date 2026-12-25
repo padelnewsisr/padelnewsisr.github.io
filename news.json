@@ -1,7 +1,44 @@
 {
-  "updatedAt": "2026-12-25T12:32:19Z",
+  "updatedAt": "2026-12-25T14:32:15Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-interclubs-2027-relegation-2026-12-25",
+      "publishedAt": "2026-12-25T14:20:00Z",
+      "category": "world",
+      "title": "🇫🇷 ליגת המועדונים בצרפת: גם המפסידים ממשיכים להילחם",
+      "summary": "בצרפת משנים את אליפות המועדונים בפאדל לשנת 2027. בליגה הראשונה לגברים, 8 המועדונים שיפסידו בשמינית הגמר יעברו לשני בתים של 4. המועדון האחרון בכל בית ירד לליגה השנייה בעונת 2028. אצל הנשים 8 מועדונים מתחילים ברבע הגמר, והמועדון במקום ה-8 יורד. גם הדרגה של התחרות עולה, מ-P1500 ל-P2000. מה הלאה: משחקי הבתים של הגברים יהיו ב-29–31.1.2027.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/interclubs-de-padel-2027-le-maintien-en-nationale-1-interessant-jusquau-bout/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-guerrero-retro-2026-12-25",
+      "publishedAt": "2026-12-25T13:40:21Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 😮 Padel Magazine: גררו היה נקודה אחת מתואר ראשון",
+      "summary": "פראן גררו, בן 23 ממלגה, סיים את 2026 במקום 12 בעולם. בפרטוריה הוא וחאבי לאל ניצחו את קואייו/טאפיה בחצי הגמר. בגמר הייתה להם נקודת אליפות, אבל גלאן/צ'ינגוטו ניצחו. לפי העיתונאי אנטואן טריקולה, גררו בונה את הנקודות ויוצר הזדמנויות לשותף שלו. מה הלאה: גררו ולאל נפרדו. לפי הכתבה, גררו אולי ישחק ב-2027 עם קוקי נייטו, אבל אין עדיין אישור רשמי.",
+      "matches": [
+        {
+          "winner": "גלאן/צ'ינגוטו",
+          "loser": "גררו/לאל",
+          "score": "6-2, 5-7, 7-6"
+        },
+        {
+          "winner": "גררו/לאל",
+          "loser": "קואייו/טאפיה",
+          "score": "7-5, 7-5"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n12-fran-guerrero-a-une-balle-de-titre-face-a-galan-et-chingotto/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-saint-tropez-white-2026-12-25",
       "publishedAt": "2026-12-25T12:10:00Z",
@@ -257,30 +294,6 @@
         "name": "Padel Magazine Italia (על פודקאסט Bullpadel)",
         "url": "https://padelmagazine.it/news/bea-gonzalez-e-il-peso-di-un-sogno-non-voglio-sentirmi-una-fallita/",
         "lang": "איטלקית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-retro-jensen-2026-12-23",
-      "publishedAt": "2026-12-23T13:13:00Z",
-      "category": "opinion",
-      "title": "🔥 Padel Magazine: ינסן ניצחה כל זוג צמרת פעמיים",
-      "summary": "העיתונאי אנטואן טריקולה מסכם את השנה של קלאודיה ינסן מארגנטינה, בת 21, מקום 10 בעולם. ב-2026 היא ניצחה פעמיים כל אחד משלושת הזוגות הטובים בעולם. היא זכתה עם תמרה איקרדו בבורדו P2. אבל היא הפסידה 16 מתוך 21 רבעי גמר. לדעת הכותב, זו הסיבה שהיא עלתה רק מקום אחד בדירוג השנה.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/retro-2026-n10-claudia-jensen-la-n10-mondiale-qui-a-battu-deux-fois-chacune-des-trois-meilleures-paires-du-monde/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-season-stats-goni-2026-12-23",
-      "publishedAt": "2026-12-23T12:48:04Z",
-      "category": "opinion",
-      "title": "💥 Padel Magazine: גוני ראשון בסמאשים – וגם בטעויות",
-      "summary": "איימר גוני עשה בממוצע 12.9 סמאשים מנצחים במשחק ב-2026. זה המספר הגבוה ביותר, לפני אלחנדרו גלאן עם 11.6. אבל גוני גם עשה הכי הרבה טעויות: 15 במשחק. לוקאס ברגמיני עשה הכי מעט טעויות: 6.2 במשחק. העיתונאי מאסאו זרהאט מסביר: קואייו וטאפיה כמעט לא מובילים בטבלאות, אבל זכו ב-14 תארים. לדעתו, הסוד שלהם הוא שהם משלימים זה את זה.",
-      "source": {
-        "name": "Padel Magazine (מאסאו זרהאט, נתוני Padel Intelligence)",
-        "url": "https://padel-magazine.co.uk/Premier-padel-2026%3A-Goni--king-of-the-smash%3B-Bergamini--model-of-consistency%3B-the-season%27s-key-statistics/",
-        "lang": "אנגלית"
       }
     },
     {
