@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-25T09:32:37Z",
+  "updatedAt": "2026-12-25T12:32:19Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-saint-tropez-white-2026-12-25",
+      "publishedAt": "2026-12-25T12:10:00Z",
+      "category": "world",
+      "title": "🤍 מלון יוקרה בסן טרופה: פאדל רק בבגדים לבנים",
+      "summary": "במלון Château de La Messardière בסן טרופה, צרפת, כל שחקן פאדל חייב ללבוש בגדי ספורט לבנים. Padel Magazine משווה את זה לווימבלדון בטניס. יש שם שני מגרשים בחוץ, רק לאורחי המלון. המגרש, המחבטים והכדורים כלולים במחיר השהייה. מה הלאה: במאי 2027 יתקיים בסן טרופה טורניר FIP Bronze, בתאריכים 10–16.5.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/a-saint-tropez-ce-palace-impose-une-tenue-blanche-pour-jouer-au-padel/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-france-4700-courts-2026-12-25",
+      "publishedAt": "2026-12-25T11:43:58Z",
+      "category": "world",
+      "title": "🏗️ צרפת: כ-1,300 מגרשי פאדל חדשים בשנה אחת",
+      "summary": "בצרפת יש עכשיו 4,700 מגרשי פאדל, עלייה של 39% בשנה. אלה נתונים של התאחדות הטניס הצרפתית (FFT), נכון לסוף אוגוסט 2026. יש 346,000 שחקנים רשומים ו-1,388 מועדונים. גם התחרויות גדלות: 22,400 נשים משתתפות בתחרויות, עלייה של 42%. ההתאחדות עוזרת לממן עד 15% ממחיר הבנייה של מגרש, לפי תנאים.",
+      "source": {
+        "name": "Padel Magazine (פרנקביניסטי)",
+        "url": "https://padelmagazine.fr/padel-en-france-4-700-pistes-et-deja-plus-de-346-000-licencies-padel-la-croissance-se-poursuit/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-partner-stays-back-2026-12-25",
       "publishedAt": "2026-12-25T09:01:38Z",
@@ -260,42 +284,6 @@
       }
     },
     {
-      "id": "opinion-analistaspadel-friendship-popularity-2026-12-23",
-      "publishedAt": "2026-12-23T12:18:52Z",
-      "category": "opinion",
-      "title": "🤝 AnalistasPadel: אנשים משחקים פאדל בגלל החברים",
-      "summary": "מרתה פסקואל כותבת באתר AnalistasPadel: הקשר בין אנשים הוא חלק גדול מההצלחה של הפאדל. במחקר מ-2023, עם 104 שחקנים, החברות הייתה הסיבה הראשונה לשחק. לפי FIP, יש בעולם יותר מ-40 מיליון שחקנים, ופחות מ-3% מהם רשומים באיגוד. לדעתה, מועדונים צריכים להציע גם פעילות חברתית, ולא רק להשכיר מגרשים.",
-      "source": {
-        "name": "AnalistasPadel – מרתה פסקואל",
-        "url": "https://www.analistaspadel.com/popularidad-del-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-retro-tello-2026-12-23",
-      "publishedAt": "2026-12-23T11:17:00Z",
-      "category": "opinion",
-      "title": "⏳ Padel Magazine: טייו חיכה 1,302 ימים לתואר",
-      "summary": "העיתונאי אנטואן טריקולה מסכם את השנה של חואן טייו, מקום 15 בעולם. ביוני הוא זכה עם מקסי ארסה ב-FIP Platinum בפורטוגל. זה היה התואר הראשון שלו מאז נובמבר 2022. באוקטובר הם הגיעו לגמר המייג'ור בכווית והפסידו לקואייו/טאפיה. לדעת הכותב, הבעיה של טייו היא יציבות: שבוע אחד בכווית נתן לו יותר מ-30% מהנקודות.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/retro-2026-n15-juan-tello-1-302-jours-sans-titre-et-quatre-ans-pour-retrouver-une-finale-de-major/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-mundodeportivo-claudia-fernandez-2026-12-23",
-      "publishedAt": "2026-12-23T11:11:43Z",
-      "category": "opinion",
-      "title": "👩 🌟 קלאודיה פרננדס, בת 20: לא חשבתי שנצליח כל כך מהר",
-      "summary": "קלאודיה פרננדס ומרטינה קלבו זכו ב-3 תארים בחצי שנה בלבד יחד. בריאיון ל-Mundo Deportivo אמרה פרננדס שהיא האמינה בזוג, אבל לא חשבה שההצלחה תגיע מהר כל כך. היא רוצה להישאר צנועה, ומודה למשפחה ולצוות. לדעתה, הפאדל של הנשים מעניין יותר כשלא תמיד אותו זוג מנצח. מה הלאה: היא וקלבו ממשיכות יחד ב-2027.",
-      "source": {
-        "name": "Mundo Deportivo (ריאיון עם קלאודיה פרננדס, פאו אלה)",
-        "url": "https://www.mundodeportivo.com/padel/premier-padel/20261223/1004266283/claudia-fernandez-irrumpir-elite-pelear-todo-martina-calvo-no-pense-iba-llegar-rapido-quiero-tener-pies-suelo-ojala-siga-asi.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -327,30 +315,6 @@
       "video": {
         "url": "https://www.sport5.co.il/articles.aspx?FolderID=12176&docID=574454",
         "name": "ערוץ הספורט · תקציר"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-coello-partners-2026-12-23",
-      "publishedAt": "2026-12-23T10:07:00Z",
-      "category": "opinion",
-      "title": "👑 Padel Magazine: בלה עזר לקואייו להגיע לפסגה",
-      "summary": "העיתונאי מאסיאו זרהאט כותב על השותפים של ארטורו קואייו. קואייו התחיל בסבב המקצועי ב-2017, בגיל 15. ב-2022 הוא זכה בארבעה תארים עם פרננדו בלאסטגין (\"בלה\"). מ-2023 הוא משחק עם אגוסטין טאפיה, והם סיימו ארבע עונות ברצף במקום 1. לדעת הכותב, טאפיה הוא השותף הטוב ביותר לפי התוצאות, אבל אולי בלאסטגין השפיע עליו יותר מכולם.",
-      "source": {
-        "name": "Padel Magazine – מאסיאו זרהאט",
-        "url": "https://padelmagazine.fr/dalberto-rea-a-agustin-tapia-avec-qui-arturo-coello-sest-construit-pour-devenir-numero-un-mondial/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-bea-gonzalez-throne-2027-2026-12-23",
-      "publishedAt": "2026-12-23T09:46:00Z",
-      "category": "opinion",
-      "title": "👑 Padel Magazine: ביאה גונסלס קרובה מתמיד למקום 1",
-      "summary": "העיתונאי מאסיאו זרהאט כותב: ב-2027 יש לביאה גונסלס הזדמנות גדולה. היא סיימה את 2026 במקום 3, רק 750 נקודות אחרי ג'מה טריאי. טריאי ודלפי ברעה פצועות, וצפוי שלא ישחקו בתחילת השנה. גונסלס זכתה ב-2026 בשמונה תארים עם פאולה חוסמריה. עכשיו הן נפרדות, וגונסלס צפויה לשחק עם אנדראה אוסטרו. לדעת הכותב, היריבות הקשות ביותר יהיו סאנצ'ס וחוסמריה.",
-      "source": {
-        "name": "Padel Magazine – מאסיאו זרהאט",
-        "url": "https://padelmagazine.fr/bea-gonzalez-plus-proche-que-jamais-du-trone-mondial-en-2027/",
-        "lang": "צרפתית"
       }
     }
   ],
