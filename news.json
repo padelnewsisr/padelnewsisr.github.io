@@ -1,7 +1,64 @@
 {
-  "updatedAt": "2026-12-25T07:32:20Z",
+  "updatedAt": "2026-12-25T09:32:37Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-partner-stays-back-2026-12-25",
+      "publishedAt": "2026-12-25T09:01:38Z",
+      "category": "opinion",
+      "title": "🎾 Padel Magazine: השותף לא עולה לרשת? כך תחליטו מה לעשות",
+      "summary": "אתם ליד הרשת, והשותף נשאר מאחור. לפי העיתונאי אנטואן טריקולה, זו לא תמיד טעות. אם שני היריבים מאחור, אפשר להישאר ברשת לזמן קצר. אם יריב אחד ברשת, צריך להיזהר יותר. אם שני היריבים ברשת, בדרך כלל כדאי לחזור אחורה ולהגן יחד. עוד עצה: ליד הרשת לא חייבים לסיים את הנקודה מיד. לפעמים מספיקה מכה בטוחה.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/que-faire-quand-votre-partenaire-ne-monte-jamais-au-filet/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-partner-phrases-2026-12-25",
+      "publishedAt": "2026-12-25T08:20:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "💬 Padel Magazine: משפט אחד יכול לפגוע בזוג",
+      "summary": "ז'ול מארי וקלמן פיליו היו קרובים לרבע הגמר בטורניר FIP Bronze ברושפור, בלגיה, בנובמבר. היו להם שתי נקודות משחק, אבל הם הפסידו. מארי סיפר שהיה גם רגע מתוח: פיליו כעס שהוא לא עלה לרשת. העיתונאי אנטואן טריקולה מדגיש: אי אפשר לדעת אם זו הסיבה להפסד. העצה שלו: במקום \"אתה אף פעם לא עולה לרשת\", כדאי להגיד \"בוא ננסה לעלות יחד\".",
+      "matches": [
+        {
+          "winner": "רובין/ווטרשוט (בלגיה)",
+          "loser": "מארי/פיליו (צרפת)",
+          "score": "7-5, 1-6, 7-5"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/au-padel-ces-petites-phrases-qui-peuvent-faire-derailler-une-paire/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-mundodeportivo-prize-money-2026-12-25",
+      "publishedAt": "2026-12-25T07:55:00Z",
+      "category": "world",
+      "gender": "both",
+      "title": "👨👩 💰 טאפיה וקואייו: כמעט חצי מיליון אירו לכל אחד",
+      "summary": "אגוסטין טאפיה וארטורו קואייו הרוויחו 490,369 אירו כל אחד בפרסים של פרמייר פאדל ב-2026. אחריהם גלאן וצ'ינגוטו עם 307,700 אירו כל אחד. אצל הנשים יש הפתעה: ביאה גונסלס ופאולה חוסמריה ראשונות, עם 291,652 אירו כל אחת. הן עברו את ג'מה טריאי, מספר 1 בעולם, שהרוויחה 290,344 אירו. הסכומים הם רק פרסים מהסבב, בלי כסף מחסויות.",
+      "source": {
+        "name": "Mundo Deportivo (פאו אלה)",
+        "url": "https://www.mundodeportivo.com/padel/premier-padel/20261225/1004266599/dineral-embolsan-tapia-coello-galan-grandes-estrellas-premier-padel-10-jugadores-han-ganado-2026.html",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-france-growth-2026-12-25",
+      "publishedAt": "2026-12-25T07:50:00Z",
+      "category": "world",
+      "title": "📈 צרפת: מ-80,000 שחקני פאדל ל-850,000 בחמש שנים",
+      "summary": "מספר שחקני הפאדל בצרפת גדל פי 10 בערך, מ-2020 עד 2025. ב-2014 היו בצרפת כ-110 מגרשים, וב-2025 כבר יותר מ-4,000. שני סטודנטים מאוניברסיטת קאן בדקו למה זה קרה. בסקר קטן שלהם, 9 מתוך 15 שחקנים הכירו את הפאדל דרך חבר או אדם קרוב. חשוב לדעת: מספרי השחקנים הם הערכה, ואולי נספרו בשיטות שונות.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/comment-le-padel-a-multiplie-par-dix-son-nombre-de-joueurs-en-france-en-cinq-ans/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-french-women-ranking-2026-12-25",
       "publishedAt": "2026-12-25T07:03:00Z",
@@ -167,30 +224,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-courchevel-padel-week-2026-12-24",
-      "publishedAt": "2026-12-24T08:45:45Z",
-      "category": "world",
-      "title": "🏔️ פאדל ליד מסלול הסקי: אירוע כוכבים בקורשבל",
-      "summary": "בעיירת הסקי קורשבל בצרפת יהיה שבוע פאדל ראשון, ב-24–27.3.2027. המשחקים יהיו במגרשים פתוחים, ליד מסלול סקי. ב-26.3 יהיה טורניר ערב עם אנשים מפורסמים ושחקנים מקצועיים. המארגנים מצפים לכדורסלן העבר בוריס דיאו ולשחיין פלורן מנודו. חשוב לדעת: ההגעה של דיאו עוד לא סופית, ושמות השחקנים המקצועיים עוד לא פורסמו.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/courchevel-mise-sur-le-padel-avec-boris-diaw-et-florent-manaudou-attendus-au-pied-des-pistes/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-french-climbers-2026-12-24",
-      "publishedAt": "2026-12-24T07:42:00Z",
-      "category": "world",
-      "title": "🚀 שחקן צרפתי עלה 1,670 מקומות בדירוג העולמי",
-      "summary": "לוקאס פיון היה במקום 1,987 בעולם בדצמבר 2025. אחרי שנה הוא כבר במקום 317. גם הצרפתי הבכיר, דילן גישאר, התקדם: ממקום 130 בפברואר למקום 70 בדצמבר. בפברואר לא היה אף גבר צרפתי ב-100 הראשונים, ובדצמבר היו שניים: גישאר ותומא לייג (מקום 95). הנתונים הם מבדיקה של Padel Magazine.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/de-guichard-a-pillon-les-principales-ascensions-du-padel-francais-en-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazineit-bea-gonzalez-pressure-2026-12-23",
       "publishedAt": "2026-12-23T16:00:35Z",
       "category": "opinion",
@@ -251,6 +284,18 @@
       }
     },
     {
+      "id": "opinion-mundodeportivo-claudia-fernandez-2026-12-23",
+      "publishedAt": "2026-12-23T11:11:43Z",
+      "category": "opinion",
+      "title": "👩 🌟 קלאודיה פרננדס, בת 20: לא חשבתי שנצליח כל כך מהר",
+      "summary": "קלאודיה פרננדס ומרטינה קלבו זכו ב-3 תארים בחצי שנה בלבד יחד. בריאיון ל-Mundo Deportivo אמרה פרננדס שהיא האמינה בזוג, אבל לא חשבה שההצלחה תגיע מהר כל כך. היא רוצה להישאר צנועה, ומודה למשפחה ולצוות. לדעתה, הפאדל של הנשים מעניין יותר כשלא תמיד אותו זוג מנצח. מה הלאה: היא וקלבו ממשיכות יחד ב-2027.",
+      "source": {
+        "name": "Mundo Deportivo (ריאיון עם קלאודיה פרננדס, פאו אלה)",
+        "url": "https://www.mundodeportivo.com/padel/premier-padel/20261223/1004266283/claudia-fernandez-irrumpir-elite-pelear-todo-martina-calvo-no-pense-iba-llegar-rapido-quiero-tener-pies-suelo-ojala-siga-asi.html",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -307,33 +352,17 @@
         "url": "https://padelmagazine.fr/bea-gonzalez-plus-proche-que-jamais-du-trone-mondial-en-2027/",
         "lang": "צרפתית"
       }
-    },
-    {
-      "id": "opinion-padeladdict-stat-awards-2026-12-23",
-      "publishedAt": "2026-12-23T09:01:23Z",
-      "category": "opinion",
-      "title": "🏆 Padel Addict: קואייו הכי משפיע, צ'ינגוטו המגן הטוב ביותר",
-      "summary": "האתר Padel Addict חילק 'פרסים' לגברים של 2026 לפי נתונים, בלי שופטים ובלי הצבעה. קואייו נבחר לשחקן הכי משפיע, וגם להגשה החזקה ביותר. צ'ינגוטו הוא 'המוח' והמגן הטוב ביותר: רק 0.9% טעויות כפויות בהגנה. די נינו הוא הטוב ביותר בהחזרת הגשה. ברגמיני הוא היציב ביותר: כ-6 טעויות לא כפויות במשחק.",
-      "source": {
-        "name": "Padel Addict – אדריאנה דיאס פרס",
-        "url": "https://www.padeladdict.com/estadisticas-premier-padel-2026-premios/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-devaux-fip-silver-caen-2026-12-23",
-      "publishedAt": "2026-12-23T08:08:00Z",
-      "category": "opinion",
-      "title": "💬 מארגן טורניר בצרפת: פאדל לא צריך להיות שקט",
-      "summary": "ז'ימי דבו, ממארגני FIP Silver בעיר קאן (Caen) בצרפת, התראיין ל-Padel Magazine. לדעתו, פאדל לא צריך להיות שקט כמו טניס. הוא רוצה שהטורניר יהיה מהמובילים בצרפת, ואולי באירופה, ברמה הזאת. בשנה שעברה באו כ-2,500 צופים לחצאי הגמר ולגמר. ליד הטורניר יש גם תחרויות לחובבים, עם יותר מ-100 זוגות.",
-      "source": {
-        "name": "Padel Magazine – מאסיאו זרהאט",
-        "url": "https://padelmagazine.fr/fip-silver-de-caen-jimmy-devaux-les-francais-savent-que-cest-un-tournoi-interessant-a-jouer-dans-de-bonnes-conditions/",
-        "lang": "צרפתית"
-      }
     }
   ],
   "upcoming": [
+    {
+      "when": "4–10.1.2027",
+      "what": "FIP Gold פונטה דל אסטה, אורוגוואי"
+    },
+    {
+      "when": "18–23.1.2027",
+      "what": "FIP Silver קאן (Caen), צרפת"
+    },
     {
       "when": "21–24.1.2027",
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
