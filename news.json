@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-25T14:32:15Z",
+  "updatedAt": "2026-12-25T16:32:05Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-calvo-retro-2026-12-25",
+      "publishedAt": "2026-12-25T16:24:00Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 🌟 Padel Magazine: מרטינה קלבו, בת 18, כבר עם 3 תארים",
+      "summary": "מרטינה קלבו היא השחקנית הצעירה ביותר שזכתה בטורניר פרמייר פאדל. היא עשתה את זה בלונדון באוגוסט, בגיל 18. היא התחילה את 2026 במקום 14 בעולם וסיימה במקום 8. העיתונאי אנטואן טריקולה מדגיש את ההתקדמות שלה מול הזוגות החזקים: עם קלאודיה פרננדס היא ניצחה 8 מ-16 משחקים נגד שלושת הזוגות הראשונים. נגד כל שאר הזוגות הן ניצחו בכל 23 המשחקים. מה הלאה: קלבו ופרננדס ממשיכות יחד ב-2027.",
+      "matches": [
+        {
+          "winner": "פרננדס/קלבו (גמר לונדון P1)",
+          "loser": "טריאי/ברעה",
+          "score": "7-5, 6-3"
+        },
+        {
+          "winner": "פרננדס/קלבו (גמר דובאי P1)",
+          "loser": "גונסלס/חוסמריה",
+          "score": "7-5, 6-1"
+        },
+        {
+          "winner": "פרננדס/קלבו (גמר דיסלדורף P2)",
+          "loser": "סאנצ'ס/אוסטרו",
+          "score": "6-3, 6-0"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n8-martina-calvo-18-ans-trois-titres-et-aucune-defaite-contre-les-paires-hors-du-top-3-avec-fernandez/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-interclubs-2027-relegation-2026-12-25",
       "publishedAt": "2026-12-25T14:20:00Z",
@@ -212,18 +242,6 @@
       }
     },
     {
-      "id": "world-mansart-dardaine-fip-silver-caen-2027",
-      "publishedAt": "2026-12-24T14:46:00Z",
-      "category": "world",
-      "title": "🇫🇷 מנסאר ודרדן ממשיכות יחד גם ב-2027",
-      "summary": "הצרפתיות קלרה מנסאר ומארי-אמלי דרדן ימשיכו לשחק יחד ב-2027. הן כבר נרשמו לטורניר FIP Silver בעיר קאן (Caen) בצרפת. מנסאר במקום 159 בעולם, ודרדן במקום 161. מה הלאה: הטורניר יהיה ב-18–23.1.2027, והפרסים הם 25,000 אירו.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/fip-silver-caen-une-premiere-paire-francaise-deja-inscrite-en-2017-et-pas-des-moindres-mansart-dardaine/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-fft-p500-2027-2026-12-24",
       "publishedAt": "2026-12-24T11:10:00Z",
       "category": "opinion",
@@ -282,18 +300,6 @@
         "name": "PadelHoy",
         "url": "https://padelhoy.es/torneos/tapia-coello-superan-galan-lebron-comparativa-dominio-padel-moderno/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazineit-bea-gonzalez-pressure-2026-12-23",
-      "publishedAt": "2026-12-23T16:00:35Z",
-      "category": "opinion",
-      "title": "💬 ביאה גונסלס: גם בלי מקום 1 אני לא כישלון",
-      "summary": "כבר כעשר שנים אומרים לביאה גונסלס שהיא תהיה מספר 1 בעולם. בפודקאסט של Bullpadel היא סיפרה שקשה לה לחיות עם הציפייה הזאת. לדבריה, מקום 1 הוא מטרה בספורט, לא המטרה של החיים. היא גם ביקשה שישפטו אותה בהגינות: ב-2026 היא זכתה בשמונה תארים עם פאולה חוסמריה. מה הלאה: ב-2027 היא תשחק עם אנדראה אוסטרו.",
-      "source": {
-        "name": "Padel Magazine Italia (על פודקאסט Bullpadel)",
-        "url": "https://padelmagazine.it/news/bea-gonzalez-e-il-peso-di-un-sogno-non-voglio-sentirmi-una-fallita/",
-        "lang": "איטלקית"
       }
     },
     {
