@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:32:05Z",
+  "updatedAt": "2026-12-25T18:32:21Z",
   "live": {},
   "items": [
     {
@@ -164,19 +164,6 @@
       }
     },
     {
-      "id": "world-padelmagazineit-three-pairs-24-titles-2026-12-24",
-      "publishedAt": "2026-12-24T18:00:18Z",
-      "category": "world",
-      "gender": "men",
-      "title": "👨 🎯 המספר של היום: 3 זוגות לקחו את כל 24 הטורנירים",
-      "summary": "רק שלושה זוגות גברים זכו בטורנירים של פרמייר פאדל ב-2026: טאפיה/קואייו, גלאן/צ'ינגוטו ולברון/אוגסבורגר. יחד הם לקחו את כל 24 הטורנירים. כך כותב האתר Padel Magazine Italia. עוד מספר: גלאן עשה הכי הרבה נקודות מנצחות בעונה, 2,058, למרות פציעה ביד בסוף העונה.",
-      "source": {
-        "name": "Padel Magazine Italia (סימונה ברוניולי)",
-        "url": "https://padelmagazine.it/news/premier-padel-i-numeri-del-2026-ecco-chi-ha-fatto-la-differenza/",
-        "lang": "איטלקית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-alfonso-retro-2026-12-24",
       "publishedAt": "2026-12-24T17:40:46Z",
       "category": "opinion",
@@ -204,6 +191,29 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n13-gonza-alfonso-de-trois-projets-successifs-a-une-place-aux-finals/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-sport5-retem-ashkenazi-deaf-padel-2026-12-24",
+      "publishedAt": "2026-12-24T17:10:19Z",
+      "category": "opinion",
+      "also": [
+        "israel"
+      ],
+      "gender": "women",
+      "title": "👩 🇮🇱 רתם אשכנזי, חירשת: \"תוך שנה אהיה מקום ראשון בעולם\"",
+      "summary": "רתם אשכנזי, בת 28, חירשת מלידה, אמרה בריאיון לספורט 5: המטרה שלה היא להיות שחקנית הפאדל החירשת הטובה בעולם. היא מדורגת במקום 10 בנשים בישראל. ב-2015 היא זכתה באליפות העולם לנוער בטניס לחירשים, וב-2022 סיימה במקום 4 באולימפיאדת החירשים בברזיל. היא סיפרה שהמעבר מטניס לפאדל היה קשה, בעיקר המשחק עם הקיר. מה הלאה: במאי היא תטוס לתחרות הראשונה שלה, עם שותפה חירשת מאיטליה. היא מחפשת נותן חסות.",
+      "profile": {
+        "icon": "⭐",
+        "flag": "🇮🇱",
+        "name": "רתם אשכנזי",
+        "line": "שחקנית פאדל חירשת ומאמנת טניס",
+        "stat": "מקום 10 בישראל"
+      },
+      "source": {
+        "name": "ערוץ הספורט (ספורט 5, אבירן גרין)",
+        "url": "https://www.sport5.co.il/articles.aspx?FolderID=12176&docID=574629",
+        "lang": "עברית"
       }
     },
     {
@@ -299,6 +309,19 @@
       "source": {
         "name": "PadelHoy",
         "url": "https://padelhoy.es/torneos/tapia-coello-superan-galan-lebron-comparativa-dominio-padel-moderno/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-vibrandopadel-under20-top50-2026-12-24",
+      "publishedAt": "2026-12-24T06:31:30Z",
+      "category": "opinion",
+      "gender": "both",
+      "title": "👨👩 🚀 VibrandoPadel: 10 שחקנים מתחת לגיל 20 כבר ב-50 הראשונים",
+      "summary": "אתר VibrandoPadel בדק את הדירוג העולמי בסוף 2026. 10 שחקנים ושחקניות מתחת לגיל 20 נמצאים ב-50 הראשונים: 7 נשים ו-3 גברים. אנדראה אוסטרו, בת 19, במקום 5. מרטינה קלבו, בת 18, במקום 8. הצעיר ביותר הוא מנואל קסטניו, בן 18, במקום 48. לדעת האתר, הכללים החדשים של 2027 יקשו על חלק מהם: הם לא יוכלו לשחק בטורנירי FIP Bronze, ויצטרכו לאסוף נקודות מול יריבים מנוסים יותר.",
+      "source": {
+        "name": "VibrandoPadel",
+        "url": "https://vibrandopadel.com/menores-20-anos-top-50-ranking-fip",
         "lang": "ספרדית"
       }
     },
