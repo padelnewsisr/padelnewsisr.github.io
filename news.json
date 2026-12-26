@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-26T12:32:12Z",
+  "updatedAt": "2026-12-26T14:32:54Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-di-nenno-retro-2026-12-26",
+      "publishedAt": "2026-12-26T13:59:45Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🔁 Padel Magazine: די נינו חזר לנבארו, אבל הגמר עוד חסר",
+      "summary": "מרטין די נינו, בן 29, סיים את 2026 במקום 11 בעולם. ביוני הוא חזר לשחק עם פאקיטו נבארו. ב-15 טורנירים של פרמייר פאדל הם הגיעו ל-4 חצאי גמר, אבל לא לגמר. בטורניר סוף השנה בברצלונה הם הפסידו ברבע הגמר לקואייו/טאפיה. העיתונאי אנטואן טריקולה מציין: רק 690 מתוך 4,520 הנקודות שלו הן מלפני יוני. מה הלאה: נבארו אישר שהם ימשיכו יחד ב-2027.",
+      "matches": [
+        {
+          "winner": "קואייו/טאפיה",
+          "loser": "די נינו/נבארו",
+          "score": "6-1, 6-2"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n11-martin-di-nenno-quatre-demies-avec-paquito-mais-toujours-pas-de-finale/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-testea-lab-60-rackets-2026-12-26",
       "publishedAt": "2026-12-26T10:20:25Z",
@@ -49,6 +69,18 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/comment-battre-les-defenseurs-qui-renvoient-toutes-les-balles/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-best-ball-2026-nominees-2026-12-26",
+      "publishedAt": "2026-12-26T08:00:43Z",
+      "category": "world",
+      "title": "🎾 5 כדורים, פרס אחד: מי יהיה כדור השנה?",
+      "summary": "אתר Padel Spain פרסם את 5 המועמדים לפרס \"הכדור הטוב ביותר\" של 2026. המועמדים: Wilson Premier Padel Speed, HEAD Padel Pro S+, Adidas Speed RX, Bullpadel Next Pro ו-Babolat Court X3. הקוראים יכולים להצביע באתר של Padel Spain. בכתבה לא כתוב מתי ההצבעה נגמרת.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/world-padel-awards/837083/guerra-en-la-pista-conoce-a-las-cinco-nominadas-que-pelean-por-ser-la-mejor-pelota-del-ano-en-los-pwpa/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -172,18 +204,6 @@
       "source": {
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n8-martina-calvo-18-ans-trois-titres-et-aucune-defaite-contre-les-paires-hors-du-top-3-avec-fernandez/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-interclubs-2027-relegation-2026-12-25",
-      "publishedAt": "2026-12-25T14:20:00Z",
-      "category": "world",
-      "title": "🇫🇷 ליגת המועדונים בצרפת: גם המפסידים ממשיכים להילחם",
-      "summary": "בצרפת משנים את אליפות המועדונים בפאדל לשנת 2027. בליגה הראשונה לגברים, 8 המועדונים שיפסידו בשמינית הגמר יעברו לשני בתים של 4. המועדון האחרון בכל בית ירד לליגה השנייה בעונת 2028. אצל הנשים 8 מועדונים מתחילים ברבע הגמר, והמועדון במקום ה-8 יורד. גם הדרגה של התחרות עולה, מ-P1500 ל-P2000. מה הלאה: משחקי הבתים של הגברים יהיו ב-29–31.1.2027.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/interclubs-de-padel-2027-le-maintien-en-nationale-1-interessant-jusquau-bout/",
         "lang": "צרפתית"
       }
     },
@@ -479,7 +499,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-26T12:32:12Z",
+    "checkedAt": "2026-12-26T14:32:54Z",
     "men": [
       {
         "rank": 1,
