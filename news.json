@@ -1,7 +1,44 @@
 {
-  "updatedAt": "2026-12-26T09:33:26Z",
+  "updatedAt": "2026-12-26T12:32:12Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-testea-lab-60-rackets-2026-12-26",
+      "publishedAt": "2026-12-26T10:20:25Z",
+      "category": "world",
+      "title": "🔬 60 מחבטים נבדקו במעבדה: מה באמת משנה הצורה?",
+      "summary": "מעבדת Testea Sport Lab והאוניברסיטה הפוליטכנית של ולנסיה בדקו 60 מחבטי פאדל. הציונים הם מ-5 עד 10. מחבט עגול קל יותר לשליטה: 8.5 בנוחות התנועה, אבל 6.7 בכוח. מחבט יהלום חזק יותר: 8.1 בכוח, אבל 6.9 בנוחות התנועה. מחבט טיפה נמצא באמצע: 8.2 בנוחות ו-7.0 בכוח. גם האיזון חשוב: כשהמשקל קרוב יותר לראש המחבט, יש יותר כוח ופחות נוחות.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/material/837073/no-juzgues-una-pala-por-su-forma-lo-que-revelan-al-ponerlas-a-prueba-en-el-laboratorio/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-solis-fip-promises-paris-2026-12-26",
+      "publishedAt": "2026-12-26T10:02:10Z",
+      "category": "opinion",
+      "title": "🌱 גיום סוליס: טורניר הנוער בפריז צריך להיות כמו טורניר מקצועני",
+      "summary": "גיום סוליס הוא ממייסדי FIP Promises Paris, טורניר פאדל בינלאומי לנוער. בריאיון ל-Padel Magazine הוא אמר שהוא רוצה טורניר ברמה מקצועית. ב-2027 זה הטורניר היחיד בצרפת בדרגה הגבוהה, Promises One, לפי הלוח הזמני. מנצחים בדרגה הזאת יכולים לקבל עד 600 נקודות. לפי המארגנים, כמעט 800 שחקנים השתתפו בשתי השנים הראשונות. מה הלאה: הטורניר הבא יהיה ב-15–18.7.2027 בלזיני, ליד פריז.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/guillaume-solis-on-veut-que-le-fip-promises-paris-devienne-un-veritable-tournoi-professionnel/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-claudia-fernandez-retro-2026-12-26",
+      "publishedAt": "2026-12-26T09:32:00Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 🔄 Padel Magazine: קלאודיה פרננדס החליפה שותפה, והתארים הגיעו",
+      "summary": "קלאודיה פרננדס, בת 20, סיימה את 2026 במקום 7 בעולם. עם סופיה אראוז'ו היא שיחקה 13 טורנירים ולא זכתה בתואר. עם מרטינה קלבו היא שיחקה 11 טורנירים, הגיעה ל-7 גמרים וזכתה ב-3 תארים. לדעת העיתונאי אנטואן טריקולה, המעבר לקלבו שינה את העונה שלה. מה הלאה: פרננדס וקלבו ממשיכות יחד ב-2027, כשהרבה זוגות אחרים בסבב הנשים מתחלפים.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n7-claudia-fernandez-trois-ans-trois-partenaires-et-toujours-en-finale-a-barcelone-et-au-mexique/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-beat-defenders-2026-12-26",
       "publishedAt": "2026-12-26T08:39:00Z",
@@ -176,30 +213,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-saint-tropez-white-2026-12-25",
-      "publishedAt": "2026-12-25T12:10:00Z",
-      "category": "world",
-      "title": "🤍 מלון יוקרה בסן טרופה: פאדל רק בבגדים לבנים",
-      "summary": "במלון Château de La Messardière בסן טרופה, צרפת, כל שחקן פאדל חייב ללבוש בגדי ספורט לבנים. Padel Magazine משווה את זה לווימבלדון בטניס. יש שם שני מגרשים בחוץ, רק לאורחי המלון. המגרש, המחבטים והכדורים כלולים במחיר השהייה. מה הלאה: במאי 2027 יתקיים בסן טרופה טורניר FIP Bronze, בתאריכים 10–16.5.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/a-saint-tropez-ce-palace-impose-une-tenue-blanche-pour-jouer-au-padel/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-france-4700-courts-2026-12-25",
-      "publishedAt": "2026-12-25T11:43:58Z",
-      "category": "world",
-      "title": "🏗️ צרפת: כ-1,300 מגרשי פאדל חדשים בשנה אחת",
-      "summary": "בצרפת יש עכשיו 4,700 מגרשי פאדל, עלייה של 39% בשנה. אלה נתונים של התאחדות הטניס הצרפתית (FFT), נכון לסוף אוגוסט 2026. יש 346,000 שחקנים רשומים ו-1,388 מועדונים. גם התחרויות גדלות: 22,400 נשים משתתפות בתחרויות, עלייה של 42%. ההתאחדות עוזרת לממן עד 15% ממחיר הבנייה של מגרש, לפי תנאים.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/padel-en-france-4-700-pistes-et-deja-plus-de-346-000-licencies-padel-la-croissance-se-poursuit/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-partner-stays-back-2026-12-25",
       "publishedAt": "2026-12-25T09:01:38Z",
       "category": "opinion",
@@ -345,55 +358,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-fft-p500-2027-2026-12-24",
-      "publishedAt": "2026-12-24T11:10:00Z",
-      "category": "opinion",
-      "title": "🇫🇷 Padel Magazine: האם בצרפת יהיו פחות טורנירי P500?",
-      "summary": "מ-1.2.2027 יש בצרפת כלל חדש לטורנירי P500. כל גבר צריך להיות ב-8,000 הראשונים בדירוג הצרפתי, וכל אישה ב-3,000 הראשונות. גם שותף חזק לא יעזור לשחקן עם דירוג נמוך מדי. העיתונאי פרנק ביניסטי נותן דוגמה: באזור עם מעט שחקנים מתאימים, מספר הטורנירים יכול לרדת בחצי. זו דוגמה שלו, לא תחזית של ההתאחדות. לדעתו, אולי יהיו פחות טורנירים, אבל ברמה גבוהה יותר.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/la-nouvelle-reglementation-fft-pourrait-elle-faire-disparaitre-jusqua-50-des-p500/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazineit-cremona-interview-2026-12-24",
-      "publishedAt": "2026-12-24T10:54:32Z",
-      "category": "opinion",
-      "title": "🇮🇹 סימונה קרמונה: אפשר לעזור לנצח גם מהספסל",
-      "summary": "סימונה קרמונה מנבחרת איטליה שיחק מעט במונדיאל הפאדל. בריאיון ל-Padel Magazine הוא אמר שגם שחקני הספסל חשובים: הם נותנים ניסיון ותמיכה. הוא עדיין מאוכזב מההפסד לפורטוגל במשחק על מקום 3. לדעתו, שחקנים צריכים להיות חופשיים לבחור שותף, אבל כדאי ללמד צעירים להישאר עם אותו שותף לאורך זמן. הוא גם רוצה תנאים טובים יותר בטורנירי FIP.",
-      "source": {
-        "name": "Padel Magazine איטליה (ריאיון עם סימונה קרמונה)",
-        "url": "https://padelmagazine.it/news/simone-cremona-si-puo-vincere-anche-dalla-panchina-e-bisogna-educare-i-giovani-sui-cambi-di-coppia/",
-        "lang": "איטלקית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-lebron-augsburger-vs-galan-chingotto-2026-12-24",
-      "publishedAt": "2026-12-24T09:58:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🔥 Padel Magazine: לברון ואוגסבורגר מסוכנים גם אחרי הפסד במערכה",
-      "summary": "לברון/אוגסבורגר וגלאן/צ'ינגוטו נפגשו 8 פעמים ב-2026. התוצאה: 4-4. בשלושה מארבעת הניצחונות שלהם, לברון ואוגסבורגר הפסידו קודם את המערכה הראשונה. במילאנו הם הפסידו 0-6 ואז ניצחו. העיתונאי אנטואן טריקולה מסביר: הם נשארים רגועים ומחכים לרגע הנכון להתקפה. לדעתו, הסבלנות יחד עם הכוח של אוגסבורגר יכולים להקשות על היריבים ב-2027.",
-      "matches": [
-        {
-          "winner": "לברון/אוגסבורגר",
-          "loser": "גלאן/צ'ינגוטו",
-          "score": "4-6, 6-4, 6-2"
-        },
-        {
-          "winner": "לברון/אוגסבורגר",
-          "loser": "גלאן/צ'ינגוטו",
-          "score": "0-6, 6-2, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/milan-barcelone-quest-ce-que-lebron-augsburger-repetent-contre-galan-chingotto/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -515,7 +479,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-26T09:33:26Z",
+    "checkedAt": "2026-12-26T12:32:12Z",
     "men": [
       {
         "rank": 1,
