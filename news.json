@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-26T14:32:54Z",
+  "updatedAt": "2026-12-26T16:32:25Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fft-fip-equivalence-2027-2026-12-26",
+      "publishedAt": "2026-12-26T15:14:00Z",
+      "category": "world",
+      "title": "🇫🇷 צרפת: דירוג עולמי ישן יהיה שווה פחות ב-2027",
+      "summary": "מינואר 2027 צרפת משנה את החישוב שמתרגם דירוג עולמי (FIP) לדירוג צרפתי. השינוי הגדול הוא לגברים מתחת למקום 300 בעולם. דוגמה: גבר שהגיע למקום 450 בעולם ב-2026 קיבל עד עכשיו מקום 50 בצרפת. בטבלה החדשה הוא יקבל מקום 300. גם אצל הנשים תוצאה ישנה שווה פחות: מקום 280 בעולם מ-2026 ייתן מקום 100 בצרפת, במקום 30. חשוב לדעת: הטבלה לא חלה על 300 הגברים ו-200 הנשים הראשונים בעולם.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/classement-fip-et-fft-2027-les-nouvelles-assimilations/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-scatena-france-team-2026-12-26",
+      "publishedAt": "2026-12-26T14:33:00Z",
+      "category": "opinion",
+      "title": "🇫🇷 ז'רמי סקטנה: שחקני נבחרת צרפת רוצים מאמנים חדשים",
+      "summary": "ז'רמי סקטנה, שחקן נבחרת צרפת לשעבר, התארח בתוכנית L'After Padel של Padel Mag TV. לדבריו, לצרפת יש היום השחקנים הטובים ביותר שהיו לה, אבל היא סיימה במקום 9 באליפות העולם. הוא אומר שהשחקנים מבקשים להחליף את צוות האימון מאז 2023. התחזית שלו ל-2027: לברון ואוגסבורגר יזכו ב-5 או 6 תארים, אם יישארו יחד. בזוג החדש ינגואס/גוני הוא עדיין לא בטוח.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/jeremy-scatena-sur-lequipe-de-france-les-joueurs-veulent-changer-dencadrement-depuis-2023/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-di-nenno-retro-2026-12-26",
       "publishedAt": "2026-12-26T13:59:45Z",
@@ -343,41 +367,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-araujo-retro-2026-12-24",
-      "publishedAt": "2026-12-24T15:51:00Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 😮 Padel Magazine: אחרי הפרידה, פרננדס ניצחה את אראוז'ו 4 פעמים",
-      "summary": "סופיה אראוז'ו וקלאודיה פרננדס היו זוג עד יולי 2026. אחר כך אראוז'ו שיחקה עם מרתה אורטגה, ופרננדס עם מרטינה קלבו. שני הזוגות נפגשו 4 פעמים ברבע גמר. פרננדס וקלבו ניצחו בכל המשחקים, ואראוז'ו ואורטגה לקחו רק 10 משחקונים בסך הכול. העיתונאי אנטואן טריקולה כותב: אראוז'ו סיימה במקום 9 בעולם, בלי תואר ב-2026. אולי היא תשחק ב-2027 עם קלאודיה ינסן, אבל אין עדיין אישור רשמי.",
-      "matches": [
-        {
-          "winner": "פרננדס/קלבו",
-          "loser": "אראוז'ו/אורטגה (מייג'ור מקסיקו)",
-          "score": "6-2, 6-1"
-        },
-        {
-          "winner": "פרננדס/קלבו",
-          "loser": "אראוז'ו/אורטגה (מייג'ור כווית)",
-          "score": "6-1, 6-0"
-        },
-        {
-          "winner": "פרננדס/קלבו",
-          "loser": "אראוז'ו/אורטגה (מילאנו P1)",
-          "score": "6-1, 6-2"
-        },
-        {
-          "winner": "פרננדס/קלבו",
-          "loser": "אראוז'ו/אורטגה (דיסלדורף P2)",
-          "score": "6-0, 6-3"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n9-sofia-araujo-une-saison-en-deux-temps-entre-claudia-fernandez-et-marta-ortega/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -499,7 +488,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-26T14:32:54Z",
+    "checkedAt": "2026-12-26T16:32:25Z",
     "men": [
       {
         "rank": 1,
