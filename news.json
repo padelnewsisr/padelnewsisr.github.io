@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-26T18:32:25Z",
+  "updatedAt": "2026-12-26T20:33:02Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelhoy-garcia-campos-good-coach-2026-12-26",
+      "publishedAt": "2026-12-26T18:20:50Z",
+      "category": "opinion",
+      "title": "🎓 המאמן דויד גרסיה קמפוס: מאמן טוב לא מתקן רק טכניקה",
+      "summary": "מה עושה מאמן פאדל טוב? דויד גרסיה קמפוס, מאמן באקדמיית M3, עונה באתר Padel Hoy. לדעתו, מאמן צריך הכשרה מקצועית, רצון להמשיך ללמוד ועניין אמיתי בהתקדמות של השחקנים. בסוף האימון השחקן צריך להרגיש שלמד משהו וגם נהנה. עם ילדים ובני נוער, המאמן מלמד גם חברות ועבודת צוות. אצל מקצוענים האימון רציני וחזק, אבל הוא לא צריך להיות סבל כל הזמן.",
+      "source": {
+        "name": "Padel Hoy",
+        "url": "https://padelhoy.es/torneos/david-garcia-campos-explica-que-distingue-a-un-buen-entrenador-de-padel/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-navarro-retro-2026-12-26",
       "publishedAt": "2026-12-26T17:07:00Z",
