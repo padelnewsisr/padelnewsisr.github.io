@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-26T03:32:30Z",
+  "updatedAt": "2026-12-26T07:33:09Z",
   "live": {},
   "items": [
+    {
+      "id": "world-vibrandopadel-dc-matrix-charlie-moon-ppl-2026-12-26",
+      "publishedAt": "2026-12-26T06:18:53Z",
+      "category": "world",
+      "gender": "men",
+      "title": "👨 🏆 המאמן צ'רלי מון ניצח את הלוקמיה וזכה באליפות",
+      "summary": "צ'רלי מון הוא המאמן של DC Matrix, הקבוצה שזכתה בליגת הפאדל המקצועית בארה\"ב (Pro Padel League). לפני שנה הוא קיבל במיאמי טיפול נגד לוקמיה. ב-2026 הוא חזר בריא, והקבוצה שלו זכתה בתואר באותה עיר. בגמר הגברים אלכס ארויו וטינו ליבאק ניצחו את דויד גאלה ומקסי ארסה, אחרי שהפסידו במערכה הראשונה. שלוש אחיות מווירג'יניה הן הבעלים של הקבוצה.",
+      "matches": [
+        {
+          "winner": "אלכס ארויו/טינו ליבאק (גמר הגברים)",
+          "loser": "דויד גאלה/מקסי ארסה",
+          "score": "4-6, 6-4, 11-9"
+        }
+      ],
+      "source": {
+        "name": "VibrandoPadel (מערכת האתר)",
+        "url": "https://vibrandopadel.com/charlie-moon-dc-matrix-pro-padel-league",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-actupadel-stats-2026-goni-smash-2026-12-25",
       "publishedAt": "2026-12-25T18:30:19Z",
@@ -201,19 +221,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-french-women-ranking-2026-12-25",
-      "publishedAt": "2026-12-25T07:03:00Z",
-      "category": "world",
-      "gender": "women",
-      "title": "👩 🚀 שחקנית צרפתית עלתה 875 מקומות בדירוג העולמי",
-      "summary": "ז'ולי רזאפינדרנאלי הייתה במקום 1,071 בעולם בפברואר 2026. בדצמבר היא כבר במקום 196. גם המאבק על מקום 1 בצרפת התקרב: אליקס קולומבון במקום 42 בעולם, ולאה גודאלייה במקום 50. בפברואר היה ביניהן פער של 860 נקודות, ובדצמבר רק 101. גודאלייה זכתה ב-5 תארים בינלאומיים ב-2026.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/padel-feminin-francais-godallier-se-rapproche-de-collombon-mansart-et-razafindranaly-senvolent-en-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-vibrandopadel-calendar-2027-busy-weeks-2026-12-25",
       "publishedAt": "2026-12-25T06:20:30Z",
       "category": "opinion",
@@ -223,6 +230,19 @@
         "name": "VibrandoPadel (מערכת האתר)",
         "url": "https://vibrandopadel.com/calendario-fip-2027",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazineit-numbers-2026-coello-impact-2026-12-24",
+      "publishedAt": "2026-12-24T18:00:18Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 📊 Padel Magazine איטליה: קואייו הוא השחקן המשפיע של 2026",
+      "summary": "סימונה ברוניולי מ-Padel Magazine איטליה בדק את המספרים של עונת הגברים. ארטורו קואייו ראשון במדד ההשפעה עם 11.6. המדד מחבר נקודות מנצחות ומסירות שעזרו לנקודה, ומוריד טעויות לא מאולצות. איימר גוני שני עם 11.4 ואלחנדרו גלאן שלישי עם 11. פדריקו צ'ינגוטו הוא המגן הטוב ביותר: פחות מ-1% טעויות לא מאולצות בהגנה. לדעת הכותב, העונה הפתיעה פחות מהצפוי: שלושה זוגות חילקו ביניהם את כל 24 הטורנירים.",
+      "source": {
+        "name": "Padel Magazine איטליה (סימונה ברוניולי)",
+        "url": "https://padelmagazine.it/news/premier-padel-i-numeri-del-2026-ecco-chi-ha-fatto-la-differenza/",
+        "lang": "איטלקית"
       }
     },
     {
@@ -375,19 +395,6 @@
       }
     },
     {
-      "id": "opinion-vibrandopadel-under20-top50-2026-12-24",
-      "publishedAt": "2026-12-24T06:31:30Z",
-      "category": "opinion",
-      "gender": "both",
-      "title": "👨👩 🚀 VibrandoPadel: 10 שחקנים מתחת לגיל 20 כבר ב-50 הראשונים",
-      "summary": "אתר VibrandoPadel בדק את הדירוג העולמי בסוף 2026. 10 שחקנים ושחקניות מתחת לגיל 20 נמצאים ב-50 הראשונים: 7 נשים ו-3 גברים. אנדראה אוסטרו, בת 19, במקום 5. מרטינה קלבו, בת 18, במקום 8. הצעיר ביותר הוא מנואל קסטניו, בן 18, במקום 48. לדעת האתר, הכללים החדשים של 2027 יקשו על חלק מהם: הם לא יוכלו לשחק בטורנירי FIP Bronze, ויצטרכו לאסוף נקודות מול יריבים מנוסים יותר.",
-      "source": {
-        "name": "VibrandoPadel",
-        "url": "https://vibrandopadel.com/menores-20-anos-top-50-ranking-fip",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -509,7 +516,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-26T03:32:34Z",
+    "checkedAt": "2026-12-26T07:33:09Z",
     "men": [
       {
         "rank": 1,
