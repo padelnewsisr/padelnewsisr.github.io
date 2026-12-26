@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-26T07:33:09Z",
+  "updatedAt": "2026-12-26T09:33:26Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-beat-defenders-2026-12-26",
+      "publishedAt": "2026-12-26T08:39:00Z",
+      "category": "opinion",
+      "title": "🧱 Padel Magazine: היריבים מחזירים כל כדור? אל תכו חזק יותר",
+      "summary": "מול זוג שמגן טוב, מכה חזקה לפעמים עוזרת דווקא ליריב. כך כותב אנטואן טריקולה ב-Padel Magazine. הכדור החזק חוזר מהזכוכית, וליריב יש זמן לענות. הוא מציע לשחק באמצע המגרש, לשנות קצב, ולשלב כדורים עמוקים וקצרים. תרגיל לאימון: לשחק לפחות 3 מכות וולה רגילות לפני שמנסים לסיים את הנקודה.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/comment-battre-les-defenseurs-qui-renvoient-toutes-les-balles/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fft-p1000-age-rules-2026-12-26",
+      "publishedAt": "2026-12-26T07:44:00Z",
+      "category": "world",
+      "title": "🇫🇷 צרפת: טורניר P1000 לנוער יש, לגיל 45+ אין",
+      "summary": "בחוקי התחרויות של צרפת לעונת 2027 אין טורניר P1000 לשחקנים מעל גיל 45. הרמה הגבוהה ביותר להם היא P500, ורק הליגות האזוריות יכולות לארגן אותו. לנוער עד גיל 16 יש P1000, אבל רק בטורניר המאסטרס הארצי. מועדון רגיל לא יכול לארגן P1000 לנוער. טורנירים מעורבים רגילים, של גברים ונשים יחד, מגיעים עד רמת P250.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/p1000-45-ans-interdit-p1000-u16-autorise-que-dit-vraiment-le-reglement-fft/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fft-2027-ranking-threshold-2026-12-26",
+      "publishedAt": "2026-12-26T06:50:00Z",
+      "category": "world",
+      "title": "🚫 צרפת: בלי דירוג מספיק גבוה, לא נכנסים ל-P500",
+      "summary": "החל מ-1.2.2027 יהיה בצרפת תנאי כניסה לטורנירי P500, P1000, P2000 ו-P3000. גברים צריכים להיות ב-8,000 הראשונים בדירוג הארצי. נשים צריכות להיות ב-3,000 הראשונות. לדוגמה, שחקן במקום 15,000 לא יוכל להירשם ל-P500 לגברים. מה הלאה: Padel Magazine ישדר תוכנית מיוחדת על החוקים ביום ראשון ב-19:00 שעון ישראל.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/lafter-padel-une-emission-speciale-pour-tout-comprendre-a-la-reglementation-fft-2027/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-vibrandopadel-dc-matrix-charlie-moon-ppl-2026-12-26",
       "publishedAt": "2026-12-26T06:18:53Z",
@@ -196,31 +232,6 @@
       }
     },
     {
-      "id": "world-mundodeportivo-prize-money-2026-12-25",
-      "publishedAt": "2026-12-25T07:55:00Z",
-      "category": "world",
-      "gender": "both",
-      "title": "👨👩 💰 טאפיה וקואייו: כמעט חצי מיליון אירו לכל אחד",
-      "summary": "אגוסטין טאפיה וארטורו קואייו הרוויחו 490,369 אירו כל אחד בפרסים של פרמייר פאדל ב-2026. אחריהם גלאן וצ'ינגוטו עם 307,700 אירו כל אחד. אצל הנשים יש הפתעה: ביאה גונסלס ופאולה חוסמריה ראשונות, עם 291,652 אירו כל אחת. הן עברו את ג'מה טריאי, מספר 1 בעולם, שהרוויחה 290,344 אירו. הסכומים הם רק פרסים מהסבב, בלי כסף מחסויות.",
-      "source": {
-        "name": "Mundo Deportivo (פאו אלה)",
-        "url": "https://www.mundodeportivo.com/padel/premier-padel/20261225/1004266599/dineral-embolsan-tapia-coello-galan-grandes-estrellas-premier-padel-10-jugadores-han-ganado-2026.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-france-growth-2026-12-25",
-      "publishedAt": "2026-12-25T07:50:00Z",
-      "category": "world",
-      "title": "📈 צרפת: מ-80,000 שחקני פאדל ל-850,000 בחמש שנים",
-      "summary": "מספר שחקני הפאדל בצרפת גדל פי 10 בערך, מ-2020 עד 2025. ב-2014 היו בצרפת כ-110 מגרשים, וב-2025 כבר יותר מ-4,000. שני סטודנטים מאוניברסיטת קאן בדקו למה זה קרה. בסקר קטן שלהם, 9 מתוך 15 שחקנים הכירו את הפאדל דרך חבר או אדם קרוב. חשוב לדעת: מספרי השחקנים הם הערכה, ואולי נספרו בשיטות שונות.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/comment-le-padel-a-multiplie-par-dix-son-nombre-de-joueurs-en-france-en-cinq-ans/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-vibrandopadel-calendar-2027-busy-weeks-2026-12-25",
       "publishedAt": "2026-12-25T06:20:30Z",
       "category": "opinion",
@@ -383,18 +394,6 @@
       }
     },
     {
-      "id": "opinion-padelhoy-tapia-coello-vs-galan-lebron-2026-12-24",
-      "publishedAt": "2026-12-24T09:23:32Z",
-      "category": "opinion",
-      "title": "👑 PadelHoy: טאפיה/קואייו עברו את גלאן/לברון במספרים",
-      "summary": "אתר PadelHoy השווה בין שני הזוגות ששלטו בפאדל. טאפיה/קואייו זכו ב-54 תארים וניצחו ב-92% מהמשחקים. גלאן/לברון זכו ב-33 תארים וניצחו ב-84%. רצף הניצחונות הארוך ביותר: 47 לטאפיה/קואייו, 18 לגלאן/לברון. אבל במשחקים ביניהם זה היה צמוד: 5 ניצחונות לטאפיה/קואייו ו-4 לגלאן/לברון. האתר מזכיר שמספרים לא מראים הכול, למשל פציעות.",
-      "source": {
-        "name": "PadelHoy",
-        "url": "https://padelhoy.es/torneos/tapia-coello-superan-galan-lebron-comparativa-dominio-padel-moderno/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -516,7 +515,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-26T07:33:09Z",
+    "checkedAt": "2026-12-26T09:33:26Z",
     "men": [
       {
         "rank": 1,
