@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-27T18:32:53Z",
+  "updatedAt": "2026-12-27T20:32:43Z",
   "live": {},
   "items": [
+    {
+      "id": "world-primeraedicion-augsburger-2027-2026-12-27",
+      "publishedAt": "2026-12-27T18:53:38Z",
+      "category": "world",
+      "gender": "men",
+      "title": "👨 🇦🇷 אוגסבורגר, מקום 5 בעולם, יגן על התואר בבריסל",
+      "summary": "לאו אוגסבורגר זכה בדצמבר בטורניר סוף העונה. עכשיו הוא מתכונן ל-2027. העיתון הארגנטינאי Primera Edición כותב: הוא רוצה לשמור על מקום 5 בעולם, ואולי לעלות. באפריל הוא יגן על התואר שלו בבריסל P2 (19–25.4). במאי הסבב יגיע לדרום אמריקה: אסונסיון P2 (3–9.5) ואחריו בואנוס איירס P1. מה הלאה: העונה מתחילה ב-15.2 באבו דאבי.",
+      "source": {
+        "name": "Primera Edición",
+        "url": "https://www.primeraedicion.com.ar/nota/101172482/padel-agenda-confirmada-para-el-proximo-ano/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-yanguas-retro-2026-12-27",
       "publishedAt": "2026-12-27T17:57:00Z",
@@ -405,18 +418,6 @@
       }
     },
     {
-      "id": "opinion-puntazos-belasteguin-16-years-2026-12-25",
-      "publishedAt": "2026-12-25T19:30:00Z",
-      "category": "opinion",
-      "title": "👑 בלסטגין: 16 שנים במקום 1 אולי לא עזרו לפאדל",
-      "summary": "פרננדו בלסטגין היה מספר 1 בעולם יותר מ-16 שנים. בריאיון לעיתון הארגנטינאי Olé הוא אמר: זה היה טוב לקריירה שלי, אבל אולי לא לפאדל. לדעתו, כשאותו שחקן תמיד מנצח, אנשים יכולים לחשוב שהספורט לא רציני. הוא גם אמר שקואייו וטאפיה טובים יותר מהזוג שלו לפני כ-20 שנה. לדבריו, הם מקצועיים מאוד, וזה טוב לפאדל.",
-      "source": {
-        "name": "Puntazos Pádel (על ריאיון ב-Olé)",
-        "url": "https://puntazospadel.com/noticias/belasteguin-16-anos-numero-1-no-ayudaron-tanto-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -538,7 +539,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-27T18:32:44Z",
+    "checkedAt": "2026-12-27T20:32:43Z",
     "men": [
       {
         "rank": 1,
