@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-27T18:32:44Z",
+  "updatedAt": "2026-12-27T18:32:53Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-yanguas-retro-2026-12-27",
+      "publishedAt": "2026-12-27T17:57:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🔄 Padel Magazine: ינגואס, 2 גמרים עם 2 שותפים, בלי תואר",
+      "summary": "מייק ינגואס סיים את 2026 במקום 8 בעולם. אנטואן טריקולה כותב ב-Padel Magazine: הוא הגיע לשני גמרים בפרמייר פאדל והפסיד בשניהם. הגמר הראשון היה במצרים עם סטופאצ'וק. השני היה במדריד עם קוקי נייטו, אחרי ניצחון על קואייו וטאפיה ברבע הגמר. בנובמבר הוא זכה עם נבחרת ספרד באליפות העולם. מה הלאה: ב-2027 הוא ישחק עם גוני.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n8-mike-yanguas-deux-finales-avec-ses-anciens-partenaires-avant-le-pari-goni/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-de-pascual-serve-2026-12-27",
       "publishedAt": "2026-12-27T15:11:00Z",
