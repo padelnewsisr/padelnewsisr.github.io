@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-26T22:32:53Z",
+  "updatedAt": "2026-12-27T03:32:37Z",
   "live": {},
   "items": [
+    {
+      "id": "world-actupadel-court-types-2026-12-26",
+      "publishedAt": "2026-12-26T22:41:21Z",
+      "category": "world",
+      "title": "🏟️ 3 סוגי מגרשי פאדל: מה ההבדל ביניהם?",
+      "summary": "לא כל מגרשי הפאדל נראים אותו דבר. במגרש רגיל יש עמודי מתכת בין לוחות הזכוכית. במגרש פנורמי אין עמודים באמצע, אבל בדרך כלל יש עמודים בפינות. במגרש סופר-פנורמי גם העמודים בפינות נעלמים, ולכן קל יותר לצפות ולצלם. מידות מגרש הזוגות לא תלויות בסוג: 20 על 10 מטרים. חשוב לדעת: לפי Actu Padel, מגרש סופר-פנורמי לא בהכרח מהיר יותר.",
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/types-terrains-padel/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelhoy-garcia-campos-good-coach-2026-12-26",
       "publishedAt": "2026-12-26T18:20:50Z",
@@ -291,6 +303,18 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n12-fran-guerrero-a-une-balle-de-titre-face-a-galan-et-chingotto/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelhoy-prize-money-gap-2026-12-25",
+      "publishedAt": "2026-12-25T13:21:14Z",
+      "category": "opinion",
+      "title": "💰 Padel Hoy: הפער בכסף בין הכוכבים לשאר השחקנים גדול",
+      "summary": "אתר Padel Hoy מנתח את כספי הפרסים של פרמייר פאדל ב-2026. לפי האתר, הסבב גדל, אבל הפער בין הכוכבים לשאר השחקנים גדול מאוד. אצל הגברים טאפיה וקואייו הרוויחו הכי הרבה. אצל הנשים מובילות ביאה גונסלס ופאולה חוסמריה, עם כ-300 אלף יורו לכל אחת. הן הרוויחו יותר מטריאי וברעה, המדורגות ראשונות. הסכומים לא כוללים כסף מחסויות.",
+      "source": {
+        "name": "Padel Hoy",
+        "url": "https://padelhoy.es/torneos/tapia-coello-lideran-premios-premier-padel-2026/",
+        "lang": "ספרדית"
       }
     },
     {
