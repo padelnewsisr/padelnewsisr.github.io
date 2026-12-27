@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:32:12Z",
+  "updatedAt": "2026-12-27T18:32:44Z",
   "live": {},
   "items": [
     {
@@ -33,6 +33,18 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/tout-le-monde-a-vu-les-50-coups-gagnants-daugsburger-mais-qui-a-vu-les-deux-fautes-de-lebron/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-puntazos-fip-tour-212-events-2026-12-27",
+      "publishedAt": "2026-12-27T13:45:00Z",
+      "category": "world",
+      "title": "🌍 212 אירועי פאדל ב-59 מדינות בשנה אחת",
+      "summary": "סבב הפאדל הבינלאומי (Cupra FIP Tour) גדל מאוד. ב-2026 היו בו 212 אירועים ב-59 מדינות. ב-2025 היו 166 אירועים. ב-2024 היו 115 אירועים, ב-27 מדינות בלבד. לפי החישוב של האתר Puntazos Pádel, ב-188 מהאירועים שיחקו גם גברים וגם נשים. מה הלאה: עונת 2027 מתחילה ב-4 בינואר, בטורניר FIP Gold בפונטה דל אסטה שבאורוגוואי.",
+      "source": {
+        "name": "Puntazos Pádel (אלחנדרו מרטין)",
+        "url": "https://puntazospadel.com/noticias/fip-tour-cierra-2026-212-eventos-59-paises/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -311,18 +323,6 @@
       "gender": "men"
     },
     {
-      "id": "world-padelmagazine-chamisso-robert-top-200-2026-12-26",
-      "publishedAt": "2026-12-26T16:35:00Z",
-      "category": "world",
-      "title": "👨 🚀 בני 18 מצרפת עלו כ-340 מקומות בדירוג העולמי",
-      "summary": "אוליבייה גי דה שאמיסו וז'רמי רובר מצרפת הם רק בני 18. בנובמבר 2025 שניהם היו במקום 526 בעולם. עכשיו דה שאמיסו במקום 186 ורובר במקום 187. זה הדירוג הכי טוב בקריירה של שניהם. במאי הם זכו יחד בתואר הראשון שלהם בסבב FIP, בטורניר ברונזה במארן שבצרפת. ב-2026 שניהם ניצחו ביותר מ-60% מהמשחקים שלהם בסבב הזה.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/olivier-guy-de-chamisso-et-jeremy-robert-a-18-ans-les-deux-francais-accelerent-sur-le-circuit-mondial/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-scatena-france-team-2026-12-26",
       "publishedAt": "2026-12-26T14:33:00Z",
       "category": "opinion",
@@ -392,52 +392,14 @@
       }
     },
     {
-      "id": "opinion-actupadel-stats-2026-goni-smash-2026-12-25",
-      "publishedAt": "2026-12-25T18:30:19Z",
+      "id": "opinion-puntazos-belasteguin-16-years-2026-12-25",
+      "publishedAt": "2026-12-25T19:30:00Z",
       "category": "opinion",
-      "gender": "men",
-      "title": "👨 💥 Actu Padel: גוני, בן 21, ראשון בנקודות מנצחות",
-      "summary": "איימר גוני הוביל את פרמייר פאדל ב-2026 עם 28.8 נקודות מנצחות בממוצע למשחק. אלחנדרו גלאן שני עם 23.9. לפי הניתוח של Actu Padel, למשחק ההתקפי יש מחיר: גוני עשה כ-15 טעויות לא מאולצות במשחק. פדריקו צ'ינגוטו הוביל בנקודות מנצחות במכות וולה ובנדחה, 9.9 למשחק. הנתונים הם של Padel Intelligence. מה הלאה: גוני ישחק ב-2027 עם מייק ינגואס.",
+      "title": "👑 בלסטגין: 16 שנים במקום 1 אולי לא עזרו לפאדל",
+      "summary": "פרננדו בלסטגין היה מספר 1 בעולם יותר מ-16 שנים. בריאיון לעיתון הארגנטינאי Olé הוא אמר: זה היה טוב לקריירה שלי, אבל אולי לא לפאדל. לדעתו, כשאותו שחקן תמיד מנצח, אנשים יכולים לחשוב שהספורט לא רציני. הוא גם אמר שקואייו וטאפיה טובים יותר מהזוג שלו לפני כ-20 שנה. לדבריו, הם מקצועיים מאוד, וזה טוב לפאדל.",
       "source": {
-        "name": "Actu Padel (מערכת האתר)",
-        "url": "https://actu-padel.com/es/estadisticas-premier-padel-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-rules-2027-analysis-2026-12-25",
-      "publishedAt": "2026-12-25T18:04:14Z",
-      "category": "opinion",
-      "title": "📋 Actu Padel: חוקי 2027 ישנו את הדרך לצבור נקודות",
-      "summary": "מ-1 בינואר 2027 רק 21 התוצאות הטובות של כל שחקן ייספרו בדירוג העולמי, במקום 22. מי שמגיע לגמר P2 יקבל 380 נקודות, במקום 360. שחקנים מהמקומות הגבוהים בדירוג לא יוכלו לשחק בטורנירים קטנים: ב-FIP Bronze, למשל, גברים במקומות 1–50 ונשים במקומות 1–40. לדעת Actu Padel, השחקנים הבכירים יצטרכו לבחור טורנירים בזהירות. האתר מעריך גם שלמארגני טורנירים קטנים יהיה קשה יותר להביא כוכבים.",
-      "source": {
-        "name": "Actu Padel (מערכת האתר)",
-        "url": "https://actu-padel.com/es/reglamento-premier-padel-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-coello-tapia-season-2026-12-25",
-      "publishedAt": "2026-12-25T17:59:06Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 👑 Actu Padel: קואייו וטאפיה זכו בכל ארבעת המייג'ורים",
-      "summary": "ארטורו קואייו ואגוסטין טאפיה זכו ב-14 תארים ב-2026. הם ניצחו ב-89 מ-97 משחקים. לפי אתר Actu Padel, אין זוג אחר שזכה בכל ארבעת המייג'ורים בעונה אחת. ההתחלה הייתה קשה: גלאן/צ'ינגוטו זכו ב-5 מתוך 8 הטורנירים הראשונים. לדעת האתר, השינוי התחיל במייג'ור רומא. בסוף העונה הם הפסידו בגמר הפיינלס בברצלונה, אחרי רצף של 30 ניצחונות.",
-      "matches": [
-        {
-          "winner": "קואייו/טאפיה (גמר מייג'ור אקפולקו)",
-          "loser": "חופרה/אסברי",
-          "score": "6-2, 4-6, 6-3"
-        },
-        {
-          "winner": "לברון/אוגסבורגר (גמר הפיינלס בברצלונה)",
-          "loser": "קואייו/טאפיה",
-          "score": "7-5, 6-7, 7-6"
-        }
-      ],
-      "source": {
-        "name": "Actu Padel (מערכת האתר)",
-        "url": "https://actu-padel.com/es/coello-tapia-balance-2026-premier-padel/",
+        "name": "Puntazos Pádel (על ריאיון ב-Olé)",
+        "url": "https://puntazospadel.com/noticias/belasteguin-16-anos-numero-1-no-ayudaron-tanto-padel/",
         "lang": "ספרדית"
       }
     },
@@ -563,7 +525,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-27T16:32:12Z",
+    "checkedAt": "2026-12-27T18:32:44Z",
     "men": [
       {
         "rank": 1,
