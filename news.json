@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-27T09:33:23Z",
+  "updatedAt": "2026-12-27T12:32:36Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-sanz-retro-2026-12-27",
+      "publishedAt": "2026-12-27T11:27:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🔄 Padel Magazine: סאנס החליף שותף, והגיע לגמרים",
+      "summary": "ז'ון סאנס סיים את 2026 במקום 9 בעולם. אנטואן טריקולה כותב ב-Padel Magazine: עם קוקי נייטו הוא הגיע לשני חצאי גמר בפרמייר פאדל, אבל לא לגמר. בקיץ הוא עבר לשחק עם פרנקו סטופאצ'וק. יחד הם הגיעו לגמר ברוטרדם ובגרמניה. לדעת הכותב, המשחק של סאנס ביד שמאל מתאים לסטופאצ'וק. מה הלאה: הם ממשיכים יחד ב-2027. סאנס רוצה לעלות מהזוג הרביעי לשלישי.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n9-jon-sanz-le-pari-stupaczuk-apres-avoir-tourne-la-page-nieto/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-ari-sanchez-retro-2026-12-27",
+      "publishedAt": "2026-12-27T10:48:00Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 😮 Padel Magazine: סאנצ'ס הייתה מערכה אחת משיא התארים",
+      "summary": "אריאנה סאנצ'ס זכתה ב-58 תארים בקריירה. בגמר המייג'ור בכווית היא ואנדראה אוסטרו ניצחו במערכה הראשונה. ניצחון היה נותן לה את התואר ה-59, שיא כל הזמנים. אבל ג'מה טריאי ודלפי ברעה חזרו וזכו. אנטואן טריקולה כותב ב-Padel Magazine: כדורים גבוהים של טריאי וברעה הגבילו את ההתקפה של אוסטרו. סאנצ'ס ואוסטרו כבר הודיעו על פרידה.",
+      "matches": [
+        {
+          "winner": "ג'מה טריאי/דלפי ברעה",
+          "loser": "אריאנה סאנצ'ס/אנדראה אוסטרו",
+          "score": "3-6, 6-1, 6-1"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n6-ari-sanchez-a-un-set-de-devenir-la-joueuse-la-plus-titree-de-lhistoire-du-padel/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fip-promises-paris-one-2027-2026-12-27",
       "publishedAt": "2026-12-27T09:16:00Z",
@@ -12,6 +45,39 @@
         "name": "Padel Magazine (הודעה לעיתונות)",
         "url": "https://padelmagazine.fr/fip-promises-paris-by-wme-lesigny-devient-lunique-tournoi-francais-de-categorie-one-en-2027/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padeladdict-records-2026-2026-12-27",
+      "publishedAt": "2026-12-27T09:00:44Z",
+      "category": "world",
+      "gender": "both",
+      "title": "👨👩 🏆 שיאי 2026: 59 תארים לטריאי, 4 מייג'ורים לקואייו וטאפיה",
+      "summary": "שנת 2026 הייתה שנה של שיאים בפאדל. ארתורו קואייו ואגוסטין טאפיה הם הזוג הראשון שזכה בכל ארבעת המייג'ורים בעונה אחת. ג'מה טריאי הגיעה ל-59 תארים, הכי הרבה בתולדות הפאדל לנשים. מרטינה קלבו זכתה בלונדון בגיל 18, והיא האלופה הצעירה ביותר בסבב. גם הקהל שבר שיא: 17,448 צופים ביום חצאי הגמר בברצלונה.",
+      "source": {
+        "name": "Padel Addict (אנחל גונסלס)",
+        "url": "https://www.padeladdict.com/records-padel-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padeladdict-longest-match-2026-12-27",
+      "publishedAt": "2026-12-27T09:00:44Z",
+      "category": "world",
+      "gender": "women",
+      "title": "👩 🎯 המספר של היום: 4 שעות ו-12 דקות",
+      "summary": "זה אורך המשחק הארוך ביותר בתולדות פרמייר פאדל. הוא היה בחצי גמר הנשים במייג'ור של איטליה ב-2026. אריאנה סאנצ'ס ואנדראה אוסטרו ניצחו את פאולה חוסמריה וביאה גונסלס בשלוש מערכות. הניצחון עצר רצף של 22 ניצחונות של חוסמריה וגונסלס. השיא הקודם היה 4 שעות, במילאנו ב-2024.",
+      "matches": [
+        {
+          "winner": "אריאנה סאנצ'ס/אנדראה אוסטרו",
+          "loser": "פאולה חוסמריה/ביאה גונסלס",
+          "score": "5-7, 7-6, 7-6"
+        }
+      ],
+      "source": {
+        "name": "Padel Addict (אנחל גונסלס)",
+        "url": "https://www.padeladdict.com/records-padel-2026/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -195,18 +261,6 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n11-martin-di-nenno-quatre-demies-avec-paquito-mais-toujours-pas-de-finale/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-testea-lab-60-rackets-2026-12-26",
-      "publishedAt": "2026-12-26T10:20:25Z",
-      "category": "world",
-      "title": "🔬 60 מחבטים נבדקו במעבדה: מה באמת משנה הצורה?",
-      "summary": "מעבדת Testea Sport Lab והאוניברסיטה הפוליטכנית של ולנסיה בדקו 60 מחבטי פאדל. הציונים הם מ-5 עד 10. מחבט עגול קל יותר לשליטה: 8.5 בנוחות התנועה, אבל 6.7 בכוח. מחבט יהלום חזק יותר: 8.1 בכוח, אבל 6.9 בנוחות התנועה. מחבט טיפה נמצא באמצע: 8.2 בנוחות ו-7.0 בכוח. גם האיזון חשוב: כשהמשקל קרוב יותר לראש המחבט, יש יותר כוח ופחות נוחות.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/material/837073/no-juzgues-una-pala-por-su-forma-lo-que-revelan-al-ponerlas-a-prueba-en-el-laboratorio/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -485,7 +539,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-26T16:32:25Z",
+    "checkedAt": "2026-12-27T12:32:36Z",
     "men": [
       {
         "rank": 1,
