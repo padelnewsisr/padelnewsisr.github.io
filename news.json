@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-27T12:32:36Z",
+  "updatedAt": "2026-12-27T14:32:39Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-lebron-two-errors-2026-12-27",
+      "publishedAt": "2026-12-27T13:56:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🎯 Padel Magazine: רק 2 טעויות של לברון במערכה המכריעה",
+      "summary": "לאו אוגסבורגר עשה 50 נקודות מנצחות בגמר העונה בברצלונה, וזה שיא. אבל Padel Magazine כותב: גם חואן לברון היה חשוב מאוד לניצחון. במערכה השנייה לברון עשה 6 טעויות. במערכה השלישית הוא עשה רק 2, וכמעט לא התקיף פחות. הנתונים הם של המאמן דייגו סלינס לופס. בשתי המערכות האחרונות טאפיה וקואייו זכו ב-86 נקודות, ולברון ואוגסבורגר ב-85. ובכל זאת לברון ואוגסבורגר ניצחו.",
+      "matches": [
+        {
+          "winner": "חואן לברון/לאו אוגסבורגר",
+          "loser": "ארתורו קואייו/אגוסטין טאפיה",
+          "score": "7-5, 6-7, 7-6"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/tout-le-monde-a-vu-les-50-coups-gagnants-daugsburger-mais-qui-a-vu-les-deux-fautes-de-lebron/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-club-600k-2026-12-27",
+      "publishedAt": "2026-12-27T12:44:00Z",
+      "category": "world",
+      "title": "💰 כמה עולה מועדון פאדל? 600 אלף יורו לפחות",
+      "summary": "מועדון טניס בצרפת עבר לפאדל. המנהל אומר שהמעבר עלה לפחות 600 אלף יורו, לפני מס. ב-2017 היה במועדון מגרש פאדל אחד, וב-2023 כבר היו 6. גם החניה עלתה כ-70 אלף יורו, וחידוש המלתחות עלה 90 אלף. המנהל מסביר: מועדון מלא לא מרוויח מיד הרבה כסף, כי קודם צריך להשקיע. הנתונים הם מעבודה של שני סטודנטים באוניברסיטת קאן.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/600-000-euros-dinvestissement-la-realite-economique-derriere-un-club-de-padel-complet/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-sanz-retro-2026-12-27",
       "publishedAt": "2026-12-27T11:27:00Z",
@@ -13,6 +45,38 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n9-jon-sanz-le-pari-stupaczuk-apres-avoir-tourne-la-page-nieto/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-sportefinanza-premier-padel-tv-2027-2026-12-27",
+      "publishedAt": "2026-12-27T11:12:53Z",
+      "category": "world",
+      "title": "📺 פרמייר פאדל תנהל לבד את שידורי הטלוויזיה ב-2027",
+      "summary": "פרמייר פאדל תנהל בעצמה את זכויות השידור ואת צילום המשחקים החל מ-2027. היא תדבר ישירות עם ערוצי הטלוויזיה בכל מדינה. המטרה: יותר פאדל גם בערוצים פתוחים, בלי תשלום. Red Bull TV תשדר גם בצרפת, בבלגיה, בהולנד ובפולין. בכתבה לא כתוב מה יהיה בישראל. מה הלאה: העונה מתחילה באבו דאבי ב-15 בפברואר, ויהיו בה 25 טורנירים ב-16 מדינות.",
+      "source": {
+        "name": "Sport e Finanza",
+        "url": "https://www.sportefinanza.it/2026/12/27/premier-padel-calendario-2027-ginobili-diritti-tv/",
+        "lang": "איטלקית"
+      }
+    },
+    {
+      "id": "opinion-padelazo-bea-paula-number-one-2026-12-27",
+      "publishedAt": "2026-12-27T11:02:29Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 😮 Padelazo: שובר שוויון אחד הפריד בין ביאה ופאולה למקום הראשון",
+      "summary": "ביאה גונסלס ופאולה חוסמריה זכו ב-8 תארים ב-2026. ג'מה טריאי ודלפי ברעה זכו ב-7, אבל סיימו מעליהן בדירוג. אתר Padelazo חישב: ניצחון בגמר מלאגה ב-19 ביולי היה מביא את ביאה ופאולה למקום הראשון, אם שאר התוצאות היו נשארות אותו דבר. הן הפסידו שם בשובר השוויון של המערכה השלישית. סיבה נוספת לפי האתר: 4 מהתארים שלהן היו בטורנירי P2, שנותנים פחות נקודות. ב-2027 הן כבר לא ישחקו יחד.",
+      "matches": [
+        {
+          "winner": "ג'מה טריאי/דלפי ברעה",
+          "loser": "ביאה גונסלס/פאולה חוסמריה",
+          "score": "7-5, 3-6, 7-6"
+        }
+      ],
+      "source": {
+        "name": "Padelazo",
+        "url": "https://www.padelazo.com/2026/12/bea-gonzalez-paula-josemaria-temporada-2026/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -33,6 +97,19 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n6-ari-sanchez-a-un-set-de-devenir-la-joueuse-la-plus-titree-de-lhistoire-du-padel/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelazo-12-moments-2026-12-27",
+      "publishedAt": "2026-12-27T10:19:33Z",
+      "category": "opinion",
+      "gender": "both",
+      "title": "👨👩 🎬 Padelazo בחר: הרגעים הגדולים של 2026",
+      "summary": "אתר Padelazo בחר 12 רגעים גדולים מעונת 2026. אחד מהם: אלחנדרו גלאן לא לחץ יד לחואן לברון אחרי חצי הגמר בוולנסיה. בעבר הם היו שותפים. רגע אחר: אלחנדרה סלסאר סיימה קריירה של 26 עונות בברצלונה. המשחק האחרון שלה נעצר אחרי 5 משחקונים, כי ג'מה טריאי נפצעה בגיד אכילס. ברשימה יש גם רגע שמח: מרטינה קלבו זכתה בלונדון בגיל 18.",
+      "source": {
+        "name": "Padelazo",
+        "url": "https://www.padelazo.com/2026/12/momentos-padel-2026/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -102,6 +179,19 @@
       "source": {
         "name": "PadelSpain",
         "url": "https://www.padelspain.net/padel-profesional/837093/martin-abud-se-muda-a-madrid-para-iniciar-una-nueva-etapa-en-diagonal-padel-academy/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-sport-bea-gonzalez-pressure-2026-12-27",
+      "publishedAt": "2026-12-27T08:00:53Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 💬 ביאה גונסלס: 10 שנים אומרים לי שאהיה מספר 1",
+      "summary": "ביאה גונסלס משחקת בסבב המקצועני מגיל 14. בפודקאסט של Bullpadel היא סיפרה על הלחץ: כבר 10 שנים אומרים לה שהיא תהיה מספר 1 בעולם. היא אמרה שזאת המטרה שלה בספורט, אבל לא המטרה העיקרית בחיים. אם היא תגיע למקום הראשון, היא תרגיש הקלה. אם לא, היא לא רוצה לחשוב שהקריירה שלה נכשלה. השנה היא הגיעה ל-12 גמרים.",
+      "source": {
+        "name": "SPORT (על ריאיון ב-Bullpadel Podcast)",
+        "url": "https://www.sport.es/es/noticias/padel/bea-gonzalez-presion-numero-mundo-137744587",
         "lang": "ספרדית"
       }
     },
@@ -301,6 +391,19 @@
       }
     },
     {
+      "id": "opinion-sport-coello-future-2026-12-26",
+      "publishedAt": "2026-12-26T08:00:57Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 😮 קואייו: \"אני לא רואה את עצמי משחק הרבה שנים\"",
+      "summary": "ארתורו קואייו סיים שנה רביעית כמספר 1 בעולם. בריאיון לעיתון Marca הוא אמר שהוא לא רוצה להמשיך לשחק אם ירד הרבה בדירוג. הוא רוצה שהאוהדים יזכרו אותו בשיא שלו. על אגוסטין טאפיה הוא אמר: אף פעם לא היה בינינו ריב. המטרה שלו: להיות השחקן הספרדי הטוב בהיסטוריה.",
+      "source": {
+        "name": "SPORT (על ריאיון ב-Marca)",
+        "url": "https://www.sport.es/es/noticias/padel/arturo-coello-numero-padel-mundial-137793574",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "opinion-actupadel-stats-2026-goni-smash-2026-12-25",
       "publishedAt": "2026-12-25T18:30:19Z",
       "category": "opinion",
@@ -378,43 +481,6 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n8-martina-calvo-18-ans-trois-titres-et-aucune-defaite-contre-les-paires-hors-du-top-3-avec-fernandez/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-guerrero-retro-2026-12-25",
-      "publishedAt": "2026-12-25T13:40:21Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 😮 Padel Magazine: גררו היה נקודה אחת מתואר ראשון",
-      "summary": "פראן גררו, בן 23 ממלגה, סיים את 2026 במקום 12 בעולם. בפרטוריה הוא וחאבי לאל ניצחו את קואייו/טאפיה בחצי הגמר. בגמר הייתה להם נקודת אליפות, אבל גלאן/צ'ינגוטו ניצחו. לפי העיתונאי אנטואן טריקולה, גררו בונה את הנקודות ויוצר הזדמנויות לשותף שלו. מה הלאה: גררו ולאל נפרדו. לפי הכתבה, גררו אולי ישחק ב-2027 עם קוקי נייטו, אבל אין עדיין אישור רשמי.",
-      "matches": [
-        {
-          "winner": "גלאן/צ'ינגוטו",
-          "loser": "גררו/לאל",
-          "score": "6-2, 5-7, 7-6"
-        },
-        {
-          "winner": "גררו/לאל",
-          "loser": "קואייו/טאפיה",
-          "score": "7-5, 7-5"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n12-fran-guerrero-a-une-balle-de-titre-face-a-galan-et-chingotto/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelhoy-prize-money-gap-2026-12-25",
-      "publishedAt": "2026-12-25T13:21:14Z",
-      "category": "opinion",
-      "title": "💰 Padel Hoy: הפער בכסף בין הכוכבים לשאר השחקנים גדול",
-      "summary": "אתר Padel Hoy מנתח את כספי הפרסים של פרמייר פאדל ב-2026. לפי האתר, הסבב גדל, אבל הפער בין הכוכבים לשאר השחקנים גדול מאוד. אצל הגברים טאפיה וקואייו הרוויחו הכי הרבה. אצל הנשים מובילות ביאה גונסלס ופאולה חוסמריה, עם כ-300 אלף יורו לכל אחת. הן הרוויחו יותר מטריאי וברעה, המדורגות ראשונות. הסכומים לא כוללים כסף מחסויות.",
-      "source": {
-        "name": "Padel Hoy",
-        "url": "https://padelhoy.es/torneos/tapia-coello-lideran-premios-premier-padel-2026/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -539,7 +605,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-27T12:32:36Z",
+    "checkedAt": "2026-12-27T14:32:39Z",
     "men": [
       {
         "rank": 1,
