@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-27T03:32:37Z",
+  "updatedAt": "2026-12-27T07:32:22Z",
   "live": {},
   "items": [
+    {
+      "id": "world-vibrandopadel-belasteguin-returns-zone-cup-2026-12-27",
+      "publishedAt": "2026-12-27T06:19:38Z",
+      "category": "world",
+      "gender": "men",
+      "title": "👨 🔥 בלסטגין, בן 47, חזר לשחק אחרי שנתיים",
+      "summary": "פרננדו בלסטגין היה מספר 1 בעולם 16 שנים ברצף, ופרש בסוף 2024. עכשיו הוא חזר למגרש למשחק ראווה בטורניר Padel Zone Cup בקורדובה, ארגנטינה. המשחק נקבע ל-19 בדצמבר. הוא שיחק עם טינו ליבאק, השותף האחרון שלו לפני הפרישה. הם ניצחו במערכה הראשונה, אבל אוגסבורגר ואגירה ניצחו במשחק. חשוב לדעת: בלסטגין לא הודיע על חזרה לתחרויות.",
+      "matches": [
+        {
+          "winner": "לאו אוגסבורגר/טוליטו אגירה",
+          "loser": "פרננדו בלסטגין/טינו ליבאק",
+          "score": "4-6, 6-4, 6-2"
+        }
+      ],
+      "source": {
+        "name": "VibrandoPadel (מערכת האתר)",
+        "url": "https://vibrandopadel.com/belasteguin-vuelve-jugar-padel-zone-cup",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-campagnolo-smash-2026-12-27",
+      "publishedAt": "2026-12-27T06:16:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 💥 Padel Magazine: הסמאש הכי יעיל ב-2026 הוא של ברזילאי",
+      "summary": "לא טאפיה, לא קואייו ולא גלאן. לוקאס קמפניולו מברזיל, מקום 24 בעולם, הוא הראשון ביעילות הסמאש בפרמייר פאדל: 69.6%. טינו ליבאק שני עם 65.1%. גלאן ניצח בהכי הרבה סמאשים: 999 מתוך 1,576. הנתונים הם של Padel Intelligence, על 28 שחקנים עם 40 משחקים לפחות. העצה של העיתונאי פרנק ביניסטי לחובבים: לא רק להכות חזק, אלא לבחור את הכדור הנכון.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/lucas-campagnolo-joueur-plus-efficace-smash-padel-2026/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-actupadel-court-types-2026-12-26",
       "publishedAt": "2026-12-26T22:41:21Z",
@@ -169,38 +202,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-fft-2027-ranking-threshold-2026-12-26",
-      "publishedAt": "2026-12-26T06:50:00Z",
-      "category": "world",
-      "title": "🚫 צרפת: בלי דירוג מספיק גבוה, לא נכנסים ל-P500",
-      "summary": "החל מ-1.2.2027 יהיה בצרפת תנאי כניסה לטורנירי P500, P1000, P2000 ו-P3000. גברים צריכים להיות ב-8,000 הראשונים בדירוג הארצי. נשים צריכות להיות ב-3,000 הראשונות. לדוגמה, שחקן במקום 15,000 לא יוכל להירשם ל-P500 לגברים. מה הלאה: Padel Magazine ישדר תוכנית מיוחדת על החוקים ביום ראשון ב-19:00 שעון ישראל.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/lafter-padel-une-emission-speciale-pour-tout-comprendre-a-la-reglementation-fft-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-vibrandopadel-dc-matrix-charlie-moon-ppl-2026-12-26",
-      "publishedAt": "2026-12-26T06:18:53Z",
-      "category": "world",
-      "gender": "men",
-      "title": "👨 🏆 המאמן צ'רלי מון ניצח את הלוקמיה וזכה באליפות",
-      "summary": "צ'רלי מון הוא המאמן של DC Matrix, הקבוצה שזכתה בליגת הפאדל המקצועית בארה\"ב (Pro Padel League). לפני שנה הוא קיבל במיאמי טיפול נגד לוקמיה. ב-2026 הוא חזר בריא, והקבוצה שלו זכתה בתואר באותה עיר. בגמר הגברים אלכס ארויו וטינו ליבאק ניצחו את דויד גאלה ומקסי ארסה, אחרי שהפסידו במערכה הראשונה. שלוש אחיות מווירג'יניה הן הבעלים של הקבוצה.",
-      "matches": [
-        {
-          "winner": "אלכס ארויו/טינו ליבאק (גמר הגברים)",
-          "loser": "דויד גאלה/מקסי ארסה",
-          "score": "4-6, 6-4, 11-9"
-        }
-      ],
-      "source": {
-        "name": "VibrandoPadel (מערכת האתר)",
-        "url": "https://vibrandopadel.com/charlie-moon-dc-matrix-pro-padel-league",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-actupadel-stats-2026-goni-smash-2026-12-25",
       "publishedAt": "2026-12-25T18:30:19Z",
       "category": "opinion",
@@ -347,18 +348,6 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/au-padel-ces-petites-phrases-qui-peuvent-faire-derailler-une-paire/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-vibrandopadel-calendar-2027-busy-weeks-2026-12-25",
-      "publishedAt": "2026-12-25T06:20:30Z",
-      "category": "opinion",
-      "title": "📅 VibrandoPadel: ב-2027 רק 7 שבועות בלי טורניר גדול",
-      "summary": "אתר VibrandoPadel בדק את לוח הטורנירים של 2027. בין 15 בפברואר ל-12 בדצמבר יש 43 שבועות. ב-36 מהם יש אירוע גדול, ורק 7 שבועות פנויים. התקופה הכי עמוסה היא 23.8–17.10: טורניר בכל שבוע, 8 שבועות ברצף. לדעת האתר, לזוגות הטובים אין סיבה גדולה לשחק בטורנירי FIP Platinum. חשוב לדעת: חלק מטורנירי Platinum עוד לא אושרו סופית.",
-      "source": {
-        "name": "VibrandoPadel (מערכת האתר)",
-        "url": "https://vibrandopadel.com/calendario-fip-2027",
-        "lang": "ספרדית"
       }
     },
     {
