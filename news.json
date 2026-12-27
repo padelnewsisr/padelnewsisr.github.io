@@ -1,7 +1,76 @@
 {
-  "updatedAt": "2026-12-27T07:32:22Z",
+  "updatedAt": "2026-12-27T09:33:23Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fip-promises-paris-one-2027-2026-12-27",
+      "publishedAt": "2026-12-27T09:16:00Z",
+      "category": "world",
+      "title": "🌱 בת 12 זכתה בתואר עד גיל 14, והטורניר עולה לרמה הגבוהה",
+      "summary": "אורנלה בלטרמינו מארצות הברית, בת 12, זכתה ב-2026 בתואר עד גיל 14 בטורניר הנוער FIP Promises Paris. היא הגיעה גם לחצי הגמר עד גיל 16. ב-2027 הטורניר עולה לקטגוריה ONE, הרמה הגבוהה ביותר בסבב הנוער הבינלאומי. הוא יהיה הטורניר היחיד בצרפת ברמה הזאת. מתי ואיפה: 15–18 ביולי 2027, בלזיני, צרפת.",
+      "source": {
+        "name": "Padel Magazine (הודעה לעיתונות)",
+        "url": "https://padelmagazine.fr/fip-promises-paris-by-wme-lesigny-devient-lunique-tournoi-francais-de-categorie-one-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-premier-padel-medical-file-2026-12-27",
+      "publishedAt": "2026-12-27T08:41:00Z",
+      "category": "world",
+      "title": "🩺 פרמייר פאדל: תיק רפואי יעבור עם השחקן מטורניר לטורניר",
+      "summary": "שחקן נפצע בטורניר אחד וממשיך טיפול בטורניר הבא. פרמייר פאדל רוצה שהמידע הרפואי יעבור איתו. ב-1 בדצמבר הסבב הודיע על שיתוף פעולה עם חברת Askamon. במערכת יהיו פציעות קודמות, בדיקות וטיפולים. הגישה מיועדת לאנשי רפואה עם אישור. עוד לא ידוע מתי המערכת תתחיל לפעול ואילו שחקנים ייכללו בה.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/premier-padel-vers-un-dossier-medical-qui-suivra-les-joueurs-de-tournoi-en-tournoi/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-abud-moves-madrid-2026-12-27",
+      "publishedAt": "2026-12-27T08:30:13Z",
+      "category": "world",
+      "gender": "men",
+      "title": "👨 🇵🇾 מרטין אבוד, מקום 92 בעולם, עובר למדריד",
+      "summary": "מרטין אבוד מפרגוואי, בן 23, מחליף מקום אימונים לקראת 2027. הוא עוזב את NOX Future Academy אחרי שנה אחת. בעונה הבאה הוא יתאמן במדריד, ב-Diagonal Padel Academy. אבוד הודיע על העזיבה ברשתות החברתיות והודה לצוות. המטרה שלו: להשתפר ולהתכונן לעונה החדשה בסבב המקצועני.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/837093/martin-abud-se-muda-a-madrid-para-iniciar-una-nueva-etapa-en-diagonal-padel-academy/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-rackets-arm-load-2026-12-27",
+      "publishedAt": "2026-12-27T08:00:18Z",
+      "category": "world",
+      "title": "💪 392 מחבטים נבדקו: היקרים מעמיסים יותר על היד",
+      "summary": "מחבט יקר לא תמיד קל יותר ליד. בדיקה של Palámetro השוותה 392 מחבטי פאדל. כמעט חצי מהם (48%) קיבלו ציון של עומס גבוה על היד. המחיר האמצעי של מחבט עדין הוא 111 אירו, ושל מחבט עם עומס גבוה 199 אירו. הציון מחושב לפי משקל, איזון וקושי הגומי. חשוב לדעת: זה לא מחקר רפואי. אם היד כואבת זמן רב, פנו לרופא או לפיזיותרפיסט.",
+      "source": {
+        "name": "PadelSpain (נתוני Palámetro)",
+        "url": "https://www.padelspain.net/material/837097/radiografia-de-las-palas-de-padel-las-mas-caras-son-las-mas-exigentes-con-el-brazo/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-ustero-retro-2026-12-27",
+      "publishedAt": "2026-12-27T07:33:00Z",
+      "category": "opinion",
+      "gender": "women",
+      "matches": [
+        {
+          "winner": "תמרה איקרדו/קלאודיה ג'נסן",
+          "loser": "ארי סאנצ'ס/אנדראה אוסטרו",
+          "score": "6-4, 3-6, 6-4"
+        }
+      ],
+      "title": "👩 🔥 Padel Magazine: אוסטרו, בת 19, עם 15 חצאי גמר ברצף",
+      "summary": "אנדראה אוסטרו סיימה את 2026 במקום 5 בעולם, עם 5 תארים ו-10 גמרים. Padel Magazine מסכם: היא ניצחה ב-53 מתוך 70 משחקים. עם ארי סאנצ'ס היא זכתה בריאד P1 ובמייג'ור פריז, ועם ספרד היא אלופת עולם. הרצף של 15 חצאי גמר נעצר ב-11 בדצמבר בטורניר סיום העונה בברצלונה. אוסטרו עצמה אמרה שעדיין חסרה לה יציבות.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n5-andrea-ustero-quinze-demi-finales-consecutives-a-19-ans-et-toujours-en-quete-de-regularite/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-vibrandopadel-belasteguin-returns-zone-cup-2026-12-27",
       "publishedAt": "2026-12-27T06:19:38Z",
@@ -178,30 +247,6 @@
       }
     },
     {
-      "id": "world-padelspain-best-ball-2026-nominees-2026-12-26",
-      "publishedAt": "2026-12-26T08:00:43Z",
-      "category": "world",
-      "title": "🎾 5 כדורים, פרס אחד: מי יהיה כדור השנה?",
-      "summary": "אתר Padel Spain פרסם את 5 המועמדים לפרס \"הכדור הטוב ביותר\" של 2026. המועמדים: Wilson Premier Padel Speed, HEAD Padel Pro S+, Adidas Speed RX, Bullpadel Next Pro ו-Babolat Court X3. הקוראים יכולים להצביע באתר של Padel Spain. בכתבה לא כתוב מתי ההצבעה נגמרת.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/world-padel-awards/837083/guerra-en-la-pista-conoce-a-las-cinco-nominadas-que-pelean-por-ser-la-mejor-pelota-del-ano-en-los-pwpa/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fft-p1000-age-rules-2026-12-26",
-      "publishedAt": "2026-12-26T07:44:00Z",
-      "category": "world",
-      "title": "🇫🇷 צרפת: טורניר P1000 לנוער יש, לגיל 45+ אין",
-      "summary": "בחוקי התחרויות של צרפת לעונת 2027 אין טורניר P1000 לשחקנים מעל גיל 45. הרמה הגבוהה ביותר להם היא P500, ורק הליגות האזוריות יכולות לארגן אותו. לנוער עד גיל 16 יש P1000, אבל רק בטורניר המאסטרס הארצי. מועדון רגיל לא יכול לארגן P1000 לנוער. טורנירים מעורבים רגילים, של גברים ונשים יחד, מגיעים עד רמת P250.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/p1000-45-ans-interdit-p1000-u16-autorise-que-dit-vraiment-le-reglement-fft/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-actupadel-stats-2026-goni-smash-2026-12-25",
       "publishedAt": "2026-12-25T18:30:19Z",
       "category": "opinion",
@@ -316,38 +361,6 @@
         "name": "Padel Hoy",
         "url": "https://padelhoy.es/torneos/tapia-coello-lideran-premios-premier-padel-2026/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-partner-stays-back-2026-12-25",
-      "publishedAt": "2026-12-25T09:01:38Z",
-      "category": "opinion",
-      "title": "🎾 Padel Magazine: השותף לא עולה לרשת? כך תחליטו מה לעשות",
-      "summary": "אתם ליד הרשת, והשותף נשאר מאחור. לפי העיתונאי אנטואן טריקולה, זו לא תמיד טעות. אם שני היריבים מאחור, אפשר להישאר ברשת לזמן קצר. אם יריב אחד ברשת, צריך להיזהר יותר. אם שני היריבים ברשת, בדרך כלל כדאי לחזור אחורה ולהגן יחד. עוד עצה: ליד הרשת לא חייבים לסיים את הנקודה מיד. לפעמים מספיקה מכה בטוחה.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/que-faire-quand-votre-partenaire-ne-monte-jamais-au-filet/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-partner-phrases-2026-12-25",
-      "publishedAt": "2026-12-25T08:20:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "💬 Padel Magazine: משפט אחד יכול לפגוע בזוג",
-      "summary": "ז'ול מארי וקלמן פיליו היו קרובים לרבע הגמר בטורניר FIP Bronze ברושפור, בלגיה, בנובמבר. היו להם שתי נקודות משחק, אבל הם הפסידו. מארי סיפר שהיה גם רגע מתוח: פיליו כעס שהוא לא עלה לרשת. העיתונאי אנטואן טריקולה מדגיש: אי אפשר לדעת אם זו הסיבה להפסד. העצה שלו: במקום \"אתה אף פעם לא עולה לרשת\", כדאי להגיד \"בוא ננסה לעלות יחד\".",
-      "matches": [
-        {
-          "winner": "רובין/ווטרשוט (בלגיה)",
-          "loser": "מארי/פיליו (צרפת)",
-          "score": "7-5, 1-6, 7-5"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/au-padel-ces-petites-phrases-qui-peuvent-faire-derailler-une-paire/",
-        "lang": "צרפתית"
       }
     },
     {
