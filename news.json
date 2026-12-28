@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-28T07:35:00Z",
+  "updatedAt": "2026-12-28T09:32:36Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-piotto-goenaga-2027-2026-12-28",
+      "publishedAt": "2026-12-28T08:30:47Z",
+      "category": "world",
+      "gender": "men",
+      "title": "👨 🤝 זוג חדש ל-2027: פיוטו וגואנגה ישחקו יחד",
+      "summary": "איגנסיו פיוטו ואנרי גואנגה יהיו שותפים בעונת 2027. ב-2026 גואנגה שיחק עם מאנו קסטניו. הם הפתיעו בפרטוריה P1: הם ניצחו את קוקי נייטו וז'ון סאנס, הזוג השישי בטורניר, בשלוש מערכות. פיוטו זכה באוקטובר בטורניר FIP Gold בטורינו, עם חאבי בראונה. מה הלאה: הזוג החדש צריך ללמוד לשחק יחד מההתחלה.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/837115/ignacio-piotto-y-enri-goenaga-unen-sus-caminos-de-cara-a-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-anybuddy-padel-beats-tennis-2026-12-28",
+      "publishedAt": "2026-12-28T08:01:11Z",
+      "category": "world",
+      "title": "🎾 פאדל עקף את הטניס באפליקציית הזמנות בצרפת",
+      "summary": "באפליקציה Anybuddy מזמינים מגרשי ספורט. ב-2026 היו בה 512,725 הזמנות. 46% מההזמנות היו לפאדל, ו-40% לטניס. זו הפעם הראשונה שהפאדל עקף שם את הטניס. השעה הכי מבוקשת לפאדל: יום חמישי ב-19:00. האפליקציה פועלת בצרפת, בלגיה, שווייץ וספרד. המספרים הם של החברה עצמה.",
+      "source": {
+        "name": "Padel Magazine (הודעה לעיתונות של Anybuddy)",
+        "url": "https://padelmagazine.fr/le-padel-detrone-le-tennis-sur-anybuddy-qui-depasse-les-500-000-reservations-en-2026/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-fip-tour-title-leaders-2026-12-28",
       "publishedAt": "2026-12-28T07:30:38Z",
@@ -247,76 +272,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-fip-promises-paris-one-2027-2026-12-27",
-      "publishedAt": "2026-12-27T09:16:00Z",
-      "category": "world",
-      "title": "🌱 בת 12 זכתה בתואר עד גיל 14, והטורניר עולה לרמה הגבוהה",
-      "summary": "אורנלה בלטרמינו מארצות הברית, בת 12, זכתה ב-2026 בתואר עד גיל 14 בטורניר הנוער FIP Promises Paris. היא הגיעה גם לחצי הגמר עד גיל 16. ב-2027 הטורניר עולה לקטגוריה ONE, הרמה הגבוהה ביותר בסבב הנוער הבינלאומי. הוא יהיה הטורניר היחיד בצרפת ברמה הזאת. מתי ואיפה: 15–18 ביולי 2027, בלזיני, צרפת.",
-      "source": {
-        "name": "Padel Magazine (הודעה לעיתונות)",
-        "url": "https://padelmagazine.fr/fip-promises-paris-by-wme-lesigny-devient-lunique-tournoi-francais-de-categorie-one-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padeladdict-records-2026-2026-12-27",
-      "publishedAt": "2026-12-27T09:00:44Z",
-      "category": "world",
-      "gender": "both",
-      "title": "👨👩 🏆 שיאי 2026: 59 תארים לטריאי, 4 מייג'ורים לקואייו וטאפיה",
-      "summary": "שנת 2026 הייתה שנה של שיאים בפאדל. ארתורו קואייו ואגוסטין טאפיה הם הזוג הראשון שזכה בכל ארבעת המייג'ורים בעונה אחת. ג'מה טריאי הגיעה ל-59 תארים, הכי הרבה בתולדות הפאדל לנשים. מרטינה קלבו זכתה בלונדון בגיל 18, והיא האלופה הצעירה ביותר בסבב. גם הקהל שבר שיא: 17,448 צופים ביום חצאי הגמר בברצלונה.",
-      "source": {
-        "name": "Padel Addict (אנחל גונסלס)",
-        "url": "https://www.padeladdict.com/records-padel-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padeladdict-longest-match-2026-12-27",
-      "publishedAt": "2026-12-27T09:00:44Z",
-      "category": "world",
-      "gender": "women",
-      "title": "👩 🎯 המספר של היום: 4 שעות ו-12 דקות",
-      "summary": "זה אורך המשחק הארוך ביותר בתולדות פרמייר פאדל. הוא היה בחצי גמר הנשים במייג'ור של איטליה ב-2026. אריאנה סאנצ'ס ואנדראה אוסטרו ניצחו את פאולה חוסמריה וביאה גונסלס בשלוש מערכות. הניצחון עצר רצף של 22 ניצחונות של חוסמריה וגונסלס. השיא הקודם היה 4 שעות, במילאנו ב-2024.",
-      "matches": [
-        {
-          "winner": "אריאנה סאנצ'ס/אנדראה אוסטרו",
-          "loser": "פאולה חוסמריה/ביאה גונסלס",
-          "score": "5-7, 7-6, 7-6"
-        }
-      ],
-      "source": {
-        "name": "Padel Addict (אנחל גונסלס)",
-        "url": "https://www.padeladdict.com/records-padel-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-premier-padel-medical-file-2026-12-27",
-      "publishedAt": "2026-12-27T08:41:00Z",
-      "category": "world",
-      "title": "🩺 פרמייר פאדל: תיק רפואי יעבור עם השחקן מטורניר לטורניר",
-      "summary": "שחקן נפצע בטורניר אחד וממשיך טיפול בטורניר הבא. פרמייר פאדל רוצה שהמידע הרפואי יעבור איתו. ב-1 בדצמבר הסבב הודיע על שיתוף פעולה עם חברת Askamon. במערכת יהיו פציעות קודמות, בדיקות וטיפולים. הגישה מיועדת לאנשי רפואה עם אישור. עוד לא ידוע מתי המערכת תתחיל לפעול ואילו שחקנים ייכללו בה.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/premier-padel-vers-un-dossier-medical-qui-suivra-les-joueurs-de-tournoi-en-tournoi/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-abud-moves-madrid-2026-12-27",
-      "publishedAt": "2026-12-27T08:30:13Z",
-      "category": "world",
-      "gender": "men",
-      "title": "👨 🇵🇾 מרטין אבוד, מקום 92 בעולם, עובר למדריד",
-      "summary": "מרטין אבוד מפרגוואי, בן 23, מחליף מקום אימונים לקראת 2027. הוא עוזב את NOX Future Academy אחרי שנה אחת. בעונה הבאה הוא יתאמן במדריד, ב-Diagonal Padel Academy. אבוד הודיע על העזיבה ברשתות החברתיות והודה לצוות. המטרה שלו: להשתפר ולהתכונן לעונה החדשה בסבב המקצועני.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/837093/martin-abud-se-muda-a-madrid-para-iniciar-una-nueva-etapa-en-diagonal-padel-academy/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-sport-bea-gonzalez-pressure-2026-12-27",
       "publishedAt": "2026-12-27T08:00:53Z",
       "category": "opinion",
@@ -326,18 +281,6 @@
       "source": {
         "name": "SPORT (על ריאיון ב-Bullpadel Podcast)",
         "url": "https://www.sport.es/es/noticias/padel/bea-gonzalez-presion-numero-mundo-137744587",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-rackets-arm-load-2026-12-27",
-      "publishedAt": "2026-12-27T08:00:18Z",
-      "category": "world",
-      "title": "💪 392 מחבטים נבדקו: היקרים מעמיסים יותר על היד",
-      "summary": "מחבט יקר לא תמיד קל יותר ליד. בדיקה של Palámetro השוותה 392 מחבטי פאדל. כמעט חצי מהם (48%) קיבלו ציון של עומס גבוה על היד. המחיר האמצעי של מחבט עדין הוא 111 אירו, ושל מחבט עם עומס גבוה 199 אירו. הציון מחושב לפי משקל, איזון וקושי הגומי. חשוב לדעת: זה לא מחקר רפואי. אם היד כואבת זמן רב, פנו לרופא או לפיזיותרפיסט.",
-      "source": {
-        "name": "PadelSpain (נתוני Palámetro)",
-        "url": "https://www.padelspain.net/material/837097/radiografia-de-las-palas-de-padel-las-mas-caras-son-las-mas-exigentes-con-el-brazo/",
         "lang": "ספרדית"
       }
     },
@@ -440,31 +383,6 @@
       "source": {
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/guillaume-solis-on-veut-que-le-fip-promises-paris-devienne-un-veritable-tournoi-professionnel/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-claudia-fernandez-retro-2026-12-26",
-      "publishedAt": "2026-12-26T09:32:00Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 🔄 Padel Magazine: קלאודיה פרננדס החליפה שותפה, והתארים הגיעו",
-      "summary": "קלאודיה פרננדס, בת 20, סיימה את 2026 במקום 7 בעולם. עם סופיה אראוז'ו היא שיחקה 13 טורנירים ולא זכתה בתואר. עם מרטינה קלבו היא שיחקה 11 טורנירים, הגיעה ל-7 גמרים וזכתה ב-3 תארים. לדעת העיתונאי אנטואן טריקולה, המעבר לקלבו שינה את העונה שלה. מה הלאה: פרננדס וקלבו ממשיכות יחד ב-2027, כשהרבה זוגות אחרים בסבב הנשים מתחלפים.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n7-claudia-fernandez-trois-ans-trois-partenaires-et-toujours-en-finale-a-barcelone-et-au-mexique/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-beat-defenders-2026-12-26",
-      "publishedAt": "2026-12-26T08:39:00Z",
-      "category": "opinion",
-      "title": "🧱 Padel Magazine: היריבים מחזירים כל כדור? אל תכו חזק יותר",
-      "summary": "מול זוג שמגן טוב, מכה חזקה לפעמים עוזרת דווקא ליריב. כך כותב אנטואן טריקולה ב-Padel Magazine. הכדור החזק חוזר מהזכוכית, וליריב יש זמן לענות. הוא מציע לשחק באמצע המגרש, לשנות קצב, ולשלב כדורים עמוקים וקצרים. תרגיל לאימון: לשחק לפחות 3 מכות וולה רגילות לפני שמנסים לסיים את הנקודה.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/comment-battre-les-defenseurs-qui-renvoient-toutes-les-balles/",
         "lang": "צרפתית"
       }
     },
@@ -590,7 +508,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-28T07:35:00Z",
+    "checkedAt": "2026-12-28T09:32:36Z",
     "men": [
       {
         "rank": 1,
