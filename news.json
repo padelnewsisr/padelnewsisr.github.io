@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-27T22:32:08Z",
+  "updatedAt": "2026-12-28T03:32:39Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelstar-injury-prevention-2026-12-28",
+      "publishedAt": "2026-12-28T02:55:00Z",
+      "category": "world",
+      "title": "💪 מרפק, ברך וכתף: כך שומרים על הגוף בפאדל",
+      "summary": "המרפק, הברכיים והכתפיים נפגעים הרבה בפאדל. האתר הספרדי Padel Star נותן עצות. לפני משחק: חימום של 5–8 דקות. לברכיים: נעלי פאדל יציבות וחיזוק שרירי הירך. למרפק: מחבט עם איזון נייטרלי, אם כבר יש כאב. יש כאב חד, נפיחות או כאב שמתגבר? פונים לפיזיותרפיסט או לרופא.",
+      "source": {
+        "name": "Padel Star",
+        "url": "https://padelstar.es/lesiones/como-prevenir-lesiones-comunes-en-el-padel-codo-rodillas-y-hombros/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-actupadel-santino-contreras-2026-12-27",
+      "publishedAt": "2026-12-27T22:11:50Z",
+      "category": "world",
+      "gender": "men",
+      "title": "👨 🚀 בן 16 עלה 799 מקומות בדירוג העולמי",
+      "summary": "סנטינו קונטררס מארגנטינה היה במקום 903 בעולם בסוף 2025. עכשיו הוא במקום 104. ב-2026 הוא זכה ב-6 תארים בסבב הבינלאומי (Cupra FIP Tour), עם 5 שותפים שונים. הוא ניצח שם ב-53 מתוך 66 משחקים. מה הלאה: ב-2027 הוא רוצה להגיע ל-70 הראשונים, ואולי גם ל-50 הראשונים.",
+      "profile": {
+        "icon": "🚀",
+        "flag": "🇦🇷",
+        "name": "סנטינו קונטררס",
+        "line": "בן 16, 6 תארים ב-2026",
+        "stat": "מקום 104 בעולם"
+      },
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/santino-contreras-classement-titres-fip-2026/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-actupadel-leal-guerrero-arce-2026-12-27",
+      "publishedAt": "2026-12-27T22:08:34Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 💬 חאבי לאל: עם גררו אני עדיין רוצה להיות מספר 1",
+      "summary": "חאבי לאל ופראן גררו נפרדו, אבל לאל עדיין חושב שגררו הוא השותף האידיאלי שלו. כך הוא אמר בריאיון לעיתון הספרדי AS, לפי Actu Padel. לדבריו, הם חברים קרובים מאוד, ולכן אמרו זה לזה מילים קשות על המגרש. ב-2027 לאל ישחק עם מקסי ארסה. הוא בחר בו בגלל הכוח שלו והכיסוי הטוב של המגרש. ארסה במקום 16 בעולם, ולאל במקום 18.",
+      "source": {
+        "name": "Actu Padel (על ריאיון בעיתון AS)",
+        "url": "https://actu-padel.com/javi-leal-maxi-arce-entretien-guerrero-decembre-2026/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-primeraedicion-augsburger-2027-2026-12-27",
       "publishedAt": "2026-12-27T18:53:38Z",
@@ -308,18 +353,6 @@
       "source": {
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/lucas-campagnolo-joueur-plus-efficace-smash-padel-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-actupadel-court-types-2026-12-26",
-      "publishedAt": "2026-12-26T22:41:21Z",
-      "category": "world",
-      "title": "🏟️ 3 סוגי מגרשי פאדל: מה ההבדל ביניהם?",
-      "summary": "לא כל מגרשי הפאדל נראים אותו דבר. במגרש רגיל יש עמודי מתכת בין לוחות הזכוכית. במגרש פנורמי אין עמודים באמצע, אבל בדרך כלל יש עמודים בפינות. במגרש סופר-פנורמי גם העמודים בפינות נעלמים, ולכן קל יותר לצפות ולצלם. מידות מגרש הזוגות לא תלויות בסוג: 20 על 10 מטרים. חשוב לדעת: לפי Actu Padel, מגרש סופר-פנורמי לא בהכרח מהיר יותר.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/types-terrains-padel/",
         "lang": "צרפתית"
       }
     },
