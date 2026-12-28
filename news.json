@@ -1,7 +1,45 @@
 {
-  "updatedAt": "2026-12-28T03:32:39Z",
+  "updatedAt": "2026-12-28T07:35:00Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-fip-tour-title-leaders-2026-12-28",
+      "publishedAt": "2026-12-28T07:30:38Z",
+      "category": "world",
+      "gender": "both",
+      "title": "👨👩 🏆 9 תארים בשנה: דניאל לונה הוא שיאן הסבב הבינלאומי",
+      "summary": "דניאל לונה זכה ב-9 תארים בסבב הבינלאומי (Cupra FIP Tour) ב-2026. זה הכי הרבה אצל הגברים. פדרו מלנדס במקום השני עם 7 תארים. ב-5 מהטורנירים הם זכו יחד. אצל הנשים יש שוויון: ראקל אאוחניו ווירחיניה ריירה זכו ב-8 תארים כל אחת. הסבב גדל: 12 טורנירי FIP Gold ב-2026, לעומת 4 ב-2025.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-internacional/837111/el-cupra-fip-tour-cierra-2026-con-400-torneos-y-presencia-en-59-paises/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-court-noise-nimes-2026-12-28",
+      "publishedAt": "2026-12-28T07:30:00Z",
+      "category": "world",
+      "title": "⚖️ בית משפט בצרפת עצר משחקים ב-2 מגרשי פאדל",
+      "summary": "שכנים התלוננו על רעש, ובית המשפט החליט: אסור לשחק ב-2 מגרשי פאדל במועדון טניס בדרום צרפת. המגרשים נבנו ב-2024. ההחלטה היא מ-12 בנובמבר. הבתים נמצאים 120 עד 210 מטרים מהמגרשים. לפי הדיווח, הרעש היה גבוה מהמותר ב-7 עד 15 דציבלים. למה זה חשוב: גם מועדון עם אישור בנייה יכול להיסגר. Padel Magazine ממליץ למדוד רעש לפני שבונים.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/padel-avant-dinvestir-dans-des-terrains-attention-au-risque-de-fermeture/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-josemaria-retro-2026-12-28",
+      "publishedAt": "2026-12-28T06:10:00Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 🔥 Padel Magazine: חוסמריה, 22 ניצחונות ברצף ורק מקום 3",
+      "summary": "פאולה חוסמריה זכתה ב-8 תארים ב-2026, יותר מהמדורגות 1 בעולם. אבל היא סיימה במקום 3, יחד עם ביאה גונסלס. אנטואן טריקולה מסביר ב-Padel Magazine: ההבדל היה במייג'ורים. שם ג'מה טריאי אספה 5,440 נקודות, וחוסמריה רק 3,800. ברומא, בפריז ובכווית חוסמריה וגונסלס הפסידו 6 שוברי שוויון. מה הלאה: ב-2027 היא צפויה לחזור לשחק עם אריאנה סאנצ'ס, אבל זה עוד לא רשמי.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n4-paula-josemaria-plus-de-titres-que-les-numeros-1-mondiales-mais-toujours-troisieme/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelstar-injury-prevention-2026-12-28",
       "publishedAt": "2026-12-28T02:55:00Z",
@@ -324,26 +362,6 @@
       }
     },
     {
-      "id": "world-vibrandopadel-belasteguin-returns-zone-cup-2026-12-27",
-      "publishedAt": "2026-12-27T06:19:38Z",
-      "category": "world",
-      "gender": "men",
-      "title": "👨 🔥 בלסטגין, בן 47, חזר לשחק אחרי שנתיים",
-      "summary": "פרננדו בלסטגין היה מספר 1 בעולם 16 שנים ברצף, ופרש בסוף 2024. עכשיו הוא חזר למגרש למשחק ראווה בטורניר Padel Zone Cup בקורדובה, ארגנטינה. המשחק נקבע ל-19 בדצמבר. הוא שיחק עם טינו ליבאק, השותף האחרון שלו לפני הפרישה. הם ניצחו במערכה הראשונה, אבל אוגסבורגר ואגירה ניצחו במשחק. חשוב לדעת: בלסטגין לא הודיע על חזרה לתחרויות.",
-      "matches": [
-        {
-          "winner": "לאו אוגסבורגר/טוליטו אגירה",
-          "loser": "פרננדו בלסטגין/טינו ליבאק",
-          "score": "4-6, 6-4, 6-2"
-        }
-      ],
-      "source": {
-        "name": "VibrandoPadel (מערכת האתר)",
-        "url": "https://vibrandopadel.com/belasteguin-vuelve-jugar-padel-zone-cup",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-campagnolo-smash-2026-12-27",
       "publishedAt": "2026-12-27T06:16:00Z",
       "category": "opinion",
@@ -572,7 +590,7 @@
   ],
   "rankings": {
     "date": "21.12.2026",
-    "checkedAt": "2026-12-27T20:32:43Z",
+    "checkedAt": "2026-12-28T07:35:00Z",
     "men": [
       {
         "rank": 1,
