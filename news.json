@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-28T18:33:21Z",
+  "updatedAt": "2026-12-28T20:32:27Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-galan-augsburger-joke-2026-12-28",
+      "publishedAt": "2026-12-28T19:41:37Z",
+      "category": "world",
+      "title": "👨 🤡 גלאן ואוגסבורגר יחד ב-2027? זאת בדיחה!",
+      "summary": "אתר Padel Magazine כתב היום שגלאן ואוגסבורגר ישחקו יחד ב-2027. זה לא נכון. בסוף הכתבה האתר מגלה שהוא המציא את הסיפור. למה? ב-28 בדצמבר יש בספרד יום של מתיחות, כמו 1 באפריל. גם האתר AnalistasPadel פרסם היום בדיחה: חוק חדש שמאפשר למאמן להחליף שחקן באמצע משחק. גם החוק הזה לא קיים.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/galan-augsburger-en-2027-lespagnol-accepte-de-passer-a-droite-pour-defier-tapia-et-coello/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-guichard-kuikma-2026-12-28",
+      "publishedAt": "2026-12-28T18:46:33Z",
+      "category": "world",
+      "title": "👨 🇫🇷 מספר 1 בצרפת עוזב את חברת המחבטים שלו",
+      "summary": "דילן גישאר, השחקן המדורג ראשון בצרפת, עוזב את חברת Kuikma. הוא הצטרף אליה במרץ 2023, כשהיה מקום 9 בצרפת ומקום 131 בעולם. היום הוא מקום 70 בעולם. ב-2026 הוא ניצח ב-56 מתוך 85 משחקים בינלאומיים וזכה ב-2 תארים עם קלמן חנס. הוא עוד לא אמר מה החברה הבאה שלו.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/9e-francais-a-son-arrivee-numero-un-a-son-depart-dylan-guichard-quitte-kuikma/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-augsburger-retro-2026-12-28",
       "publishedAt": "2026-12-28T17:09:35Z",
@@ -20,6 +44,18 @@
         "name": "לאו אוגסבורגר",
         "line": "3 תארים ב-2026",
         "stat": "מקום 5 בעולם"
+      }
+    },
+    {
+      "id": "opinion-analistaspadel-chingotto-podcast-2026-12-28",
+      "publishedAt": "2026-12-28T15:23:35Z",
+      "category": "opinion",
+      "title": "👨 💬 צ'ינגוטו מודה: לא הגענו למטרה שלנו",
+      "summary": "פדריקו צ'ינגוטו וגלאן זכו ב-7 תארים ב-2026, אבל לא הגיעו למקום הראשון בעולם. צ'ינגוטו דיבר על זה בפודקאסט של Bullpadel, לפי האתר AnalistasPadel. הוא אומר שהרצון להיות מספר 1 הוא אחריות כבדה. הוא גם מספר שבתחילת הדרך אנשים לא האמינו שהוא יגיע לצמרת. מה הלאה: הוא וגלאן ימשיכו יחד ב-2027, עם אותה מטרה.",
+      "source": {
+        "name": "AnalistasPadel (על פודקאסט של Bullpadel)",
+        "url": "https://www.analistaspadel.com/fede-chingotto-entrevista-objetivo-uno/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -291,19 +327,6 @@
         "name": "Actu Padel (על ריאיון ב-Marca)",
         "url": "https://actu-padel.com/arturo-coello-interview-tapia-retraite-ambitions/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-primeraedicion-augsburger-2027-2026-12-27",
-      "publishedAt": "2026-12-27T18:53:38Z",
-      "category": "world",
-      "gender": "men",
-      "title": "👨 🇦🇷 אוגסבורגר, מקום 5 בעולם, יגן על התואר בבריסל",
-      "summary": "לאו אוגסבורגר זכה בדצמבר בטורניר סוף העונה. עכשיו הוא מתכונן ל-2027. העיתון הארגנטינאי Primera Edición כותב: הוא רוצה לשמור על מקום 5 בעולם, ואולי לעלות. באפריל הוא יגן על התואר שלו בבריסל P2 (19–25.4). במאי הסבב יגיע לדרום אמריקה: אסונסיון P2 (3–9.5) ואחריו בואנוס איירס P1. מה הלאה: העונה מתחילה ב-15.2 באבו דאבי.",
-      "source": {
-        "name": "Primera Edición",
-        "url": "https://www.primeraedicion.com.ar/nota/101172482/padel-agenda-confirmada-para-el-proximo-ano/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -619,7 +642,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-28T16:32:40Z",
+    "checkedAt": "2026-12-28T20:32:27Z",
     "men": [
       {
         "rank": 1,
