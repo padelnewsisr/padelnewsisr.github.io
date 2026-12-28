@@ -1,7 +1,107 @@
 {
-  "updatedAt": "2026-12-28T09:32:36Z",
+  "updatedAt": "2026-12-28T12:32:47Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-stupaczuk-retro-2026-12-28",
+      "publishedAt": "2026-12-28T11:04:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 😮 Padel Magazine: סטופאצ'וק, 3 גמרים ובפעם הראשונה בלי תואר",
+      "summary": "פרנקו סטופאצ'וק סיים את 2026 במקום 7 בעולם. אנטואן טריקולה כותב ב-Padel Magazine: מאז 2022 הוא זכה בכל עונה בתואר בפרמייר פאדל, אבל לא ב-2026. בקיץ הוא נפרד מינגואס ועבר לשחק עם ז'ון סאנס. יחד הם ניצחו את גלאן וצ'ינגוטו פעמיים באוקטובר. אבל מול קואייו וטאפיה הם הפסידו בכל 4 המשחקים.",
+      "matches": [
+        {
+          "winner": "סטופאצ'וק/סאנס (רבע גמר רוטרדם)",
+          "loser": "גלאן/צ'ינגוטו",
+          "score": "6-4, 6-4"
+        },
+        {
+          "winner": "סטופאצ'וק/סאנס (חצי גמר גרמניה)",
+          "loser": "גלאן/צ'ינגוטו",
+          "score": "7-6, 6-4"
+        },
+        {
+          "winner": "קואייו/טאפיה (חצי גמר טורניר הסיום)",
+          "loser": "סטופאצ'וק/סאנס",
+          "score": "7-5, 3-6, 7-5"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n7-franco-stupaczuk-une-premiere-saison-sans-titre-sur-premier-padel/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-fip-promises-2027-two-levels-2026-12-28",
+      "publishedAt": "2026-12-28T11:01:00Z",
+      "category": "world",
+      "title": "🌱 FIP משנה את סבב הנוער: 2 רמות ב-2027",
+      "summary": "סבב הנוער הבינלאומי, FIP Promises, משתנה ב-2027. יהיו בו שתי רמות: ONE, הרמה הגבוהה, ו-TWO. בכל יבשת יהיו מעט טורנירים ברמה ONE. ההרשמה לשני הטורנירים הראשונים תהיה בחינם לכל שחקן. מהטורניר השלישי צריך מנוי PadelUNO. ואם שחקן נפצע אחרי סוף ההרשמה, השותף שלו יוכל לבקש כרטיס חופשי ולשחק עם שותף אחר.",
+      "source": {
+        "name": "FIP – הפדרציה הבינלאומית לפאדל",
+        "url": "https://www.padelfip.com/2026/12/the-2027-nextgen-circuit-updates-two-tournament-levels-wild-cards-and-more-opportunities-for-young-talents/",
+        "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-p500-paid-partner-2026-12-28",
+      "publishedAt": "2026-12-28T10:30:00Z",
+      "category": "world",
+      "title": "💰 צרפת: אסור לשלם לשותף כדי לשחק איתך בטורניר",
+      "summary": "האם אפשר לקנות מקום בדירוג? בצרפת שחקן חובב יכול לשחק בטורניר P500 עם שחקן מהצמרת. שני השותפים מקבלים אותו מספר נקודות. לפי תקנון 2027 של הפדרציה הצרפתית, אסור לשלם לשותף כדי שישחק בטורניר זוגות. גם אסור לקבל תשלום כזה. מי שעושה זאת יכול לקבל עונש. מותר לשחק עם המאמן, אם הוא לא מקבל כסף על המשחק. ב-Padel Magazine כותבים שקשה להוכיח תשלום כזה.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/existe-t-il-encore-des-p500-non-coaches-peut-on-acheter-son-classement-au-padel-le-p500-au-coeur-du-debat/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "results-noticiasdel6-augsburger-posadas-2026-12-28",
+      "publishedAt": "2026-12-28T10:10:07Z",
+      "category": "results",
+      "gender": "men",
+      "title": "👨 🏆 אוגסבורגר חזר הביתה וזכה בתואר בפוסאדס",
+      "summary": "לאו אוגסבורגר, מקום 5 בעולם, סיים את השנה עם תואר בעיר שלו. הוא זכה בטורניר מקומי בפוסאדס, ארגנטינה, עם רנסו בקאלובה. בגמר הם הפסידו במערכה הראשונה, ואז ניצחו בשתי המערכות הבאות. מה הלאה: אוגסבורגר ולברון יתחילו את עונת 2027 של פרמייר פאדל באבו דאבי, ב-15 בפברואר.",
+      "matches": [
+        {
+          "winner": "לאו אוגסבורגר/רנסו בקאלובה (גמר)",
+          "loser": "סנטיאגו פוניאטישין/פקונדו רוסס",
+          "score": "3-6, 6-2, 6-2"
+        }
+      ],
+      "source": {
+        "name": "Noticiasdel6",
+        "url": "https://noticiasdel6.com/padel-augsburger-cerro-su-ano-ganando-un-titulo-en-posadas/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-mundodeportivo-coello-legacy-2026-12-28",
+      "publishedAt": "2026-12-28T09:47:25Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 💬 קואייו: רוצה שילדים ישחקו פאדל בזכותי",
+      "summary": "ארתורו קואייו, בן 24, סיים שנה רביעית ברצף במקום 1 עם טאפיה. בראיון ל-Mundo Deportivo הוא אמר שהוא רוצה להשאיר חותם בספורט. הוא סיפר שבגמר המונדיאל המאמן בחר בו ובקוקי נייטו למשחק השלישי, ובהתחלה הוא לא היה בטוח בזה. לדבריו, גלאן וצ'ינגוטו הם מהזוגות שהכריחו אותו להשתפר. עוד הוא אמר: בשנה הוא כמעט לא נמצא בבית יותר משבועיים ברצף.",
+      "source": {
+        "name": "Mundo Deportivo (דרך KioskNews)",
+        "url": "https://kiosknews.app/article/113f61c24a787379",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-ranking-21-results-2026-12-28",
+      "publishedAt": "2026-12-28T09:47:00Z",
+      "category": "world",
+      "gender": "both",
+      "title": "👨👩 📉 שינוי בדירוג העולמי: רק 21 תוצאות נספרות",
+      "summary": "מ-1 בינואר 2027 הדירוג העולמי יחושב לפי 21 התוצאות הטובות של כל שחקן. עד עכשיו חישבו 22. לכן חלק מהשחקנים יאבדו נקודות. Padel Magazine בדק את השחקנים מצרפת: אליקס קולומבון תאבד 35 נקודות, ודילן גישאר יאבד 22. למה זה חשוב: השחקנים ביקשו יותר חופש בלוח המשחקים ויותר זמן מנוחה.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/classement-mondial-2027-quels-francais-vont-perdre-le-plus-de-points-avec-le-passage-de-22-a-21-tournois/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-piotto-goenaga-2027-2026-12-28",
       "publishedAt": "2026-12-28T08:30:47Z",
@@ -137,6 +237,19 @@
       }
     },
     {
+      "id": "opinion-sport5-mor-dahan-2026-12-27",
+      "publishedAt": "2026-12-27T15:56:46Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "🇮🇱 ⚽ מור דהן, לשעבר ממכבי חיפה: מסרב להזדקן",
+      "summary": "מור דהן, בן 37, היה בלם במכבי חיפה ובקריית שמונה. היום הוא מאמן כושר ופאדל. הוא משחק פאדל רק שנתיים, וכבר מדורג במקום 46 בישראל. בקרוב הוא צפוי להתחרות בדרג A, הגבוה בארץ. הוא אמר לערוץ הספורט: לפני הפאדל שיחקתי מטקות בחוף, והמעבר היה טבעי. לדעתו, כדורגלנים אוהבים פאדל כי יש בו תחרות ושותף, כמו בכדורגל.",
+      "source": {
+        "name": "ערוץ הספורט (אבירן גרין)",
+        "url": "https://www.sport5.co.il/articles.aspx?FolderID=12176&docID=574930",
+        "lang": "עברית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-de-pascual-serve-2026-12-27",
       "publishedAt": "2026-12-27T15:11:00Z",
       "category": "opinion",
@@ -204,18 +317,6 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n9-jon-sanz-le-pari-stupaczuk-apres-avoir-tourne-la-page-nieto/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-sportefinanza-premier-padel-tv-2027-2026-12-27",
-      "publishedAt": "2026-12-27T11:12:53Z",
-      "category": "world",
-      "title": "📺 פרמייר פאדל תנהל לבד את שידורי הטלוויזיה ב-2027",
-      "summary": "פרמייר פאדל תנהל בעצמה את זכויות השידור ואת צילום המשחקים החל מ-2027. היא תדבר ישירות עם ערוצי הטלוויזיה בכל מדינה. המטרה: יותר פאדל גם בערוצים פתוחים, בלי תשלום. Red Bull TV תשדר גם בצרפת, בבלגיה, בהולנד ובפולין. בכתבה לא כתוב מה יהיה בישראל. מה הלאה: העונה מתחילה באבו דאבי ב-15 בפברואר, ויהיו בה 25 טורנירים ב-16 מדינות.",
-      "source": {
-        "name": "Sport e Finanza",
-        "url": "https://www.sportefinanza.it/2026/12/27/premier-padel-calendario-2027-ginobili-diritti-tv/",
-        "lang": "איטלקית"
       }
     },
     {
@@ -371,18 +472,6 @@
       "source": {
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n11-martin-di-nenno-quatre-demies-avec-paquito-mais-toujours-pas-de-finale/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-solis-fip-promises-paris-2026-12-26",
-      "publishedAt": "2026-12-26T10:02:10Z",
-      "category": "opinion",
-      "title": "🌱 גיום סוליס: טורניר הנוער בפריז צריך להיות כמו טורניר מקצועני",
-      "summary": "גיום סוליס הוא ממייסדי FIP Promises Paris, טורניר פאדל בינלאומי לנוער. בריאיון ל-Padel Magazine הוא אמר שהוא רוצה טורניר ברמה מקצועית. ב-2027 זה הטורניר היחיד בצרפת בדרגה הגבוהה, Promises One, לפי הלוח הזמני. מנצחים בדרגה הזאת יכולים לקבל עד 600 נקודות. לפי המארגנים, כמעט 800 שחקנים השתתפו בשתי השנים הראשונות. מה הלאה: הטורניר הבא יהיה ב-15–18.7.2027 בלזיני, ליד פריז.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/guillaume-solis-on-veut-que-le-fip-promises-paris-devienne-un-veritable-tournoi-professionnel/",
         "lang": "צרפתית"
       }
     },
