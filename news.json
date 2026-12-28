@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:32:38Z",
+  "updatedAt": "2026-12-28T16:32:40Z",
   "live": {},
   "items": [
     {
@@ -374,6 +374,26 @@
       }
     },
     {
+      "id": "opinion-padeladdict-records-2026-2026-12-27",
+      "publishedAt": "2026-12-27T09:00:44Z",
+      "category": "opinion",
+      "gender": "both",
+      "title": "👨👩 📊 Padel Addict בחר: השיאים הגדולים של 2026",
+      "summary": "אנחל גונסלס מ-Padel Addict אסף את השיאים של 2026. קואייו וטאפיה הם הזוג הראשון שזכה בכל 4 המייג'ורים בעונה אחת. ג'מה טריאי הגיעה ל-59 תארים, הכי הרבה בהיסטוריה של הנשים. מרטינה קלבו זכתה בלונדון בגיל 18 וחודש, והיא הזוכה הצעירה ביותר. המשחק הארוך ביותר היה חצי גמר הנשים ברומא: 4 שעות ו-12 דקות. ובחצאי הגמר בברצלונה היו 17,448 צופים ביום אחד, שיא עולמי.",
+      "matches": [
+        {
+          "winner": "ארי סאנצ'ס/אנדראה אוסטרו (חצי גמר רומא)",
+          "loser": "פאולה חוסמריה/ביאה גונסלס",
+          "score": "5-7, 7-6, 7-6"
+        }
+      ],
+      "source": {
+        "name": "Padel Addict (אנחל גונסלס)",
+        "url": "https://www.padeladdict.com/records-padel-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "opinion-sport-bea-gonzalez-pressure-2026-12-27",
       "publishedAt": "2026-12-27T08:00:53Z",
       "category": "opinion",
@@ -443,18 +463,6 @@
         "lang": "צרפתית"
       },
       "gender": "men"
-    },
-    {
-      "id": "opinion-padelmagazine-scatena-france-team-2026-12-26",
-      "publishedAt": "2026-12-26T14:33:00Z",
-      "category": "opinion",
-      "title": "🇫🇷 ז'רמי סקטנה: שחקני נבחרת צרפת רוצים מאמנים חדשים",
-      "summary": "ז'רמי סקטנה, שחקן נבחרת צרפת לשעבר, התארח בתוכנית L'After Padel של Padel Mag TV. לדבריו, לצרפת יש היום השחקנים הטובים ביותר שהיו לה, אבל היא סיימה במקום 9 באליפות העולם. הוא אומר שהשחקנים מבקשים להחליף את צוות האימון מאז 2023. התחזית שלו ל-2027: לברון ואוגסבורגר יזכו ב-5 או 6 תארים, אם יישארו יחד. בזוג החדש ינגואס/גוני הוא עדיין לא בטוח.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/jeremy-scatena-sur-lequipe-de-france-les-joueurs-veulent-changer-dencadrement-depuis-2023/",
-        "lang": "צרפתית"
-      }
     },
     {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
@@ -578,7 +586,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-28T14:32:38Z",
+    "checkedAt": "2026-12-28T16:32:40Z",
     "men": [
       {
         "rank": 1,
