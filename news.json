@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-28T20:32:27Z",
+  "updatedAt": "2026-12-28T22:32:27Z",
   "live": {},
   "items": [
+    {
+      "id": "world-actupadel-paquito-dinenno-prank-2026-12-28",
+      "publishedAt": "2026-12-28T22:14:17Z",
+      "category": "world",
+      "title": "👨 😂 נבארו עבד על די נינו: הזמנה מזויפת לטלוויזיה",
+      "summary": "פאקיטו נבארו התקשר לשותפו לשעבר מרטין די נינו עם הצעה: להנחות יחד את שידור ליל השנה החדשה בטלוויזיה בספרד. די נינו האמין לו. אבל זאת הייתה מתיחה, כי 28 בדצמבר הוא יום המתיחות בספרד. הסרטון פורסם באינסטגרם של Hexagon World Series. מה הלאה: שניהם ישחקו ב-Hexagon Cup במדריד, 21–24 בינואר, בקבוצות שונות. נבארו ישחק עם סאנס, ודי נינו עם טייו.",
+      "source": {
+        "name": "Actu Padel (על סרטון של Hexagon באינסטגרם)",
+        "url": "https://actu-padel.com/es/paquito-di-nenno-inocentada-campanadas/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-actupadel-coello-lefties-2026-12-28",
+      "publishedAt": "2026-12-28T21:53:17Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🤚 קואייו: מול שמאליים אני צריך לשנות את המשחק",
+      "summary": "ארתורו קואייו, מקום 1 בעולם, הוא שחקן שמאלי. אבל גם לו קשה יותר מול שמאליים אחרים, כמו ג'ון סאנס. הוא אמר בריאיון ל-Mundo Deportivo ול-La Chiquita Padel, לפי Actu Padel: זה לא פחד, זאת התאמה. האתר מסביר: מול שחקן שמאלי, כדור לאמצע המגרש מגיע ליד אחרת. הטיפ של האתר לשחקני מועדון: בחימום, בדקו באיזו יד משחק כל יריב.",
+      "source": {
+        "name": "Actu Padel (על ריאיון ב-Mundo Deportivo)",
+        "url": "https://actu-padel.com/es/arturo-coello-zurdos-padel/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelmagazine-galan-augsburger-joke-2026-12-28",
       "publishedAt": "2026-12-28T19:41:37Z",
@@ -281,26 +306,6 @@
         "name": "Padel Star",
         "url": "https://padelstar.es/lesiones/como-prevenir-lesiones-comunes-en-el-padel-codo-rodillas-y-hombros/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-actupadel-santino-contreras-2026-12-27",
-      "publishedAt": "2026-12-27T22:11:50Z",
-      "category": "world",
-      "gender": "men",
-      "title": "👨 🚀 בן 16 עלה 799 מקומות בדירוג העולמי",
-      "summary": "סנטינו קונטררס מארגנטינה היה במקום 903 בעולם בסוף 2025. עכשיו הוא במקום 104. ב-2026 הוא זכה ב-6 תארים בסבב הבינלאומי (Cupra FIP Tour), עם 5 שותפים שונים. הוא ניצח שם ב-53 מתוך 66 משחקים. מה הלאה: ב-2027 הוא רוצה להגיע ל-70 הראשונים, ואולי גם ל-50 הראשונים.",
-      "profile": {
-        "icon": "🚀",
-        "flag": "🇦🇷",
-        "name": "סנטינו קונטררס",
-        "line": "בן 16, 6 תארים ב-2026",
-        "stat": "מקום 104 בעולם"
-      },
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/santino-contreras-classement-titres-fip-2026/",
-        "lang": "צרפתית"
       }
     },
     {
@@ -642,7 +647,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-28T20:32:27Z",
+    "checkedAt": "2026-12-28T22:32:27Z",
     "men": [
       {
         "rank": 1,
