@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-28T12:32:47Z",
+  "updatedAt": "2026-12-28T14:32:38Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-perry-nunes-2027-2026-12-28",
+      "publishedAt": "2026-12-28T13:00:00Z",
+      "category": "world",
+      "gender": "men",
+      "title": "🇵🇹 זוג פורטוגלי חדש ל-2027: פרי ונונס",
+      "summary": "שני שחקנים מפורטוגל ישחקו יחד ב-2027: פדרו פרי, בן 25, וגוסטבו נונס, בן 20. נונס במקום 136 בדירוג ופרי במקום 161. המטרה שלהם: להתקרב ל-100 הראשונים. ב-2026 נונס זכה בטורניר FIP Bronze אחד, ופרי זכה בשניים.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/837128/perry-nunes-un-binomio-que-luchara-bajo-una-misma-bandera/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-stupaczuk-retro-2026-12-28",
       "publishedAt": "2026-12-28T11:04:00Z",
@@ -73,6 +86,18 @@
       "source": {
         "name": "Noticiasdel6",
         "url": "https://noticiasdel6.com/padel-augsburger-cerro-su-ano-ganando-un-titulo-en-posadas/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-basque-poland-coaches-2026-12-28",
+      "publishedAt": "2026-12-28T10:00:00Z",
+      "category": "world",
+      "title": "🎓 פולין לומדת מהבאסקים איך להכשיר מאמני פאדל",
+      "summary": "פולין רוצה מאמני פאדל מקצועיים יותר. פדרציית הפאדל של חבל הבאסקים בספרד תעזור לה. שותפים גם הפדרציה הפולנית, אוניברסיטה לחינוך גופני בוורשה ואקדמיית P&M. יחד הם יכינו קורסים והסמכה למאמנים, סדנאות ומחקר על שיטות לימוד.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-internacional/837120/la-federacion-vasca-de-padel-exporta-su-modelo-de-formacion-a-polonia/",
         "lang": "ספרדית"
       }
     },
@@ -283,30 +308,6 @@
       }
     },
     {
-      "id": "world-puntazos-fip-tour-212-events-2026-12-27",
-      "publishedAt": "2026-12-27T13:45:00Z",
-      "category": "world",
-      "title": "🌍 212 אירועי פאדל ב-59 מדינות בשנה אחת",
-      "summary": "סבב הפאדל הבינלאומי (Cupra FIP Tour) גדל מאוד. ב-2026 היו בו 212 אירועים ב-59 מדינות. ב-2025 היו 166 אירועים. ב-2024 היו 115 אירועים, ב-27 מדינות בלבד. לפי החישוב של האתר Puntazos Pádel, ב-188 מהאירועים שיחקו גם גברים וגם נשים. מה הלאה: עונת 2027 מתחילה ב-4 בינואר, בטורניר FIP Gold בפונטה דל אסטה שבאורוגוואי.",
-      "source": {
-        "name": "Puntazos Pádel (אלחנדרו מרטין)",
-        "url": "https://puntazospadel.com/noticias/fip-tour-cierra-2026-212-eventos-59-paises/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-club-600k-2026-12-27",
-      "publishedAt": "2026-12-27T12:44:00Z",
-      "category": "world",
-      "title": "💰 כמה עולה מועדון פאדל? 600 אלף יורו לפחות",
-      "summary": "מועדון טניס בצרפת עבר לפאדל. המנהל אומר שהמעבר עלה לפחות 600 אלף יורו, לפני מס. ב-2017 היה במועדון מגרש פאדל אחד, וב-2023 כבר היו 6. גם החניה עלתה כ-70 אלף יורו, וחידוש המלתחות עלה 90 אלף. המנהל מסביר: מועדון מלא לא מרוויח מיד הרבה כסף, כי קודם צריך להשקיע. הנתונים הם מעבודה של שני סטודנטים באוניברסיטת קאן.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/600-000-euros-dinvestissement-la-realite-economique-derriere-un-club-de-padel-complet/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-sanz-retro-2026-12-27",
       "publishedAt": "2026-12-27T11:27:00Z",
       "category": "opinion",
@@ -456,26 +457,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-di-nenno-retro-2026-12-26",
-      "publishedAt": "2026-12-26T13:59:45Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🔁 Padel Magazine: די נינו חזר לנבארו, אבל הגמר עוד חסר",
-      "summary": "מרטין די נינו, בן 29, סיים את 2026 במקום 11 בעולם. ביוני הוא חזר לשחק עם פאקיטו נבארו. ב-15 טורנירים של פרמייר פאדל הם הגיעו ל-4 חצאי גמר, אבל לא לגמר. בטורניר סוף השנה בברצלונה הם הפסידו ברבע הגמר לקואייו/טאפיה. העיתונאי אנטואן טריקולה מציין: רק 690 מתוך 4,520 הנקודות שלו הן מלפני יוני. מה הלאה: נבארו אישר שהם ימשיכו יחד ב-2027.",
-      "matches": [
-        {
-          "winner": "קואייו/טאפיה",
-          "loser": "די נינו/נבארו",
-          "score": "6-1, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n11-martin-di-nenno-quatre-demies-avec-paquito-mais-toujours-pas-de-finale/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -596,8 +577,8 @@
     }
   ],
   "rankings": {
-    "date": "21.12.2026",
-    "checkedAt": "2026-12-28T09:32:36Z",
+    "date": "28.12.2026",
+    "checkedAt": "2026-12-28T14:32:38Z",
     "men": [
       {
         "rank": 1,
