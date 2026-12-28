@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-28T16:32:40Z",
+  "updatedAt": "2026-12-28T18:33:21Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-augsburger-retro-2026-12-28",
+      "publishedAt": "2026-12-28T17:09:35Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🚀 Padel Magazine: אוגסבורגר קפץ ממקום 10 למקום 5",
+      "summary": "לאו אוגסבורגר, בן 22, הוא הזוכה הצעיר ביותר בתולדות טורניר סוף העונה של פרמייר פאדל. אנטואן טריקולה כותב ב-Padel Magazine: ב-2026 הוא זכה ב-3 תארים עם חואן לברון, בבריסל, בדובאי ובברצלונה. מספר הנקודות שלו עלה ב-82.9%. אבל מול קואייו וטאפיה הזוג ניצח רק ב-2 מתוך 11 משחקים. מה הלאה: לברון אישר שהם ימשיכו יחד ב-2027. עדיין חסר לאוגסבורגר תואר מייג'ור.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n5-ex-aequo-leo-augsburger-50-points-gagnants-pour-entrer-dans-lhistoire/",
+        "lang": "צרפתית"
+      },
+      "profile": {
+        "icon": "🚀",
+        "flag": "🇦🇷",
+        "name": "לאו אוגסבורגר",
+        "line": "3 תארים ב-2026",
+        "stat": "מקום 5 בעולם"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-bea-nobody-wanted-2026-12-28",
+      "publishedAt": "2026-12-28T15:10:24Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 😮 ביאה גונסלס: אף אחת לא רצתה לשחק איתי",
+      "summary": "היום ביאה גונסלס במקום 3 בעולם. אבל בגיל 14 היא חיפשה שותפה, וכמה שחקניות סירבו. כך היא סיפרה בפודקאסט של Bullpadel, לפי Padel Magazine. אבא שלה ארגן לה משחק אימון עם פאולה אייראגיבל, ולא סיפר לה שזה מבחן. באפריל 2016 הן שיחקו יחד בוולנסיה וניצחו במשחק הראשון. פאולה הייתה אז בת 42.",
+      "source": {
+        "name": "Padel Magazine (על ריאיון ב-Bullpadel Podcast)",
+        "url": "https://padelmagazine.fr/bea-gonzalez-personne-ne-voulait-jouer-avec-moi/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fip-tour-59-countries-2026-12-28",
+      "publishedAt": "2026-12-28T14:02:00Z",
+      "category": "world",
+      "title": "🌍 212 טורנירים ב-59 מדינות: הסבב הבינלאומי גדל",
+      "summary": "הסבב הבינלאומי של FIP גדל ב-27.7% בשנה אחת. ב-2026 היו בו 212 טורנירים, לעומת 166 ב-2025. 17 מדינות אירחו טורניר בפעם הראשונה, למשל מרוקו, פולין, קניה והמלדיביים. 62.4% מהטורנירים היו באירופה. מה הלאה: FIP בודקת אפשרות ל-6 טורנירי פלטינום ב-2027. ב-2026 היו 5.",
+      "source": {
+        "name": "Padel Magazine (הודעה לעיתונות)",
+        "url": "https://padelmagazine.fr/fip-tour-212-tournois-dans-59-pays-le-padel-international-change-dechelle-en-2026/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelspain-perry-nunes-2027-2026-12-28",
       "publishedAt": "2026-12-28T13:00:00Z",
@@ -236,6 +281,19 @@
       }
     },
     {
+      "id": "opinion-actupadel-coello-best-spanish-2026-12-27",
+      "publishedAt": "2026-12-27T21:56:26Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🎯 קואייו: רוצה להיות השחקן הספרדי הטוב בהיסטוריה",
+      "summary": "ארתורו קואייו, בן 24, כבר זכה ב-60 תארים. בריאיון לעיתון Marca, לפי Actu Padel, הוא אמר שהוא רוצה להיות השחקן הספרדי הטוב בהיסטוריה. הוא לא משווה את עצמו ואת טאפיה לזוג האגדי בלסטגין/דיאס. לדבריו, קודם צריך להצליח לאורך שנים. הוא גם אמר: כשהוא ירגיש שהוא כבר לא תחרותי, הוא כנראה יפרוש. אין לו תאריך לפרישה.",
+      "source": {
+        "name": "Actu Padel (על ריאיון ב-Marca)",
+        "url": "https://actu-padel.com/arturo-coello-interview-tapia-retraite-ambitions/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "world-primeraedicion-augsburger-2027-2026-12-27",
       "publishedAt": "2026-12-27T18:53:38Z",
       "category": "world",
@@ -438,31 +496,6 @@
         "url": "https://padelmagazine.fr/lucas-campagnolo-joueur-plus-efficace-smash-padel-2026/",
         "lang": "צרפתית"
       }
-    },
-    {
-      "id": "opinion-padelhoy-garcia-campos-good-coach-2026-12-26",
-      "publishedAt": "2026-12-26T18:20:50Z",
-      "category": "opinion",
-      "title": "🎓 המאמן דויד גרסיה קמפוס: מאמן טוב לא מתקן רק טכניקה",
-      "summary": "מה עושה מאמן פאדל טוב? דויד גרסיה קמפוס, מאמן באקדמיית M3, עונה באתר Padel Hoy. לדעתו, מאמן צריך הכשרה מקצועית, רצון להמשיך ללמוד ועניין אמיתי בהתקדמות של השחקנים. בסוף האימון השחקן צריך להרגיש שלמד משהו וגם נהנה. עם ילדים ובני נוער, המאמן מלמד גם חברות ועבודת צוות. אצל מקצוענים האימון רציני וחזק, אבל הוא לא צריך להיות סבל כל הזמן.",
-      "source": {
-        "name": "Padel Hoy",
-        "url": "https://padelhoy.es/torneos/david-garcia-campos-explica-que-distingue-a-un-buen-entrenador-de-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-navarro-retro-2026-12-26",
-      "publishedAt": "2026-12-26T17:07:00Z",
-      "category": "opinion",
-      "title": "👨 🏆 Padel Magazine: נבארו, בן 37, אלוף עולם בלי גמר בסבב",
-      "summary": "פקיטו נבארו סיים את 2026 במקום 10 בעולם. Padel Magazine מסכם: הוא לא הגיע לאף גמר בפרמייר פאדל, אבל הגיע ל-5 חצאי גמר. עם נבחרת ספרד הוא זכה בפעם הרביעית באליפות העולם, ואז פרש מהנבחרת. לפי המגזין, החיבור מחדש עם די נינו עבד: ב-12 מתוך 15 טורנירים, לפני טורניר סיום העונה, הם הגיעו לפחות לרבע הגמר. נבארו עצמו אמר שהעונה הייתה טובה יותר ממה שציפה. מה הלאה: ב-2027 הוא ממשיך לשחק בסבב המקצועני.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n10-paquito-navarro-champion-du-monde-a-37-ans-et-toujours-dans-le-top-10/",
-        "lang": "צרפתית"
-      },
-      "gender": "men"
     },
     {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
