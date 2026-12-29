@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-29T03:32:42Z",
+  "updatedAt": "2026-12-29T07:33:18Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-play-but-improve-2026-12-29",
+      "publishedAt": "2026-12-29T07:04:00Z",
+      "category": "opinion",
+      "title": "🎯 Padel Magazine: משחקים הרבה, אבל לא משתפרים? יש סיבה",
+      "summary": "אנטואן טריקולה מאתר Padel Magazine כותב: לשחק הרבה משחקים זה לא מספיק כדי להשתפר. במשחק רוצים לנצח בנקודה, ולכן חוזרים לתנועה הישנה והמוכרת. גם לשחקן המקצועי אדו אלונסו יש מכה קשה: בק-הנד ישר. הטיפ של הכותב: להקדיש 20–30 דקות לאימון של מכה אחת. אחר כך לתרגל אותה במצבים שדומים למשחק.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/vous-jouez-souvent-au-padel-mais-progressez-vous-vraiment/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-elplural-courtois-aguero-kru-2026-12-29",
+      "publishedAt": "2026-12-29T05:00:00Z",
+      "category": "world",
+      "title": "⚽ קורטואה ואגוארו: היו יריבים בכדורגל, עכשיו שותפים בפאדל",
+      "summary": "טיבו קורטואה, השוער של ריאל מדריד, השקיע כסף בקבוצת הפאדל KRÜ Padel. הוא עכשיו אחד הבעלים, יחד עם סרחיו אגוארו. הסכום לא פורסם. הקבוצה זכתה ב-Hexagon Cup ב-2025 והגיעה לגמר גם ב-2026. מה הלאה: הטורניר הבא של הקבוצה הוא במדריד, 21–24 בינואר.",
+      "source": {
+        "name": "El Plural",
+        "url": "https://www.elplural.com/el-regate/courtois-kun-aguero-padel-convierte-nuevo-negocio-estrellas-futbol_808133102",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-cuartopoder-padel-star-salta-2026-12-29",
+      "publishedAt": "2026-12-29T01:47:22Z",
+      "category": "world",
+      "title": "👨 🇦🇷 היום בארגנטינה: ארסה ולמפרטי במשחק ראווה",
+      "summary": "מקסי ארסה חזר לאזור הבית שלו, סלטה שבארגנטינה. הוא משתתף שם באירוע Pádel Star עם מיגל למפרטי, אגוסטין מרסיאל וחואן קרוס בלואטי. אתמול הם העבירו אימון לשחקנים חובבים. היום חובבים ישחקו על המגרש יחד עם המקצוענים. מה הלאה: משחקי הראווה של הארבעה יתחילו הלילה, בערך ב-02:30–03:00 שעון ישראל.",
+      "source": {
+        "name": "Cuarto Poder",
+        "url": "https://cuartopodersalta.com.ar/figuras-mundiales-del-padel-visitan-salta/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-actupadel-bela-230-titles-2026-12-28",
       "publishedAt": "2026-12-28T22:58:27Z",
@@ -44,7 +80,7 @@
       "publishedAt": "2026-12-28T19:41:37Z",
       "category": "world",
       "title": "👨 🤡 גלאן ואוגסבורגר יחד ב-2027? זאת בדיחה!",
-      "summary": "אתר Padel Magazine כתב היום שגלאן ואוגסבורגר ישחקו יחד ב-2027. זה לא נכון. בסוף הכתבה האתר מגלה שהוא המציא את הסיפור. למה? ב-28 בדצמבר יש בספרד יום של מתיחות, כמו 1 באפריל. גם האתר AnalistasPadel פרסם היום בדיחה: חוק חדש שמאפשר למאמן להחליף שחקן באמצע משחק. גם החוק הזה לא קיים.",
+      "summary": "אתר Padel Magazine כתב ב-28 בדצמבר שגלאן ואוגסבורגר ישחקו יחד ב-2027. זה לא נכון: בסוף הכתבה האתר מגלה שהוא המציא את הסיפור. בתאריך הזה יש בספרד יום של מתיחות, כמו 1 באפריל. גם אלה היו בדיחות: מאמן שמחליף שחקן באמצע משחק (AnalistasPadel), ועונש למי שמשחק רק על השחקן החלש (Padel Magazine). גם Padel Addict המציא סיפור: שאולימפיאדת בריסביין 2032 בחרה בכדורת דשא במקום פאדל.",
       "source": {
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/galan-augsburger-en-2027-lespagnol-accepte-de-passer-a-droite-pour-defier-tapia-et-coello/",
@@ -124,6 +160,18 @@
       "source": {
         "name": "Padel Magazine (על ריאיון ב-Bullpadel Podcast)",
         "url": "https://padelmagazine.fr/bea-gonzalez-personne-ne-voulait-jouer-avec-moi/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-aznar-p500-points-2026-12-28",
+      "publishedAt": "2026-12-28T15:02:00Z",
+      "category": "opinion",
+      "title": "😮 בכיר בצרפת: 1,200 נקודות בלי לנצח אף משחק",
+      "summary": "לורן אזנר, ראש ועדת הפאדל בפדרציה הצרפתית, הסביר בתוכנית L'After Padel למה משנים את החוק. בטורניר P500 עם 24 זוגות, גם המקום האחרון מקבל 100 נקודות. לכן שחקן יכול להפסיד ב-12 טורנירים ולקבל 1,200 נקודות. מ-1 בפברואר 2027 יהיה גבול כניסה ל-P500: מקום 8,000 בצרפת לגברים ומקום 3,000 לנשים. אזנר מוכן שיהיו פחות טורנירי P500, אם יותר שחקנים יחזרו ל-P250.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי, על תוכנית L'After Padel)",
+        "url": "https://padelmagazine.fr/1-200-points-sans-gagner-un-seul-match-pourquoi-la-fft-a-decide-dintervenir-sur-les-p500/",
         "lang": "צרפתית"
       }
     },
@@ -290,31 +338,6 @@
       }
     },
     {
-      "id": "world-padelspain-fip-tour-title-leaders-2026-12-28",
-      "publishedAt": "2026-12-28T07:30:38Z",
-      "category": "world",
-      "gender": "both",
-      "title": "👨👩 🏆 9 תארים בשנה: דניאל לונה הוא שיאן הסבב הבינלאומי",
-      "summary": "דניאל לונה זכה ב-9 תארים בסבב הבינלאומי (Cupra FIP Tour) ב-2026. זה הכי הרבה אצל הגברים. פדרו מלנדס במקום השני עם 7 תארים. ב-5 מהטורנירים הם זכו יחד. אצל הנשים יש שוויון: ראקל אאוחניו ווירחיניה ריירה זכו ב-8 תארים כל אחת. הסבב גדל: 12 טורנירי FIP Gold ב-2026, לעומת 4 ב-2025.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-internacional/837111/el-cupra-fip-tour-cierra-2026-con-400-torneos-y-presencia-en-59-paises/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-court-noise-nimes-2026-12-28",
-      "publishedAt": "2026-12-28T07:30:00Z",
-      "category": "world",
-      "title": "⚖️ בית משפט בצרפת עצר משחקים ב-2 מגרשי פאדל",
-      "summary": "שכנים התלוננו על רעש, ובית המשפט החליט: אסור לשחק ב-2 מגרשי פאדל במועדון טניס בדרום צרפת. המגרשים נבנו ב-2024. ההחלטה היא מ-12 בנובמבר. הבתים נמצאים 120 עד 210 מטרים מהמגרשים. לפי הדיווח, הרעש היה גבוה מהמותר ב-7 עד 15 דציבלים. למה זה חשוב: גם מועדון עם אישור בנייה יכול להיסגר. Padel Magazine ממליץ למדוד רעש לפני שבונים.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/padel-avant-dinvestir-dans-des-terrains-attention-au-risque-de-fermeture/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-marca-lima-navarro-outside-court-2026-12-28",
       "publishedAt": "2026-12-28T07:13:54Z",
       "category": "opinion",
@@ -337,6 +360,19 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n4-paula-josemaria-plus-de-titres-que-les-numeros-1-mondiales-mais-toujours-troisieme/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-archysport-leal-transfer-windows-2026-12-28",
+      "publishedAt": "2026-12-28T01:57:01Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🔄 חאבי לאל: מותר להחליף שותף רק פעמיים בשנה",
+      "summary": "חאבי לאל רוצה חוק חדש בפאדל המקצועי: תקופות קבועות להחלפת שותפים, כמו בכדורגל. כך הוא אמר בריאיון לעיתון El Mundo, לפי Archysport. ההצעה שלו: החלפה אחת בקיץ ואחת בחורף, ואפשרות מיוחדת אם השותף נפצע. לדבריו, הקהל מתעייף כשיש שותף חדש כל חודשיים. גם לאל עצמו מחליף שותף: ב-2027 הוא ישחק עם מקסי ארסה.",
+      "source": {
+        "name": "Archysport (על ריאיון ב-El Mundo)",
+        "url": "https://www.archysport.com/2026/12/javi-leal-ends-fran-guerrero-partnership-asks-maxi-arce/",
+        "lang": "אנגלית"
       }
     },
     {
@@ -521,39 +557,6 @@
         "name": "SPORT (על ריאיון ב-Bullpadel Podcast)",
         "url": "https://www.sport.es/es/noticias/padel/bea-gonzalez-presion-numero-mundo-137744587",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-ustero-retro-2026-12-27",
-      "publishedAt": "2026-12-27T07:33:00Z",
-      "category": "opinion",
-      "gender": "women",
-      "matches": [
-        {
-          "winner": "תמרה איקרדו/קלאודיה ג'נסן",
-          "loser": "ארי סאנצ'ס/אנדראה אוסטרו",
-          "score": "6-4, 3-6, 6-4"
-        }
-      ],
-      "title": "👩 🔥 Padel Magazine: אוסטרו, בת 19, עם 15 חצאי גמר ברצף",
-      "summary": "אנדראה אוסטרו סיימה את 2026 במקום 5 בעולם, עם 5 תארים ו-10 גמרים. Padel Magazine מסכם: היא ניצחה ב-53 מתוך 70 משחקים. עם ארי סאנצ'ס היא זכתה בריאד P1 ובמייג'ור פריז, ועם ספרד היא אלופת עולם. הרצף של 15 חצאי גמר נעצר ב-11 בדצמבר בטורניר סיום העונה בברצלונה. אוסטרו עצמה אמרה שעדיין חסרה לה יציבות.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n5-andrea-ustero-quinze-demi-finales-consecutives-a-19-ans-et-toujours-en-quete-de-regularite/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-campagnolo-smash-2026-12-27",
-      "publishedAt": "2026-12-27T06:16:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 💥 Padel Magazine: הסמאש הכי יעיל ב-2026 הוא של ברזילאי",
-      "summary": "לא טאפיה, לא קואייו ולא גלאן. לוקאס קמפניולו מברזיל, מקום 24 בעולם, הוא הראשון ביעילות הסמאש בפרמייר פאדל: 69.6%. טינו ליבאק שני עם 65.1%. גלאן ניצח בהכי הרבה סמאשים: 999 מתוך 1,576. הנתונים הם של Padel Intelligence, על 28 שחקנים עם 40 משחקים לפחות. העצה של העיתונאי פרנק ביניסטי לחובבים: לא רק להכות חזק, אלא לבחור את הכדור הנכון.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/lucas-campagnolo-joueur-plus-efficace-smash-padel-2026/",
-        "lang": "צרפתית"
       }
     },
     {
