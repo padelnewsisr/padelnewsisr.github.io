@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-29T12:32:24Z",
+  "updatedAt": "2026-12-29T14:34:08Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-islands-series-2027-2026-12-29",
+      "publishedAt": "2026-12-29T14:00:00Z",
+      "category": "world",
+      "title": "🏝️ אי נגד אי: קורסיקה וסרדיניה בתחרות פאדל חדשה",
+      "summary": "שני איים בים התיכון ישחקו זה נגד זה. לכל אי יש 30 שחקנים, כלומר 15 זוגות. כל משחק הוא מערכה אחת של 9 משחקונים, וכל ניצחון שווה נקודה אחת. המפגש הראשון יהיה בסרדיניה ב-23–24 בינואר, והשני בקורסיקה ב-27–28 בפברואר. מה הלאה: המארגנים רוצים לצרף בעתיד עוד איים, למשל סיציליה ומלטה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/islands-series-2027-la-corse-et-la-sardaigne-lancent-leur-propre-coupe-davis-du-padel/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fip-beyond-2027-2026-12-29",
+      "publishedAt": "2026-12-29T13:23:31Z",
+      "category": "world",
+      "title": "🌍 גם חובבים משחקים בעולם: 28 טורנירים ב-2027",
+      "summary": "FIP Beyond הוא הסבב הבינלאומי לחובבים ולוותיקים. ב-2026 היו בו 12 טורנירים, וב-2027 מתוכננים 28. יש 6 קבוצות גיל לגברים ולנשים, מגיל 18 ועד 60 ומעלה. בשני הטורנירים הראשונים לא צריך לשלם דמי חבר שנתיים, אבל כן משלמים על ההרשמה. מה הלאה: העונה נפתחת במצרים, 28–30 בינואר. שם ההרשמה עולה 40 יורו לשחקן בכל קטגוריה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-beyond-2027-le-circuit-mondial-amateur-double-de-volume-mais-la-france-reste-absente/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-lebron-retro-2026-12-29",
+      "publishedAt": "2026-12-29T11:44:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 😀 Padel Magazine: לברון חזר לחייך, עם 3 תארים",
+      "summary": "חואן לברון זכה ב-2025 בתואר אחד בפרמייר פאדל, וב-2026 כבר ב-3: בריסל, דובאי וטורניר סוף העונה בברצלונה. אנטואן טריקולה כותב ב-Padel Magazine: לברון חזר לשחק בצד ימין, הצד שבו שלט בעבר עם גלאן. הוא ניצח ב-58 מתוך 79 משחקים. הוא גם זכה באליפות העולם עם ספרד. מה הלאה: הוא ואוגסבורגר ממשיכים יחד ב-2027.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n5-ex-aequo-juan-lebron-le-retour-du-sourire-et-le-pari-augsburger/",
+        "lang": "צרפתית"
+      },
+      "profile": {
+        "icon": "😀",
+        "flag": "🇪🇸",
+        "name": "חואן לברון",
+        "line": "3 תארים ב-2026",
+        "stat": "מקום 5 בעולם"
+      }
+    },
     {
       "id": "world-padelspain-virseda-triay-hexagon-2026-12-29",
       "publishedAt": "2026-12-29T11:00:47Z",
@@ -28,6 +72,26 @@
       }
     },
     {
+      "id": "opinion-padelmagazine-bea-retro-2026-12-29",
+      "publishedAt": "2026-12-29T10:13:00Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 🏆 Padel Magazine: ביאה ניצחה את השותפות שלה לשעבר",
+      "summary": "ביאה גונסלס זכתה ב-8 תארים ב-2026. ב-7 מהגמרים האלה היא ניצחה שותפה לשעבר: דלפי ברעה או קלאודיה פרננדס. אנטואן טריקולה כותב ב-Padel Magazine: היא מחליפה שותפה בכל שנה, ובכל שנה היא זוכה ביותר תארים. ב-2024 היו לה 5, ב-2025 היו 6, וב-2026 היו 8. מה הלאה: לפי Mundo Deportivo, ב-2027 היא תשחק עם אנדראה אוסטרו.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n3-bea-gonzalez-huit-titres-et-sept-victoires-en-finale-face-a-ses-anciennes-partenaires/",
+        "lang": "צרפתית"
+      },
+      "profile": {
+        "icon": "🏆",
+        "flag": "🇪🇸",
+        "name": "ביאה גונסלס",
+        "line": "8 תארים ב-2026",
+        "stat": "מקום 3 בעולם"
+      }
+    },
+    {
       "id": "world-padelspain-vano-hirostar-2026-12-29",
       "publishedAt": "2026-12-29T09:30:08Z",
       "category": "world",
@@ -36,6 +100,19 @@
       "source": {
         "name": "Padel Spain (על פוסט של ואנו באינסטגרם)",
         "url": "https://www.padelspain.net/padel-profesional/837132/lorena-vano-despide-su-binomio-junto-a-hirostar/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelhoy-chingotto-pizzas-2026-12-29",
+      "publishedAt": "2026-12-29T09:22:14Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🍕 צ'ינגוטו: המשפחה מכרה פיצות כדי שאשחק",
+      "summary": "פדריקו צ'ינגוטו, מקום 3 בעולם, סיפר בפודקאסט של Bullpadel על הדרך הקשה שלו. המשפחה שלו מכרה פיצות וערכה הגרלות כדי לשלם על הנסיעות לטורנירים. לפעמים הוא ישן במכונית או בתחנת דלק. בעיר שלו היו אנשים שלא האמינו בו בגלל הגובה שלו. הוא אמר שהביקורת נתנה לו כוח, לפי Padel Hoy.",
+      "source": {
+        "name": "Padel Hoy (על הפודקאסט של Bullpadel)",
+        "url": "https://padelhoy.es/noticias/chingotto-recuerda-dudas-supero-llegar-elite-padel/",
         "lang": "ספרדית"
       }
     },
@@ -60,6 +137,18 @@
       "source": {
         "name": "Padel Addict (אנחל גונסלס)",
         "url": "https://www.padeladdict.com/chip-nfc-palas-padel/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-awards-best-woman-2026-12-29",
+      "publishedAt": "2026-12-29T08:27:54Z",
+      "category": "world",
+      "title": "👩 🗳️ מי שחקנית השנה? 6 מועמדות, והקהל מצביע",
+      "summary": "אתר Padel Spain מחלק פרסים לשנת 2026. שש שחקניות מועמדות לפרס השחקנית הטובה: ג'מה טריאי, דלפי ברעה, ביאה גונסלס, פאולה חוסמריה, אריאנה סאנצ'ס ואנדראה אוסטרו. גונסלס וחוסמריה זכו יחד ב-8 תארים השנה. טריאי זכתה ב-7. הקוראים יכולים להצביע באתר.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/world-padel-awards/837139/el-padel-femenino-al-poder-las-mejores-exponentes-pugnan-por-el-premio-a-mejor-jugadora/",
         "lang": "ספרדית"
       }
     },
@@ -249,31 +338,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-fip-tour-59-countries-2026-12-28",
-      "publishedAt": "2026-12-28T14:02:00Z",
-      "category": "world",
-      "title": "🌍 212 טורנירים ב-59 מדינות: הסבב הבינלאומי גדל",
-      "summary": "הסבב הבינלאומי של FIP גדל ב-27.7% בשנה אחת. ב-2026 היו בו 212 טורנירים, לעומת 166 ב-2025. 17 מדינות אירחו טורניר בפעם הראשונה, למשל מרוקו, פולין, קניה והמלדיביים. 62.4% מהטורנירים היו באירופה. מה הלאה: FIP בודקת אפשרות ל-6 טורנירי פלטינום ב-2027. ב-2026 היו 5.",
-      "source": {
-        "name": "Padel Magazine (הודעה לעיתונות)",
-        "url": "https://padelmagazine.fr/fip-tour-212-tournois-dans-59-pays-le-padel-international-change-dechelle-en-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-perry-nunes-2027-2026-12-28",
-      "publishedAt": "2026-12-28T13:00:00Z",
-      "category": "world",
-      "gender": "men",
-      "title": "🇵🇹 זוג פורטוגלי חדש ל-2027: פרי ונונס",
-      "summary": "שני שחקנים מפורטוגל ישחקו יחד ב-2027: פדרו פרי, בן 25, וגוסטבו נונס, בן 20. נונס במקום 136 בדירוג ופרי במקום 161. המטרה שלהם: להתקרב ל-100 הראשונים. ב-2026 נונס זכה בטורניר FIP Bronze אחד, ופרי זכה בשניים.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/837128/perry-nunes-un-binomio-que-luchara-bajo-una-misma-bandera/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-stupaczuk-retro-2026-12-28",
       "publishedAt": "2026-12-28T11:04:00Z",
       "category": "opinion",
@@ -432,26 +496,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-lebron-two-errors-2026-12-27",
-      "publishedAt": "2026-12-27T13:56:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🎯 Padel Magazine: רק 2 טעויות של לברון במערכה המכריעה",
-      "summary": "לאו אוגסבורגר עשה 50 נקודות מנצחות בגמר העונה בברצלונה, וזה שיא. אבל Padel Magazine כותב: גם חואן לברון היה חשוב מאוד לניצחון. במערכה השנייה לברון עשה 6 טעויות. במערכה השלישית הוא עשה רק 2, וכמעט לא התקיף פחות. הנתונים הם של המאמן דייגו סלינס לופס. בשתי המערכות האחרונות טאפיה וקואייו זכו ב-86 נקודות, ולברון ואוגסבורגר ב-85. ובכל זאת לברון ואוגסבורגר ניצחו.",
-      "matches": [
-        {
-          "winner": "חואן לברון/לאו אוגסבורגר",
-          "loser": "ארתורו קואייו/אגוסטין טאפיה",
-          "score": "7-5, 6-7, 7-6"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/tout-le-monde-a-vu-les-50-coups-gagnants-daugsburger-mais-qui-a-vu-les-deux-fautes-de-lebron/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -498,6 +542,10 @@
     {
       "when": "21–24.1.2027",
       "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
+    },
+    {
+      "when": "28–30.1.2027",
+      "what": "FIP Beyond מצרים – פתיחת הסבב הבינלאומי לחובבים ולוותיקים"
     },
     {
       "when": "13.2.2027",
