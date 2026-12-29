@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-29T09:32:41Z",
+  "updatedAt": "2026-12-29T12:32:24Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-virseda-triay-hexagon-2026-12-29",
+      "publishedAt": "2026-12-29T11:00:47Z",
+      "category": "world",
+      "title": "👩 🔄 טריאי פצועה: וירסדה תחליף אותה ב-Hexagon",
+      "summary": "ג'מה טריאי, מקום 1 בעולם, קרעה את גיד אכילס בטורניר סוף העונה בברצלונה. לכן ורוניקה וירסדה מצטרפת במקומה לקבוצה של האקדמיה של רפא נדאל. וירסדה, בת 34, מדורגת 16 בעולם. היא תשחק עם פאולה חוסמריה. בקבוצה משחקים גם קוקי נייטו ומייק ינגואס. מה הלאה: הטורניר הראשון הוא במדריד, 21–24 בינואר.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/837155/vero-virseda-se-incorpora-al-rafa-nadal-academy-team-para-las-hexagon-world-series-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padeladdict-head-to-head-2026-12-29",
+      "publishedAt": "2026-12-29T11:00:31Z",
+      "category": "opinion",
+      "gender": "both",
+      "title": "👨👩 📊 Padel Addict: ביאה ופאולה ניצחו יותר מכל יריבה גדולה",
+      "summary": "אתר Padel Addict בדק את המשחקים בין הזוגות הגדולים בפרמייר פאדל ב-2026. אצל הגברים, טאפיה וקואייו ניצחו ב-24 מתוך 30 משחקים כאלה. גלאן וצ'ינגוטו ניצחו אותם 4 פעמים, ולברון ואוגסבורגר פעמיים. אצל הנשים, רק לביאה גונסלס ולפאולה חוסמריה יש יותר ניצחונות מהפסדים מול כל אחד משלושת הזוגות הגדולים האחרים. לפי האתר, אצל הגברים הפער גדול, ואצל הנשים התחרות צמודה יותר.",
+      "source": {
+        "name": "Padel Addict",
+        "url": "https://www.padeladdict.com/cara-a-cara-premier-padel-2026/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-padelspain-vano-hirostar-2026-12-29",
       "publishedAt": "2026-12-29T09:30:08Z",
@@ -279,62 +304,6 @@
       }
     },
     {
-      "id": "world-fip-promises-2027-two-levels-2026-12-28",
-      "publishedAt": "2026-12-28T11:01:00Z",
-      "category": "world",
-      "title": "🌱 FIP משנה את סבב הנוער: 2 רמות ב-2027",
-      "summary": "סבב הנוער הבינלאומי, FIP Promises, משתנה ב-2027. יהיו בו שתי רמות: ONE, הרמה הגבוהה, ו-TWO. בכל יבשת יהיו מעט טורנירים ברמה ONE. ההרשמה לשני הטורנירים הראשונים תהיה בחינם לכל שחקן. מהטורניר השלישי צריך מנוי PadelUNO. ואם שחקן נפצע אחרי סוף ההרשמה, השותף שלו יוכל לבקש כרטיס חופשי ולשחק עם שותף אחר.",
-      "source": {
-        "name": "FIP – הפדרציה הבינלאומית לפאדל",
-        "url": "https://www.padelfip.com/2026/12/the-2027-nextgen-circuit-updates-two-tournament-levels-wild-cards-and-more-opportunities-for-young-talents/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-p500-paid-partner-2026-12-28",
-      "publishedAt": "2026-12-28T10:30:00Z",
-      "category": "world",
-      "title": "💰 צרפת: אסור לשלם לשותף כדי לשחק איתך בטורניר",
-      "summary": "האם אפשר לקנות מקום בדירוג? בצרפת שחקן חובב יכול לשחק בטורניר P500 עם שחקן מהצמרת. שני השותפים מקבלים אותו מספר נקודות. לפי תקנון 2027 של הפדרציה הצרפתית, אסור לשלם לשותף כדי שישחק בטורניר זוגות. גם אסור לקבל תשלום כזה. מי שעושה זאת יכול לקבל עונש. מותר לשחק עם המאמן, אם הוא לא מקבל כסף על המשחק. ב-Padel Magazine כותבים שקשה להוכיח תשלום כזה.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/existe-t-il-encore-des-p500-non-coaches-peut-on-acheter-son-classement-au-padel-le-p500-au-coeur-du-debat/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "results-noticiasdel6-augsburger-posadas-2026-12-28",
-      "publishedAt": "2026-12-28T10:10:07Z",
-      "category": "results",
-      "gender": "men",
-      "title": "👨 🏆 אוגסבורגר חזר הביתה וזכה בתואר בפוסאדס",
-      "summary": "לאו אוגסבורגר, מקום 5 בעולם, סיים את השנה עם תואר בעיר שלו. הוא זכה בטורניר מקומי בפוסאדס, ארגנטינה, עם רנסו בקאלובה. בגמר הם הפסידו במערכה הראשונה, ואז ניצחו בשתי המערכות הבאות. מה הלאה: אוגסבורגר ולברון יתחילו את עונת 2027 של פרמייר פאדל באבו דאבי, ב-15 בפברואר.",
-      "matches": [
-        {
-          "winner": "לאו אוגסבורגר/רנסו בקאלובה (גמר)",
-          "loser": "סנטיאגו פוניאטישין/פקונדו רוסס",
-          "score": "3-6, 6-2, 6-2"
-        }
-      ],
-      "source": {
-        "name": "Noticiasdel6",
-        "url": "https://noticiasdel6.com/padel-augsburger-cerro-su-ano-ganando-un-titulo-en-posadas/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-basque-poland-coaches-2026-12-28",
-      "publishedAt": "2026-12-28T10:00:00Z",
-      "category": "world",
-      "title": "🎓 פולין לומדת מהבאסקים איך להכשיר מאמני פאדל",
-      "summary": "פולין רוצה מאמני פאדל מקצועיים יותר. פדרציית הפאדל של חבל הבאסקים בספרד תעזור לה. שותפים גם הפדרציה הפולנית, אוניברסיטה לחינוך גופני בוורשה ואקדמיית P&M. יחד הם יכינו קורסים והסמכה למאמנים, סדנאות ומחקר על שיטות לימוד.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-internacional/837120/la-federacion-vasca-de-padel-exporta-su-modelo-de-formacion-a-polonia/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-mundodeportivo-coello-legacy-2026-12-28",
       "publishedAt": "2026-12-28T09:47:25Z",
       "category": "opinion",
@@ -345,19 +314,6 @@
         "name": "Mundo Deportivo (דרך KioskNews)",
         "url": "https://kiosknews.app/article/113f61c24a787379",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-ranking-21-results-2026-12-28",
-      "publishedAt": "2026-12-28T09:47:00Z",
-      "category": "world",
-      "gender": "both",
-      "title": "👨👩 📉 שינוי בדירוג העולמי: רק 21 תוצאות נספרות",
-      "summary": "מ-1 בינואר 2027 הדירוג העולמי יחושב לפי 21 התוצאות הטובות של כל שחקן. עד עכשיו חישבו 22. לכן חלק מהשחקנים יאבדו נקודות. Padel Magazine בדק את השחקנים מצרפת: אליקס קולומבון תאבד 35 נקודות, ודילן גישאר יאבד 22. למה זה חשוב: השחקנים ביקשו יותר חופש בלוח המשחקים ויותר זמן מנוחה.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/classement-mondial-2027-quels-francais-vont-perdre-le-plus-de-points-avec-le-passage-de-22-a-21-tournois/",
-        "lang": "צרפתית"
       }
     },
     {
@@ -493,72 +449,6 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/tout-le-monde-a-vu-les-50-coups-gagnants-daugsburger-mais-qui-a-vu-les-deux-fautes-de-lebron/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-sanz-retro-2026-12-27",
-      "publishedAt": "2026-12-27T11:27:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🔄 Padel Magazine: סאנס החליף שותף, והגיע לגמרים",
-      "summary": "ז'ון סאנס סיים את 2026 במקום 9 בעולם. אנטואן טריקולה כותב ב-Padel Magazine: עם קוקי נייטו הוא הגיע לשני חצאי גמר בפרמייר פאדל, אבל לא לגמר. בקיץ הוא עבר לשחק עם פרנקו סטופאצ'וק. יחד הם הגיעו לגמר ברוטרדם ובגרמניה. לדעת הכותב, המשחק של סאנס ביד שמאל מתאים לסטופאצ'וק. מה הלאה: הם ממשיכים יחד ב-2027. סאנס רוצה לעלות מהזוג הרביעי לשלישי.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n9-jon-sanz-le-pari-stupaczuk-apres-avoir-tourne-la-page-nieto/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelazo-bea-paula-number-one-2026-12-27",
-      "publishedAt": "2026-12-27T11:02:29Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 😮 Padelazo: שובר שוויון אחד הפריד בין ביאה ופאולה למקום הראשון",
-      "summary": "ביאה גונסלס ופאולה חוסמריה זכו ב-8 תארים ב-2026. ג'מה טריאי ודלפי ברעה זכו ב-7, אבל סיימו מעליהן בדירוג. אתר Padelazo חישב: ניצחון בגמר מלאגה ב-19 ביולי היה מביא את ביאה ופאולה למקום הראשון, אם שאר התוצאות היו נשארות אותו דבר. הן הפסידו שם בשובר השוויון של המערכה השלישית. סיבה נוספת לפי האתר: 4 מהתארים שלהן היו בטורנירי P2, שנותנים פחות נקודות. ב-2027 הן כבר לא ישחקו יחד.",
-      "matches": [
-        {
-          "winner": "ג'מה טריאי/דלפי ברעה",
-          "loser": "ביאה גונסלס/פאולה חוסמריה",
-          "score": "7-5, 3-6, 7-6"
-        }
-      ],
-      "source": {
-        "name": "Padelazo",
-        "url": "https://www.padelazo.com/2026/12/bea-gonzalez-paula-josemaria-temporada-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-ari-sanchez-retro-2026-12-27",
-      "publishedAt": "2026-12-27T10:48:00Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 😮 Padel Magazine: סאנצ'ס הייתה מערכה אחת משיא התארים",
-      "summary": "אריאנה סאנצ'ס זכתה ב-58 תארים בקריירה. בגמר המייג'ור בכווית היא ואנדראה אוסטרו ניצחו במערכה הראשונה. ניצחון היה נותן לה את התואר ה-59, שיא כל הזמנים. אבל ג'מה טריאי ודלפי ברעה חזרו וזכו. אנטואן טריקולה כותב ב-Padel Magazine: כדורים גבוהים של טריאי וברעה הגבילו את ההתקפה של אוסטרו. ב-12 בדצמבר סאנצ'ס הודיעה על פרידה מאוסטרו.",
-      "matches": [
-        {
-          "winner": "ג'מה טריאי/דלפי ברעה",
-          "loser": "אריאנה סאנצ'ס/אנדראה אוסטרו",
-          "score": "3-6, 6-1, 6-1"
-        }
-      ],
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n6-ari-sanchez-a-un-set-de-devenir-la-joueuse-la-plus-titree-de-lhistoire-du-padel/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelazo-12-moments-2026-12-27",
-      "publishedAt": "2026-12-27T10:19:33Z",
-      "category": "opinion",
-      "gender": "both",
-      "title": "👨👩 🎬 Padelazo בחר: הרגעים הגדולים של 2026",
-      "summary": "אתר Padelazo בחר 12 רגעים גדולים מעונת 2026. אחד מהם: אלחנדרו גלאן לא לחץ יד לחואן לברון אחרי חצי הגמר בוולנסיה. בעבר הם היו שותפים. רגע אחר: אלחנדרה סלסאר סיימה קריירה של 26 עונות בברצלונה. המשחק האחרון שלה נעצר אחרי 5 משחקונים, כי ג'מה טריאי נפצעה בגיד אכילס. ברשימה יש גם רגע שמח: מרטינה קלבו זכתה בלונדון בגיל 18.",
-      "source": {
-        "name": "Padelazo",
-        "url": "https://www.padelazo.com/2026/12/momentos-padel-2026/",
-        "lang": "ספרדית"
       }
     },
     {
