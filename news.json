@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-29T16:32:43Z",
+  "updatedAt": "2026-12-29T18:32:21Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-quest-awards-money-2026-12-29",
+      "publishedAt": "2026-12-29T17:15:00Z",
+      "category": "world",
+      "title": "💶 עד 800 יורו לילד: כסף לכישרונות הפאדל בצרפת",
+      "summary": "בצרפת נותנים כסף לשחקני פאדל צעירים. בטקס Padel Quest Awards קיבלו המקומות הראשונים 800 יורו, השניים 500 יורו והשלישיים 300 יורו. היו פרסים לבנים ולבנות, מגיל עד 12 ועד גיל 18. לפי הערכת Padel Magazine, מדובר ב-12,800 יורו ל-24 צעירים. למה זה חשוב: הכסף יכול לעזור לשלם על אימונים ועל נסיעות לטורנירים ב-2027.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/de-300-a-800-e-pour-les-jeunes-talents-du-padel-francais-ou-va-largent-des-padel-quest-awards/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-marca-bela-four-prospects-2026-12-29",
+      "publishedAt": "2026-12-29T16:49:15Z",
+      "category": "opinion",
+      "title": "👨 💎 בלסטגין בוחר: 4 הצעירים שיכולים להגיע לצמרת",
+      "summary": "פרננדו בלסטגין דיבר בתוכנית MARCA X3 על העתיד של הפאדל. הוא הזכיר 4 שחקנים: קורו קבסה (בן 19, מקום 51 בעולם), מריאנו גונסלס מפרגוואי (בן 19, מקום 49), דויד גאלה (בן 20, מקום 34) וחואני דה פסקואל (בן 22, מקום 35). על גאלה הוא אמר שהוא שחקן שלם ויציב. לדעת העיתון Marca, גאלה הוא הדומה ביותר לבלסטגין בסגנון המשחק. עוד פרט: קואייו הוא בן הזוג של אחותו של קבסה.",
+      "source": {
+        "name": "Marca (על דברי בלסטגין ב-MARCA X3)",
+        "url": "https://www.marca.com/padel/2026/12/29/asi-son-cuatro-promesas-senala-bela-futuro-padel.html",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-netflix-series-2026-12-29",
       "publishedAt": "2026-12-29T16:25:00Z",
@@ -39,6 +63,18 @@
       }
     },
     {
+      "id": "opinion-padelmagazineit-belda-four-reasons-2026-12-29",
+      "publishedAt": "2026-12-29T15:00:01Z",
+      "category": "opinion",
+      "title": "🎯 המאמן איטור בלדה: 4 סיבות להפסד בפאדל",
+      "summary": "המאמן הספרדי איטור בלדה, מנהל Padel Kaizen באליקנטה, הסביר בסרטון למה מפסידים. סיבה 1: מגיעים מאוחר ומשחקים בלי חימום. סיבה 2: לא ישנים או לא אוכלים מספיק. סיבה 3: לא מתקשרים עם השותף, במיוחד כשהמשחק קשה. סיבה 4: מזלזלים ביריב חלש יותר ומאבדים ריכוז.",
+      "source": {
+        "name": "Padel Magazine איטליה (על סרטון של איטור בלדה)",
+        "url": "https://padelmagazine.it/news/4-motivi-per-cui-perdi-una-partita-di-padel/",
+        "lang": "איטלקית"
+      }
+    },
+    {
       "id": "opinion-analistaspadel-coello-broken-hand-2026-12-29",
       "publishedAt": "2026-12-29T14:52:59Z",
       "category": "opinion",
@@ -48,6 +84,18 @@
         "name": "Analistas Padel (על סרטון של קואייו ב-YouTube)",
         "url": "https://www.analistaspadel.com/arturo-coello-mano-lesion-temporada-2026/",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-ynet-roup-padel-arizona-fine-2026-12-29",
+      "publishedAt": "2026-12-29T14:41:03Z",
+      "category": "world",
+      "title": "⚖️ דני רופ ושותפו נקנסו בגלל פרסום מתחם פאדל בארה\"ב",
+      "summary": "רשות ניירות ערך הטילה קנס של 48,840 שקל על דני רופ ועל שותפו ברשת פאדלנט. הם פרסמו בפייסבוק ובאינסטגרם הצעה להשקיע במתחם פאדל ופיקלבול באריזונה. לפי הרשות, אסור להציע השקעה כזאת לציבור בלי תשקיף (מסמך רשמי עם מידע למשקיעים). השניים אמרו שפעלו בתום לב, שלא גייסו משקיעים ושהסירו את הפרסומים. הרשות דחתה את הטענות. הם יכולים לערער על ההחלטה.",
+      "source": {
+        "name": "ynet",
+        "url": "https://www.ynet.co.il/economy/article/by711qezmxe",
+        "lang": "עברית"
       }
     },
     {
@@ -525,19 +573,6 @@
       "source": {
         "name": "Actu Padel (על ריאיון ב-Marca)",
         "url": "https://actu-padel.com/arturo-coello-interview-tapia-retraite-ambitions/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-yanguas-retro-2026-12-27",
-      "publishedAt": "2026-12-27T17:57:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🔄 Padel Magazine: ינגואס, 2 גמרים עם 2 שותפים, בלי תואר",
-      "summary": "מייק ינגואס סיים את 2026 במקום 8 בעולם. אנטואן טריקולה כותב ב-Padel Magazine: הוא הגיע לשני גמרים בפרמייר פאדל והפסיד בשניהם. הגמר הראשון היה במצרים עם סטופאצ'וק. השני היה במדריד עם קוקי נייטו, אחרי ניצחון על קואייו וטאפיה ברבע הגמר. בנובמבר הוא זכה עם נבחרת ספרד באליפות העולם. מה הלאה: ב-2027 הוא ישחק עם גוני.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n8-mike-yanguas-deux-finales-avec-ses-anciens-partenaires-avant-le-pari-goni/",
         "lang": "צרפתית"
       }
     },
