@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-29T14:34:08Z",
+  "updatedAt": "2026-12-29T16:32:43Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-netflix-series-2026-12-29",
+      "publishedAt": "2026-12-29T16:25:00Z",
+      "category": "opinion",
+      "title": "🎬 Padel Magazine: הפאדל מתאים לסדרה בנטפליקס",
+      "summary": "לדעת העיתונאי פרנק ביניסטי, בפאדל המקצועני יש דרמה כמו בסדרת טלוויזיה. השחקנים בוחרים בעצמם את השותף, וזוגות נפרדים גם כשהם בשיא. הוא מזכיר את הסדרה על פורמולה 1, שהביאה לענף קהל חדש. לדעתו, סדרה כזאת תצליח רק אם השחקנים והמאמנים יסכימו שיצלמו אותם מקרוב.",
+      "source": {
+        "name": "Padel Magazine – פרנק ביניסטי",
+        "url": "https://padelmagazine.fr/et-si-le-padel-etait-le-sport-ideal-pour-une-serie-netflix/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-chingotto-retro-2026-12-29",
+      "publishedAt": "2026-12-29T15:38:00Z",
+      "category": "opinion",
+      "title": "👨 💔 Padel Magazine: צ'ינגוטו, 7 תארים ו-6 הפסדים כואבים",
+      "summary": "צ'ינגוטו וגלאן פתחו את 2026 חזק: הם ניצחו את קואייו וטאפיה ב-4 גמרים ברצף. אחר כך הכול השתנה, והם הפסידו לאותו זוג 6 גמרים. ההפסד הכואב היה בפריז: הם הגישו כדי לזכות בתואר, אבל הפסידו. בסוף העונה גלאן נפצע, והזוג לא שיחק ב-3 טורנירים גדולים. מה הלאה: הם ממשיכים יחד ב-2027, עם המאמנים פבלו לימה ואלברטו רואיס ארנסה.",
+      "source": {
+        "name": "Padel Magazine – אנטואן טריקולה",
+        "url": "https://padelmagazine.fr/retro-2026-n3-ex-aequo-federico-chingotto-du-reve-de-numero-un-aux-regrets-de-roland-garros/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-foquet-p500-2026-12-29",
+      "publishedAt": "2026-12-29T15:05:00Z",
+      "category": "opinion",
+      "title": "😮 מנהל מועדון בצרפת: מקום 50,000 שיחק בטורניר P500",
+      "summary": "אמורי פוקה מנהל מועדון פאדל בעיר טרואה. הוא אמר בפודקאסט L'After Padel שטורנירי P500 נותנים הרבה נקודות, ולכן נרשמים גם שחקנים ברמה נמוכה. לדבריו, יש שחקנים שמשלמים לשחקן חזק כדי לשחק איתו ולעלות בדירוג. מה הלאה: מ-1 בפברואר 2027 רק 8,000 הגברים ו-3,000 הנשים הראשונים בדירוג הצרפתי יוכלו להשתתף ב-P500. פוקה מציע לקיים יותר טורנירי P1000.",
+      "source": {
+        "name": "Padel Magazine (על הפודקאסט L'After Padel)",
+        "url": "https://padelmagazine.fr/amaury-foquet-les-p500-sont-devenus-des-p250-ameliores-on-a-eu-un-joueur-classe-presque-50-000e-en-p500/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-analistaspadel-coello-broken-hand-2026-12-29",
+      "publishedAt": "2026-12-29T14:52:59Z",
+      "category": "opinion",
+      "title": "👨 😱 קואייו מגלה: היד שלי הייתה שבורה",
+      "summary": "ארתורו קואייו סיפר ב-YouTube שהייתה לו פציעה קשה ביד בעונת 2026. הוא חשב על ניתוח, אבל ניתוח היה מסיים לו את השנה. הכתבה לא אומרת מתי בדיוק הוא נפצע. קואייו וטאפיה סיימו את השנה עם 14 תארים ובמקום 1 בעולם. הם זכו בכל 4 טורנירי המייג'ור: רומא, פריז, כווית ומקסיקו.",
+      "source": {
+        "name": "Analistas Padel (על סרטון של קואייו ב-YouTube)",
+        "url": "https://www.analistaspadel.com/arturo-coello-mano-lesion-temporada-2026/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fonteny-boronad-madrid-2026-12-29",
+      "publishedAt": "2026-12-29T14:39:53Z",
+      "category": "world",
+      "title": "👨 🇫🇷 שני צרפתים עוברים למדריד, אבל לא ישחקו יחד",
+      "summary": "טימאו פונטני ויואן בורונאד יתאמנו ב-2027 באקדמיה Legend במדריד. בורונאד ישחק עם הספרדי פבלו ריינה, שנמצא בערך במקום 130 בעולם. פונטני עוד לא בחר שותף, והוא יחליט בתחילת ינואר. ב-2026 פונטני עלה ממקום 180 למקום 105, והמטרה שלו היא להגיע ל-50 הראשונים. מה הלאה: בורונאד וריינה מתכננים להתחיל בטורניר FIP Silver בקאן (Caen), צרפת.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fonteny-et-boronad-ensemble-a-madrid-mais-separes-sur-la-piste-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-islands-series-2027-2026-12-29",
       "publishedAt": "2026-12-29T14:00:00Z",
@@ -89,6 +149,18 @@
         "name": "ביאה גונסלס",
         "line": "8 תארים ב-2026",
         "stat": "מקום 3 בעולם"
+      }
+    },
+    {
+      "id": "world-sport5-prize-money-2026-12-29",
+      "publishedAt": "2026-12-29T10:06:00Z",
+      "category": "world",
+      "title": "👨👩 💰 כמעט מיליון יורו: הפרסים של קואייו וטאפיה ב-2026",
+      "summary": "כל אחד מהם הרוויח 490,369 יורו מפרסים, וביחד 980,738 יורו. גלאן וצ'ינגוטו הרוויחו 304,281 יורו כל אחד, ולברון ואוגסבורגר 238,173 יורו כל אחד. אצל הנשים, ביאה גונסלס ופאולה חוסמריה ראשונות עם 291,652 יורו לכל אחת. ג'מה טריאי הרוויחה רק 1,308 יורו פחות מהן. הסכומים הם לפני מיסים והוצאות, ובלי כסף מחסויות. הנתונים הם של אתר Padelytics.",
+      "source": {
+        "name": "ערוץ הספורט (נתונים: Padelytics)",
+        "url": "https://www.sport5.co.il/articles.aspx?FolderID=12176&docID=575120",
+        "lang": "עברית"
       }
     },
     {
@@ -466,32 +538,6 @@
       "source": {
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n8-mike-yanguas-deux-finales-avec-ses-anciens-partenaires-avant-le-pari-goni/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-sport5-mor-dahan-2026-12-27",
-      "publishedAt": "2026-12-27T15:56:46Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "🇮🇱 ⚽ מור דהן, לשעבר ממכבי חיפה: מסרב להזדקן",
-      "summary": "מור דהן, בן 37, היה בלם במכבי חיפה ובקריית שמונה. היום הוא מאמן כושר ופאדל. הוא משחק פאדל רק שנתיים, וכבר מדורג במקום 46 בישראל. בקרוב הוא צפוי להתחרות בדרג A, הגבוה בארץ. הוא אמר לערוץ הספורט: לפני הפאדל שיחקתי מטקות בחוף, והמעבר היה טבעי. לדעתו, כדורגלנים אוהבים פאדל כי יש בו תחרות ושותף, כמו בכדורגל.",
-      "source": {
-        "name": "ערוץ הספורט (אבירן גרין)",
-        "url": "https://www.sport5.co.il/articles.aspx?FolderID=12176&docID=574930",
-        "lang": "עברית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-de-pascual-serve-2026-12-27",
-      "publishedAt": "2026-12-27T15:11:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🎯 Padel Magazine: רק 4 הגשות ראשונות הוחטאו מתוך 287",
-      "summary": "חואני דה פסקואל שיחק העונה בליגה האמריקאית PPL. הוא הצליח ב-283 מתוך 287 הגשות ראשונות. זה הנתון הטוב בליגה. בגמר העונה במיאמי הוא הצליח בכל 107 ההגשות הראשונות. לדעת אנטואן טריקולה מ-Padel Magazine, הגשה חזקה יותר היא לא תמיד טובה יותר. חשוב גם להתקדם מהר לרשת אחרי ההגשה. הוא מציין: הנתון לא מראה כמה נקודות דה פסקואל ניצח.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/seulement-4-premieres-balles-manquees-sur-287-faut-il-vraiment-servir-fort-au-padel/",
         "lang": "צרפתית"
       }
     },
