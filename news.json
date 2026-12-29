@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:33:04Z",
+  "updatedAt": "2026-12-29T22:32:11Z",
   "live": {},
   "items": [
     {
@@ -345,18 +345,6 @@
       }
     },
     {
-      "id": "world-actupadel-paquito-dinenno-prank-2026-12-28",
-      "publishedAt": "2026-12-28T22:14:17Z",
-      "category": "world",
-      "title": "👨 😂 נבארו עבד על די נינו: הזמנה מזויפת לטלוויזיה",
-      "summary": "פאקיטו נבארו התקשר לשותפו לשעבר מרטין די נינו עם הצעה: להנחות יחד את שידור ליל השנה החדשה בטלוויזיה בספרד. די נינו האמין לו. אבל זאת הייתה מתיחה, כי 28 בדצמבר הוא יום המתיחות בספרד. הסרטון פורסם באינסטגרם של Hexagon World Series. מה הלאה: שניהם ישחקו ב-Hexagon Cup במדריד, 21–24 בינואר, בקבוצות שונות. נבארו ישחק עם סאנס, ודי נינו עם טייו.",
-      "source": {
-        "name": "Actu Padel (על סרטון של Hexagon באינסטגרם)",
-        "url": "https://actu-padel.com/es/paquito-di-nenno-inocentada-campanadas/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-actupadel-coello-lefties-2026-12-28",
       "publishedAt": "2026-12-28T21:53:17Z",
       "category": "opinion",
@@ -367,6 +355,18 @@
         "name": "Actu Padel (על ריאיון ב-Mundo Deportivo)",
         "url": "https://actu-padel.com/es/arturo-coello-zurdos-padel/",
         "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazineit-tennis-to-padel-2026-12-28",
+      "publishedAt": "2026-12-28T19:00:14Z",
+      "category": "opinion",
+      "title": "🎾 עוברים מטניס לפאדל? הקושי הוא בראש, לא בטכניקה",
+      "summary": "Padel Magazine איטליה מביא עצות לשחקני טניס שעוברים לפאדל. תום פרקוהרסון מ-The Padel School אומר: צריך לחשוב כמו זוג, ולא רק על עצמך. סנדי פרקוהרסון ממליץ לשחק עם קבוצה קבועה של 3–4 שותפים, ולא להחליף כל הזמן. גם דלפי ברעה מספרת שלמדה לסמוך על השותפה שלה: לא חייבים לנצח כל נקודה לבד.",
+      "source": {
+        "name": "Padel Magazine איטליה",
+        "url": "https://padelmagazine.it/news/dal-tennis-al-padel-gli-ostacoli-da-superare-per-adattarsi-velocemente/",
+        "lang": "איטלקית"
       }
     },
     {
@@ -524,44 +524,6 @@
         "name": "Archysport (על ריאיון ב-El Mundo)",
         "url": "https://www.archysport.com/2026/12/javi-leal-ends-fran-guerrero-partnership-asks-maxi-arce/",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-coello-retirement-2026-12-27",
-      "publishedAt": "2026-12-27T22:08:54Z",
-      "category": "opinion",
-      "title": "👨 😮 קואייו, בן 24: לא אשחק עוד הרבה שנים",
-      "summary": "ארטורו קואייו, מספר 1 בעולם, דיבר על העתיד בריאיון לעיתון MARCA. הוא אמר שהוא לא רואה את עצמו משחק עוד הרבה שנים. הוא לא רוצה להמשיך רק בשביל הכסף. אם לא יוכל להגיע למטרות שלו בספורט, הוא יחשוב להפסיק. חשוב לדעת: הוא לא הודיע על פרישה ולא קבע תאריך.",
-      "source": {
-        "name": "Actu Padel (על ריאיון ב-MARCA)",
-        "url": "https://actu-padel.com/en/arturo-coello-retirement-padel/",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-leal-guerrero-arce-2026-12-27",
-      "publishedAt": "2026-12-27T22:08:34Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 💬 חאבי לאל: עם גררו אני עדיין רוצה להיות מספר 1",
-      "summary": "חאבי לאל ופראן גררו נפרדו, אבל לאל עדיין חושב שגררו הוא השותף האידיאלי שלו. כך הוא אמר בריאיון לעיתון הספרדי AS, לפי Actu Padel. לדבריו, הם חברים קרובים מאוד, ולכן אמרו זה לזה מילים קשות על המגרש. ב-2027 לאל ישחק עם מקסי ארסה. הוא בחר בו בגלל הכוח שלו והכיסוי הטוב של המגרש. ארסה במקום 16 בעולם, ולאל במקום 18.",
-      "source": {
-        "name": "Actu Padel (על ריאיון בעיתון AS)",
-        "url": "https://actu-padel.com/javi-leal-maxi-arce-entretien-guerrero-decembre-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-coello-best-spanish-2026-12-27",
-      "publishedAt": "2026-12-27T21:56:26Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🎯 קואייו: רוצה להיות השחקן הספרדי הטוב בהיסטוריה",
-      "summary": "ארתורו קואייו, בן 24, כבר זכה ב-60 תארים. בריאיון לעיתון Marca, לפי Actu Padel, הוא אמר שהוא רוצה להיות השחקן הספרדי הטוב בהיסטוריה. הוא לא משווה את עצמו ואת טאפיה לזוג האגדי בלסטגין/דיאס. לדבריו, קודם צריך להצליח לאורך שנים. הוא גם אמר: כשהוא ירגיש שהוא כבר לא תחרותי, הוא כנראה יפרוש. אין לו תאריך לפרישה.",
-      "source": {
-        "name": "Actu Padel (על ריאיון ב-Marca)",
-        "url": "https://actu-padel.com/arturo-coello-interview-tapia-retraite-ambitions/",
-        "lang": "צרפתית"
       }
     },
     {
