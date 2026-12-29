@@ -3,18 +3,6 @@
   "live": {},
   "items": [
     {
-      "id": "opinion-padelmagazineit-chingotto-too-short-2026-12-29",
-      "publishedAt": "2026-12-29T18:00:22Z",
-      "category": "opinion",
-      "title": "👨 💪 אמרו לצ'ינגוטו: אתה נמוך מדי. הוא הגיע לצמרת",
-      "summary": "פדריקו צ'ינגוטו סיפר בפודקאסט של Bullpadel: אנשים בעיר שלו אמרו שהוא נמוך מדי ולא יצליח. הוא לא הקשיב להם, ולדבריו זה חיזק אותו. לדעת האתר Padel Magazine Italia, הוא מוכיח שגם שחקן נמוך יכול להצליח בפאדל של היום, שיש בו הרבה כוח. ב-2026 הוא זכה ב-7 תארים. צ'ינגוטו גם אמר מי הטובים היום: טאפיה, קואייו וגלאן, וקרוב אחריהם לברון ונבארו.",
-      "source": {
-        "name": "Padel Magazine Italia",
-        "url": "https://padelmagazine.it/news/sei-troppo-basso-per-arrivare-in-cima-cosi-chingotto-ha-zittito-tutti/",
-        "lang": "איטלקית"
-      }
-    },
-    {
       "id": "world-padelmagazine-quest-awards-money-2026-12-29",
       "publishedAt": "2026-12-29T17:15:00Z",
       "category": "world",
@@ -241,7 +229,7 @@
       "category": "opinion",
       "gender": "men",
       "title": "👨 🍕 צ'ינגוטו: המשפחה מכרה פיצות כדי שאשחק",
-      "summary": "פדריקו צ'ינגוטו, מקום 3 בעולם, סיפר בפודקאסט של Bullpadel על הדרך הקשה שלו. המשפחה שלו מכרה פיצות וערכה הגרלות כדי לשלם על הנסיעות לטורנירים. לפעמים הוא ישן במכונית או בתחנת דלק. בעיר שלו היו אנשים שלא האמינו בו בגלל הגובה שלו. הוא אמר שהביקורת נתנה לו כוח, לפי Padel Hoy.",
+      "summary": "פדריקו צ'ינגוטו, מקום 3 בעולם, סיפר בפודקאסט של Bullpadel על הדרך הקשה שלו. המשפחה שלו מכרה פיצות וערכה הגרלות כדי לשלם על הנסיעות לטורנירים. לפעמים הוא ישן במכונית או בתחנת דלק. בעיר שלו היו אנשים שלא האמינו בו בגלל הגובה שלו. הוא אמר שהביקורת נתנה לו כוח, לפי Padel Hoy. לפי Padel Magazine Italia, הוא גם אמר מי הטובים היום: טאפיה, קואייו וגלאן, וקרוב אחריהם לברון ונבארו.",
       "source": {
         "name": "Padel Hoy (על הפודקאסט של Bullpadel)",
         "url": "https://padelhoy.es/noticias/chingotto-recuerda-dudas-supero-llegar-elite-padel/",
