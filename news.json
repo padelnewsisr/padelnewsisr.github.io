@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-29T07:33:18Z",
+  "updatedAt": "2026-12-29T09:32:41Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelspain-vano-hirostar-2026-12-29",
+      "publishedAt": "2026-12-29T09:30:08Z",
+      "category": "world",
+      "title": "👩 🇮🇹 לורנה ואנו עוזבת את Hirostar",
+      "summary": "השחקנית האיטלקייה לורנה ואנו, מקום 65 בעולם, נפרדה מחברת Hirostar. היא ייצגה את החברה מאז מרץ 2025. ואנו הודיעה על כך באינסטגרם. השנה היא הצליחה בשלושה טורנירים של FIP: בנדול, קייטי ופורטו סנט אלפידיו. מה הלאה: שם החברה החדשה שלה יפורסם בקרוב.",
+      "source": {
+        "name": "Padel Spain (על פוסט של ואנו באינסטגרם)",
+        "url": "https://www.padelspain.net/padel-profesional/837132/lorena-vano-despide-su-binomio-junto-a-hirostar/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-whatsapp-study-2026-12-29",
+      "publishedAt": "2026-12-29T09:03:00Z",
+      "category": "world",
+      "title": "📱 מחקר קטן בצרפת: כך WhatsApp עוזר לפאדל לגדול",
+      "summary": "שני סטודנטים מאוניברסיטת קאן בצרפת בדקו איך שחקנים חובבים משתמשים ברשתות. כ-67% מהם נמצאים בכמה קבוצות WhatsApp של פאדל. 60% הכירו את הפאדל דרך אדם שהם מכירים. במועדון אחד יש קבוצות של 300–400 חברים, לפי רמת משחק. חשוב לדעת: רק 15 אנשים ענו על השאלון, ולכן הוא לא מייצג את כל השחקנים.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/whatsapp-larme-secrete-du-developpement-du-padel/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padeladdict-nfc-rackets-2026-12-29",
+      "publishedAt": "2026-12-29T09:00:56Z",
+      "category": "world",
+      "title": "📲 שבב במחבט: כך אפשר יהיה לזהות זיופים",
+      "summary": "אדידס הכניסה שבב NFC למחבטי הפאדל שלה לשנת 2027. זאת אותה טכנולוגיה של תשלום בטלפון. מקרבים טלפון למחבט, ואפשר לרשום אותו. Padel Addict מסביר: השבב יכול לעזור לזהות מחבט מזויף, בעיקר בקנייה יד שנייה. אבל זה יעבוד רק אם קשה להעתיק את השבב. השבב לא מודד מכות או מהירות.",
+      "source": {
+        "name": "Padel Addict (אנחל גונסלס)",
+        "url": "https://www.padeladdict.com/chip-nfc-palas-padel/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-coello-mvp-2026-12-29",
+      "publishedAt": "2026-12-29T08:00:00Z",
+      "category": "opinion",
+      "title": "👨 🏅 Padel Magazine: קואייו, ולא טאפיה, הוא שחקן השנה",
+      "summary": "קואייו וטאפיה סיימו את 2026 עם אותם מספרים: 14 תארים ו-19,720 נקודות. מי היה טוב יותר? מאסאו זרהאט, מגיש התוכנית L'After Padel, בוחר בקואייו. לדעתו קואייו היה המנהיג, ועזר לטאפיה ברגעים קשים. הכתבה מוסיפה: קואייו זכה השנה גם באליפות העולם עם ספרד. מצד שני, הטכניקה וההגנה של טאפיה נותנות לקואייו מקום להתקיף.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/arturo-coello-veritable-mvp-de-la-saison-2026-devant-agustin-tapia/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-play-but-improve-2026-12-29",
       "publishedAt": "2026-12-29T07:04:00Z",
@@ -313,31 +361,6 @@
       }
     },
     {
-      "id": "world-padelspain-piotto-goenaga-2027-2026-12-28",
-      "publishedAt": "2026-12-28T08:30:47Z",
-      "category": "world",
-      "gender": "men",
-      "title": "👨 🤝 זוג חדש ל-2027: פיוטו וגואנגה ישחקו יחד",
-      "summary": "איגנסיו פיוטו ואנרי גואנגה יהיו שותפים בעונת 2027. ב-2026 גואנגה שיחק עם מאנו קסטניו. הם הפתיעו בפרטוריה P1: הם ניצחו את קוקי נייטו וז'ון סאנס, הזוג השישי בטורניר, בשלוש מערכות. פיוטו זכה באוקטובר בטורניר FIP Gold בטורינו, עם חאבי בראונה. מה הלאה: הזוג החדש צריך ללמוד לשחק יחד מההתחלה.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/837115/ignacio-piotto-y-enri-goenaga-unen-sus-caminos-de-cara-a-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-anybuddy-padel-beats-tennis-2026-12-28",
-      "publishedAt": "2026-12-28T08:01:11Z",
-      "category": "world",
-      "title": "🎾 פאדל עקף את הטניס באפליקציית הזמנות בצרפת",
-      "summary": "באפליקציה Anybuddy מזמינים מגרשי ספורט. ב-2026 היו בה 512,725 הזמנות. 46% מההזמנות היו לפאדל, ו-40% לטניס. זו הפעם הראשונה שהפאדל עקף שם את הטניס. השעה הכי מבוקשת לפאדל: יום חמישי ב-19:00. האפליקציה פועלת בצרפת, בלגיה, שווייץ וספרד. המספרים הם של החברה עצמה.",
-      "source": {
-        "name": "Padel Magazine (הודעה לעיתונות של Anybuddy)",
-        "url": "https://padelmagazine.fr/le-padel-detrone-le-tennis-sur-anybuddy-qui-depasse-les-500-000-reservations-en-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-marca-lima-navarro-outside-court-2026-12-28",
       "publishedAt": "2026-12-28T07:13:54Z",
       "category": "opinion",
@@ -372,6 +395,18 @@
       "source": {
         "name": "Archysport (על ריאיון ב-El Mundo)",
         "url": "https://www.archysport.com/2026/12/javi-leal-ends-fran-guerrero-partnership-asks-maxi-arce/",
+        "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "opinion-actupadel-coello-retirement-2026-12-27",
+      "publishedAt": "2026-12-27T22:08:54Z",
+      "category": "opinion",
+      "title": "👨 😮 קואייו, בן 24: לא אשחק עוד הרבה שנים",
+      "summary": "ארטורו קואייו, מספר 1 בעולם, דיבר על העתיד בריאיון לעיתון MARCA. הוא אמר שהוא לא רואה את עצמו משחק עוד הרבה שנים. הוא לא רוצה להמשיך רק בשביל הכסף. אם לא יוכל להגיע למטרות שלו בספורט, הוא יחשוב להפסיק. חשוב לדעת: הוא לא הודיע על פרישה ולא קבע תאריך.",
+      "source": {
+        "name": "Actu Padel (על ריאיון ב-MARCA)",
+        "url": "https://actu-padel.com/en/arturo-coello-retirement-padel/",
         "lang": "אנגלית"
       }
     },
@@ -523,39 +558,6 @@
       "source": {
         "name": "Padelazo",
         "url": "https://www.padelazo.com/2026/12/momentos-padel-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-records-2026-2026-12-27",
-      "publishedAt": "2026-12-27T09:00:44Z",
-      "category": "opinion",
-      "gender": "both",
-      "title": "👨👩 📊 Padel Addict בחר: השיאים הגדולים של 2026",
-      "summary": "אנחל גונסלס מ-Padel Addict אסף את השיאים של 2026. קואייו וטאפיה הם הזוג הראשון שזכה בכל 4 המייג'ורים בעונה אחת. ג'מה טריאי הגיעה ל-59 תארים, הכי הרבה בהיסטוריה של הנשים. מרטינה קלבו זכתה בלונדון בגיל 18 וחודש, והיא הזוכה הצעירה ביותר. המשחק הארוך ביותר היה חצי גמר הנשים ברומא: 4 שעות ו-12 דקות. ובחצאי הגמר בברצלונה היו 17,448 צופים ביום אחד, שיא עולמי.",
-      "matches": [
-        {
-          "winner": "ארי סאנצ'ס/אנדראה אוסטרו (חצי גמר רומא)",
-          "loser": "פאולה חוסמריה/ביאה גונסלס",
-          "score": "5-7, 7-6, 7-6"
-        }
-      ],
-      "source": {
-        "name": "Padel Addict (אנחל גונסלס)",
-        "url": "https://www.padeladdict.com/records-padel-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-sport-bea-gonzalez-pressure-2026-12-27",
-      "publishedAt": "2026-12-27T08:00:53Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 💬 ביאה גונסלס: 10 שנים אומרים לי שאהיה מספר 1",
-      "summary": "ביאה גונסלס משחקת בסבב המקצועני מגיל 14. בפודקאסט של Bullpadel היא סיפרה על הלחץ: כבר 10 שנים אומרים לה שהיא תהיה מספר 1 בעולם. היא אמרה שזאת המטרה שלה בספורט, אבל לא המטרה העיקרית בחיים. אם היא תגיע למקום הראשון, היא תרגיש הקלה. אם לא, היא לא רוצה לחשוב שהקריירה שלה נכשלה. השנה היא הגיעה ל-12 גמרים.",
-      "source": {
-        "name": "SPORT (על ריאיון ב-Bullpadel Podcast)",
-        "url": "https://www.sport.es/es/noticias/padel/bea-gonzalez-presion-numero-mundo-137744587",
         "lang": "ספרדית"
       }
     },
