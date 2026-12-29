@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-28T22:32:27Z",
+  "updatedAt": "2026-12-29T03:32:42Z",
   "live": {},
   "items": [
+    {
+      "id": "world-actupadel-bela-230-titles-2026-12-28",
+      "publishedAt": "2026-12-28T22:58:27Z",
+      "category": "world",
+      "title": "👨 🎯 המספר של היום: 230 תארים לבלסטגין",
+      "summary": "פרננדו בלסטגין הגיע ל-286 גמרים בקריירה וזכה ב-230 מהם. זה יותר מ-8 ניצחונות בכל 10 גמרים. הוא סיים 16 שנים ברצף כמספר 1 בעולם, מ-2002 עד 2017: 13 שנים עם חואן מרטין דיאס ו-3 שנים עם פבלו לימה. בהמשך הוא זכה בתארים גם עם טאפיה (2020) ועם קואייו (2022). השניים האלה הם היום זוג מספר 1 בעולם.",
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/es/belasteguin-companeros/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-actupadel-paquito-dinenno-prank-2026-12-28",
       "publishedAt": "2026-12-28T22:14:17Z",
@@ -49,6 +61,25 @@
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/9e-francais-a-son-arrivee-numero-un-a-son-depart-dylan-guichard-quitte-kuikma/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-sport5-santino-contreras-2026-12-28",
+      "publishedAt": "2026-12-28T18:24:00Z",
+      "category": "opinion",
+      "title": "👨 🚀 בן 16 קפץ 799 מקומות: רוצה להיות מספר 1",
+      "summary": "סנטינו קונטררס מארגנטינה התחיל את 2026 במקום 903 בעולם, וסיים במקום 104. השנה הוא זכה ב-5 טורנירי FIP Bronze ובטורניר FIP Silver אחד. הוא גם התאמן במקסיקו עם טאפיה וקואייו. בריאיון לעיתון Primera Edición, לפי ערוץ הספורט, הוא אמר שלא קבע יעד בדירוג והכול קרה מהר. מה הלאה: הוא רוצה להגיע למקומות 50–70, ובעתיד להיות מספר 1 ולזכות בגביע העולם עם ארגנטינה.",
+      "source": {
+        "name": "ערוץ הספורט (על ריאיון ב-Primera Edición)",
+        "url": "https://www.sport5.co.il/articles.aspx?FolderID=12176&docID=575055",
+        "lang": "עברית"
+      },
+      "profile": {
+        "icon": "🚀",
+        "flag": "🇦🇷",
+        "name": "סנטינו קונטררס",
+        "line": "בן 16, ארגנטינה",
+        "stat": "מקום 104 בעולם"
       }
     },
     {
@@ -284,6 +315,18 @@
       }
     },
     {
+      "id": "opinion-marca-lima-navarro-outside-court-2026-12-28",
+      "publishedAt": "2026-12-28T07:13:54Z",
+      "category": "opinion",
+      "title": "👨👩 😮 פבלו לימה: פעם היה קשה לצאת מהמגרש בלי פציעה",
+      "summary": "Marca פרסם סרטון ישן מ-2009: שחקן רץ אל מחוץ למגרש ומחזיר כדור, ממש ליד הצופים. פבלו לימה הגיב: לצאת היה קל, הקושי היה לא להיפצע. קרולינה נבארו הוסיפה: היה צריך להיזהר מהמדרגה בדלת, מהקהל ומהשופט. Marca מסביר מה השתנה: היום אין מחסום מתכת בדלת, יש ריפוד, והשטח הפנוי מחוץ למגרש גדל מ-2 ל-3 מטרים.",
+      "source": {
+        "name": "Marca (על תגובות של לימה ונבארו ברשת)",
+        "url": "https://www.marca.com/padel/2026/12/28/cambio-revoluciono-padel-complicado-hacerlo-lesionarse.html",
+        "lang": "ספרדית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-josemaria-retro-2026-12-28",
       "publishedAt": "2026-12-28T06:10:00Z",
       "category": "opinion",
@@ -294,18 +337,6 @@
         "name": "Padel Magazine (אנטואן טריקולה)",
         "url": "https://padelmagazine.fr/retro-2026-n4-paula-josemaria-plus-de-titres-que-les-numeros-1-mondiales-mais-toujours-troisieme/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelstar-injury-prevention-2026-12-28",
-      "publishedAt": "2026-12-28T02:55:00Z",
-      "category": "world",
-      "title": "💪 מרפק, ברך וכתף: כך שומרים על הגוף בפאדל",
-      "summary": "המרפק, הברכיים והכתפיים נפגעים הרבה בפאדל. האתר הספרדי Padel Star נותן עצות. לפני משחק: חימום של 5–8 דקות. לברכיים: נעלי פאדל יציבות וחיזוק שרירי הירך. למרפק: מחבט עם איזון נייטרלי, אם כבר יש כאב. יש כאב חד, נפיחות או כאב שמתגבר? פונים לפיזיותרפיסט או לרופא.",
-      "source": {
-        "name": "Padel Star",
-        "url": "https://padelstar.es/lesiones/como-prevenir-lesiones-comunes-en-el-padel-codo-rodillas-y-hombros/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -647,7 +678,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-28T22:32:27Z",
+    "checkedAt": "2026-12-29T03:32:42Z",
     "men": [
       {
         "rank": 1,
