@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-30T12:32:34Z",
+  "updatedAt": "2026-12-30T14:33:33Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-leal-arce-2026-12-30",
+      "publishedAt": "2026-12-30T14:22:45Z",
+      "category": "opinion",
+      "title": "👨 🤝 חאבי לאל מסביר: למה בחרתי במקסי ארסה",
+      "summary": "חאבי לאל, מקום 18 בעולם, ישחק ב-2027 עם מקסי ארסה, מקום 16. לאל אמר בריאיון לעיתון AS, לפי Padel Magazine: ארסה היה הבחירה הראשונה שלי. ארסה הוא שחקן שמאלי, חזק ומכסה הרבה שטח. לכן לאל מקווה להיכנס פחות לצד של השותף. לאל נפרד מפראן גררו, חבר ילדות שלו, ועדיין חולם להיות איתו מספר 1 בעתיד. לאל וארסה הגיעו כל אחד לגמר אחד בפרמייר פאדל, אבל עוד לא זכו בתואר.",
+      "source": {
+        "name": "Padel Magazine – Antoine Tricolet (על ריאיון ב-AS)",
+        "url": "https://padelmagazine.fr/javi-leal-explique-son-choix-de-maxi-arce-il-maidera-a-moins-empieter-sur-lespace-de-mon-partenaire/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-rollet-ranking-jump-2026-12-30",
+      "publishedAt": "2026-12-30T12:37:00Z",
+      "category": "world",
+      "title": "👨 📈 שופט פאדל צפוי לקפוץ 1,083 מקומות בחודש",
+      "summary": "קוונטין רולה מצרפת, בן 26, הוא שופט בטורנירים וגם שחקן. במשך 6 שנים הוא זכה רק בטורניר P250 אחד. בדצמבר הוא זכה בשניים. הוא היה במקום 3,163 בצרפת, ולפי התחזית שלו הוא יעלה בינואר למקום 2,080. הוא אומר שמשחקים רצופים נתנו לו ביטחון. מה הלאה: הדירוג הצרפתי הבא יראה אם התחזית נכונה.",
+      "source": {
+        "name": "Padel Magazine – Franck Binisti",
+        "url": "https://padelmagazine.fr/118-kg-un-par-3-redoutable-et-plus-de-1-000-places-a-gagner-au-classement-fft-quentin-rollet-annonce-la-couleur-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-galan-retro-2026-12-30",
       "publishedAt": "2026-12-30T11:53:00Z",
@@ -14,6 +38,19 @@
         "url": "https://padelmagazine.fr/retro-2026-n3-ex-aequo-alejandro-galan-le-genie-et-la-frustration/",
         "lang": "צרפתית"
       }
+    },
+    {
+      "id": "opinion-analistaspadel-coello-broken-hand-2026-12-29",
+      "publishedAt": "2026-12-30T10:43:43Z",
+      "category": "opinion",
+      "title": "👨 😱 קואייו מגלה: שיחקתי רוב השנה עם יד שבורה",
+      "summary": "ארתורו קואייו סיפר ב-YouTube שהיה לו שבר ביד בעונת 2026. ניתוח היה מסיים לו את השנה, ולכן הוא ויתר עליו. לפי El Neverazo, הוא שיחק רוב השנה עם סד (תמיכה קשיחה ליד). גם טאפיה נפצע: הוא התקשר לקואייו וסיפר ששבר אצבע ברגל. לדברי קואייו, השבוע ברומא שינה את העונה. הזוג סיים את השנה עם 14 תארים ובמקום 1 בעולם.",
+      "source": {
+        "name": "El Neverazo (על סרטון של קואייו ב-YouTube)",
+        "url": "https://www.elneverazo.com/arturo-coello-lesion-mano-temporada-2026/",
+        "lang": "ספרדית"
+      },
+      "gender": "men"
     },
     {
       "id": "opinion-padelmagazine-tapia-retro-2026-12-30",
@@ -38,6 +75,18 @@
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/godallier-touly-mansart-orsi-bandol-sort-lartillerie-lourde-pour-conserver-son-titre-de-champion-de-france/",
         "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "calendar-padelstar-hexagon-madrid-2027-2026-12-30",
+      "publishedAt": "2026-12-30T09:02:20Z",
+      "category": "calendar",
+      "title": "📅 גביע ההקסגון במדריד: אלה שעות הפתיחה",
+      "summary": "8 קבוצות ישחקו בגביע ההקסגון במדריד, 21–24.1.2027. ביום חמישי, שישי ושבת מתחילים ב-15:00 שעון ישראל. ביום ראשון מתחילים ב-11:00 שעון ישראל. המקום: קאחה מאחיקה. קואייו וטאפיה שייכים לקבוצת Dalma. מה הלאה: סדר המשחקים וההרכבים עוד לא פורסמו.",
+      "source": {
+        "name": "Padel Star",
+        "url": "https://padelstar.es/hexagon-cup/hexagon-cup-madrid-2027-entradas-horarios/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -140,6 +189,18 @@
       }
     },
     {
+      "id": "opinion-padelnewsupdates-coello-stop-2026-12-30",
+      "publishedAt": "2026-12-30T05:07:11Z",
+      "category": "opinion",
+      "title": "👨 💬 קואייו: לא אשחק עוד הרבה שנים",
+      "summary": "ארתורו קואייו, מקום 1 בעולם, לא רואה את עצמו משחק עוד הרבה שנים. הוא לא הודיע על פרישה ולא קבע תאריך. האתר Padel News Updates אסף דברים שלו מריאיונות בנובמבר ובדצמבר. קואייו אומר שמסוכן לחשוב יותר מדי על ניצחון, כמו על הפסד. הוא וטאפיה אף פעם לא רבו ברצינות, והוא רוצה לסיים את הקריירה לצידו.",
+      "source": {
+        "name": "Padel News Updates (על ריאיונות ב-Marca וב-Padel Addict)",
+        "url": "https://padelnewsupdates.com/news/arturo-coello-on-14-titles-tapia-and",
+        "lang": "אנגלית"
+      }
+    },
+    {
       "id": "world-actupadel-longest-match-2026-12-30",
       "publishedAt": "2026-12-30T00:04:40Z",
       "category": "world",
@@ -238,18 +299,6 @@
       }
     },
     {
-      "id": "opinion-analistaspadel-coello-broken-hand-2026-12-29",
-      "publishedAt": "2026-12-29T14:52:59Z",
-      "category": "opinion",
-      "title": "👨 😱 קואייו מגלה: היד שלי הייתה שבורה",
-      "summary": "ארתורו קואייו סיפר ב-YouTube שהייתה לו פציעה קשה ביד בעונת 2026. הוא חשב על ניתוח, אבל ניתוח היה מסיים לו את השנה. הכתבה לא אומרת מתי בדיוק הוא נפצע. קואייו וטאפיה סיימו את השנה עם 14 תארים ובמקום 1 בעולם. הם זכו בכל 4 טורנירי המייג'ור: רומא, פריז, כווית ומקסיקו.",
-      "source": {
-        "name": "Analistas Padel (על סרטון של קואייו ב-YouTube)",
-        "url": "https://www.analistaspadel.com/arturo-coello-mano-lesion-temporada-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "world-ynet-roup-padel-arizona-fine-2026-12-29",
       "publishedAt": "2026-12-29T14:41:03Z",
       "category": "world",
@@ -270,30 +319,6 @@
       "source": {
         "name": "Padel Magazine",
         "url": "https://padelmagazine.fr/fonteny-et-boronad-ensemble-a-madrid-mais-separes-sur-la-piste-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-islands-series-2027-2026-12-29",
-      "publishedAt": "2026-12-29T14:00:00Z",
-      "category": "world",
-      "title": "🏝️ אי נגד אי: קורסיקה וסרדיניה בתחרות פאדל חדשה",
-      "summary": "שני איים בים התיכון ישחקו זה נגד זה. לכל אי יש 30 שחקנים, כלומר 15 זוגות. כל משחק הוא מערכה אחת של 9 משחקונים, וכל ניצחון שווה נקודה אחת. המפגש הראשון יהיה בסרדיניה ב-23–24 בינואר, והשני בקורסיקה ב-27–28 בפברואר. מה הלאה: המארגנים רוצים לצרף בעתיד עוד איים, למשל סיציליה ומלטה.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/islands-series-2027-la-corse-et-la-sardaigne-lancent-leur-propre-coupe-davis-du-padel/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fip-beyond-2027-2026-12-29",
-      "publishedAt": "2026-12-29T13:23:31Z",
-      "category": "world",
-      "title": "🌍 גם חובבים משחקים בעולם: 28 טורנירים ב-2027",
-      "summary": "FIP Beyond הוא הסבב הבינלאומי לחובבים ולוותיקים. ב-2026 היו בו 12 טורנירים, וב-2027 מתוכננים 28. יש 6 קבוצות גיל לגברים ולנשים, מגיל 18 ועד 60 ומעלה. בשני הטורנירים הראשונים לא צריך לשלם דמי חבר שנתיים, אבל כן משלמים על ההרשמה. מה הלאה: העונה נפתחת במצרים, 28–30 בינואר. שם ההרשמה עולה 40 יורו לשחקן בכל קטגוריה.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fip-beyond-2027-le-circuit-mondial-amateur-double-de-volume-mais-la-france-reste-absente/",
         "lang": "צרפתית"
       }
     },
@@ -546,7 +571,7 @@
     },
     {
       "when": "21–24.1.2027",
-      "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP)"
+      "what": "Generali Hexagon Cup במדריד – הטורניר הראשון של Hexagon World Series (FIP) · חמישי–שבת מ-15:00, ראשון מ-11:00 (שעון ישראל)"
     },
     {
       "when": "28–30.1.2027",
@@ -567,66 +592,66 @@
       "he": "אהרון כהן",
       "en": "Cohen, Aaron",
       "gender": "men",
-      "fipRank": null,
-      "points": null,
+      "fipRank": 602,
+      "points": 41,
       "partner": "נועם כהן",
-      "source": "https://www.padelfip.com/events/fip-bronze-cyprus-iii-2026/",
-      "checkedAt": "2026-10-31T16:04:42Z"
+      "source": "https://www.studypadel.com/players/country/israel",
+      "checkedAt": "2026-12-30T14:33:33Z"
     },
     {
       "he": "נועם כהן",
       "en": "Cohen, Noam",
       "gender": "men",
-      "fipRank": null,
-      "points": null,
+      "fipRank": 602,
+      "points": 41,
       "partner": "אהרון כהן",
-      "source": "https://www.padelfip.com/events/fip-bronze-cyprus-iii-2026/",
-      "checkedAt": "2026-10-31T16:04:42Z"
+      "source": "https://www.studypadel.com/players/country/israel",
+      "checkedAt": "2026-12-30T14:33:33Z"
     },
     {
       "he": "דניאל אליהו",
       "en": "Eliyahu, Daniel",
       "gender": "men",
-      "fipRank": null,
-      "points": null,
+      "fipRank": 1271,
+      "points": 11,
       "partner": "רז כץ",
-      "source": "https://www.padelfip.com/events/fip-bronze-cyprus-iii-2026/",
-      "checkedAt": "2026-10-31T16:04:42Z"
+      "source": "https://www.studypadel.com/players/country/israel",
+      "checkedAt": "2026-12-30T14:33:33Z"
     },
     {
       "he": "רז כץ",
       "en": "Katz, Raz",
       "gender": "men",
-      "fipRank": null,
-      "points": null,
+      "fipRank": 2253,
+      "points": 3,
       "partner": "דניאל אליהו",
-      "source": "https://www.padelfip.com/events/fip-bronze-cyprus-iii-2026/",
-      "checkedAt": "2026-10-31T16:04:42Z"
+      "source": "https://www.studypadel.com/players/country/israel",
+      "checkedAt": "2026-12-30T14:33:33Z"
     },
     {
       "he": "אלון פיימן",
       "en": "Faiman, Alon",
       "gender": "men",
-      "fipRank": 1712,
-      "points": 5,
+      "fipRank": 2253,
+      "points": 3,
       "partner": "דניאל בנרוך",
-      "source": "https://www.padelfip.com/player/alon-faiman/",
-      "checkedAt": "2026-10-31T16:04:42Z"
+      "source": "https://www.studypadel.com/players/country/israel",
+      "checkedAt": "2026-12-30T14:33:33Z"
     },
     {
       "he": "דניאל בנרוך",
       "en": "Benarroch, Daniel",
       "gender": "men",
-      "fipRank": 1731,
-      "points": 5,
+      "fipRank": 2253,
+      "points": 3,
       "partner": "אלון פיימן",
-      "source": "https://www.padelfip.com/player/daniel-benarroch-2",
-      "checkedAt": "2026-11-01T13:04:50Z"
+      "source": "https://www.studypadel.com/players/country/israel",
+      "checkedAt": "2026-12-30T14:33:33Z"
     }
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-30T12:32:34Z",
+    "checkedAt": "2026-12-30T14:33:33Z",
     "men": [
       {
         "rank": 1,
@@ -980,25 +1005,81 @@
       "urlMen": "https://loglig.com:2053/LeagueRank/TennisUnionRanks?unionId=237&seasonId=1753&ageId=&clubId=&genderId=1"
     },
     "israelis": {
-      "date": "26.10.2026",
+      "date": "28.12.2026",
       "men": [
         {
-          "rank": 689,
-          "name": "נועם כהן",
-          "points": 33
-        },
-        {
-          "rank": 689,
+          "rank": 602,
           "name": "אהרון כהן",
-          "points": 33
+          "points": 41
         },
         {
-          "rank": 1914,
+          "rank": 602,
+          "name": "נועם כהן",
+          "points": 41
+        },
+        {
+          "rank": 1271,
+          "name": "דניאל אליהו",
+          "points": 11
+        },
+        {
+          "rank": 1715,
+          "name": "ארנון שחר",
+          "points": 6
+        },
+        {
+          "rank": 1715,
+          "name": "יהושע חרפוף",
+          "points": 6
+        },
+        {
+          "rank": 1875,
+          "name": "ולדימיר ווה בזילבסקי",
+          "points": 5
+        },
+        {
+          "rank": 1875,
           "name": "בן זיני",
           "points": 5
+        },
+        {
+          "rank": 1875,
+          "name": "עמית שחר",
+          "points": 5
+        },
+        {
+          "rank": 1875,
+          "name": "אלכס פרס",
+          "points": 5
+        },
+        {
+          "rank": 2253,
+          "name": "רז כץ",
+          "points": 3
         }
       ],
-      "women": []
+      "women": [
+        {
+          "rank": 761,
+          "name": "מאיה קולטונוף",
+          "points": 14
+        },
+        {
+          "rank": 801,
+          "name": "אור בטש",
+          "points": 13
+        },
+        {
+          "rank": 1003,
+          "name": "עדי מימון",
+          "points": 8
+        },
+        {
+          "rank": 1236,
+          "name": "קרן ארמוני",
+          "points": 5
+        }
+      ]
     }
   }
 }
