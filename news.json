@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:32:28Z",
+  "updatedAt": "2026-12-30T22:33:00Z",
   "live": {},
   "items": [
     {
@@ -363,6 +363,19 @@
       }
     },
     {
+      "id": "opinion-padelmagazine-fonteny-boronad-madrid-2026-12-29",
+      "publishedAt": "2026-12-29T14:39:53Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🇫🇷 גרים יחד מגיל 15, אבל לא ישחקו יחד",
+      "summary": "טימאו פונטני ויואן בורונאד מצרפת סיפרו ל-Padel Magazine שהם עוברים להתאמן במדריד ב-2027. הם גרים יחד מאז גיל 15, אבל כל אחד ישחק עם שותף אחר. פונטני עלה השנה ממקום 180 למקום 105 בעולם, והוא רוצה להגיע ל-50 הראשונים. בורונאד אמר שבסוף 2026 כמעט לא נשאר לו רווח מהפאדל. מה הלאה: בורונאד יפתח את העונה בטורניר FIP Silver בקאן (Caen), עם פבלו ריינה מספרד.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/fonteny-et-boronad-ensemble-a-madrid-mais-separes-sur-la-piste-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-lebron-retro-2026-12-29",
       "publishedAt": "2026-12-29T11:44:00Z",
       "category": "opinion",
@@ -474,19 +487,6 @@
         "name": "Padel News Updates",
         "url": "https://padelnewsupdates.com/news/who-leads-women-s-padel-while-gemma",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-actupadel-coello-lefties-2026-12-28",
-      "publishedAt": "2026-12-28T21:53:17Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🤚 קואייו: מול שמאליים אני צריך לשנות את המשחק",
-      "summary": "ארתורו קואייו, מקום 1 בעולם, הוא שחקן שמאלי. אבל גם לו קשה יותר מול שמאליים אחרים, כמו ג'ון סאנס. הוא אמר בריאיון ל-Mundo Deportivo ול-La Chiquita Padel, לפי Actu Padel: זה לא פחד, זאת התאמה. האתר מסביר: מול שחקן שמאלי, כדור לאמצע המגרש מגיע ליד אחרת. הטיפ של האתר לשחקני מועדון: בחימום, בדקו באיזו יד משחק כל יריב.",
-      "source": {
-        "name": "Actu Padel (על ריאיון ב-Mundo Deportivo)",
-        "url": "https://actu-padel.com/es/arturo-coello-zurdos-padel/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -615,7 +615,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-30T20:32:28Z",
+    "checkedAt": "2026-12-30T22:33:00Z",
     "men": [
       {
         "rank": 1,
