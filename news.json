@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:32:28Z",
+  "updatedAt": "2026-12-30T20:32:28Z",
   "live": {},
   "items": [
     {
@@ -396,6 +396,18 @@
       }
     },
     {
+      "id": "opinion-padelmagazineit-high-backhand-volley-2026-12-29",
+      "publishedAt": "2026-12-29T11:00:30Z",
+      "category": "opinion",
+      "title": "🎯 Padel Magazine: לאן לכוון? לוולה הגבוהה בבקהנד",
+      "summary": "Padel Magazine איטליה מסביר למה וולת בקהנד גבוהה קשה לחובבים: היא דורשת טכניקה, תזמון וכוח ביד. לכן כדאי לכוון לשם את הכדור כשהיריב ברשת. לפי הכתבה, רגע טוב לזה הוא החזרת ההגשה. שימו לב: כדור קרוב מדי למרכז נותן ליריב וולת פורהנד גבוהה, והיא קלה לו יותר. הכתבה מזכירה סרטון של המאמן גוסטבו ספקטור.",
+      "source": {
+        "name": "Padel Magazine איטליה",
+        "url": "https://padelmagazine.it/news/il-colpo-intelligente/",
+        "lang": "איטלקית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-bea-retro-2026-12-29",
       "publishedAt": "2026-12-29T10:13:00Z",
       "category": "opinion",
@@ -475,18 +487,6 @@
         "name": "Actu Padel (על ריאיון ב-Mundo Deportivo)",
         "url": "https://actu-padel.com/es/arturo-coello-zurdos-padel/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazineit-tennis-to-padel-2026-12-28",
-      "publishedAt": "2026-12-28T19:00:14Z",
-      "category": "opinion",
-      "title": "🎾 עוברים מטניס לפאדל? הקושי הוא בראש, לא בטכניקה",
-      "summary": "Padel Magazine איטליה מביא עצות לשחקני טניס שעוברים לפאדל. תום פרקוהרסון מ-The Padel School אומר: צריך לחשוב כמו זוג, ולא רק על עצמך. סנדי פרקוהרסון ממליץ לשחק עם קבוצה קבועה של 3–4 שותפים, ולא להחליף כל הזמן. גם דלפי ברעה מספרת שלמדה לסמוך על השותפה שלה: לא חייבים לנצח כל נקודה לבד.",
-      "source": {
-        "name": "Padel Magazine איטליה",
-        "url": "https://padelmagazine.it/news/dal-tennis-al-padel-gli-ostacoli-da-superare-per-adattarsi-velocemente/",
-        "lang": "איטלקית"
       }
     },
     {
@@ -615,7 +615,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-30T16:32:39Z",
+    "checkedAt": "2026-12-30T20:32:28Z",
     "men": [
       {
         "rank": 1,
