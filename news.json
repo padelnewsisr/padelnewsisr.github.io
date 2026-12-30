@@ -1,7 +1,57 @@
 {
-  "updatedAt": "2026-12-30T03:33:06Z",
+  "updatedAt": "2026-12-30T07:33:15Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-chingotto-galan-call-2026-12-30",
+      "publishedAt": "2026-12-30T07:00:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 📞 צ'ינגוטו לא ענה לגלאן: חשבתי שהוא מזמין לארוחה",
+      "summary": "גלאן התקשר לצ'ינגוטו כדי להציע לו לשחק יחד. צ'ינגוטו היה בדרך לספר ולא ענה. הוא סיפר בפודקאסט של Bullpadel: חשבתי שגלאן רוצה לקבוע ארוחת ערב. אחר כך הוא חזר לגלאן, שמע את ההצעה והסכים מיד. באפריל 2024 הם זכו בבריסל בתואר הראשון שלהם יחד. לדעת צ'ינגוטו, גלאן הוא השחקן הטוב ביותר, בפער גדול.",
+      "source": {
+        "name": "Padel Magazine (על פודקאסט Bullpadel)",
+        "url": "https://padelmagazine.fr/chingotto-a-laisse-sonner-galan-il-pensait-quil-lappelait-pour-diner/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-4padel-women-parity-2026-12-30",
+      "publishedAt": "2026-12-30T07:00:00Z",
+      "category": "opinion",
+      "title": "👩 📈 מייסד רשת 4PADEL: עתיד הפאדל הוא יותר נשים",
+      "summary": "גיום דבלמאס הוא ממייסדי רשת המועדונים 4PADEL. לדעתו, השוק של העתיד תלוי ביותר שוויון בין נשים לגברים. הוא אומר שהיום רוב השחקנים במועדונים הם עדיין גברים, רבים מהם בני 40 בערך. הוא מאמין גם במגרשי יחידים, כי לא צריך למצוא עוד 3 שחקנים. מה הלאה: הרשת מתכננת להגדיל את המועדון בדיסלדורף שבגרמניה ל-21 מגרשים.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/debelmas-dessenis-4padel-le-marche-futur-du-padel-ce-sera-la-parite-hommes-femmes/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-chingotto-best-defender-2026-12-30",
+      "publishedAt": "2026-12-30T06:32:00Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🛡️ Padel Magazine: האם צ'ינגוטו הוא המגן הטוב בעולם?",
+      "summary": "רק 0.9%: זה שיעור הטעויות של צ'ינגוטו בהגנה תחת לחץ של היריב. זה הנתון הנמוך ביותר מבין 28 שחקנים שנבדקו בעונת 2026. הוא גם ראשון בנקודות מנצחות במכות ויבורה ובנדחה: 9.9 בממוצע למשחק. לדעת Padel Magazine, הנתונים חזקים, אבל נתון אחד לא מוכיח שהוא המגן הטוב בעולם. הנתונים הם של Padel Intelligence.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/chingotto-est-il-reellement-le-meilleur-defenseur-du-monde-en-2026/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-andalusia-calendar-2027-2026-12-30",
+      "publishedAt": "2026-12-30T06:00:49Z",
+      "category": "world",
+      "title": "📅 155 תחרויות בשנה אחת: לוח הפאדל של אנדלוסיה",
+      "summary": "התאחדות הפאדל של אנדלוסיה, בדרום ספרד, פרסמה את לוח התחרויות ל-2027. יש בו 155 תחרויות ב-39 סופי שבוע. במחוז מלגה יהיו הכי הרבה: 33. החידוש הגדול הוא סבב לחובבים בשם CAPA, עם 30 תחרויות לבוגרים ולוותיקים. מה הלאה: העונה נפתחת ב-15.1.2027.",
+      "source": {
+        "name": "Padel Spain",
+        "url": "https://www.padelspain.net/padel-profesional/837166/la-federacion-andaluza-de-padel-presenta-su-calendario-2027-con-155-pruebas-en-sus-ocho-provincias/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "world-actupadel-longest-match-2026-12-30",
       "publishedAt": "2026-12-30T00:04:40Z",
@@ -12,6 +62,19 @@
       "source": {
         "name": "Actu Padel",
         "url": "https://actu-padel.com/meilleure-joueuse-padel-2026-nominees/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-chingotto-20cm-2026-12-29",
+      "publishedAt": "2026-12-29T22:29:11Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 📏 צ'ינגוטו: עם עוד 20 ס\"מ אולי הייתי זוכה פחות",
+      "summary": "מה היה קורה אם צ'ינגוטו היה גבוה יותר ב-20 ס\"מ? הוא ענה בפודקאסט של Bullpadel: אולי לא הייתי זוכה אפילו בחצי מהתארים שלי. לדעתו, אולי הוא היה זז פחות טוב וקורא את המשחק פחות טוב. כשהיה ילד, מבוגרים אמרו שהוא נמוך מדי ולא יצליח. היום הוא מקום 3 בעולם, יחד עם גלאן.",
+      "source": {
+        "name": "Padel Magazine (על פודקאסט Bullpadel)",
+        "url": "https://padelmagazine.fr/chingotto-avec-20-cm-de-plus-je-naurais-peut-etre-meme-pas-gagne-la-moitie-de-mes-titres/",
         "lang": "צרפתית"
       }
     },
@@ -322,18 +385,6 @@
       }
     },
     {
-      "id": "world-elplural-courtois-aguero-kru-2026-12-29",
-      "publishedAt": "2026-12-29T05:00:00Z",
-      "category": "world",
-      "title": "⚽ קורטואה ואגוארו: היו יריבים בכדורגל, עכשיו שותפים בפאדל",
-      "summary": "טיבו קורטואה, השוער של ריאל מדריד, השקיע כסף בקבוצת הפאדל KRÜ Padel. הוא עכשיו אחד הבעלים, יחד עם סרחיו אגוארו. הסכום לא פורסם. הקבוצה זכתה ב-Hexagon Cup ב-2025 והגיעה לגמר גם ב-2026. מה הלאה: הטורניר הבא של הקבוצה הוא במדריד, 21–24 בינואר.",
-      "source": {
-        "name": "El Plural",
-        "url": "https://www.elplural.com/el-regate/courtois-kun-aguero-padel-convierte-nuevo-negocio-estrellas-futbol_808133102",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-actupadel-coello-lefties-2026-12-28",
       "publishedAt": "2026-12-28T21:53:17Z",
       "category": "opinion",
@@ -475,31 +526,6 @@
         "name": "Mundo Deportivo (דרך KioskNews)",
         "url": "https://kiosknews.app/article/113f61c24a787379",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-marca-lima-navarro-outside-court-2026-12-28",
-      "publishedAt": "2026-12-28T07:13:54Z",
-      "category": "opinion",
-      "title": "👨👩 😮 פבלו לימה: פעם היה קשה לצאת מהמגרש בלי פציעה",
-      "summary": "Marca פרסם סרטון ישן מ-2009: שחקן רץ אל מחוץ למגרש ומחזיר כדור, ממש ליד הצופים. פבלו לימה הגיב: לצאת היה קל, הקושי היה לא להיפצע. קרולינה נבארו הוסיפה: היה צריך להיזהר מהמדרגה בדלת, מהקהל ומהשופט. Marca מסביר מה השתנה: היום אין מחסום מתכת בדלת, יש ריפוד, והשטח הפנוי מחוץ למגרש גדל מ-2 ל-3 מטרים.",
-      "source": {
-        "name": "Marca (על תגובות של לימה ונבארו ברשת)",
-        "url": "https://www.marca.com/padel/2026/12/28/cambio-revoluciono-padel-complicado-hacerlo-lesionarse.html",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-josemaria-retro-2026-12-28",
-      "publishedAt": "2026-12-28T06:10:00Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 🔥 Padel Magazine: חוסמריה, 22 ניצחונות ברצף ורק מקום 3",
-      "summary": "פאולה חוסמריה זכתה ב-8 תארים ב-2026, יותר מהמדורגות 1 בעולם. אבל היא סיימה במקום 3, יחד עם ביאה גונסלס. אנטואן טריקולה מסביר ב-Padel Magazine: ההבדל היה במייג'ורים. שם ג'מה טריאי אספה 5,440 נקודות, וחוסמריה רק 3,800. ברומא, בפריז ובכווית חוסמריה וגונסלס הפסידו 6 שוברי שוויון. מה הלאה: ב-2027 היא צפויה לחזור לשחק עם אריאנה סאנצ'ס, אבל זה עוד לא רשמי.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n4-paula-josemaria-plus-de-titres-que-les-numeros-1-mondiales-mais-toujours-troisieme/",
-        "lang": "צרפתית"
       }
     },
     {
