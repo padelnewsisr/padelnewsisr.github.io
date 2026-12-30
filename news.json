@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-30T14:33:33Z",
+  "updatedAt": "2026-12-30T16:32:39Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazineit-three-volleys-2026-12-30",
+      "publishedAt": "2026-12-30T16:30:17Z",
+      "category": "opinion",
+      "title": "🎯 המאמן חוסה קסטיו: 3 סוגי וולה, ומתי לבחור כל אחד",
+      "summary": "לא כל וולה (מכה באוויר ליד הרשת) צריכה לסיים את הנקודה. כך מסביר המאמן הספרדי חוסה קסטיו בסרטון באינסטגרם, לפי Padel Magazine איטליה. וולה 1, שליטה: מזיזים את היריבים ושומרים על הרשת. וולה 2, לחץ: מכוונים לרגליים של היריבים או לזוויות. וולה 3, סיום: כשמגיע כדור גבוה, מכים בכוח ובדיוק.",
+      "source": {
+        "name": "Padel Magazine איטליה (על סרטון של חוסה קסטיו באינסטגרם)",
+        "url": "https://padelmagazine.it/news/le-3-principali-varianti-della-volee-come-e-quando-utilizzarle/",
+        "lang": "איטלקית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-solo-best-player-2026-12-30",
+      "publishedAt": "2026-12-30T15:25:57Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🤔 Padel Magazine: מי שמנצח לבד הוא לא בהכרח הטוב בעולם",
+      "summary": "6 כוכבים ישחקו אחד על אחד ב-Red Bull Padel Cross במדריד, וביניהם גלאן, לברון ואוגסבורגר. לדעת העיתונאי אנטואן טריקולה, המנצח יהיה הטוב ביותר רק בשיטה הזאת. הוא מסביר: פאדל הוא משחק של זוגות, ושחקן גדול גם עוזר לשותף להיות טוב יותר. במשחק יחידים אולי הכוח יהיה פחות חשוב, והתנועה וההגנה יהיו חשובות יותר. מה הלאה: האירוע ב-13.2.2027, בשידור חי ב-Red Bull TV. החוקים המלאים עוד לא פורסמו.",
+      "source": {
+        "name": "Padel Magazine – Antoine Tricolet",
+        "url": "https://padelmagazine.fr/galan-lebron-augsburger-le-meilleur-joueur-de-padel-est-il-forcement-le-meilleur-en-solo/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-leal-arce-2026-12-30",
       "publishedAt": "2026-12-30T14:22:45Z",
@@ -299,30 +324,6 @@
       }
     },
     {
-      "id": "world-ynet-roup-padel-arizona-fine-2026-12-29",
-      "publishedAt": "2026-12-29T14:41:03Z",
-      "category": "world",
-      "title": "⚖️ דני רופ ושותפו נקנסו בגלל פרסום מתחם פאדל בארה\"ב",
-      "summary": "רשות ניירות ערך הטילה קנס של 48,840 שקל על דני רופ ועל שותפו ברשת פאדלנט. הם פרסמו בפייסבוק ובאינסטגרם הצעה להשקיע במתחם פאדל ופיקלבול באריזונה. לפי הרשות, אסור להציע השקעה כזאת לציבור בלי תשקיף (מסמך רשמי עם מידע למשקיעים). השניים אמרו שפעלו בתום לב, שלא גייסו משקיעים ושהסירו את הפרסומים. הרשות דחתה את הטענות. הם יכולים לערער על ההחלטה.",
-      "source": {
-        "name": "ynet",
-        "url": "https://www.ynet.co.il/economy/article/by711qezmxe",
-        "lang": "עברית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fonteny-boronad-madrid-2026-12-29",
-      "publishedAt": "2026-12-29T14:39:53Z",
-      "category": "world",
-      "title": "👨 🇫🇷 שני צרפתים עוברים למדריד, אבל לא ישחקו יחד",
-      "summary": "טימאו פונטני ויואן בורונאד יתאמנו ב-2027 באקדמיה Legend במדריד. בורונאד ישחק עם הספרדי פבלו ריינה, שנמצא בערך במקום 130 בעולם. פונטני עוד לא בחר שותף, והוא יחליט בתחילת ינואר. ב-2026 פונטני עלה ממקום 180 למקום 105, והמטרה שלו היא להגיע ל-50 הראשונים. מה הלאה: בורונאד וריינה מתכננים להתחיל בטורניר FIP Silver בקאן (Caen), צרפת.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/fonteny-et-boronad-ensemble-a-madrid-mais-separes-sur-la-piste-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-lebron-retro-2026-12-29",
       "publishedAt": "2026-12-29T11:44:00Z",
       "category": "opinion",
@@ -489,43 +490,6 @@
       }
     },
     {
-      "id": "opinion-analistaspadel-chingotto-podcast-2026-12-28",
-      "publishedAt": "2026-12-28T15:23:35Z",
-      "category": "opinion",
-      "title": "👨 💬 צ'ינגוטו מודה: לא הגענו למטרה שלנו",
-      "summary": "פדריקו צ'ינגוטו וגלאן זכו ב-7 תארים ב-2026, אבל לא הגיעו למקום הראשון בעולם. צ'ינגוטו דיבר על זה בפודקאסט של Bullpadel, לפי האתר AnalistasPadel. הוא אומר שהרצון להיות מספר 1 הוא אחריות כבדה. הוא גם מספר שבתחילת הדרך אנשים לא האמינו שהוא יגיע לצמרת. מה הלאה: הוא וגלאן ימשיכו יחד ב-2027, עם אותה מטרה.",
-      "source": {
-        "name": "AnalistasPadel (על פודקאסט של Bullpadel)",
-        "url": "https://www.analistaspadel.com/fede-chingotto-entrevista-objetivo-uno/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-bea-nobody-wanted-2026-12-28",
-      "publishedAt": "2026-12-28T15:10:24Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 😮 ביאה גונסלס: אף אחת לא רצתה לשחק איתי",
-      "summary": "היום ביאה גונסלס במקום 3 בעולם. אבל בגיל 14 היא חיפשה שותפה, וכמה שחקניות סירבו. כך היא סיפרה בפודקאסט של Bullpadel, לפי Padel Magazine. אבא שלה ארגן לה משחק אימון עם פאולה אייראגיבל, ולא סיפר לה שזה מבחן. באפריל 2016 הן שיחקו יחד בוולנסיה וניצחו במשחק הראשון. פאולה הייתה אז בת 42.",
-      "source": {
-        "name": "Padel Magazine (על ריאיון ב-Bullpadel Podcast)",
-        "url": "https://padelmagazine.fr/bea-gonzalez-personne-ne-voulait-jouer-avec-moi/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-aznar-p500-points-2026-12-28",
-      "publishedAt": "2026-12-28T15:02:00Z",
-      "category": "opinion",
-      "title": "😮 בכיר בצרפת: 1,200 נקודות בלי לנצח אף משחק",
-      "summary": "לורן אזנר, ראש ועדת הפאדל בפדרציה הצרפתית, הסביר בתוכנית L'After Padel למה משנים את החוק. בטורניר P500 עם 24 זוגות, גם המקום האחרון מקבל 100 נקודות. לכן שחקן יכול להפסיד ב-12 טורנירים ולקבל 1,200 נקודות. מ-1 בפברואר 2027 יהיה גבול כניסה ל-P500: מקום 8,000 בצרפת לגברים ומקום 3,000 לנשים. אזנר מוכן שיהיו פחות טורנירי P500, אם יותר שחקנים יחזרו ל-P250.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי, על תוכנית L'After Padel)",
-        "url": "https://padelmagazine.fr/1-200-points-sans-gagner-un-seul-match-pourquoi-la-fft-a-decide-dintervenir-sur-les-p500/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -651,7 +615,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-30T14:33:33Z",
+    "checkedAt": "2026-12-30T16:32:39Z",
     "men": [
       {
         "rank": 1,
