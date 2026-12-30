@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-12-29T22:32:11Z",
+  "updatedAt": "2026-12-30T03:33:06Z",
   "live": {},
   "items": [
+    {
+      "id": "world-actupadel-longest-match-2026-12-30",
+      "publishedAt": "2026-12-30T00:04:40Z",
+      "category": "world",
+      "gender": "women",
+      "title": "👩 ⏱️ המספר של היום: משחק של 4 שעות ו-12 דקות",
+      "summary": "חצי הגמר במייג'ור רומא 2026 נמשך 4 שעות ו-12 דקות. לפי Actu Padel, זה המשחק הארוך ביותר בתולדות פרמייר פאדל. שיחקו בו אריאנה סאנצ'ס/אנדראה אוסטרו נגד ביאה גונסלס/פאולה חוסמריה. ארבע השחקניות מועמדות עכשיו לפרס שחקנית השנה, יחד עם ג'מה טריאי ודלפי ברעה. מה הלאה: ההצבעה באתר Padel Spain פתוחה עד 15.1.2027.",
+      "source": {
+        "name": "Actu Padel",
+        "url": "https://actu-padel.com/meilleure-joueuse-padel-2026-nominees/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-quest-awards-money-2026-12-29",
       "publishedAt": "2026-12-29T17:15:00Z",
@@ -321,30 +334,6 @@
       }
     },
     {
-      "id": "world-cuartopoder-padel-star-salta-2026-12-29",
-      "publishedAt": "2026-12-29T01:47:22Z",
-      "category": "world",
-      "title": "👨 🇦🇷 היום בארגנטינה: ארסה ולמפרטי במשחק ראווה",
-      "summary": "מקסי ארסה חזר לאזור הבית שלו, סלטה שבארגנטינה. הוא משתתף שם באירוע Pádel Star עם מיגל למפרטי, אגוסטין מרסיאל וחואן קרוס בלואטי. אתמול הם העבירו אימון לשחקנים חובבים. היום חובבים ישחקו על המגרש יחד עם המקצוענים. מה הלאה: משחקי הראווה של הארבעה יתחילו הלילה, בערך ב-02:30–03:00 שעון ישראל.",
-      "source": {
-        "name": "Cuarto Poder",
-        "url": "https://cuartopodersalta.com.ar/figuras-mundiales-del-padel-visitan-salta/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-actupadel-bela-230-titles-2026-12-28",
-      "publishedAt": "2026-12-28T22:58:27Z",
-      "category": "world",
-      "title": "👨 🎯 המספר של היום: 230 תארים לבלסטגין",
-      "summary": "פרננדו בלסטגין הגיע ל-286 גמרים בקריירה וזכה ב-230 מהם. זה יותר מ-8 ניצחונות בכל 10 גמרים. הוא סיים 16 שנים ברצף כמספר 1 בעולם, מ-2002 עד 2017: 13 שנים עם חואן מרטין דיאס ו-3 שנים עם פבלו לימה. בהמשך הוא זכה בתארים גם עם טאפיה (2020) ועם קואייו (2022). השניים האלה הם היום זוג מספר 1 בעולם.",
-      "source": {
-        "name": "Actu Padel",
-        "url": "https://actu-padel.com/es/belasteguin-companeros/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-actupadel-coello-lefties-2026-12-28",
       "publishedAt": "2026-12-28T21:53:17Z",
       "category": "opinion",
@@ -514,19 +503,6 @@
       }
     },
     {
-      "id": "opinion-archysport-leal-transfer-windows-2026-12-28",
-      "publishedAt": "2026-12-28T01:57:01Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🔄 חאבי לאל: מותר להחליף שותף רק פעמיים בשנה",
-      "summary": "חאבי לאל רוצה חוק חדש בפאדל המקצועי: תקופות קבועות להחלפת שותפים, כמו בכדורגל. כך הוא אמר בריאיון לעיתון El Mundo, לפי Archysport. ההצעה שלו: החלפה אחת בקיץ ואחת בחורף, ואפשרות מיוחדת אם השותף נפצע. לדבריו, הקהל מתעייף כשיש שותף חדש כל חודשיים. גם לאל עצמו מחליף שותף: ב-2027 הוא ישחק עם מקסי ארסה.",
-      "source": {
-        "name": "Archysport (על ריאיון ב-El Mundo)",
-        "url": "https://www.archysport.com/2026/12/javi-leal-ends-fran-guerrero-partnership-asks-maxi-arce/",
-        "lang": "אנגלית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -652,7 +628,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-29T03:32:42Z",
+    "checkedAt": "2026-12-30T03:33:06Z",
     "men": [
       {
         "rank": 1,
