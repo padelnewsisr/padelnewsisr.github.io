@@ -1,7 +1,45 @@
 {
-  "updatedAt": "2026-12-30T16:32:39Z",
+  "updatedAt": "2026-12-30T18:32:28Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazineit-tapia-coello-vs-galan-lebron-2026-12-30",
+      "publishedAt": "2026-12-30T18:30:01Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 📊 טאפיה/קואייו או גלאן/לברון: מי שלט יותר?",
+      "summary": "Padel Magazine איטליה משווה בין שני הזוגות הגדולים, לפי נתונים של Padel Intelligence. טאפיה וקואייו ניצחו ב-92% מהמשחקים, וגלאן ולברון ב-84%. טאפיה/קואייו זכו ב-54 תארים מתוך 73 גמרים, וגלאן/לברון ב-33 מתוך 48. לפי הכתבה, הנתונים האלה לטובת טאפיה/קואייו. אבל במשחקים ביניהם היה כמעט שוויון: 5 ניצחונות לטאפיה/קואייו ו-4 לגלאן/לברון.",
+      "source": {
+        "name": "Padel Magazine איטליה",
+        "url": "https://padelmagazine.it/news/tapia-coello-o-galan-lebron-chi-ha-dominato-di-piu-tutti-i-numeri-a-confronto/",
+        "lang": "איטלקית"
+      }
+    },
+    {
+      "id": "world-elneverazo-fip-beyond-2027-2026-12-30",
+      "publishedAt": "2026-12-30T17:37:18Z",
+      "category": "world",
+      "title": "🌍 לחובבים ולוותיקים: 2 טורנירים בינלאומיים בלי דמי מנוי",
+      "summary": "FIP Beyond הוא סבב עולמי לשחקנים חובבים, ותיקים ומקצוענים לשעבר, מגיל 18 ועד 60 ומעלה. ב-2027 כל שחקן יוכל לשחק ב-2 טורנירים לפני שישלם את דמי המנוי השנתיים. בלוח יש כבר 28 טורנירים, לעומת 12 ב-2026. בטורנירים הגדולים (B1) חצאי הגמר והגמרים ישודרו בשידור חי ביוטיוב של FIP. מה הלאה: הטורניר הראשון יהיה בשארם א-שייח', מצרים, ב-28–30.1.2027.",
+      "source": {
+        "name": "El Neverazo",
+        "url": "https://www.elneverazo.com/fip-beyond-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-brea-retro-2026-12-30",
+      "publishedAt": "2026-12-30T17:27:26Z",
+      "category": "opinion",
+      "gender": "women",
+      "title": "👩 💪 Padel Magazine: ברעה שיחקה 82 משחקים עם כאבים",
+      "summary": "דלפי ברעה סיימה את 2026 בצמרת העולם עם ג'מה טריאי, למרות פציעה בקרסול. כך כותב העיתונאי אנטואן טריקולה בסיכום העונה שלה. היא ניצחה ב-66 מתוך 82 משחקים וזכתה ב-7 תארים. ברעה וטריאי הפסידו 5 גמרים ברצף לביאה גונסלס ופאולה חוסמריה, ואז ניצחו אותן במלאגה ביולי. לדעת טריקולה, הנקודות מטורנירי המייג'ור עזרו להן להישאר ראשונות. אחרי אקפולקו ברעה עברה ניתוח בקרסול ימין.",
+      "source": {
+        "name": "Padel Magazine – Antoine Tricolet",
+        "url": "https://padelmagazine.fr/retro-2026-n2-delfi-brea-82-matchs-dans-la-douleur-et-une-place-de-numero-une-conservee-avec-triay/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazineit-three-volleys-2026-12-30",
       "publishedAt": "2026-12-30T16:30:17Z",
@@ -12,6 +50,19 @@
         "name": "Padel Magazine איטליה (על סרטון של חוסה קסטיו באינסטגרם)",
         "url": "https://padelmagazine.it/news/le-3-principali-varianti-della-volee-come-e-quando-utilizzarle/",
         "lang": "איטלקית"
+      }
+    },
+    {
+      "id": "opinion-padelhoy-goni-world-title-yanguas-2026-12-30",
+      "publishedAt": "2026-12-30T16:21:56Z",
+      "category": "opinion",
+      "gender": "men",
+      "title": "👨 🏆 איימר גוני: טעיתי 3 פעמים בגמר, ואז זכינו במונדיאל",
+      "summary": "איימר גוני זכה בגביע העולם עם ספרד בפעם הראשונה שזומן לטורניר. בריאיון הוא סיפר שעשה 3 טעויות ברגע חשוב בגמר מול ארגנטינה, וספרד הפסידה במערכה הראשונה. אחר כך הוא ולברון חזרו וניצחו. לדבריו, המשפחה, הפסיכולוג והמאמנים עזרו לו להתרכז. את השנה הוא סיים במקום 26, והוא חושב שהעונה שלו הייתה שווה יותר. מה הלאה: ב-2027 הוא ישחק עם מייק ינגואס ויעזוב את האקדמיה של גוסטבו פראטו.",
+      "source": {
+        "name": "Padel Hoy",
+        "url": "https://padelhoy.es/torneos/aimar-goni-cierra-ano-historico-anuncia-union-mike-yanguas/",
+        "lang": "ספרדית"
       }
     },
     {
@@ -252,18 +303,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-quest-awards-money-2026-12-29",
-      "publishedAt": "2026-12-29T17:15:00Z",
-      "category": "world",
-      "title": "💶 עד 800 יורו לילד: כסף לכישרונות הפאדל בצרפת",
-      "summary": "בצרפת נותנים כסף לשחקני פאדל צעירים. בטקס Padel Quest Awards קיבלו המקומות הראשונים 800 יורו, השניים 500 יורו והשלישיים 300 יורו. היו פרסים לבנים ולבנות, מגיל עד 12 ועד גיל 18. לפי הערכת Padel Magazine, מדובר ב-12,800 יורו ל-24 צעירים. למה זה חשוב: הכסף יכול לעזור לשלם על אימונים ועל נסיעות לטורנירים ב-2027.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/de-300-a-800-e-pour-les-jeunes-talents-du-padel-francais-ou-va-largent-des-padel-quest-awards/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-marca-bela-four-prospects-2026-12-29",
       "publishedAt": "2026-12-29T16:49:15Z",
       "category": "opinion",
@@ -448,45 +487,6 @@
         "name": "Padel Magazine איטליה",
         "url": "https://padelmagazine.it/news/dal-tennis-al-padel-gli-ostacoli-da-superare-per-adattarsi-velocemente/",
         "lang": "איטלקית"
-      }
-    },
-    {
-      "id": "opinion-sport5-santino-contreras-2026-12-28",
-      "publishedAt": "2026-12-28T18:24:00Z",
-      "category": "opinion",
-      "title": "👨 🚀 בן 16 קפץ 799 מקומות: רוצה להיות מספר 1",
-      "summary": "סנטינו קונטררס מארגנטינה התחיל את 2026 במקום 903 בעולם, וסיים במקום 104. השנה הוא זכה ב-5 טורנירי FIP Bronze ובטורניר FIP Silver אחד. הוא גם התאמן במקסיקו עם טאפיה וקואייו. בריאיון לעיתון Primera Edición, לפי ערוץ הספורט, הוא אמר שלא קבע יעד בדירוג והכול קרה מהר. מה הלאה: הוא רוצה להגיע למקומות 50–70, ובעתיד להיות מספר 1 ולזכות בגביע העולם עם ארגנטינה.",
-      "source": {
-        "name": "ערוץ הספורט (על ריאיון ב-Primera Edición)",
-        "url": "https://www.sport5.co.il/articles.aspx?FolderID=12176&docID=575055",
-        "lang": "עברית"
-      },
-      "profile": {
-        "icon": "🚀",
-        "flag": "🇦🇷",
-        "name": "סנטינו קונטררס",
-        "line": "בן 16, ארגנטינה",
-        "stat": "מקום 104 בעולם"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-augsburger-retro-2026-12-28",
-      "publishedAt": "2026-12-28T17:09:35Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🚀 Padel Magazine: אוגסבורגר קפץ ממקום 10 למקום 5",
-      "summary": "לאו אוגסבורגר, בן 22, הוא הזוכה הצעיר ביותר בתולדות טורניר סוף העונה של פרמייר פאדל. אנטואן טריקולה כותב ב-Padel Magazine: ב-2026 הוא זכה ב-3 תארים עם חואן לברון, בבריסל, בדובאי ובברצלונה. מספר הנקודות שלו עלה ב-82.9%. אבל מול קואייו וטאפיה הזוג ניצח רק ב-2 מתוך 11 משחקים. מה הלאה: לברון אישר שהם ימשיכו יחד ב-2027. עדיין חסר לאוגסבורגר תואר מייג'ור.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n5-ex-aequo-leo-augsburger-50-points-gagnants-pour-entrer-dans-lhistoire/",
-        "lang": "צרפתית"
-      },
-      "profile": {
-        "icon": "🚀",
-        "flag": "🇦🇷",
-        "name": "לאו אוגסבורגר",
-        "line": "3 תארים ב-2026",
-        "stat": "מקום 5 בעולם"
       }
     },
     {
