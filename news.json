@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T12:32:59Z",
+  "updatedAt": "2026-12-31T14:32:27Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fft-two-tournaments-same-day-2026-12-31",
+      "publishedAt": "2026-12-31T13:27:00Z",
+      "category": "world",
+      "title": "🇫🇷 צרפת משנה כלל: מותר לשחק 2 טורנירים ביום אחד",
+      "summary": "ב-2027 שחקנים בצרפת יוכלו לשחק בשני טורנירים באותו יום. ביולי איגוד הטניס הצרפתי כתב שזה אסור. בדצמבר הוא ביטל את האיסור. התנאי: הטורנירים לא מתקיימים באותן שעות. לדוגמה: טורניר אחד מ-8:00 עד 13:00, וטורניר שני מ-18:00. חייבים גם לנוח בין משחקים, ו-12 שעות בין משחקים בימים שונים.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/peut-on-jouer-deux-tournois-de-padel-le-meme-jour-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fft-ranking-limits-2026-12-31",
       "publishedAt": "2026-12-31T12:07:00Z",
@@ -282,18 +294,6 @@
       "source": {
         "name": "Padel Magazine – Antoine Tricolet (על ריאיון ב-AS)",
         "url": "https://padelmagazine.fr/javi-leal-explique-son-choix-de-maxi-arce-il-maidera-a-moins-empieter-sur-lespace-de-mon-partenaire/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-rollet-ranking-jump-2026-12-30",
-      "publishedAt": "2026-12-30T12:37:00Z",
-      "category": "world",
-      "title": "👨 📈 שופט פאדל צפוי לקפוץ 1,083 מקומות בחודש",
-      "summary": "קוונטין רולה מצרפת, בן 26, הוא שופט בטורנירים וגם שחקן. במשך 6 שנים הוא זכה רק בטורניר P250 אחד. בדצמבר הוא זכה בשניים. הוא היה במקום 3,163 בצרפת, ולפי התחזית שלו הוא יעלה בינואר למקום 2,080. הוא אומר שמשחקים רצופים נתנו לו ביטחון. מה הלאה: הדירוג הצרפתי הבא יראה אם התחזית נכונה.",
-      "source": {
-        "name": "Padel Magazine – Franck Binisti",
-        "url": "https://padelmagazine.fr/118-kg-un-par-3-redoutable-et-plus-de-1-000-places-a-gagner-au-classement-fft-quentin-rollet-annonce-la-couleur-en-2027/",
         "lang": "צרפתית"
       }
     },
