@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-31T14:32:27Z",
+  "updatedAt": "2026-12-31T16:32:28Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-mitjana-move-defender-2026-12-31",
+      "publishedAt": "2026-12-31T16:05:00Z",
+      "category": "opinion",
+      "title": "🎯 המאמן תומא מיטז'אנה: אל תשחקו תמיד לאותה פינה",
+      "summary": "אתם ברשת ומשחקים שוב ושוב לאותה פינה? המגן כבר מחכה שם. המאמן תומא מיטז'אנה מציע ב-Padel Magazine פתרון. אחרי ויבורה לפינה, שחקו את הוולה הבאה למרכז. המגן חייב לזוז, והפינה שלו נפתחת. אם השותף שלו בא לכסות את המרכז, שחקו לפינה שהשותף עזב.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/padel-tactique-au-filet-comment-deplacer-le-meme-joueur-sans-solliciter-son-partenaire/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-carraro-olympic-dream-2026-12-31",
+      "publishedAt": "2026-12-31T15:01:12Z",
+      "category": "opinion",
+      "title": "🏅 נשיא הפדרציה הבינלאומית: החלום הוא פאדל באולימפיאדה",
+      "summary": "לואיג'י קרארו, נשיא הפדרציה הבינלאומית לפאדל (FIP), פרסם ברכה לשנה החדשה. הוא כתב על החלום לראות פאדל במשחקים האולימפיים. Padel Magazine שם לב: קרארו לא כתב תאריך, ולא הזכיר את בריסביין 2032. ב-15 בדצמבר הפאדל לא היה ברשימת הענפים שהוועד האולימפי המליץ עליהם. לפי FIP, המארגנים בבריסביין עדיין יכולים להציע עד 4 ענפים נוספים. מה הלאה: ב-2027 יהיה פאדל במשחקי אירופה באיסטנבול.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/le-padel-aux-jo-dans-ses-voeux-luigi-carraro-parle-de-reve-sans-citer-brisbane/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-camille-sireix-money-2026-12-31",
+      "publishedAt": "2026-12-31T14:53:00Z",
+      "category": "opinion",
+      "title": "👩 💶 בערך מקום 130 בעולם: אני מוציאה יותר ממה שאני מרוויחה",
+      "summary": "קאמי סירקס מצרפת מדורגת בערך במקום 130 בעולם. היא סיפרה ל-Padel Magazine כמה קשה להתפרנס מפאדל. הגעה לגמר בטורניר FIP Bronze שווה בערך 440 יורו. מי שמפסידה בסיבוב הראשון לא מקבלת כסף. לדבריה, רק זכייה בטורניר מכסה את ההוצאות. המטרות שלה ל-2027: לזכות בטורניר, להיכנס ל-100 הראשונות ולשחק ברולאן גארוס.",
+      "source": {
+        "name": "Padel Magazine (ראיון של מיקאל ז'אן)",
+        "url": "https://padelmagazine.fr/camille-sireix-a-moins-de-gagner-le-tournoi-je-depense-toujours-plus-que-ce-que-je-gagne/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fft-two-tournaments-same-day-2026-12-31",
       "publishedAt": "2026-12-31T13:27:00Z",
@@ -422,67 +458,6 @@
         "name": "Marca (על דברי בלסטגין ב-MARCA X3)",
         "url": "https://www.marca.com/padel/2026/12/29/asi-son-cuatro-promesas-senala-bela-futuro-padel.html",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-netflix-series-2026-12-29",
-      "publishedAt": "2026-12-29T16:25:00Z",
-      "category": "opinion",
-      "title": "🎬 Padel Magazine: הפאדל מתאים לסדרה בנטפליקס",
-      "summary": "לדעת העיתונאי פרנק ביניסטי, בפאדל המקצועני יש דרמה כמו בסדרת טלוויזיה. השחקנים בוחרים בעצמם את השותף, וזוגות נפרדים גם כשהם בשיא. הוא מזכיר את הסדרה על פורמולה 1, שהביאה לענף קהל חדש. לדעתו, סדרה כזאת תצליח רק אם השחקנים והמאמנים יסכימו שיצלמו אותם מקרוב.",
-      "source": {
-        "name": "Padel Magazine – פרנק ביניסטי",
-        "url": "https://padelmagazine.fr/et-si-le-padel-etait-le-sport-ideal-pour-une-serie-netflix/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-chingotto-retro-2026-12-29",
-      "publishedAt": "2026-12-29T15:38:00Z",
-      "category": "opinion",
-      "title": "👨 💔 Padel Magazine: צ'ינגוטו, 7 תארים ו-6 הפסדים כואבים",
-      "summary": "צ'ינגוטו וגלאן פתחו את 2026 חזק: הם ניצחו את קואייו וטאפיה ב-4 גמרים ברצף. אחר כך הכול השתנה, והם הפסידו לאותו זוג 6 גמרים. ההפסד הכואב היה בפריז: הם הגישו כדי לזכות בתואר, אבל הפסידו. בסוף העונה גלאן נפצע, והזוג לא שיחק ב-3 טורנירים גדולים. מה הלאה: הם ממשיכים יחד ב-2027, עם המאמנים פבלו לימה ואלברטו רואיס ארנסה.",
-      "source": {
-        "name": "Padel Magazine – אנטואן טריקולה",
-        "url": "https://padelmagazine.fr/retro-2026-n3-ex-aequo-federico-chingotto-du-reve-de-numero-un-aux-regrets-de-roland-garros/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-foquet-p500-2026-12-29",
-      "publishedAt": "2026-12-29T15:05:00Z",
-      "category": "opinion",
-      "title": "😮 מנהל מועדון בצרפת: מקום 50,000 שיחק בטורניר P500",
-      "summary": "אמורי פוקה מנהל מועדון פאדל בעיר טרואה. הוא אמר בפודקאסט L'After Padel שטורנירי P500 נותנים הרבה נקודות, ולכן נרשמים גם שחקנים ברמה נמוכה. לדבריו, יש שחקנים שמשלמים לשחקן חזק כדי לשחק איתו ולעלות בדירוג. מה הלאה: מ-1 בפברואר 2027 רק 8,000 הגברים ו-3,000 הנשים הראשונים בדירוג הצרפתי יוכלו להשתתף ב-P500. פוקה מציע לקיים יותר טורנירי P1000.",
-      "source": {
-        "name": "Padel Magazine (על הפודקאסט L'After Padel)",
-        "url": "https://padelmagazine.fr/amaury-foquet-les-p500-sont-devenus-des-p250-ameliores-on-a-eu-un-joueur-classe-presque-50-000e-en-p500/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazineit-belda-four-reasons-2026-12-29",
-      "publishedAt": "2026-12-29T15:00:01Z",
-      "category": "opinion",
-      "title": "🎯 המאמן איטור בלדה: 4 סיבות להפסד בפאדל",
-      "summary": "המאמן הספרדי איטור בלדה, מנהל Padel Kaizen באליקנטה, הסביר בסרטון למה מפסידים. סיבה 1: מגיעים מאוחר ומשחקים בלי חימום. סיבה 2: לא ישנים או לא אוכלים מספיק. סיבה 3: לא מתקשרים עם השותף, במיוחד כשהמשחק קשה. סיבה 4: מזלזלים ביריב חלש יותר ומאבדים ריכוז.",
-      "source": {
-        "name": "Padel Magazine איטליה (על סרטון של איטור בלדה)",
-        "url": "https://padelmagazine.it/news/4-motivi-per-cui-perdi-una-partita-di-padel/",
-        "lang": "איטלקית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-fonteny-boronad-madrid-2026-12-29",
-      "publishedAt": "2026-12-29T14:39:53Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🇫🇷 גרים יחד מגיל 15, אבל לא ישחקו יחד",
-      "summary": "טימאו פונטני ויואן בורונאד מצרפת סיפרו ל-Padel Magazine שהם עוברים להתאמן במדריד ב-2027. הם גרים יחד מאז גיל 15, אבל כל אחד ישחק עם שותף אחר. פונטני עלה השנה ממקום 180 למקום 105 בעולם, והוא רוצה להגיע ל-50 הראשונים. בורונאד אמר שבסוף 2026 כמעט לא נשאר לו רווח מהפאדל. מה הלאה: בורונאד יפתח את העונה בטורניר FIP Silver בקאן (Caen), עם פבלו ריינה מספרד.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/fonteny-et-boronad-ensemble-a-madrid-mais-separes-sur-la-piste-en-2027/",
-        "lang": "צרפתית"
       }
     },
     {
