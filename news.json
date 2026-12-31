@@ -1,7 +1,74 @@
 {
-  "updatedAt": "2026-12-31T09:32:08Z",
+  "updatedAt": "2026-12-31T12:32:59Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fft-ranking-limits-2026-12-31",
+      "publishedAt": "2026-12-31T12:07:00Z",
+      "category": "world",
+      "title": "🇫🇷 צרפת בודקת: דירוג מינימלי גם בטורנירים לחובבים",
+      "summary": "האם יהיה צריך דירוג טוב כדי להירשם לטורניר קטן? איגוד הטניס הצרפתי, שאחראי גם על הפאדל, בודק את הרעיון. בפברואר 2027 מתחילה הגבלת דירוג בטורנירי P500. עכשיו בודקים אם להרחיב אותה גם ל-P250, ל-P100 ול-P50. לורן אזנאר, ראש ועדת הפאדל באיגוד, אמר שעוד אין החלטה. מה הלאה: האיגוד יבדוק אם המועדונים מצליחים למלא את הטורנירים. מדריך תחרויות חדש צפוי בספטמבר 2027.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי, על התוכנית L'After Padel)",
+        "url": "https://padelmagazine.fr/apres-les-p500-la-fft-envisage-des-restrictions-de-classement-en-p250-p100-et-p50/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-coello-retro-2026-12-31",
+      "publishedAt": "2026-12-31T11:14:00Z",
+      "category": "opinion",
+      "title": "👨 👑 Padel Magazine: קואייו בן 24, וכבר 4 שנים במקום 1",
+      "summary": "ארטורו קואייו סיים עונה רביעית ברציפות במקום הראשון בעולם. העיתונאי אנטואן טריקולה מסכם את השנה שלו: 14 תארים, כל 4 טורנירי המייג'ור וזהב במונדיאל. אבל השנה לא הייתה קלה. קואייו וטאפיה הפסידו 4 פעמים ברצף לגלאן וצ'ינגוטו, ואז זכו ב-5 תארים ברצף. המאמן מרטין קנאלי אמר עליו במאי: \"ארטורו הוא רובוט\". הוא התכוון שקואייו משחק לפי תוכנית מסודרת מאוד.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n1-arturo-coello-le-roi-du-padel-a-seulement-24-ans/",
+        "lang": "צרפתית"
+      },
+      "profile": {
+        "icon": "👑",
+        "flag": "🇪🇸",
+        "name": "ארטורו קואייו",
+        "line": "4 עונות ברציפות במקום הראשון",
+        "stat": "14 תארים ב-2026"
+      }
+    },
+    {
+      "id": "opinion-padelspain-2026-summary-2026-12-31",
+      "publishedAt": "2026-12-31T11:00:04Z",
+      "category": "opinion",
+      "title": "👨👩 🎾 PadelSpain מסכם את 2026: הרבה אור וקצת צל",
+      "summary": "אתר PadelSpain חושב ש-2026 הייתה שנה טובה לפאדל, אבל לא מושלמת. הצד הטוב: ספרד זכתה בשני תארי המונדיאל, ו-5 זוגות נשים שונים זכו בתארים. הצד הפחות טוב: שחקנים ושחקניות התלוננו על השיפוט. היו גם תלונות על תנאי המשחק ועל השעות בסבב ה-FIP. לדעת האתר, יהיה קשה מאוד להכניס את הפאדל לאולימפיאדת בריסביין 2032.",
+      "source": {
+        "name": "PadelSpain (המערכת)",
+        "url": "https://www.padelspain.net/portada/actualidad/837174/el-resumen-de-un-gran-ano-de-padel-2026-cierra-con-muchas-luces-y-alguna-sombra/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-four-french-2026-12-31",
+      "publishedAt": "2026-12-31T10:28:00Z",
+      "category": "opinion",
+      "title": "👨👩 🇫🇷 המאמן מיקאל ז'אן בוחר: 4 הצרפתים של 2026",
+      "summary": "מי בלט השנה בפאדל הצרפתי? המאמן מיקאל ז'אן בחר 4 שמות בתוכנית L'After Padel. דילן גישאר הגיע למקום 70 בעולם והוא הצרפתי הבכיר בדירוג. תומא לייג חזר לטופ 100 אחרי פציעה קשה בגיד אכילס. קלרה מנסאר בולטת בסמאש חזק, וליסה בוניאר עלתה 46 מקומות בדירוג הצרפתי. ז'אן אומר שהוא לא בחר דווקא את הטובים ביותר, אלא גם לפי התקדמות ורגש.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי, על התוכנית L'After Padel)",
+        "url": "https://padelmagazine.fr/de-la-64e-a-la-18e-place-francaise-un-huitieme-historique-a-roland-garros-les-4-francais-qui-ont-marque-la-saison-2026/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-jofre-esbri-high-lob-2026-12-31",
+      "publishedAt": "2026-12-31T09:36:00Z",
+      "category": "opinion",
+      "title": "🎯 Padel Magazine: לוב גבוה מאוד מקשה על הסמאש",
+      "summary": "איך עוצרים שחקן עם סמאש חזק? אפשר להרים לוב גבוה מאוד. אנטואן טריקולה מנתח את המשחק של חופרה ואסברי, שהגיעו לגמר המייג'ור במקסיקו. הכדור יורד כמעט ישר למטה, ולכן קשה יותר לפגוע בו טוב. בזמן שהכדור באוויר, השותף יכול להתקדם לרשת. חשוב לזכור: העומק חשוב יותר מהגובה. לוב גבוה אבל קצר הוא מתנה ליריב.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/le-lob-de-jofre-esbri-comment-faire-dune-balle-defensive-un-probleme-pour-les-attaquants/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padeladdict-10-questions-2027-2026-12-31",
       "publishedAt": "2026-12-31T09:00:17Z",
@@ -49,6 +116,26 @@
         "url": "https://www.padelspain.net/padel-profesional/837178/claudia-jensen-y-tamara-icardo-ponen-fin-a-su-union-tras-conquistar-un-titulo-y-desafiar-a-las-mejores-parejas-del-circuito/",
         "lang": "ספרדית"
       }
+    },
+    {
+      "id": "world-mundodeportivo-2026-records-2026-12-31",
+      "publishedAt": "2026-12-31T07:55:00Z",
+      "category": "world",
+      "title": "👨👩 🔥 השיאים של 2026: משחק אחד נמשך 4:12 שעות",
+      "summary": "המשחק הארוך בתולדות פרמייר פאדל היה השנה ברומא: 4 שעות ו-12 דקות. ארי סאנצ'ס ואנדראה אוסטרו ניצחו בו את ביאה גונסלס ופאולה חוסמריה, אחרי שהצילו 4 נקודות משחק. עוד שיא: 17,448 צופים בחצי גמר העונה בברצלונה. מרטינה קאלבו זכתה בלונדון בגיל 18 וחודש, והיא הזוכה הצעירה ביותר בתולדות הסבב. לפי דוח FIP, יותר מ-40 מיליון אנשים בעולם משחקים פאדל.",
+      "source": {
+        "name": "Mundo Deportivo",
+        "url": "https://www.mundodeportivo.com/padel/mas-padel/20261231/1004268264/padel-firma-ano-historico-records-han-marcado-temporada-2026.html",
+        "lang": "ספרדית"
+      },
+      "gender": "women",
+      "matches": [
+        {
+          "winner": "ארי סאנצ'ס/אנדראה אוסטרו (חצי גמר רומא)",
+          "loser": "ביאה גונסלס/פאולה חוסמריה",
+          "score": "5-7, 7-6, 7-6"
+        }
+      ]
     },
     {
       "id": "opinion-padelmagazine-physical-training-2026-12-31",
@@ -396,71 +483,6 @@
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/fonteny-et-boronad-ensemble-a-madrid-mais-separes-sur-la-piste-en-2027/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-lebron-retro-2026-12-29",
-      "publishedAt": "2026-12-29T11:44:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 😀 Padel Magazine: לברון חזר לחייך, עם 3 תארים",
-      "summary": "חואן לברון זכה ב-2025 בתואר אחד בפרמייר פאדל, וב-2026 כבר ב-3: בריסל, דובאי וטורניר סוף העונה בברצלונה. אנטואן טריקולה כותב ב-Padel Magazine: לברון חזר לשחק בצד ימין, הצד שבו שלט בעבר עם גלאן. הוא ניצח ב-58 מתוך 79 משחקים. הוא גם זכה באליפות העולם עם ספרד. מה הלאה: הוא ואוגסבורגר ממשיכים יחד ב-2027.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n5-ex-aequo-juan-lebron-le-retour-du-sourire-et-le-pari-augsburger/",
-        "lang": "צרפתית"
-      },
-      "profile": {
-        "icon": "😀",
-        "flag": "🇪🇸",
-        "name": "חואן לברון",
-        "line": "3 תארים ב-2026",
-        "stat": "מקום 5 בעולם"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-head-to-head-2026-12-29",
-      "publishedAt": "2026-12-29T11:00:31Z",
-      "category": "opinion",
-      "gender": "both",
-      "title": "👨👩 📊 Padel Addict: ביאה ופאולה ניצחו יותר מכל יריבה גדולה",
-      "summary": "אתר Padel Addict בדק את המשחקים בין הזוגות הגדולים בפרמייר פאדל ב-2026. אצל הגברים, טאפיה וקואייו ניצחו ב-24 מתוך 30 משחקים כאלה. גלאן וצ'ינגוטו ניצחו אותם 4 פעמים, ולברון ואוגסבורגר פעמיים. אצל הנשים, רק לביאה גונסלס ולפאולה חוסמריה יש יותר ניצחונות מהפסדים מול כל אחד משלושת הזוגות הגדולים האחרים. לפי האתר, אצל הגברים הפער גדול, ואצל הנשים התחרות צמודה יותר.",
-      "source": {
-        "name": "Padel Addict",
-        "url": "https://www.padeladdict.com/cara-a-cara-premier-padel-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazineit-high-backhand-volley-2026-12-29",
-      "publishedAt": "2026-12-29T11:00:30Z",
-      "category": "opinion",
-      "title": "🎯 Padel Magazine: לאן לכוון? לוולה הגבוהה בבקהנד",
-      "summary": "Padel Magazine איטליה מסביר למה וולת בקהנד גבוהה קשה לחובבים: היא דורשת טכניקה, תזמון וכוח ביד. לכן כדאי לכוון לשם את הכדור כשהיריב ברשת. לפי הכתבה, רגע טוב לזה הוא החזרת ההגשה. שימו לב: כדור קרוב מדי למרכז נותן ליריב וולת פורהנד גבוהה, והיא קלה לו יותר. הכתבה מזכירה סרטון של המאמן גוסטבו ספקטור.",
-      "source": {
-        "name": "Padel Magazine איטליה",
-        "url": "https://padelmagazine.it/news/il-colpo-intelligente/",
-        "lang": "איטלקית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-bea-retro-2026-12-29",
-      "publishedAt": "2026-12-29T10:13:00Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 🏆 Padel Magazine: ביאה ניצחה את השותפות שלה לשעבר",
-      "summary": "ביאה גונסלס זכתה ב-8 תארים ב-2026. ב-7 מהגמרים האלה היא ניצחה שותפה לשעבר: דלפי ברעה או קלאודיה פרננדס. אנטואן טריקולה כותב ב-Padel Magazine: היא מחליפה שותפה בכל שנה, ובכל שנה היא זוכה ביותר תארים. ב-2024 היו לה 5, ב-2025 היו 6, וב-2026 היו 8. מה הלאה: לפי Mundo Deportivo, ב-2027 היא תשחק עם אנדראה אוסטרו.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/retro-2026-n3-bea-gonzalez-huit-titres-et-sept-victoires-en-finale-face-a-ses-anciennes-partenaires/",
-        "lang": "צרפתית"
-      },
-      "profile": {
-        "icon": "🏆",
-        "flag": "🇪🇸",
-        "name": "ביאה גונסלס",
-        "line": "8 תארים ב-2026",
-        "stat": "מקום 3 בעולם"
       }
     },
     {
