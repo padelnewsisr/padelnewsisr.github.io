@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:32:21Z",
+  "updatedAt": "2026-12-31T22:32:23Z",
   "live": {},
   "items": [
     {
@@ -448,19 +448,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-chingotto-20cm-2026-12-29",
-      "publishedAt": "2026-12-29T22:29:11Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 📏 צ'ינגוטו: עם עוד 20 ס\"מ אולי הייתי זוכה פחות",
-      "summary": "מה היה קורה אם צ'ינגוטו היה גבוה יותר ב-20 ס\"מ? הוא ענה בפודקאסט של Bullpadel: אולי לא הייתי זוכה אפילו בחצי מהתארים שלי. לדעתו, אולי הוא היה זז פחות טוב וקורא את המשחק פחות טוב. כשהיה ילד, מבוגרים אמרו שהוא נמוך מדי ולא יצליח. היום הוא מקום 3 בעולם, יחד עם גלאן.",
-      "source": {
-        "name": "Padel Magazine (על פודקאסט Bullpadel)",
-        "url": "https://padelmagazine.fr/chingotto-avec-20-cm-de-plus-je-naurais-peut-etre-meme-pas-gagne-la-moitie-de-mes-titres/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -496,6 +483,10 @@
     }
   ],
   "upcoming": [
+    {
+      "when": "1.1.2027",
+      "what": "שינוי בדירוג העולמי (FIP): מעכשיו סופרים לכל שחקן את 21 התוצאות הטובות, במקום 22"
+    },
     {
       "when": "5–10.1.2027",
       "what": "FIP Gold פונטה דל אסטה, אורוגוואי – הטורניר הראשון של 2027, פרסים: 50,000 יורו. לפי המארגנים ישחקו גם רוביני/אגירה"
