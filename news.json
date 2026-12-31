@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:32:15Z",
+  "updatedAt": "2026-12-31T20:32:10Z",
   "live": {},
   "items": [
     {
@@ -370,6 +370,18 @@
         "lang": "ספרדית"
       },
       "gender": "men"
+    },
+    {
+      "id": "opinion-padeladdict-bela-four-talents-2026-12-30",
+      "publishedAt": "2026-12-30T10:04:09Z",
+      "category": "opinion",
+      "title": "👨 💎 בלאסטגין בוחר: 4 הכישרונות הצעירים של הפאדל",
+      "summary": "פרננדו בלאסטגין אמר בתוכנית MARCA X3 שהעתיד של הפאדל מובטח. הוא בחר 4 שמות: קורו קבסה, מריאנו גונסלס, דויד גאלה וחואני דה פסקואל. Padel Addict מוסיף עובדות: קבסה זכה בטורניר חיחון P2 ב-2025 בגיל 17, והוא האלוף הצעיר ביותר בפרמייר פאדל. גונסלס הוא השחקן הראשון מפרגוואי שנכנס ל-100 הטובים בעולם. דה פסקואל הגיע בנובמבר לחצי הגמר בדובאי.",
+      "source": {
+        "name": "Padel Addict (על דברי בלאסטגין ב-MARCA X3)",
+        "url": "https://www.padeladdict.com/promesas-premier-padel-bela/",
+        "lang": "ספרדית"
+      }
     },
     {
       "id": "opinion-padelmagazine-tapia-retro-2026-12-30",
