@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-31T03:33:51Z",
+  "updatedAt": "2026-12-31T07:33:06Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-physical-training-2026-12-31",
+      "publishedAt": "2026-12-31T07:31:00Z",
+      "category": "opinion",
+      "title": "💪 Padel Magazine: בפאדל של היום חייבים גם כושר",
+      "summary": "44 מכות בדקה: זה הקצב שנמדד במשחקי גברים מקצועיים ב-2021. ב-2011 הקצב היה 40 בערך. העיתונאי אנטואן טריקולה כותב שלכן צריך כוח, מהירות וגם בלימה טובה. הטיפים שלו: לא לעשות אימון כוח כבד כשיש הרבה משחקים צפופים. להתאים את האימון לכל שחקן. לשלב אימון כוח עם מכות על המגרש. הוא מוסיף: לפעמים מגיעים מאוחר לכדור בגלל מיקום לא טוב, ולא רק בגלל רגליים איטיות.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/musculation-explosivite-vitesse-pourquoi-le-padel-moderne-exige-une-preparation-physique-complete/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-chingotto-family-car-2026-12-31",
+      "publishedAt": "2026-12-31T07:10:00Z",
+      "category": "opinion",
+      "title": "👨 🚗 צ'ינגוטו: ישנו במכונית לפני הטורניר",
+      "summary": "פדריקו צ'ינגוטו עדיין זוכר את מספר הרישוי של המכונית הישנה של המשפחה, פיאט דונה. הטורניר שילם על מלון רק מהסיבוב הראשון. לכן צ'ינגוטו, אמא שלו ובן הדוד שלו ישנו הרבה פעמים במכונית בלילה שלפני. סבתא שלו מכרה תרנגולות כדי לעזור לשלם על הטורנירים. הוא סיפר את זה בפודקאסט של Bullpadel, לפי Padel Magazine. להורים שלו הוא אומר: תודה שהאמנתם בי.",
+      "source": {
+        "name": "Padel Magazine (על הפודקאסט של Bullpadel)",
+        "url": "https://padelmagazine.fr/ce-soir-on-dort-dans-lafi-la-fiat-duna-des-debuts-de-fede-chingotto/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-tolito-aguirre-2026-12-31",
+      "publishedAt": "2026-12-31T06:59:00Z",
+      "category": "world",
+      "title": "👨 📉 טוליטו אגירה: ירד 30 ק\"ג, ועכשיו מתחיל מחדש",
+      "summary": "טוליטו אגירה מארגנטינה, בן 29, סיפר ל-el4Set ביולי שהוא ירד 30 ק\"ג מאז שהגיע לפרמייר פאדל. ב-2025 הוא קפץ ממקום 161 למקום 19 בעולם. ב-2026 הוא ירד למקום 41. בפרמייר פאדל הוא ניצח השנה ב-15 מתוך 37 משחקים. בסבב FIP היה לו טוב יותר: 26 ניצחונות ב-32 משחקים ו-2 תארים. מה הלאה: ב-2027 הוא ישחק עם חואני רוביני, שחקן שמאלי.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/tolito-aguirre-30-kilos-en-moins-depuis-son-arrivee-sur-premier-padel-qua-change-sa-transformation-physique/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelnewsupdates-ginobili-buenos-aires-2026-12-31",
+      "publishedAt": "2026-12-31T05:07:08Z",
+      "category": "opinion",
+      "title": "🏀 ג'ינובילי בפאדל: מה באמת ישתנה בבואנוס איירס?",
+      "summary": "כוכב הכדורסל לשעבר מאנו ג'ינובילי ואיש העסקים גסטון רמי הם היזמים החדשים של טורניר בואנוס איירס P1. מרטין חאייטה, לשעבר מקום 10 בעולם בטניס, יפיק את הטורניר. לדעת האתר Padel News Updates, המקום והתאריכים לא משתנים, והחידוש הוא מי מנהל. האתר כותב: רק במאי נדע אם הטורניר באמת טוב יותר. מה הלאה: הטורניר יהיה ב-10–16.5.2027 בפארק רוקה.",
+      "source": {
+        "name": "Padel News Updates",
+        "url": "https://padelnewsupdates.com/news/why-manu-ginobili-s-takeover-of-the",
+        "lang": "אנגלית"
+      }
+    },
     {
       "id": "world-rionegro-messi-padel-funes-2026-12-30",
       "publishedAt": "2026-12-31T02:36:58Z",
@@ -265,18 +313,6 @@
       }
     },
     {
-      "id": "world-padelspain-andalusia-calendar-2027-2026-12-30",
-      "publishedAt": "2026-12-30T06:00:49Z",
-      "category": "world",
-      "title": "📅 155 תחרויות בשנה אחת: לוח הפאדל של אנדלוסיה",
-      "summary": "התאחדות הפאדל של אנדלוסיה, בדרום ספרד, פרסמה את לוח התחרויות ל-2027. יש בו 155 תחרויות ב-39 סופי שבוע. במחוז מלגה יהיו הכי הרבה: 33. החידוש הגדול הוא סבב לחובבים בשם CAPA, עם 30 תחרויות לבוגרים ולוותיקים. מה הלאה: העונה נפתחת ב-15.1.2027.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/837166/la-federacion-andaluza-de-padel-presenta-su-calendario-2027-con-155-pruebas-en-sus-ocho-provincias/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelnewsupdates-coello-stop-2026-12-30",
       "publishedAt": "2026-12-30T05:07:11Z",
       "category": "opinion",
@@ -465,30 +501,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-play-but-improve-2026-12-29",
-      "publishedAt": "2026-12-29T07:04:00Z",
-      "category": "opinion",
-      "title": "🎯 Padel Magazine: משחקים הרבה, אבל לא משתפרים? יש סיבה",
-      "summary": "אנטואן טריקולה מאתר Padel Magazine כותב: לשחק הרבה משחקים זה לא מספיק כדי להשתפר. במשחק רוצים לנצח בנקודה, ולכן חוזרים לתנועה הישנה והמוכרת. גם לשחקן המקצועי אדו אלונסו יש מכה קשה: בק-הנד ישר. הטיפ של הכותב: להקדיש 20–30 דקות לאימון של מכה אחת. אחר כך לתרגל אותה במצבים שדומים למשחק.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/vous-jouez-souvent-au-padel-mais-progressez-vous-vraiment/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelnewsupdates-women-without-triay-brea-2026-12-29",
-      "publishedAt": "2026-12-29T05:10:03Z",
-      "category": "opinion",
-      "title": "👩 ❓ טריאי וברעה פצועות: מי תוביל את פאדל הנשים?",
-      "summary": "ג'מה טריאי ודלפי ברעה, מספר 1 בעולם, עברו ניתוחים. עוד לא ידוע מתי הן יחזרו לשחק. לדעת האתר Padel News Updates, בתחילת 2027 זוגות אחרים כנראה יזכו בתארים. לפי האתר, לקלאודיה פרננדס ולמרטינה קלבו יש יתרון: הן ממשיכות לשחק יחד, וזוגות חזקים אחרים נפרדו. מה הלאה: הטורניר הראשון של פרמייר פאדל הוא באבו דאבי, 15–21.2.2027.",
-      "source": {
-        "name": "Padel News Updates",
-        "url": "https://padelnewsupdates.com/news/who-leads-women-s-padel-while-gemma",
-        "lang": "אנגלית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -525,7 +537,7 @@
   ],
   "upcoming": [
     {
-      "when": "4–10.1.2027",
+      "when": "5–10.1.2027",
       "what": "FIP Gold פונטה דל אסטה, אורוגוואי – הטורניר הראשון של 2027, פרסים: 50,000 יורו. לפי המארגנים ישחקו גם רוביני/אגירה"
     },
     {
@@ -614,7 +626,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-30T22:33:00Z",
+    "checkedAt": "2026-12-31T07:33:06Z",
     "men": [
       {
         "rank": 1,
