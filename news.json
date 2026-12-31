@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-31T07:33:06Z",
+  "updatedAt": "2026-12-31T09:32:08Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padeladdict-10-questions-2027-2026-12-31",
+      "publishedAt": "2026-12-31T09:00:17Z",
+      "category": "opinion",
+      "title": "👨👩 ❓ Padel Addict: 10 שאלות גדולות לפאדל ב-2027",
+      "summary": "האם מישהו יעצור את טאפיה וקואייו? הם זכו ב-14 תארים ב-2026. זאת השאלה הראשונה של העיתונאית אדריאנה דיאס פרס. היא שואלת גם אם לברון ואוגסבורגר יהיו יציבים יותר, אחרי הזכייה שלהם בגמר העונה בברצלונה. אצל הנשים: האם ביאה גונסלס תגיע סוף סוף למקום 1? ואיך יחזרו ברעה וטריאי? ברעה עברה ניתוח בקרסול, וטריאי קרעה את גיד אכילס.",
+      "source": {
+        "name": "Padel Addict (אדריאנה דיאס פרס)",
+        "url": "https://www.padeladdict.com/preguntas-premier-padel-2027/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelspain-sanz-leaves-dropshot-2026-12-31",
+      "publishedAt": "2026-12-31T08:30:27Z",
+      "category": "world",
+      "title": "👨 🔄 ז'ון סאנס עוזב את Drop Shot לפני סוף החוזה",
+      "summary": "ז'ון סאנס, מקום 9 בעולם, נפרד מחברת המחבטים Drop Shot. הוא הודיע על זה ברשתות החברתיות. החוזה התחיל בפברואר 2024 והיה אמור להימשך 4 עונות, אבל הוא נגמר אחרי 3. סאנס עוד לא אמר מה תהיה החברה החדשה שלו. מה הלאה: ב-2027 הוא ממשיך לשחק עם פרנקו סטופאצ'וק.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/837182/jon-sanz-pone-fin-a-su-etapa-en-drop-shot-tras-tres-temporadas/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-uruguay-fip-gold-2026-12-31",
+      "publishedAt": "2026-12-31T08:08:00Z",
+      "category": "world",
+      "title": "🇺🇾 אורוגוואי הקימה את הפאדל העולמי, ועכשיו רוצה לחזור",
+      "summary": "אורוגוואי, ספרד וארגנטינה הקימו יחד את ההתאחדות הבינלאומית (FIP) ב-1991. אבל ב-2026 אורוגוואי לא העפילה למונדיאל, לא בגברים ולא בנשים. עכשיו היא מארחת את FIP Gold פונטה דל אסטה, ב-5–10.1.2027. הפרסים: 50,000 יורו, והזוג המנצח יקבל 6,250 יורו. מרבע הגמר המשחקים יהיו במגרש בחוף פלאייה בראבה.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/luruguay-le-troisieme-pays-fondateur-de-la-fip-qui-veut-retrouver-sa-place-dans-le-padel-mondial/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-jensen-icardo-split-2026-12-31",
+      "publishedAt": "2026-12-31T08:00:45Z",
+      "category": "world",
+      "title": "👩 💔 קלאודיה ינסן ותמרה איקרדו נפרדות",
+      "summary": "קלאודיה ינסן ותמרה איקרדו לא ישחקו יחד ב-2027. ינסן אישרה את זה ברשתות החברתיות והודתה לאיקרדו ולמאמן מקסי גבריאל. הן שיחקו יחד רק עונה אחת, וזכו בתואר בבורדו P2. מה הלאה: לפי PadelSpain, איקרדו אולי תשחק עם מרתה אורטגה, וינסן אולי עם סופיה אראוז'ו. זה עוד לא רשמי.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/padel-profesional/837178/claudia-jensen-y-tamara-icardo-ponen-fin-a-su-union-tras-conquistar-un-titulo-y-desafiar-a-las-mejores-parejas-del-circuito/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-physical-training-2026-12-31",
       "publishedAt": "2026-12-31T07:31:00Z",
@@ -202,42 +250,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-bandol-title-defense-2026-12-30",
-      "publishedAt": "2026-12-30T09:20:00Z",
-      "category": "world",
-      "title": "👩 🇫🇷 3 שחקניות מהטופ 50 בקבוצה אחת בצרפת",
-      "summary": "המועדון בנדול רוצה לזכות שוב באליפות צרפת לקבוצות נשים. בקבוצה 7 שחקניות. שלוש מהן בין 50 הראשונות בעולם: נוריה רודריגס, קרולינה אורסי ולאה גודאלייה. מה הלאה: האליפות תהיה ב-30–31.1.2027 בעיר טרואה.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/godallier-touly-mansart-orsi-bandol-sort-lartillerie-lourde-pour-conserver-son-titre-de-champion-de-france/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "calendar-padelstar-hexagon-madrid-2027-2026-12-30",
-      "publishedAt": "2026-12-30T09:02:20Z",
-      "category": "calendar",
-      "title": "📅 גביע ההקסגון במדריד: אלה שעות הפתיחה",
-      "summary": "8 קבוצות ישחקו בגביע ההקסגון במדריד, 21–24.1.2027. ביום חמישי, שישי ושבת מתחילים ב-15:00 שעון ישראל. ביום ראשון מתחילים ב-11:00 שעון ישראל. המקום: קאחה מאחיקה. קואייו וטאפיה שייכים לקבוצת Dalma. מה הלאה: סדר המשחקים וההרכבים עוד לא פורסמו.",
-      "source": {
-        "name": "Padel Star",
-        "url": "https://padelstar.es/hexagon-cup/hexagon-cup-madrid-2027-entradas-horarios/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelspain-diagonal-leaves-x7-2026-12-30",
-      "publishedAt": "2026-12-30T09:00:00Z",
-      "category": "world",
-      "title": "🏠 האקדמיה של לברון ואוגסבורגר עוברת בית",
-      "summary": "האקדמיה Diagonal Padel Academy עוזבת את המועדון X7 Padel לפני השנה החדשה. באקדמיה מתאמנים חואן לברון, לאו אוגסבורגר ושחקנים נוספים. האקדמיה גדלה, ואולי יהיה לה מועדון משלה. המקום החדש עוד לא פורסם.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/837161/diagonal-padel-academy-cambia-de-casa-por-navidad/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padeladdict-10-moments-2026-12-30",
       "publishedAt": "2026-12-30T08:42:36Z",
       "category": "opinion",
@@ -247,30 +259,6 @@
       "source": {
         "name": "Padel Addict – Adriana Díaz Pérez",
         "url": "https://www.padeladdict.com/10-momentos-marcaron-padel-2026/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-balearic-impuls-2026-12-30",
-      "publishedAt": "2026-12-30T08:36:00Z",
-      "category": "world",
-      "title": "🌱 אימונים בחינם ל-16 צעירים באיים הבלאריים",
-      "summary": "התאחדות הפאדל של האיים הבלאריים בספרד פותחת תוכנית לשחקנים צעירים. יש 16 מקומות: 8 בנים ו-8 בנות. הם יקבלו 3 שעות אימון נוספות בשבוע, בלי תשלום. הצעירים ממשיכים להתאמן גם במועדון שלהם. מה הלאה: האימונים מתחילים ב-11.1.2027.",
-      "source": {
-        "name": "Padel Magazine – Antoine Tricolet",
-        "url": "https://padelmagazine.fr/former-les-espoirs-sans-les-retirer-de-leur-club-le-pari-des-baleares/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-guerrero-leaves-m3-2026-12-30",
-      "publishedAt": "2026-12-30T08:00:46Z",
-      "category": "world",
-      "title": "👨 🔄 פראן גררו עוזב את האקדמיה אחרי 4 שנים",
-      "summary": "פראן גררו, מקום 12 בעולם, עוזב את M3 Padel Academy. הוא התאמן שם 4 עונות. הוא הודה לצוות, ובמיוחד למאמן חורחה דה בניטו. מה הלאה: לפי Padel Spain, ב-2027 יהיה לו גם שותף חדש, קוקי נייטו.",
-      "source": {
-        "name": "Padel Spain",
-        "url": "https://www.padelspain.net/padel-profesional/837170/fran-guerrero-pone-fin-a-su-etapa-de-cuatro-anos-en-m3-padel-academy/",
         "lang": "ספרדית"
       }
     },
@@ -476,31 +464,6 @@
       }
     },
     {
-      "id": "opinion-padelhoy-chingotto-pizzas-2026-12-29",
-      "publishedAt": "2026-12-29T09:22:14Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🍕 צ'ינגוטו: המשפחה מכרה פיצות כדי שאשחק",
-      "summary": "פדריקו צ'ינגוטו, מקום 3 בעולם, סיפר בפודקאסט של Bullpadel על הדרך הקשה שלו. המשפחה שלו מכרה פיצות וערכה הגרלות כדי לשלם על הנסיעות לטורנירים. לפעמים הוא ישן במכונית או בתחנת דלק. בעיר שלו היו אנשים שלא האמינו בו בגלל הגובה שלו. הוא אמר שהביקורת נתנה לו כוח, לפי Padel Hoy. לפי Padel Magazine Italia, הוא גם אמר מי הטובים היום: טאפיה, קואייו וגלאן, וקרוב אחריהם לברון ונבארו.",
-      "source": {
-        "name": "Padel Hoy (על הפודקאסט של Bullpadel)",
-        "url": "https://padelhoy.es/noticias/chingotto-recuerda-dudas-supero-llegar-elite-padel/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-coello-mvp-2026-12-29",
-      "publishedAt": "2026-12-29T08:00:00Z",
-      "category": "opinion",
-      "title": "👨 🏅 Padel Magazine: קואייו, ולא טאפיה, הוא שחקן השנה",
-      "summary": "קואייו וטאפיה סיימו את 2026 עם אותם מספרים: 14 תארים ו-19,720 נקודות. מי היה טוב יותר? מאסאו זרהאט, מגיש התוכנית L'After Padel, בוחר בקואייו. לדעתו קואייו היה המנהיג, ועזר לטאפיה ברגעים קשים. הכתבה מוסיפה: קואייו זכה השנה גם באליפות העולם עם ספרד. מצד שני, הטכניקה וההגנה של טאפיה נותנות לקואייו מקום להתקיף.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/arturo-coello-veritable-mvp-de-la-saison-2026-devant-agustin-tapia/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -626,7 +589,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-31T07:33:06Z",
+    "checkedAt": "2026-12-31T09:32:08Z",
     "men": [
       {
         "rank": 1,
