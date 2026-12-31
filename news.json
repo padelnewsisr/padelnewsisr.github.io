@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T16:32:28Z",
+  "updatedAt": "2026-12-31T18:32:15Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-triay-retro-2026-12-31",
+      "publishedAt": "2026-12-31T17:32:36Z",
+      "category": "opinion",
+      "title": "👩 👑 Padel Magazine: טריאי מקום 1 בפעם החמישית, ואז נפצעה",
+      "summary": "ג'מה טריאי סיימה את 2026 במקום 1 בעולם. זאת הפעם החמישית שלה. העיתונאי אנטואן טריקולה מסכם: היא זכתה ב-7 תארים השנה, ויש לה 59 תארים בקריירה. לפי הניתוח שלו, הנקודות מטורנירי המייג'ור שמרו לה על המקום הראשון. הסוף היה עצוב: בגמר העונה בברצלונה היא קרעה את גיד אכילס, ועברה ניתוח ב-16 בדצמבר. עוד לא ברור מתי היא תחזור לשחק.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/retro-2026-n1-gemma-triay-cinq-saisons-au-sommet-59-titres-et-une-fin-dannee-cruelle/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padeladdict-araujo-jensen-ortega-icardo-2026-12-31",
+      "publishedAt": "2026-12-31T16:24:48Z",
+      "category": "opinion",
+      "title": "👩 🔄 Padel Addict: שני זוגות אולי יחליפו שותפות ב-2027",
+      "summary": "ארבע שחקניות, ואולי החלפה כפולה. העיתונאית אדריאנה דיאס פרס כותבת על שני זוגות אפשריים: סופיה אראוז'ו עם קלאודיה ינסן, ומרתה אורטגה עם תמרה איקרדו. זה עוד לא רשמי. רק הפרידה של ינסן ואיקרדו אושרה. השותפות האלה כבר מכירות: אורטגה ואיקרדו הגיעו יחד לגמר המייג'ור בפריז ב-2025. אראוז'ו וינסן שיחקו יחד באותה קבוצה בהקסגון קאפ 2026.",
+      "source": {
+        "name": "Padel Addict (אדריאנה דיאס פרס)",
+        "url": "https://www.padeladdict.com/nuevas-parejas-araujo-jensen-ortega-icardo/",
+        "lang": "ספרדית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-mitjana-move-defender-2026-12-31",
       "publishedAt": "2026-12-31T16:05:00Z",
@@ -259,18 +283,6 @@
       }
     },
     {
-      "id": "world-elneverazo-fip-beyond-2027-2026-12-30",
-      "publishedAt": "2026-12-30T17:37:18Z",
-      "category": "world",
-      "title": "🌍 לחובבים ולוותיקים: 2 טורנירים בינלאומיים בלי דמי מנוי",
-      "summary": "FIP Beyond הוא סבב עולמי לשחקנים חובבים, ותיקים ומקצוענים לשעבר, מגיל 18 ועד 60 ומעלה. ב-2027 כל שחקן יוכל לשחק ב-2 טורנירים לפני שישלם את דמי המנוי השנתיים. בלוח יש כבר 28 טורנירים, לעומת 12 ב-2026. בטורנירים הגדולים (B1) חצאי הגמר והגמרים ישודרו בשידור חי ביוטיוב של FIP. מה הלאה: הטורניר הראשון יהיה בשארם א-שייח', מצרים, ב-28–30.1.2027.",
-      "source": {
-        "name": "El Neverazo",
-        "url": "https://www.elneverazo.com/fip-beyond-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-brea-retro-2026-12-30",
       "publishedAt": "2026-12-30T17:27:26Z",
       "category": "opinion",
@@ -446,18 +458,6 @@
         "name": "Padel Magazine (על פודקאסט Bullpadel)",
         "url": "https://padelmagazine.fr/chingotto-avec-20-cm-de-plus-je-naurais-peut-etre-meme-pas-gagne-la-moitie-de-mes-titres/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-marca-bela-four-prospects-2026-12-29",
-      "publishedAt": "2026-12-29T16:49:15Z",
-      "category": "opinion",
-      "title": "👨 💎 בלסטגין בוחר: 4 הצעירים שיכולים להגיע לצמרת",
-      "summary": "פרננדו בלסטגין דיבר בתוכנית MARCA X3 על העתיד של הפאדל. הוא הזכיר 4 שחקנים: קורו קבסה (בן 19, מקום 51 בעולם), מריאנו גונסלס מפרגוואי (בן 19, מקום 49), דויד גאלה (בן 20, מקום 34) וחואני דה פסקואל (בן 22, מקום 35). על גאלה הוא אמר שהוא שחקן שלם ויציב. לדעת העיתון Marca, גאלה הוא הדומה ביותר לבלסטגין בסגנון המשחק. עוד פרט: קואייו הוא בן הזוג של אחותו של קבסה.",
-      "source": {
-        "name": "Marca (על דברי בלסטגין ב-MARCA X3)",
-        "url": "https://www.marca.com/padel/2026/12/29/asi-son-cuatro-promesas-senala-bela-futuro-padel.html",
-        "lang": "ספרדית"
       }
     },
     {
