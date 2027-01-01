@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2027-01-01T14:32:10Z",
+  "updatedAt": "2027-01-01T16:32:15Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-p500-entry-limit-2027-01-01",
+      "publishedAt": "2027-01-01T16:18:00Z",
+      "category": "world",
+      "title": "🇫🇷 📏 צרפת: בלי דירוג מתאים, אין כניסה ל-P500",
+      "summary": "מ-1 בפברואר 2027 יש בצרפת תנאי חדש לטורנירי P500. גבר צריך להיות ב-8,000 הראשונים בדירוג הצרפתי, ואישה ב-3,000 הראשונות. בודקים כל שחקן לבד, ושותף חזק לא עוזר. דוגמה: זוג ממקום 500 וממקום 8,001 לא יכול להיכנס. זוג ממקום 4,500 וממקום 4,600 יכול, אם יש מקום.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/p500-en-2027-quel-classement-minimum-pour-sinscrire/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-eiffel-courts-2027-01-01",
+      "publishedAt": "2027-01-01T15:42:00Z",
+      "category": "world",
+      "title": "🗼 פאדל מול מגדל אייפל: המגרשים צפויים להישאר",
+      "summary": "בפריז יש 3 מגרשי פאדל מול מגדל אייפל. האישור שלהם היה עד 31 בדצמבר 2026. מועצת העיר אישרה הסכם חדש עם המפעילה Sportfield, החל מ-1 בינואר 2027. בערך 30% מהשעות יהיו בחינם לבתי ספר, לעמותות ולתוכניות של העירייה. מה הלאה: העירייה מתכננת עבודות באזור מינואר 2029, והתאריך עוד יכול להשתנות.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/les-trois-pistes-de-padel-face-a-la-tour-eiffel-devraient-rester-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-chingotto-confidences-2027-01-01",
+      "publishedAt": "2027-01-01T15:29:00Z",
+      "category": "opinion",
+      "title": "👨 🐉 צ'ינגוטו: גלאן הוא כמו גוקו מ\"דרגון בול\"",
+      "summary": "פדריקו צ'ינגוטו דיבר בפודקאסט של Bullpadel, לפי Padel Magazine. הוא משווה את השותף שלו, אלחנדרו גלאן, לגוקו, בגלל הכוח והתיאבון. הוא סיפר גם על פציעה מ-2020: כדור פגע לו בעין ימין, והוא וחואן טז'ו פרשו מהמשחק. על המגרש הוא אומר שזה הבית שלו. הוא רוצה שיזכרו איך התייחס לאנשים, ולא את התארים.",
+      "source": {
+        "name": "Padel Magazine (על הפודקאסט של Bullpadel)",
+        "url": "https://padelmagazine.fr/sept-heures-de-cartes-avec-paquito-deux-frayeurs-avec-tello-les-confidences-de-fede-chingotto/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fft-paid-partners-p500-2027-01-01",
       "publishedAt": "2027-01-01T14:07:00Z",
@@ -357,44 +393,6 @@
       "source": {
         "name": "Padel Magazine – Antoine Tricolet",
         "url": "https://padelmagazine.fr/retro-2026-n2-delfi-brea-82-matchs-dans-la-douleur-et-une-place-de-numero-une-conservee-avec-triay/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazineit-three-volleys-2026-12-30",
-      "publishedAt": "2026-12-30T16:30:17Z",
-      "category": "opinion",
-      "title": "🎯 המאמן חוסה קסטיו: 3 סוגי וולה, ומתי לבחור כל אחד",
-      "summary": "לא כל וולה (מכה באוויר ליד הרשת) צריכה לסיים את הנקודה. כך מסביר המאמן הספרדי חוסה קסטיו בסרטון באינסטגרם, לפי Padel Magazine איטליה. וולה 1, שליטה: מזיזים את היריבים ושומרים על הרשת. וולה 2, לחץ: מכוונים לרגליים של היריבים או לזוויות. וולה 3, סיום: כשמגיע כדור גבוה, מכים בכוח ובדיוק.",
-      "source": {
-        "name": "Padel Magazine איטליה (על סרטון של חוסה קסטיו באינסטגרם)",
-        "url": "https://padelmagazine.it/news/le-3-principali-varianti-della-volee-come-e-quando-utilizzarle/",
-        "lang": "איטלקית"
-      }
-    },
-    {
-      "id": "opinion-padelhoy-goni-world-title-yanguas-2026-12-30",
-      "publishedAt": "2026-12-30T16:21:56Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🏆 איימר גוני: טעיתי 3 פעמים בגמר, ואז זכינו במונדיאל",
-      "summary": "איימר גוני זכה בגביע העולם עם ספרד בפעם הראשונה שזומן לטורניר. בריאיון הוא סיפר שעשה 3 טעויות ברגע חשוב בגמר מול ארגנטינה, וספרד הפסידה במערכה הראשונה. אחר כך הוא ולברון חזרו וניצחו. לדבריו, המשפחה, הפסיכולוג והמאמנים עזרו לו להתרכז. את השנה הוא סיים במקום 26, והוא חושב שהעונה שלו הייתה שווה יותר. מה הלאה: ב-2027 הוא ישחק עם מייק ינגואס ויעזוב את האקדמיה של גוסטבו פראטו.",
-      "source": {
-        "name": "Padel Hoy",
-        "url": "https://padelhoy.es/torneos/aimar-goni-cierra-ano-historico-anuncia-union-mike-yanguas/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-solo-best-player-2026-12-30",
-      "publishedAt": "2026-12-30T15:25:57Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🤔 Padel Magazine: מי שמנצח לבד הוא לא בהכרח הטוב בעולם",
-      "summary": "6 כוכבים ישחקו אחד על אחד ב-Red Bull Padel Cross במדריד, וביניהם גלאן, לברון ואוגסבורגר. לדעת העיתונאי אנטואן טריקולה, המנצח יהיה הטוב ביותר רק בשיטה הזאת. הוא מסביר: פאדל הוא משחק של זוגות, ושחקן גדול גם עוזר לשותף להיות טוב יותר. במשחק יחידים אולי הכוח יהיה פחות חשוב, והתנועה וההגנה יהיו חשובות יותר. מה הלאה: האירוע ב-13.2.2027, בשידור חי ב-Red Bull TV. החוקים המלאים עוד לא פורסמו.",
-      "source": {
-        "name": "Padel Magazine – Antoine Tricolet",
-        "url": "https://padelmagazine.fr/galan-lebron-augsburger-le-meilleur-joueur-de-padel-est-il-forcement-le-meilleur-en-solo/",
         "lang": "צרפתית"
       }
     },
