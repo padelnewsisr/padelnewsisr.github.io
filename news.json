@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:32:15Z",
+  "updatedAt": "2027-01-01T18:32:10Z",
   "live": {},
   "items": [
     {
@@ -196,6 +196,18 @@
       }
     },
     {
+      "id": "opinion-padelnewsupdates-leal-arce-2027-01-01",
+      "publishedAt": "2027-01-01T06:48:06Z",
+      "category": "opinion",
+      "title": "👨 🤝 חאבי לאל: ארסה היה הבחירה הראשונה שלי",
+      "summary": "חאבי לאל הסביר למה הוא רצה לשחק עם מקסי ארסה ב-2027. הוא אמר את זה בריאיון לעיתון AS, כך מדווח האתר Padel News Updates. לדבריו, ארסה הוא שמאלי פעיל, מכסה הרבה שטח ומכה חזק. שניהם הגיעו ב-2026 לגמר ראשון בפרמייר פאדל, אבל עוד לא זכו בתואר. בזמן הריאיון הם עוד לא התאמנו יחד.",
+      "source": {
+        "name": "Padel News Updates",
+        "url": "https://padelnewsupdates.com/news/leal-explains-arce-first-choice-2027",
+        "lang": "אנגלית"
+      }
+    },
+    {
       "id": "opinion-padelmagazine-triay-retro-2026-12-31",
       "publishedAt": "2026-12-31T17:32:36Z",
       "category": "opinion",
@@ -359,6 +371,30 @@
       }
     },
     {
+      "id": "opinion-padelnewsupdates-belasteguin-four-young-2026-12-31",
+      "publishedAt": "2026-12-31T06:47:13Z",
+      "category": "opinion",
+      "title": "👨 👀 בלסטגין בוחר: 4 צעירים שכדאי להכיר",
+      "summary": "פרננדו בלסטגין נתן 4 שמות לעתיד בתוכנית MARCA X3, כך מדווח האתר Padel News Updates. השמות: קורו קבסה (19), מריאנו גונסלס (19), דויד גאלה (20) וחואני דה פסקואל (22). קבסה הוא הגבר הצעיר ביותר שזכה בתואר בפרמייר פאדל. גאלה זכה ב-4 תארים בסבב FIP ב-2026. לדעת בלסטגין, עתיד הפאדל מובטח.",
+      "source": {
+        "name": "Padel News Updates",
+        "url": "https://padelnewsupdates.com/news/belasteguin-names-four-young-players",
+        "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "opinion-padelnewsupdates-coello-broken-hand-2026-12-31",
+      "publishedAt": "2026-12-31T06:45:27Z",
+      "category": "opinion",
+      "title": "👨 😱 קואייו: שיחקתי עם יד שבורה",
+      "summary": "ארטורו קואייו סיפר שהוא שיחק חלק מעונת 2026 עם שבר ביד. הוא אמר את זה בסרטון בערוץ היוטיוב שלו, כך מדווח האתר Padel News Updates. הוא שקל ניתוח, אבל ניתוח היה מסיים לו את העונה. לכן הוא המשיך לשחק. הוא וטאפיה סיימו את השנה עם 14 תארים.",
+      "source": {
+        "name": "Padel News Updates",
+        "url": "https://padelnewsupdates.com/news/coello-broken-hand-2026-season",
+        "lang": "אנגלית"
+      }
+    },
+    {
       "id": "opinion-padelnewsupdates-ginobili-buenos-aires-2026-12-31",
       "publishedAt": "2026-12-31T05:07:08Z",
       "category": "opinion",
@@ -368,32 +404,6 @@
         "name": "Padel News Updates",
         "url": "https://padelnewsupdates.com/news/why-manu-ginobili-s-takeover-of-the",
         "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazineit-tapia-coello-vs-galan-lebron-2026-12-30",
-      "publishedAt": "2026-12-30T18:30:01Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 📊 טאפיה/קואייו או גלאן/לברון: מי שלט יותר?",
-      "summary": "Padel Magazine איטליה משווה בין שני הזוגות הגדולים, לפי נתונים של Padel Intelligence. טאפיה וקואייו ניצחו ב-92% מהמשחקים, וגלאן ולברון ב-84%. טאפיה/קואייו זכו ב-54 תארים מתוך 73 גמרים, וגלאן/לברון ב-33 מתוך 48. לפי הכתבה, הנתונים האלה לטובת טאפיה/קואייו. אבל במשחקים ביניהם היה כמעט שוויון: 5 ניצחונות לטאפיה/קואייו ו-4 לגלאן/לברון.",
-      "source": {
-        "name": "Padel Magazine איטליה",
-        "url": "https://padelmagazine.it/news/tapia-coello-o-galan-lebron-chi-ha-dominato-di-piu-tutti-i-numeri-a-confronto/",
-        "lang": "איטלקית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-brea-retro-2026-12-30",
-      "publishedAt": "2026-12-30T17:27:26Z",
-      "category": "opinion",
-      "gender": "women",
-      "title": "👩 💪 Padel Magazine: ברעה שיחקה 82 משחקים עם כאבים",
-      "summary": "דלפי ברעה סיימה את 2026 בצמרת העולם עם ג'מה טריאי, למרות פציעה בקרסול. כך כותב העיתונאי אנטואן טריקולה בסיכום העונה שלה. היא ניצחה ב-66 מתוך 82 משחקים וזכתה ב-7 תארים. ברעה וטריאי הפסידו 5 גמרים ברצף לביאה גונסלס ופאולה חוסמריה, ואז ניצחו אותן במלאגה ביולי. לדעת טריקולה, הנקודות מטורנירי המייג'ור עזרו להן להישאר ראשונות. אחרי אקפולקו ברעה עברה ניתוח בקרסול ימין.",
-      "source": {
-        "name": "Padel Magazine – Antoine Tricolet",
-        "url": "https://padelmagazine.fr/retro-2026-n2-delfi-brea-82-matchs-dans-la-douleur-et-une-place-de-numero-une-conservee-avec-triay/",
-        "lang": "צרפתית"
       }
     },
     {
