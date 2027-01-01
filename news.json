@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2027-01-01T12:32:16Z",
+  "updatedAt": "2027-01-01T14:32:10Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fft-paid-partners-p500-2027-01-01",
+      "publishedAt": "2027-01-01T14:07:00Z",
+      "category": "world",
+      "title": "🇫🇷 🚫 צרפת: עונש למי שמפרסם שותף בתשלום לטורניר",
+      "summary": "יש שחקנים חזקים בצרפת שמוכרים שירות: הם משחקים איתך בטורניר P500 תמורת כסף. לורן אזנאר, ראש ועדת הפאדל בפדרציה הצרפתית, אומר שהפדרציה רוצה להעניש את מי שמפרסם שירות כזה עם מחירים. הוא עוד לא אמר מה יהיה העונש. לדבריו, מאמן מוסמך שמלווה תלמיד קבוע הוא מקרה אחר. מה הלאה: מפברואר, שחקן שלא עומד בתנאי הכניסה ל-P500 לא יוכל להיכנס בעזרת הדירוג של השותף.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/p500-coaches-la-fft-entend-sanctionner-ceux-qui-en-font-la-promotion/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-lebron-augsburger-rivals-2027-01-01",
+      "publishedAt": "2027-01-01T13:14:39Z",
+      "category": "opinion",
+      "title": "👨 🔥 Padel Magazine שואל: לברון/אוגסבורגר יעצרו את מספר 1?",
+      "summary": "לברון ואוגסבורגר ניצחו את שני הזוגות הטובים בעולם בטורניר סוף השנה בברצלונה. האם הם יהיו היריבים הגדולים של קואייו/טאפיה ב-2027? לפי Padel Magazine, הם צריכים להיות יציבים יותר: ב-2026 הם ניצחו ב-73% מהמשחקים, וקואייו/טאפיה ב-92%. קואייו/טאפיה גם ניצחו ב-9 מתוך 11 המשחקים ביניהם. ז'רמי סקטנה אומר שלברון/אוגסבורגר יכולים לזכות ב-5 או 6 תארים ב-2027, אם יישארו יחד כל העונה.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/lebron-augsburger-peuvent-ils-devenir-les-principaux-rivaux-de-coello-tapia-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fip-beyond-levels-2027-01-01",
       "publishedAt": "2027-01-01T11:55:00Z",
@@ -196,18 +220,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-fft-two-tournaments-same-day-2026-12-31",
-      "publishedAt": "2026-12-31T13:27:00Z",
-      "category": "world",
-      "title": "🇫🇷 צרפת משנה כלל: מותר לשחק 2 טורנירים ביום אחד",
-      "summary": "ב-2027 שחקנים בצרפת יוכלו לשחק בשני טורנירים באותו יום. ביולי איגוד הטניס הצרפתי כתב שזה אסור. בדצמבר הוא ביטל את האיסור. התנאי: הטורנירים לא מתקיימים באותן שעות. לדוגמה: טורניר אחד מ-8:00 עד 13:00, וטורניר שני מ-18:00. חייבים גם לנוח בין משחקים, ו-12 שעות בין משחקים בימים שונים.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/peut-on-jouer-deux-tournois-de-padel-le-meme-jour-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-coello-retro-2026-12-31",
       "publishedAt": "2026-12-31T11:14:00Z",
       "category": "opinion",
@@ -387,18 +399,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-leal-arce-2026-12-30",
-      "publishedAt": "2026-12-30T14:22:45Z",
-      "category": "opinion",
-      "title": "👨 🤝 חאבי לאל מסביר: למה בחרתי במקסי ארסה",
-      "summary": "חאבי לאל, מקום 18 בעולם, ישחק ב-2027 עם מקסי ארסה, מקום 16. לאל אמר בריאיון לעיתון AS, לפי Padel Magazine: ארסה היה הבחירה הראשונה שלי. ארסה הוא שחקן שמאלי, חזק ומכסה הרבה שטח. לכן לאל מקווה להיכנס פחות לצד של השותף. לאל נפרד מפראן גררו, חבר ילדות שלו, ועדיין חולם להיות איתו מספר 1 בעתיד. לאל וארסה הגיעו כל אחד לגמר אחד בפרמייר פאדל, אבל עוד לא זכו בתואר.",
-      "source": {
-        "name": "Padel Magazine – Antoine Tricolet (על ריאיון ב-AS)",
-        "url": "https://padelmagazine.fr/javi-leal-explique-son-choix-de-maxi-arce-il-maidera-a-moins-empieter-sur-lespace-de-mon-partenaire/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -528,7 +528,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2027-01-01T12:32:16Z",
+    "checkedAt": "2027-01-01T14:32:10Z",
     "men": [
       {
         "rank": 1,
