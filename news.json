@@ -1,7 +1,68 @@
 {
-  "updatedAt": "2027-01-01T09:32:35Z",
+  "updatedAt": "2027-01-01T12:32:16Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fip-beyond-levels-2027-01-01",
+      "publishedAt": "2027-01-01T11:55:00Z",
+      "category": "world",
+      "title": "🌍 💶 סבב עולמי לחובבים: עד 18,000 יורו בטורניר אחד",
+      "summary": "גם שחקנים חובבים יכולים לשחק בסבב עולמי עם פרסים ודירוג. שם הסבב הוא FIP Beyond, ויש בו 3 רמות. ברמה B1 הפרסים הם 8,000–18,000 יורו לכל הטורניר, והזוכים מקבלים 300 נקודות. ברמה B2 הפרסים הם 4,800–10,800 יורו, והזוכים מקבלים 150 נקודות. ברמה B3 אין פרס כספי, והזוכים מקבלים 80 נקודות. דמי ההרשמה לשחקן: עד 60 יורו ב-B1, ועד 40 יורו ב-B2 וב-B3.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-beyond-2027-tout-savoir-sur-le-circuit-mondial-amateur-ses-categories-ses-dotations-et-son-classement/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-euro-2027-calendar-2027-01-01",
+      "publishedAt": "2027-01-01T10:52:58Z",
+      "category": "opinion",
+      "title": "📅 ⚠️ Padel Magazine: נבחרת או סבב? הלוח של 2027 צפוף",
+      "summary": "אליפות אירופה תהיה בהולנד ב-7–11.7.2027. יום אחרי הסיום מתחיל טורניר ולנסיה P1. העיתונאי פרנק ביניסטי מזהיר: המוקדמות בוולנסיה יכולות להתחיל עוד לפני סוף האליפות. זאת הערכה שלו, והתאריכים של המוקדמות עוד לא אושרו. לדעתו, שחקני מוקדמות יכולים להפסיד נקודות וכסף אם ישחקו בנבחרת. הוא מבקש מהפדרציה הבינלאומית (FIP) להגן עליהם.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/championnats-deurope-2027-un-calendrier-qui-pourrait-penaliser-les-internationaux-francais/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fip-gold-punta-del-este-pairs-2027-01-01",
+      "publishedAt": "2027-01-01T09:42:06Z",
+      "category": "world",
+      "title": "🇺🇾 🎾 העונה מתחילה: אלה הזוגות בפונטה דל אסטה",
+      "summary": "הטורניר FIP Gold פונטה דל אסטה באורוגוואי יהיה ב-6–10.1, עם פרסים של 50,000 יורו. אצל הגברים, אלכס צ'וסאס ורמירו ולנסואלה ראשונים ברשימת ההרשמה. אחריהם טוליטו אגירה וחואני רוביני, ואגירה ישחק בצד שמאל. אצל הנשים, וירחיניה ריירה וחולייטה בידאהוריה ראשונות ברשימה. מקסים מורה, מקום 1,181 בעולם, הוא הצרפתי היחיד ברשימת הגברים.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-gold-de-punta-del-este-maxime-mora-le-premier-tricolore-a-se-lancer-en-2027-sur-le-fip-tour-tolito-aguirre-a-gauche-avec-rubini/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-jensen-icardo-split-2027-01-01",
+      "publishedAt": "2027-01-01T09:34:40Z",
+      "category": "world",
+      "gender": "women",
+      "title": "👩 💔 ניצחו את מספר 1 בגמר, ועכשיו נפרדות: ינסן ואיקרדו",
+      "summary": "קלאודיה ינסן הודיעה שהיא ותמרה איקרדו לא ימשיכו לשחק יחד. ב-2026 הן זכו בבורדו P2, וזה היה התואר הראשון של איקרדו בפרמייר פאדל. בגמר הן ניצחו את טריאי וברעה. בטורניר סוף העונה בברצלונה הן סיימו במקום השלישי, אחרי ניצחון על אורטגה ואראוז'ו. עכשיו כותבים שאורטגה ואראוז'ו הן אולי השותפות הבאות שלהן. זה עוד לא רשמי.",
+      "matches": [
+        {
+          "winner": "קלאודיה ינסן/תמרה איקרדו (גמר בורדו P2)",
+          "loser": "ג'מה טריאי/דלפי ברעה",
+          "score": "3-6, 6-1, 6-1"
+        },
+        {
+          "winner": "קלאודיה ינסן/תמרה איקרדו (מקום 3, ברצלונה)",
+          "loser": "מרתה אורטגה/סופיה אראוז'ו",
+          "score": "6-3, 6-1"
+        }
+      ],
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/jensen-et-icardo-se-separent-apres-avoir-battu-leurs-possibles-futures-partenaires/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-sanz-nike-2027-01-01",
       "publishedAt": "2027-01-01T09:31:26Z",
@@ -143,18 +204,6 @@
       "source": {
         "name": "Padel Magazine (פרנק ביניסטי)",
         "url": "https://padelmagazine.fr/peut-on-jouer-deux-tournois-de-padel-le-meme-jour-en-2027/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fft-ranking-limits-2026-12-31",
-      "publishedAt": "2026-12-31T12:07:00Z",
-      "category": "world",
-      "title": "🇫🇷 צרפת בודקת: דירוג מינימלי גם בטורנירים לחובבים",
-      "summary": "האם יהיה צריך דירוג טוב כדי להירשם לטורניר קטן? איגוד הטניס הצרפתי, שאחראי גם על הפאדל, בודק את הרעיון. בפברואר 2027 מתחילה הגבלת דירוג בטורנירי P500. עכשיו בודקים אם להרחיב אותה גם ל-P250, ל-P100 ול-P50. לורן אזנאר, ראש ועדת הפאדל באיגוד, אמר שעוד אין החלטה. מה הלאה: האיגוד יבדוק אם המועדונים מצליחים למלא את הטורנירים. מדריך תחרויות חדש צפוי בספטמבר 2027.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי, על התוכנית L'After Padel)",
-        "url": "https://padelmagazine.fr/apres-les-p500-la-fft-envisage-des-restrictions-de-classement-en-p250-p100-et-p50/",
         "lang": "צרפתית"
       }
     },
@@ -350,45 +399,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-galan-retro-2026-12-30",
-      "publishedAt": "2026-12-30T11:53:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 💔 Padel Magazine: גלאן, 7 תארים ופציעה ביד",
-      "summary": "העיתונאי אנטואן טריקולה מסכם את השנה של אלחנדרו גלאן: כישרון גדול, וגם אכזבה. באביב גלאן וצ'ינגוטו ניצחו את קואייו וטאפיה 4 פעמים ברצף. בגמר בפריז הייתה להם נקודת משחק, אבל הם הפסידו. אחר כך גלאן נפצע ביד ימין והחמיץ 4 אירועים, גם את המונדיאל. מה הלאה: ב-4.1 נפתחת האקדמיה החדשה שלו במדריד.",
-      "source": {
-        "name": "Padel Magazine – Antoine Tricolet",
-        "url": "https://padelmagazine.fr/retro-2026-n3-ex-aequo-alejandro-galan-le-genie-et-la-frustration/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-analistaspadel-coello-broken-hand-2026-12-29",
-      "publishedAt": "2026-12-30T10:43:43Z",
-      "category": "opinion",
-      "title": "👨 😱 קואייו מגלה: שיחקתי רוב השנה עם יד שבורה",
-      "summary": "ארתורו קואייו סיפר ב-YouTube שהיה לו שבר ביד בעונת 2026. ניתוח היה מסיים לו את השנה, ולכן הוא ויתר עליו. לפי El Neverazo, הוא שיחק רוב השנה עם סד (תמיכה קשיחה ליד). גם טאפיה נפצע: הוא התקשר לקואייו וסיפר ששבר אצבע ברגל. לדברי קואייו, השבוע ברומא שינה את העונה. הזוג סיים את השנה עם 14 תארים ובמקום 1 בעולם.",
-      "source": {
-        "name": "El Neverazo (על סרטון של קואייו ב-YouTube)",
-        "url": "https://www.elneverazo.com/arturo-coello-lesion-mano-temporada-2026/",
-        "lang": "ספרדית"
-      },
-      "gender": "men"
-    },
-    {
-      "id": "opinion-padelmagazine-tapia-retro-2026-12-30",
-      "publishedAt": "2026-12-30T10:04:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 👑 Padel Magazine: טאפיה למד סבלנות וזכה ב-14 תארים",
-      "summary": "העיתונאי אנטואן טריקולה מסכם את השנה של אגוסטין טאפיה. לדעתו, טאפיה הוא גאון שלמד גם לחכות. באביב הוא וקואייו הפסידו 4 גמרים ברצף לגלאן וצ'ינגוטו. אחר כך הם חזרו לנצח, וסיימו את העונה עם 89 ניצחונות ו-8 הפסדים. לטאפיה יש כבר 67 תארים בקריירה, והוא בן 27.",
-      "source": {
-        "name": "Padel Magazine – Antoine Tricolet",
-        "url": "https://padelmagazine.fr/retro-2026-n1-ex-aequo-agustin-tapia-le-genie-a-aussi-appris-a-patienter/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -518,7 +528,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2027-01-01T09:32:35Z",
+    "checkedAt": "2027-01-01T12:32:16Z",
     "men": [
       {
         "rank": 1,
