@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2027-01-01T03:32:14Z",
+  "updatedAt": "2027-01-01T07:32:56Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fft-tennis-to-padel-top600-2027-01-01",
+      "publishedAt": "2027-01-01T07:15:00Z",
+      "category": "world",
+      "title": "🇫🇷 😮 בלי טורניר פאדל אחד: טניסאי יכול להתחיל במקום 600",
+      "summary": "בצרפת, שחקן טניס חזק מקבל דירוג פאדל עוד לפני הטורניר הראשון שלו. טניסאי מהדרגה הגבוהה ביותר יכול להתחיל במקום 600 בדירוג הצרפתי. טניסאית מאותה דרגה יכולה להתחיל במקום 100. הדירוג תלוי ברמה בטניס, ובכמה שנים עברו מאז. למה זה חשוב: שחקן עם דירוג גבוה לא יכול להירשם לטורנירים הקלים.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/padel-comment-integrer-le-top-600-francais-sans-avoir-dispute-un-seul-tournoi/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-fip-tournaments-france-2027-01-01",
+      "publishedAt": "2027-01-01T07:07:00Z",
+      "category": "world",
+      "title": "🇫🇷 📈 צרפת רוצה 16 טורנירי FIP ב-2027, ו-22 ב-2028",
+      "summary": "צרפת רוצה לארח הרבה יותר טורנירים בינלאומיים. המטרה היא 16 טורנירי FIP ב-2027 ו-22 ב-2028. בתוכנית יש גם טורניר FIP Platinum בליון. כך שחקנים צרפתים יכולים לשחק מול יריבים מהעולם, ולשלם פחות על טיסות ומלונות. אבל עדיין לא קל להיכנס להגרלה.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/de-plus-en-plus-de-tournois-fip-en-france-le-circuit-international-devient-il-plus-accessible/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-racket-adapt-2027-01-01",
+      "publishedAt": "2027-01-01T06:54:00Z",
+      "category": "opinion",
+      "title": "🎾 Padel Magazine: המחבט צריך להתאים לכם, לא רק לסמאש",
+      "summary": "העיתונאי אנטואן טריקולה שואל: מי צריך להתאים את עצמו, השחקן או המחבט? לדעתו, בודקים מחבט בכל המכות: הגנה, לוב, וולה והתקפה. המאמן מאנו מרטין ממליץ לנסות מחבט לפני שקונים, ולבחור לפי נוחות ולא לפי מחיר. צריך כמה אימונים כדי להתרגל למחבט חדש. אם אתם חייבים להתאמץ בכל מכה, כדאי לבדוק עם מאמן: אולי הבעיה היא המחבט, ואולי הטכניקה.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/est-ce-au-joueur-de-sadapter-a-sa-raquette-ou-linverse/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelmagazine-triay-retro-2026-12-31",
       "publishedAt": "2026-12-31T17:32:36Z",
@@ -234,18 +270,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-tolito-aguirre-2026-12-31",
-      "publishedAt": "2026-12-31T06:59:00Z",
-      "category": "world",
-      "title": "👨 📉 טוליטו אגירה: ירד 30 ק\"ג, ועכשיו מתחיל מחדש",
-      "summary": "טוליטו אגירה מארגנטינה, בן 29, סיפר ל-el4Set ביולי שהוא ירד 30 ק\"ג מאז שהגיע לפרמייר פאדל. ב-2025 הוא קפץ ממקום 161 למקום 19 בעולם. ב-2026 הוא ירד למקום 41. בפרמייר פאדל הוא ניצח השנה ב-15 מתוך 37 משחקים. בסבב FIP היה לו טוב יותר: 26 ניצחונות ב-32 משחקים ו-2 תארים. מה הלאה: ב-2027 הוא ישחק עם חואני רוביני, שחקן שמאלי.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/tolito-aguirre-30-kilos-en-moins-depuis-son-arrivee-sur-premier-padel-qua-change-sa-transformation-physique/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelnewsupdates-ginobili-buenos-aires-2026-12-31",
       "publishedAt": "2026-12-31T05:07:08Z",
       "category": "opinion",
@@ -383,56 +407,6 @@
         "name": "Padel Addict – Adriana Díaz Pérez",
         "url": "https://www.padeladdict.com/10-momentos-marcaron-padel-2026/",
         "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-chingotto-galan-call-2026-12-30",
-      "publishedAt": "2026-12-30T07:00:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 📞 צ'ינגוטו לא ענה לגלאן: חשבתי שהוא מזמין לארוחה",
-      "summary": "גלאן התקשר לצ'ינגוטו כדי להציע לו לשחק יחד. צ'ינגוטו היה בדרך לספר ולא ענה. הוא סיפר בפודקאסט של Bullpadel: חשבתי שגלאן רוצה לקבוע ארוחת ערב. אחר כך הוא חזר לגלאן, שמע את ההצעה והסכים מיד. באפריל 2024 הם זכו בבריסל בתואר הראשון שלהם יחד. לדעת צ'ינגוטו, גלאן הוא השחקן הטוב ביותר, בפער גדול.",
-      "source": {
-        "name": "Padel Magazine (על פודקאסט Bullpadel)",
-        "url": "https://padelmagazine.fr/chingotto-a-laisse-sonner-galan-il-pensait-quil-lappelait-pour-diner/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-4padel-women-parity-2026-12-30",
-      "publishedAt": "2026-12-30T07:00:00Z",
-      "category": "opinion",
-      "title": "👩 📈 מייסד רשת 4PADEL: עתיד הפאדל הוא יותר נשים",
-      "summary": "גיום דבלמאס הוא ממייסדי רשת המועדונים 4PADEL. לדעתו, השוק של העתיד תלוי ביותר שוויון בין נשים לגברים. הוא אומר שהיום רוב השחקנים במועדונים הם עדיין גברים, רבים מהם בני 40 בערך. הוא מאמין גם במגרשי יחידים, כי לא צריך למצוא עוד 3 שחקנים. מה הלאה: הרשת מתכננת להגדיל את המועדון בדיסלדורף שבגרמניה ל-21 מגרשים.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/debelmas-dessenis-4padel-le-marche-futur-du-padel-ce-sera-la-parite-hommes-femmes/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-chingotto-best-defender-2026-12-30",
-      "publishedAt": "2026-12-30T06:32:00Z",
-      "category": "opinion",
-      "gender": "men",
-      "title": "👨 🛡️ Padel Magazine: האם צ'ינגוטו הוא המגן הטוב בעולם?",
-      "summary": "רק 0.9%: זה שיעור הטעויות של צ'ינגוטו בהגנה תחת לחץ של היריב. זה הנתון הנמוך ביותר מבין 28 שחקנים שנבדקו בעונת 2026. הוא גם ראשון בנקודות מנצחות במכות ויבורה ובנדחה: 9.9 בממוצע למשחק. לדעת Padel Magazine, הנתונים חזקים, אבל נתון אחד לא מוכיח שהוא המגן הטוב בעולם. הנתונים הם של Padel Intelligence.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/chingotto-est-il-reellement-le-meilleur-defenseur-du-monde-en-2026/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelnewsupdates-coello-stop-2026-12-30",
-      "publishedAt": "2026-12-30T05:07:11Z",
-      "category": "opinion",
-      "title": "👨 💬 קואייו: לא אשחק עוד הרבה שנים",
-      "summary": "ארתורו קואייו, מקום 1 בעולם, לא רואה את עצמו משחק עוד הרבה שנים. הוא לא הודיע על פרישה ולא קבע תאריך. האתר Padel News Updates אסף דברים שלו מריאיונות בנובמבר ובדצמבר. קואייו אומר שמסוכן לחשוב יותר מדי על ניצחון, כמו על הפסד. הוא וטאפיה אף פעם לא רבו ברצינות, והוא רוצה לסיים את הקריירה לצידו.",
-      "source": {
-        "name": "Padel News Updates (על ריאיונות ב-Marca וב-Padel Addict)",
-        "url": "https://padelnewsupdates.com/news/arturo-coello-on-14-titles-tapia-and",
-        "lang": "אנגלית"
       }
     },
     {
