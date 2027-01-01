@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2027-01-01T07:32:56Z",
+  "updatedAt": "2027-01-01T09:32:35Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelmagazine-sanz-nike-2027-01-01",
+      "publishedAt": "2027-01-01T09:31:26Z",
+      "category": "opinion",
+      "title": "👨 🤔 Padel Magazine שואל: ז'ון סאנס בדרך ל-Nike?",
+      "summary": "ז'ון סאנס, מקום 9 בעולם, עזב את Drop Shot שנה לפני סוף החוזה. העיתונאי פרנק ביניסטי שואל: אולי הוא עובר ל-Nike? הסיבה לשאלה: Nike מתחילה למכור מחבטי פאדל ב-2027. לדעתו, שחקן מהעשירייה הראשונה יכול לעזור למחבט חדש. חשוב: זאת רק השערה. אף אחד לא הודיע על חוזה, והמחבט הבא של סאנס עוד לא ידוע.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/jon-sanz-quitte-drop-shot-un-an-avant-le-terme-annonce-de-son-contrat-et-si-cetait-nike/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-p250-points-eighth-2027-01-01",
+      "publishedAt": "2027-01-01T09:09:00Z",
+      "category": "world",
+      "title": "🇫🇷 🎯 אותו מקום 8, אבל פי 45 נקודות",
+      "summary": "בצרפת, מקום 8 בטורניר P250 יכול לתת 3 נקודות, או 135 נקודות. ההבדל הוא מספר הזוגות בטורניר. עם 8 זוגות מקבלים 3 נקודות, ועם 29 זוגות או יותר מקבלים 135. דוגמה: שחקן שמסיים 12 פעמים במקום 8 יכול לצבור 300 נקודות בטורנירים קטנים, או 1,620 בטורנירים גדולים. למה זה חשוב: בדירוג הצרפתי, גם גודל הטורניר משפיע.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/p250-comment-gagner-1-320-points-de-plus-en-terminant-toujours-huitieme/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-players-vs-fans-2027-01-01",
+      "publishedAt": "2027-01-01T08:03:00Z",
+      "category": "world",
+      "title": "👀 850 אלף משחקים פאדל בצרפת. כמה צופים במקצוענים?",
+      "summary": "הרבה אנשים משחקים פאדל, אבל פחות אנשים עוקבים אחרי המקצוענים. מנהל מועדון בצרפת מעריך: רק כ-10% מהשחקנים אצלו עוקבים אחרי הסבב. זאת הערכה שלו, לא נתון ארצי. הנושא נבדק בעבודת סטודנטים באוניברסיטת קאן. מצד שני, הקהל בטורניר הגדול בפריז גדל: כ-25,000 צופים ב-2022, ושיא של 81,000 ב-2026.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/850-000-pratiquants-mais-combien-de-fans-de-premier-padel/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "world-padelmagazine-fft-tennis-to-padel-top600-2027-01-01",
       "publishedAt": "2027-01-01T07:15:00Z",
@@ -190,62 +226,6 @@
       }
     },
     {
-      "id": "world-padelspain-sanz-leaves-dropshot-2026-12-31",
-      "publishedAt": "2026-12-31T08:30:27Z",
-      "category": "world",
-      "title": "👨 🔄 ז'ון סאנס עוזב את Drop Shot לפני סוף החוזה",
-      "summary": "ז'ון סאנס, מקום 9 בעולם, נפרד מחברת המחבטים Drop Shot. הוא הודיע על זה ברשתות החברתיות. החוזה התחיל בפברואר 2024 והיה אמור להימשך 4 עונות, אבל הוא נגמר אחרי 3. סאנס עוד לא אמר מה תהיה החברה החדשה שלו. מה הלאה: ב-2027 הוא ממשיך לשחק עם פרנקו סטופאצ'וק.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/837182/jon-sanz-pone-fin-a-su-etapa-en-drop-shot-tras-tres-temporadas/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-uruguay-fip-gold-2026-12-31",
-      "publishedAt": "2026-12-31T08:08:00Z",
-      "category": "world",
-      "title": "🇺🇾 אורוגוואי הקימה את הפאדל העולמי, ועכשיו רוצה לחזור",
-      "summary": "אורוגוואי, ספרד וארגנטינה הקימו יחד את ההתאחדות הבינלאומית (FIP) ב-1991. אבל ב-2026 אורוגוואי לא העפילה למונדיאל, לא בגברים ולא בנשים. עכשיו היא מארחת את FIP Gold פונטה דל אסטה, ב-5–10.1.2027. הפרסים: 50,000 יורו, והזוג המנצח יקבל 6,250 יורו. מרבע הגמר המשחקים יהיו במגרש בחוף פלאייה בראבה.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/luruguay-le-troisieme-pays-fondateur-de-la-fip-qui-veut-retrouver-sa-place-dans-le-padel-mondial/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelspain-jensen-icardo-split-2026-12-31",
-      "publishedAt": "2026-12-31T08:00:45Z",
-      "category": "world",
-      "title": "👩 💔 קלאודיה ינסן ותמרה איקרדו נפרדות",
-      "summary": "קלאודיה ינסן ותמרה איקרדו לא ישחקו יחד ב-2027. ינסן אישרה את זה ברשתות החברתיות והודתה לאיקרדו ולמאמן מקסי גבריאל. הן שיחקו יחד רק עונה אחת, וזכו בתואר בבורדו P2. מה הלאה: לפי PadelSpain, איקרדו אולי תשחק עם מרתה אורטגה, וינסן אולי עם סופיה אראוז'ו. זה עוד לא רשמי.",
-      "source": {
-        "name": "PadelSpain",
-        "url": "https://www.padelspain.net/padel-profesional/837178/claudia-jensen-y-tamara-icardo-ponen-fin-a-su-union-tras-conquistar-un-titulo-y-desafiar-a-las-mejores-parejas-del-circuito/",
-        "lang": "ספרדית"
-      }
-    },
-    {
-      "id": "world-mundodeportivo-2026-records-2026-12-31",
-      "publishedAt": "2026-12-31T07:55:00Z",
-      "category": "world",
-      "title": "👨👩 🔥 השיאים של 2026: משחק אחד נמשך 4:12 שעות",
-      "summary": "המשחק הארוך בתולדות פרמייר פאדל היה השנה ברומא: 4 שעות ו-12 דקות. ארי סאנצ'ס ואנדראה אוסטרו ניצחו בו את ביאה גונסלס ופאולה חוסמריה, אחרי שהצילו 4 נקודות משחק. עוד שיא: 17,448 צופים בחצי גמר העונה בברצלונה. מרטינה קאלבו זכתה בלונדון בגיל 18 וחודש, והיא הזוכה הצעירה ביותר בתולדות הסבב. לפי דוח FIP, יותר מ-40 מיליון אנשים בעולם משחקים פאדל.",
-      "source": {
-        "name": "Mundo Deportivo",
-        "url": "https://www.mundodeportivo.com/padel/mas-padel/20261231/1004268264/padel-firma-ano-historico-records-han-marcado-temporada-2026.html",
-        "lang": "ספרדית"
-      },
-      "gender": "women",
-      "matches": [
-        {
-          "winner": "ארי סאנצ'ס/אנדראה אוסטרו (חצי גמר רומא)",
-          "loser": "ביאה גונסלס/פאולה חוסמריה",
-          "score": "5-7, 7-6, 7-6"
-        }
-      ]
-    },
-    {
       "id": "opinion-padelmagazine-physical-training-2026-12-31",
       "publishedAt": "2026-12-31T07:31:00Z",
       "category": "opinion",
@@ -266,6 +246,18 @@
       "source": {
         "name": "Padel Magazine (על הפודקאסט של Bullpadel)",
         "url": "https://padelmagazine.fr/ce-soir-on-dort-dans-lafi-la-fiat-duna-des-debuts-de-fede-chingotto/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-tolito-aguirre-2026-12-31",
+      "publishedAt": "2026-12-31T06:59:00Z",
+      "category": "opinion",
+      "title": "👨 💪 טוליטו אגירה: התאמנתי יותר, וזאת רק ההתחלה",
+      "summary": "טוליטו אגירה מארגנטינה שינה את ההכנה שלו לגמרי. הוא סיפר ל-el4Set ביולי שירד 30 ק\"ג מאז שהגיע לפרמייר פאדל. היום הוא מתאמן יותר ולומד את היריבים. אבל לדעת העיתונאי פרנק ביניסטי, 2026 הייתה צעד אחורה: אגירה ירד ממקום 19 בעולם למקום 41. מה הלאה: ב-2027 הוא ישחק עם חואני רוביני הצעיר.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/tolito-aguirre-30-kilos-en-moins-depuis-son-arrivee-sur-premier-padel-qua-change-sa-transformation-physique/",
         "lang": "צרפתית"
       }
     },
@@ -394,19 +386,6 @@
         "name": "Padel Magazine – Antoine Tricolet",
         "url": "https://padelmagazine.fr/retro-2026-n1-ex-aequo-agustin-tapia-le-genie-a-aussi-appris-a-patienter/",
         "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padeladdict-10-moments-2026-12-30",
-      "publishedAt": "2026-12-30T08:42:36Z",
-      "category": "opinion",
-      "gender": "both",
-      "title": "👨👩 🎬 Padel Addict בוחר: 10 הרגעים הגדולים של 2026",
-      "summary": "העיתונאית אדריאנה דיאס פרס מ-Padel Addict בחרה את 10 הרגעים של השנה. ברשימה: קואייו וטאפיה הם הזוג הראשון שזכה בכל 4 טורנירי המייג'ור בעונה אחת. מרטינה קאלבו זכתה בלונדון בגיל 18, והיא האלופה הצעירה ביותר בפרמייר פאדל. בברצלונה היה שיא קהל: 17,448 צופים ביום אחד. ברשימה גם הפרידה של מיגל למפרטי ושל אלחנדרה סלסאר מהמשחק המקצועני.",
-      "source": {
-        "name": "Padel Addict – Adriana Díaz Pérez",
-        "url": "https://www.padeladdict.com/10-momentos-marcaron-padel-2026/",
-        "lang": "ספרדית"
       }
     },
     {
@@ -539,7 +518,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2026-12-31T09:32:08Z",
+    "checkedAt": "2027-01-01T09:32:35Z",
     "men": [
       {
         "rank": 1,
