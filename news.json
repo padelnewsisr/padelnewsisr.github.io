@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2027-01-02T03:32:11Z",
+  "updatedAt": "2027-01-02T07:32:32Z",
   "live": {},
   "items": [
+    {
+      "id": "opinion-padelnewsupdates-chingotto-too-short-2027-01-02",
+      "publishedAt": "2027-01-02T06:43:22Z",
+      "category": "opinion",
+      "title": "👨 💪 אמרו לצ'ינגוטו: אתה נמוך מדי. היום הוא מקום 3",
+      "summary": "פדריקו צ'ינגוטו סיפר שאנשים בעיר שלו לא האמינו בו. הם אמרו שהוא נמוך, וגם לא אהבו את סגנון המשחק שלו. הוא אומר שהיה עקשן ולא הקשיב להם. לדעתו, הביקורת עזרה לו להיות לוחם. הוא אמר את זה בפודקאסט של Bullpadel, לפי Padel News Updates. היום הוא ואלחנדרו גלאן חולקים את מקום 3 בעולם.",
+      "source": {
+        "name": "Padel News Updates (על הפודקאסט של Bullpadel)",
+        "url": "https://padelnewsupdates.com/news/chingotto-from-car-to-joint-third",
+        "lang": "אנגלית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-p3000-profit-2027-01-02",
+      "publishedAt": "2027-01-02T06:27:00Z",
+      "category": "opinion",
+      "title": "🇫🇷 💶 Padel Magazine: טורניר גדול יכול לעלות למועדון ביוקר",
+      "summary": "העיתונאי אנטואן טריקולה בודק: האם כדאי למועדון בצרפת לארח טורניר P3000? הטורניר צריך לפחות 8 מגרשים לסוף שבוע. לפי החישוב שלו, מועדון שמלא ב-80% מוותר על השכרת מגרשים ב-6,144 יורו. דמי ההרשמה מכניסים עד 3,600 יורו בלבד. לדעתו, הרווח יכול להגיע אחר כך, מפרסום ומלקוחות חדשים. הטורניר הבא יהיה ב-15–17.1 בקבריאס.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/organiser-un-p3000-est-il-vraiment-rentable-pour-un-club-de-padel/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-vibrandopadel-fip-tour-2026-titles-2027-01-02",
+      "publishedAt": "2027-01-02T06:18:48Z",
+      "category": "world",
+      "title": "👩 🏆 בת 18 ובת 38: לשתיהן 8 תארים ב-2026",
+      "summary": "רקל אאוחניו בת 18 מספרד, ווירחיניה ריירה בת 38 מארגנטינה. כל אחת זכתה ב-8 טורנירים בסבב CUPRA FIP ב-2026. אף שחקנית אחרת לא זכתה ביותר. אאוחניו סיימה את השנה במקום 19 בעולם, וריירה במקום 36. אצל הגברים, דניאל לונה מספרד זכה ב-9 טורנירים ועלה למקום 91.",
+      "source": {
+        "name": "VibrandoPadel",
+        "url": "https://vibrandopadel.com/cupra-fip-tour-2026-titulos",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-vibrandopadel-fip-tour-212-events-2027-01-02",
+      "publishedAt": "2027-01-02T06:18:48Z",
+      "category": "world",
+      "title": "🌍 🎯 המספר של היום: 212 אירועי פאדל ב-59 מדינות",
+      "summary": "סבב CUPRA FIP גדל מאוד ב-2026. היו בו 212 אירועים ב-59 מדינות. ב-2025 היו 166 אירועים. מספר טורנירי FIP Gold עלה מ-4 ל-12. ב-2027 יש כלל חדש: השחקנים הבכירים בדירוג לא יוכלו להירשם לטורנירי FIP Bronze.",
+      "source": {
+        "name": "VibrandoPadel",
+        "url": "https://vibrandopadel.com/cupra-fip-tour-2026-titulos",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "opinion-padelnewsupdates-ari-sanchez-catalan-2027-01-02",
+      "publishedAt": "2027-01-02T05:06:12Z",
+      "category": "opinion",
+      "title": "👩 🌟 ארי סאנצ'ס: לי לא הייתה שחקנית לחלום להיות כמוה",
+      "summary": "אריאנה סאנצ'ס עזבה את העיר ראוס בגיל 18 ועברה לברצלונה כדי להיות מקצוענית. היא אמרה שכשהייתה ילדה, לא הייתה שחקנית קטלאנית בצמרת. היום היא גאה שלילדות בקטלוניה יש דרך ברורה יותר. היא סיפרה גם שב-2026 היה לפעמים קשה לשחק עם אנדראה אוסטרו הצעירה, בגלל הבדל הגיל. אבל היא שמחה מאוד בעבודה שלהן. הריאיון היה ב-ElNacional.cat בדצמבר.",
+      "source": {
+        "name": "Padel News Updates (על ריאיון ב-ElNacional.cat)",
+        "url": "https://padelnewsupdates.com/news/olavarria-to-madrid-reus-to-barcelona-chingotto",
+        "lang": "אנגלית"
+      }
+    },
     {
       "id": "world-padelmagazine-p500-entry-limit-2027-01-01",
       "publishedAt": "2027-01-01T16:18:00Z",
@@ -160,30 +220,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-fft-tennis-to-padel-top600-2027-01-01",
-      "publishedAt": "2027-01-01T07:15:00Z",
-      "category": "world",
-      "title": "🇫🇷 😮 בלי טורניר פאדל אחד: טניסאי יכול להתחיל במקום 600",
-      "summary": "בצרפת, שחקן טניס חזק מקבל דירוג פאדל עוד לפני הטורניר הראשון שלו. טניסאי מהדרגה הגבוהה ביותר יכול להתחיל במקום 600 בדירוג הצרפתי. טניסאית מאותה דרגה יכולה להתחיל במקום 100. הדירוג תלוי ברמה בטניס, ובכמה שנים עברו מאז. למה זה חשוב: שחקן עם דירוג גבוה לא יכול להירשם לטורנירים הקלים.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/padel-comment-integrer-le-top-600-francais-sans-avoir-dispute-un-seul-tournoi/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-fip-tournaments-france-2027-01-01",
-      "publishedAt": "2027-01-01T07:07:00Z",
-      "category": "world",
-      "title": "🇫🇷 📈 צרפת רוצה 16 טורנירי FIP ב-2027, ו-22 ב-2028",
-      "summary": "צרפת רוצה לארח הרבה יותר טורנירים בינלאומיים. המטרה היא 16 טורנירי FIP ב-2027 ו-22 ב-2028. בתוכנית יש גם טורניר FIP Platinum בליון. כך שחקנים צרפתים יכולים לשחק מול יריבים מהעולם, ולשלם פחות על טיסות ומלונות. אבל עדיין לא קל להיכנס להגרלה.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/de-plus-en-plus-de-tournois-fip-en-france-le-circuit-international-devient-il-plus-accessible/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-racket-adapt-2027-01-01",
       "publishedAt": "2027-01-01T06:54:00Z",
       "category": "opinion",
@@ -335,78 +371,6 @@
       }
     },
     {
-      "id": "opinion-padelmagazine-physical-training-2026-12-31",
-      "publishedAt": "2026-12-31T07:31:00Z",
-      "category": "opinion",
-      "title": "💪 Padel Magazine: בפאדל של היום חייבים גם כושר",
-      "summary": "44 מכות בדקה: זה הקצב שנמדד במשחקי גברים מקצועיים ב-2021. ב-2011 הקצב היה 40 בערך. העיתונאי אנטואן טריקולה כותב שלכן צריך כוח, מהירות וגם בלימה טובה. הטיפים שלו: לא לעשות אימון כוח כבד כשיש הרבה משחקים צפופים. להתאים את האימון לכל שחקן. לשלב אימון כוח עם מכות על המגרש. הוא מוסיף: לפעמים מגיעים מאוחר לכדור בגלל מיקום לא טוב, ולא רק בגלל רגליים איטיות.",
-      "source": {
-        "name": "Padel Magazine (אנטואן טריקולה)",
-        "url": "https://padelmagazine.fr/musculation-explosivite-vitesse-pourquoi-le-padel-moderne-exige-une-preparation-physique-complete/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-chingotto-family-car-2026-12-31",
-      "publishedAt": "2026-12-31T07:10:00Z",
-      "category": "opinion",
-      "title": "👨 🚗 צ'ינגוטו: ישנו במכונית לפני הטורניר",
-      "summary": "פדריקו צ'ינגוטו עדיין זוכר את מספר הרישוי של המכונית הישנה של המשפחה, פיאט דונה. הטורניר שילם על מלון רק מהסיבוב הראשון. לכן צ'ינגוטו, אמא שלו ובן הדוד שלו ישנו הרבה פעמים במכונית בלילה שלפני. סבתא שלו מכרה תרנגולות כדי לעזור לשלם על הטורנירים. הוא סיפר את זה בפודקאסט של Bullpadel, לפי Padel Magazine. להורים שלו הוא אומר: תודה שהאמנתם בי.",
-      "source": {
-        "name": "Padel Magazine (על הפודקאסט של Bullpadel)",
-        "url": "https://padelmagazine.fr/ce-soir-on-dort-dans-lafi-la-fiat-duna-des-debuts-de-fede-chingotto/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelmagazine-tolito-aguirre-2026-12-31",
-      "publishedAt": "2026-12-31T06:59:00Z",
-      "category": "opinion",
-      "title": "👨 💪 טוליטו אגירה: התאמנתי יותר, וזאת רק ההתחלה",
-      "summary": "טוליטו אגירה מארגנטינה שינה את ההכנה שלו לגמרי. הוא סיפר ל-el4Set ביולי שירד 30 ק\"ג מאז שהגיע לפרמייר פאדל. היום הוא מתאמן יותר ולומד את היריבים. אבל לדעת העיתונאי פרנק ביניסטי, 2026 הייתה צעד אחורה: אגירה ירד ממקום 19 בעולם למקום 41. מה הלאה: ב-2027 הוא ישחק עם חואני רוביני הצעיר.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/tolito-aguirre-30-kilos-en-moins-depuis-son-arrivee-sur-premier-padel-qua-change-sa-transformation-physique/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "opinion-padelnewsupdates-belasteguin-four-young-2026-12-31",
-      "publishedAt": "2026-12-31T06:47:13Z",
-      "category": "opinion",
-      "title": "👨 👀 בלסטגין בוחר: 4 צעירים שכדאי להכיר",
-      "summary": "פרננדו בלסטגין נתן 4 שמות לעתיד בתוכנית MARCA X3, כך מדווח האתר Padel News Updates. השמות: קורו קבסה (19), מריאנו גונסלס (19), דויד גאלה (20) וחואני דה פסקואל (22). קבסה הוא הגבר הצעיר ביותר שזכה בתואר בפרמייר פאדל. גאלה זכה ב-4 תארים בסבב FIP ב-2026. לדעת בלסטגין, עתיד הפאדל מובטח.",
-      "source": {
-        "name": "Padel News Updates",
-        "url": "https://padelnewsupdates.com/news/belasteguin-names-four-young-players",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelnewsupdates-coello-broken-hand-2026-12-31",
-      "publishedAt": "2026-12-31T06:45:27Z",
-      "category": "opinion",
-      "title": "👨 😱 קואייו: שיחקתי עם יד שבורה",
-      "summary": "ארטורו קואייו סיפר שהוא שיחק חלק מעונת 2026 עם שבר ביד. הוא אמר את זה בסרטון בערוץ היוטיוב שלו, כך מדווח האתר Padel News Updates. הוא שקל ניתוח, אבל ניתוח היה מסיים לו את העונה. לכן הוא המשיך לשחק. הוא וטאפיה סיימו את השנה עם 14 תארים.",
-      "source": {
-        "name": "Padel News Updates",
-        "url": "https://padelnewsupdates.com/news/coello-broken-hand-2026-season",
-        "lang": "אנגלית"
-      }
-    },
-    {
-      "id": "opinion-padelnewsupdates-ginobili-buenos-aires-2026-12-31",
-      "publishedAt": "2026-12-31T05:07:08Z",
-      "category": "opinion",
-      "title": "🏀 ג'ינובילי בפאדל: מה באמת ישתנה בבואנוס איירס?",
-      "summary": "כוכב הכדורסל לשעבר מאנו ג'ינובילי ואיש העסקים גסטון רמי הם היזמים החדשים של טורניר בואנוס איירס P1. מרטין חאייטה, לשעבר מקום 10 בעולם בטניס, יפיק את הטורניר. לדעת האתר Padel News Updates, המקום והתאריכים לא משתנים, והחידוש הוא מי מנהל. האתר כותב: רק במאי נדע אם הטורניר באמת טוב יותר. מה הלאה: הטורניר יהיה ב-10–16.5.2027 בפארק רוקה.",
-      "source": {
-        "name": "Padel News Updates",
-        "url": "https://padelnewsupdates.com/news/why-manu-ginobili-s-takeover-of-the",
-        "lang": "אנגלית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -544,7 +508,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2027-01-01T20:32:15Z",
+    "checkedAt": "2027-01-02T07:32:32Z",
     "men": [
       {
         "rank": 1,
