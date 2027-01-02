@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2027-01-02T07:32:32Z",
+  "updatedAt": "2027-01-02T09:32:41Z",
   "live": {},
   "items": [
+    {
+      "id": "world-padelmagazine-fip-silver-caen-entries-2027-01-02",
+      "publishedAt": "2027-01-02T09:19:48Z",
+      "category": "world",
+      "title": "🇫🇷 🎾 קאן בצרפת: גישאר וגינס ממשיכים יחד ב-2027",
+      "summary": "דילן גישאר וקלמן גינס רשומים יחד לטורניר FIP Silver בקאן (Caen). הם מדורגים במקומות 69 ו-70 בעולם. יואן בורונד ופבלו ריינה מתחילים לשחק יחד. הפרסים הם 25,000 יורו. הרשימה עוד לא סופית, וההרשמה נסגרת ב-8.1. מה הלאה: המוקדמות ב-18.1, הטורניר הראשי מתחיל ב-20.1, והגמר ב-23.1.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/fip-silver-caen-guichard-geens-rempilent-boronad-reina-se-lancent-en-2027/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-left-handed-partner-2027-01-02",
+      "publishedAt": "2027-01-02T08:43:35Z",
+      "category": "opinion",
+      "title": "👩 🤚 Padel Magazine: שותפה שמאלית משנה את כל המשחק",
+      "summary": "מה קורה כששחקנית ימנית משחקת עם שמאלית? העיתונאי אנטואן טריקולה בדק את הזוג איקרדו וינסן. תמרה איקרדו אמרה בפברואר 2026 שעם ינסן השמאלית היה לה קל יותר להגיע ללובים במרכז. דלפי ברעה סיפרה בנובמבר שקשה להגן מול הוויבורה של ינסן לזכוכית הצדדית. המסקנה של טריקולה: ימנית ושמאלית זה לא תמיד זוג טוב יותר. חשוב להחליט מי לוקחת כל כדור.",
+      "source": {
+        "name": "Padel Magazine (אנטואן טריקולה)",
+        "url": "https://padelmagazine.fr/jouer-avec-une-gauchere-change-aussi-le-travail-de-sa-partenaire/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "world-padelspain-fep-free-first-licence-2027-01-02",
+      "publishedAt": "2027-01-02T08:00:25Z",
+      "category": "world",
+      "title": "🇪🇸 🎁 ספרד: רישיון ראשון בחינם לילדים בפאדל",
+      "summary": "הפדרציה הספרדית לפאדל (FEP) משלמת על רישיון התחרות הראשון של ילדים. ההטבה היא לילדים שנולדו ב-2015 או אחר כך, ועוד לא היה להם רישיון. יש עד 2,250 רישיונות בחינם, וכל הקודם מקבל. הילדים צריכים לשחק בתחרות אחת לפחות ב-2027. ההטבה תקפה עד 31 בדצמבר 2027.",
+      "source": {
+        "name": "PadelSpain",
+        "url": "https://www.padelspain.net/portada/actualidad/837205/la-fep-regalara-la-primera-licencia-federativa-a-los-menores-de-12-anos/",
+        "lang": "ספרדית"
+      }
+    },
+    {
+      "id": "world-padelmagazine-brazil-curitiba-amateurs-2027-01-02",
+      "publishedAt": "2027-01-02T07:50:00Z",
+      "category": "world",
+      "title": "🇧🇷 💰 ברזיל: כ-78,500 יורו לחובבים ולוותיקים",
+      "summary": "בליגה הברזילאית לפאדל גם החובבים מקבלים הרבה כסף. בטורניר בקוריטיבה יש פרסים של מיליון ריאל, בערך 165,000 יורו. כמעט חצי מהסכום, כ-78,500 יורו, הוא ל-14 טורנירים של חובבים ושל ותיקים. יש קטגוריות לגברים, לנשים ולגילאי 40+ ו-50+. טורניר המקצוענים הוא לגברים בלבד. מה הלאה: הגמרים של החובבים יהיו ב-26–28.3.",
+      "source": {
+        "name": "Padel Magazine",
+        "url": "https://padelmagazine.fr/loin-du-podium-mondial-le-bresil-mise-pres-de-78-500-e-sur-les-amateurs-a-curitiba/",
+        "lang": "צרפתית"
+      }
+    },
+    {
+      "id": "opinion-padelmagazine-temporary-courts-geneva-2027-01-02",
+      "publishedAt": "2027-01-02T07:20:00Z",
+      "category": "opinion",
+      "title": "🇨🇭 🏗️ Padel Magazine: 4 מגרשים ל-55 ימים. זה משתלם?",
+      "summary": "בז'נבה יש 4 מגרשי פאדל זמניים באולם תערוכות, מ-27.12 עד 19.2. העיתונאי פרנק ביניסטי חישב אם אפשר להרוויח מזה. בדוגמה שלו, עם הוצאות קבועות של 55,000 יורו, צריך למכור 1,100 משחקים. זה בערך 60% מכל השעות. לדעתו, חשוב למכור שעות מראש ולארח אירועים של חברות. ההוצאות האמיתיות לא ידועות, ולכן זאת רק הערכה.",
+      "source": {
+        "name": "Padel Magazine (פרנק ביניסטי)",
+        "url": "https://padelmagazine.fr/peut-on-rentabiliser-des-pistes-de-padel-temporaires-dans-les-parcs-dexpositions/",
+        "lang": "צרפתית"
+      }
+    },
     {
       "id": "opinion-padelnewsupdates-chingotto-too-short-2027-01-02",
       "publishedAt": "2027-01-02T06:43:22Z",
@@ -196,30 +256,6 @@
       }
     },
     {
-      "id": "world-padelmagazine-p250-points-eighth-2027-01-01",
-      "publishedAt": "2027-01-01T09:09:00Z",
-      "category": "world",
-      "title": "🇫🇷 🎯 אותו מקום 8, אבל פי 45 נקודות",
-      "summary": "בצרפת, מקום 8 בטורניר P250 יכול לתת 3 נקודות, או 135 נקודות. ההבדל הוא מספר הזוגות בטורניר. עם 8 זוגות מקבלים 3 נקודות, ועם 29 זוגות או יותר מקבלים 135. דוגמה: שחקן שמסיים 12 פעמים במקום 8 יכול לצבור 300 נקודות בטורנירים קטנים, או 1,620 בטורנירים גדולים. למה זה חשוב: בדירוג הצרפתי, גם גודל הטורניר משפיע.",
-      "source": {
-        "name": "Padel Magazine (פרנק ביניסטי)",
-        "url": "https://padelmagazine.fr/p250-comment-gagner-1-320-points-de-plus-en-terminant-toujours-huitieme/",
-        "lang": "צרפתית"
-      }
-    },
-    {
-      "id": "world-padelmagazine-players-vs-fans-2027-01-01",
-      "publishedAt": "2027-01-01T08:03:00Z",
-      "category": "world",
-      "title": "👀 850 אלף משחקים פאדל בצרפת. כמה צופים במקצוענים?",
-      "summary": "הרבה אנשים משחקים פאדל, אבל פחות אנשים עוקבים אחרי המקצוענים. מנהל מועדון בצרפת מעריך: רק כ-10% מהשחקנים אצלו עוקבים אחרי הסבב. זאת הערכה שלו, לא נתון ארצי. הנושא נבדק בעבודת סטודנטים באוניברסיטת קאן. מצד שני, הקהל בטורניר הגדול בפריז גדל: כ-25,000 צופים ב-2022, ושיא של 81,000 ב-2026.",
-      "source": {
-        "name": "Padel Magazine",
-        "url": "https://padelmagazine.fr/850-000-pratiquants-mais-combien-de-fans-de-premier-padel/",
-        "lang": "צרפתית"
-      }
-    },
-    {
       "id": "opinion-padelmagazine-racket-adapt-2027-01-01",
       "publishedAt": "2027-01-01T06:54:00Z",
       "category": "opinion",
@@ -359,18 +395,6 @@
       }
     },
     {
-      "id": "opinion-padeladdict-10-questions-2027-2026-12-31",
-      "publishedAt": "2026-12-31T09:00:17Z",
-      "category": "opinion",
-      "title": "👨👩 ❓ Padel Addict: 10 שאלות גדולות לפאדל ב-2027",
-      "summary": "האם מישהו יעצור את טאפיה וקואייו? הם זכו ב-14 תארים ב-2026. זאת השאלה הראשונה של העיתונאית אדריאנה דיאס פרס. היא שואלת גם אם לברון ואוגסבורגר יהיו יציבים יותר, אחרי הזכייה שלהם בגמר העונה בברצלונה. אצל הנשים: האם ביאה גונסלס תגיע סוף סוף למקום 1? ואיך יחזרו ברעה וטריאי? ברעה עברה ניתוח בקרסול, וטריאי קרעה את גיד אכילס.",
-      "source": {
-        "name": "Padel Addict (אדריאנה דיאס פרס)",
-        "url": "https://www.padeladdict.com/preguntas-premier-padel-2027/",
-        "lang": "ספרדית"
-      }
-    },
-    {
       "id": "israel-ilpa-maccabi-open-p1000-final-2026-12-23",
       "publishedAt": "2026-12-23T10:49:00Z",
       "category": "israel",
@@ -407,7 +431,7 @@
   ],
   "upcoming": [
     {
-      "when": "5–10.1.2027",
+      "when": "6–10.1.2027",
       "what": "FIP Gold פונטה דל אסטה, אורוגוואי – הטורניר הראשון של 2027, פרסים: 50,000 יורו. לפי המארגנים ישחקו גם רוביני/אגירה"
     },
     {
@@ -508,7 +532,7 @@
   ],
   "rankings": {
     "date": "28.12.2026",
-    "checkedAt": "2027-01-02T07:32:32Z",
+    "checkedAt": "2027-01-02T09:32:41Z",
     "men": [
       {
         "rank": 1,
